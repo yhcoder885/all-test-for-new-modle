@@ -34,7 +34,7 @@ if a=='wip':shot('palette-front',0);shot('palette-angle',31)
 elif a=='views':
  for name,az in [('front',0),('angle',33),('side',90),('back',180)]:shot(name,az,.490)
 elif a=='expr':
- vals=[{'MTH_Fun':.55,'MTH_Up':.23,'EYE_Fun':.13},
+ vals=[{'MTH_Fun':.55,'MTH_Up':.28,'EYE_Fun':.13},
        {'MTH_Joy':.75,'EYE_Fun':.42,'BRW_Joy':.31},
        {'MTH_Fun':.70,'EYE_Joy':.88,'EYE_Close':.15},
        {'MTH_O':.68,'EYE_Surprised':.45,'BRW_Surprised':.28}]

@@ -30,7 +30,7 @@ def skinmesh(n,vs,fs,mat,weight='J_Bip_C_Head'):
  g=o.vertex_groups.new(name=weight);g.add(list(range(len(vs))),1.,'REPLACE')
  a=o.modifiers.new('Native Alice head binding','ARMATURE');a.object=R
  return o
-ink=emission('V5 · cold violet inverted-hull lines','58547A',True)
+ink=emission('V5 · cold violet inverted-hull lines','524E76',True)
 faceink=emission('V5 · warm jaw-boundary lines','6E4242',True)
 caps=[emission('V5 · lavender strand '+n,c) for n,c in [('silk','D9D3E8'),('ice','E5E0F1'),('shadow','C6BDD9')]]
 # Rebuild the native hair separately from the locked face. Weld for grouping only.
@@ -94,12 +94,16 @@ def ribbon(n,K,w,mat,depth=.0038,tip=.065):
   q=V((0,1,0))
   for j in range(M):
    h=2*math.pi*j/M;u=side*math.cos(h)*width+q*math.sin(h)*th;vs.append(a+u)
-   outs.append(a+u+(side*math.cos(h)+q*math.sin(h))*.00058)
+   outs.append(a+u+(side*math.cos(h)+q*math.sin(h))*.00167)
  for i in range(N):
   for j in range(M):
    a=i*M+j;b=i*M+(j+1)%M;fs.append((a,b,b+M,a+M))
  fs.extend([tuple(range(M-1,-1,-1)),tuple(N*M+j for j in range(M))])
- skinmesh(n,vs,[tuple(reversed(f)) for f in fs],mat);skinmesh(n+' / cold contour',outs,fs,ink)
+ o=skinmesh(n,vs,[tuple(reversed(f)) for f in fs], mat[0] if isinstance(mat,list) else mat)
+ if isinstance(mat,list):
+  for c in mat[1:]:o.data.materials.append(c)
+  for poly in o.data.polygons:poly.material_index=min(len(mat)-1,int(poly.index/(M*N)*len(mat)))
+ skinmesh(n+' / cold contour',outs,fs,ink)
 K=[
 ('01 centre V',[(.004,.014,1.609),(.007,.064,1.574),(-.006,.088,1.523),(-.021,.091,1.445)],.023,1),
 ('02 inner right sweep',[(.023,.012,1.610),(.037,.057,1.581),(.038,.080,1.529),(.024,.091,1.489)],.019,0),
@@ -109,6 +113,13 @@ K=[
 ('06 right cheek leaf',[(.066,.010,1.590),(.089,.035,1.544),(.098,.051,1.474),(.087,.059,1.410),(.067,.069,1.365)],.016,0),
 ('07 left cheek leaf',[(-.063,.009,1.590),(-.089,.033,1.549),(-.105,.049,1.475),(-.099,.054,1.415),(-.081,.061,1.367)],.018,0),
 ('08 root return',[(.011,.007,1.612),(-.019,.031,1.602),(-.045,.048,1.580),(-.063,.070,1.551)],.015,1)]
+K += [
+('09 centre right fine infill',[(.013,.026,1.603),(.021,.065,1.572),(.015,.086,1.537),(.004,.086,1.495)],.010,0),
+('10 centre left fine infill',[(-.008,.023,1.606),(-.010,.061,1.574),(-.022,.086,1.530),(-.036,.089,1.490)],.011,2),
+('11 right short air',[(.034,.015,1.606),(.046,.053,1.581),(.056,.076,1.540),(.054,.081,1.512)],.012,0),
+('12 left inner side sweep',[(-.032,.015,1.603),(-.048,.051,1.578),(-.061,.074,1.542),(-.065,.079,1.497)],.012,0),
+('13 right floating tip',[(.067,.018,1.590),(.082,.046,1.566),(.090,.055,1.519),(.088,.061,1.462)],.010,1),
+('14 inner long pivot',[(-.031,.040,1.593),(-.036,.063,1.562),(-.041,.078,1.525),(-.047,.086,1.490)],.010,1)]
 for n,k,d,m in K:ribbon('V5 Fringe '+n,k,d,caps[m])
 # Silver broken sheen follows the strand orientation. Low mass avoids white wax plates.
 shine=emission('V5 · silver angel glints','F7F3FB')
@@ -164,8 +175,9 @@ for pol in F.data.polygons:
 d={k:i for i,k in enumerate(sorted(ids))};pv=[]
 for k in sorted(ids):
  v=F.data.vertices[k];p=F.matrix_world@v.co
- n=(F.matrix_world.to_3x3()@v.normal).normalized();pv.append(p+n*.00051)
+ n=(F.matrix_world.to_3x3()@v.normal).normalized();pv.append(p+n*.00114)
 if pf:skinmesh('V5 warm lower face silhouette',pv,[tuple(d[i] for i in reversed(p)) for p in pf],faceink)
+exec(compile(Path(__file__).with_name('polish19.py').read_text(encoding='utf-8'),'polish19.py','exec'),globals())
 assert face_digest()==lock
 F['v5_face_geometry_exact']=True
 bpy.context.preferences.filepaths.save_version=0;bpy.ops.file.pack_all()
