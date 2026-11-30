@@ -1,0 +1,286 @@
+{
+  "blend_sha256": "2187c1f32fadea9655a6faeebbac3d0a52d97560b727c4f5ef0f2a7c936f456d",
+  "frame": 1,
+  "candidate_hair_mesh_count": 90,
+  "evaluated_wardrobe_candidate_meshes": [
+    "Step 2A fitted short academy jacket",
+    "Step 2A inward tucked Oxford blouse",
+    "Step 2A white raised neck stand",
+    "Step 2A folded high lapel -1",
+    "Step 2A folded high lapel 1",
+    "Step 2A slim continuous sleeve L",
+    "Step 2A slim continuous sleeve R"
+  ],
+  "surface_collision_pair_candidates": 174,
+  "hair_wardrobe_triangle_intersections": [],
+  "crescent_evaluated_world_aabb_m": [
+    [
+      -0.14879882335662842,
+      -0.13778427243232727
+    ],
+    [
+      -0.056422095745801926,
+      -0.03737426549196243
+    ],
+    [
+      1.5651212930679321,
+      1.5931211709976196
+    ]
+  ],
+  "crescent_exact_projection_and_occlusion": {
+    "left_true": {
+      "entire_width_height_mm": [
+        19.047830253839493,
+        27.9998779296875
+      ],
+      "actual_frontmost_visible_extent_mm": [
+        18.549999999999997,
+        27.29999999999988
+      ],
+      "actual_visible_width_height_eq_wip_px": [
+        6.117553191489361,
+        9.003191489361663
+      ],
+      "ray_pitch_mm": 0.35,
+      "first_hit_ray_counts": {
+        "V5 satin bow loop 1": 120,
+        "V6 Ink | II | close left pinna wisp 2": 290,
+        "V5 relief-beveled gilt crescent": 1978,
+        "V5 crescent fitted mount": 518,
+        "V6 Ink | III | rounded pinna bridge 1": 320,
+        "V6 Ink | Crown | fitted directional scalp with ear coverage": 464,
+        "V6 root | pony tied bundle": 108,
+        "V6 I | deep cool underwash 1": 297,
+        "V6 Ink | III | high pony overpass 05": 23,
+        "V6 Ink | III | high pony overpass 04": 55,
+        "V6 Ink | III | high pony overpass 03": 186,
+        "V5 satin bow loop -1": 71,
+        "V6 Ink | II | waterfall main 01": 15,
+        "V6 Ink | III | high pony overpass 02": 10
+      },
+      "gold_frontmost": 1978
+    },
+    "left_rear_45": {
+      "entire_width_height_mm": [
+        8.509457111358643,
+        27.9998779296875
+      ],
+      "actual_frontmost_visible_extent_mm": [
+        8.05,
+        27.29999999999988
+      ],
+      "actual_visible_width_height_eq_wip_px": [
+        2.654787234042554,
+        9.003191489361663
+      ],
+      "ray_pitch_mm": 0.35,
+      "first_hit_ray_counts": {
+        "V5 satin bow loop 1": 346,
+        "V5 crescent fitted mount": 147,
+        "V6 Ink | II | sculpted temple cheek 1": 388,
+        "V5 relief-beveled gilt crescent": 1115,
+        "V6 Ink | Crown | fitted directional scalp with ear coverage": 29
+      },
+      "gold_frontmost": 1115
+    },
+    "left_front_45": {
+      "entire_width_height_mm": [
+        19.882244989275932,
+        27.9998779296875
+      ],
+      "actual_frontmost_visible_extent_mm": [
+        19.250000000000004,
+        27.29999999999988
+      ],
+      "actual_visible_width_height_eq_wip_px": [
+        6.34840425531915,
+        9.003191489361663
+      ],
+      "ray_pitch_mm": 0.35,
+      "first_hit_ray_counts": {
+        "V6 Ink | III | high pony overpass 03": 320,
+        "V6 Ink | III | high pony overpass 04": 504,
+        "V5 crescent fitted mount": 290,
+        "V6 Ink | III | high pony overpass 05": 694,
+        "V6 root | pony tied bundle": 196,
+        "V6 Ink | III | high pony overpass 06": 62,
+        "V6 Ink | III | high pony overpass 07": 96,
+        "V6 Ink | II | waterfall main 01": 100,
+        "V5 relief-beveled gilt crescent": 2013,
+        "V5 satin bow loop -1": 47,
+        "V6 Ink | III | high pony overpass 02": 123,
+        "V6 Ink | III | high pony overpass 01": 10
+      },
+      "gold_frontmost": 2013
+    },
+    "true_front": {
+      "entire_width_height_mm": [
+        11.014550924301147,
+        27.9998779296875
+      ],
+      "actual_frontmost_visible_extent_mm": [
+        10.500000000000009,
+        27.29999999999988
+      ],
+      "actual_visible_width_height_eq_wip_px": [
+        3.4627659574468117,
+        9.003191489361663
+      ],
+      "ray_pitch_mm": 0.35,
+      "first_hit_ray_counts": {
+        "V6 root | pony tied bundle": 117,
+        "V6 Ink | III | high pony overpass 02": 223,
+        "V6 Ink | III | high pony overpass 03": 223,
+        "V5 crescent fitted mount": 175,
+        "V6 Ink | III | high pony overpass 04": 254,
+        "V6 Ink | III | high pony overpass 05": 59,
+        "V5 relief-beveled gilt crescent": 1281,
+        "V6 Ink | III | high pony overpass 08": 14,
+        "V6 Ink | III | high pony overpass 01": 15,
+        "V6 Ink | III | high pony overpass 07": 98,
+        "V6 Ink | III | high pony overpass 06": 133
+      },
+      "gold_frontmost": 1281
+    }
+  },
+  "scalp_audit_region_m": {
+    "rear_z": [
+      1.461,
+      1.5964500000000001
+    ],
+    "selected_body_hit_world_y_max": -0.015,
+    "view_plane_width": 0.164,
+    "pitch": [
+      0.00205,
+      0.00215
+    ]
+  },
+  "hemi_side_sweep_scalp_priority": [
+    {
+      "degrees_from_back_towards_positive_x": -100,
+      "body_rear_projection_rays": 1647,
+      "visible_body_first_intersections": 0,
+      "samples_world_m": []
+    },
+    {
+      "degrees_from_back_towards_positive_x": -90,
+      "body_rear_projection_rays": 2066,
+      "visible_body_first_intersections": 0,
+      "samples_world_m": []
+    },
+    {
+      "degrees_from_back_towards_positive_x": -80,
+      "body_rear_projection_rays": 2514,
+      "visible_body_first_intersections": 0,
+      "samples_world_m": []
+    },
+    {
+      "degrees_from_back_towards_positive_x": -70,
+      "body_rear_projection_rays": 2955,
+      "visible_body_first_intersections": 0,
+      "samples_world_m": []
+    },
+    {
+      "degrees_from_back_towards_positive_x": -60,
+      "body_rear_projection_rays": 3381,
+      "visible_body_first_intersections": 0,
+      "samples_world_m": []
+    },
+    {
+      "degrees_from_back_towards_positive_x": -50,
+      "body_rear_projection_rays": 3778,
+      "visible_body_first_intersections": 0,
+      "samples_world_m": []
+    },
+    {
+      "degrees_from_back_towards_positive_x": -40,
+      "body_rear_projection_rays": 4121,
+      "visible_body_first_intersections": 0,
+      "samples_world_m": []
+    },
+    {
+      "degrees_from_back_towards_positive_x": -30,
+      "body_rear_projection_rays": 4420,
+      "visible_body_first_intersections": 0,
+      "samples_world_m": []
+    },
+    {
+      "degrees_from_back_towards_positive_x": -20,
+      "body_rear_projection_rays": 4641,
+      "visible_body_first_intersections": 0,
+      "samples_world_m": []
+    },
+    {
+      "degrees_from_back_towards_positive_x": -10,
+      "body_rear_projection_rays": 4688,
+      "visible_body_first_intersections": 0,
+      "samples_world_m": []
+    },
+    {
+      "degrees_from_back_towards_positive_x": 0,
+      "body_rear_projection_rays": 4700,
+      "visible_body_first_intersections": 0,
+      "samples_world_m": []
+    },
+    {
+      "degrees_from_back_towards_positive_x": 10,
+      "body_rear_projection_rays": 4688,
+      "visible_body_first_intersections": 0,
+      "samples_world_m": []
+    },
+    {
+      "degrees_from_back_towards_positive_x": 20,
+      "body_rear_projection_rays": 4641,
+      "visible_body_first_intersections": 0,
+      "samples_world_m": []
+    },
+    {
+      "degrees_from_back_towards_positive_x": 30,
+      "body_rear_projection_rays": 4420,
+      "visible_body_first_intersections": 0,
+      "samples_world_m": []
+    },
+    {
+      "degrees_from_back_towards_positive_x": 40,
+      "body_rear_projection_rays": 4121,
+      "visible_body_first_intersections": 0,
+      "samples_world_m": []
+    },
+    {
+      "degrees_from_back_towards_positive_x": 50,
+      "body_rear_projection_rays": 3778,
+      "visible_body_first_intersections": 0,
+      "samples_world_m": []
+    },
+    {
+      "degrees_from_back_towards_positive_x": 60,
+      "body_rear_projection_rays": 3381,
+      "visible_body_first_intersections": 0,
+      "samples_world_m": []
+    },
+    {
+      "degrees_from_back_towards_positive_x": 70,
+      "body_rear_projection_rays": 2955,
+      "visible_body_first_intersections": 0,
+      "samples_world_m": []
+    },
+    {
+      "degrees_from_back_towards_positive_x": 80,
+      "body_rear_projection_rays": 2514,
+      "visible_body_first_intersections": 0,
+      "samples_world_m": []
+    },
+    {
+      "degrees_from_back_towards_positive_x": 90,
+      "body_rear_projection_rays": 2066,
+      "visible_body_first_intersections": 0,
+      "samples_world_m": []
+    },
+    {
+      "degrees_from_back_towards_positive_x": 100,
+      "body_rear_projection_rays": 1647,
+      "visible_body_first_intersections": 0,
+      "samples_world_m": []
+    }
+  ]
+}

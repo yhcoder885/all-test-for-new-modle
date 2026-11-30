@@ -1,0 +1,921 @@
+{
+  "non_hair_mesh_count": 67,
+  "face_vertices": 4167,
+  "face_shape_keys": 58,
+  "untouched_face_full_data_sha256": "dd5a276c5113900640c0541d217b802c008b730fc99a32e525b1384e25c32b71",
+  "locked_action_sha256": "4960268e4aadd233619cbaa4a54350df65148606e0efdbd5571b0fec136387a8",
+  "locked_armature_sha256": "e49a03e4807ebc0cbd69d96f636ac6e920d80b7d94a4b38f31f87286b604cdec",
+  "replaced_v5_visual_hair_mesh_count": 87,
+  "main_s_cascade_and_front_locks": 22,
+  "upper_side_pony_secondary_lock_count": 8,
+  "layer_asset_counts": {
+    "under": 6,
+    "main": 24,
+    "middle": 8,
+    "ear_detail": 2,
+    "wisps": 7
+  },
+  "guide_measurements": [
+    {
+      "name": "V6 I | deep cool underwash 1",
+      "tier": "under",
+      "thickness_m": 0.019838033711847843,
+      "cross_section_n": 16,
+      "root": [
+        -0.024,
+        -0.025,
+        1.608
+      ],
+      "tip": [
+        -0.12918877754222866,
+        -0.146,
+        1.083
+      ],
+      "rig_chain": 9,
+      "outline_normal_offset_m": 0
+    },
+    {
+      "name": "V6 I | deep cool underwash 2",
+      "tier": "under",
+      "thickness_m": 0.019838022273264925,
+      "cross_section_n": 16,
+      "root": [
+        -0.012,
+        -0.025,
+        1.608
+      ],
+      "tip": [
+        -0.07618367684143114,
+        -0.137,
+        1.061
+      ],
+      "rig_chain": 10,
+      "outline_normal_offset_m": 0
+    },
+    {
+      "name": "V6 I | deep cool underwash 3",
+      "tier": "under",
+      "thickness_m": 0.019838032290621466,
+      "cross_section_n": 16,
+      "root": [
+        0.0,
+        -0.025,
+        1.608
+      ],
+      "tip": [
+        0.0,
+        -0.128,
+        1.112
+      ],
+      "rig_chain": 11,
+      "outline_normal_offset_m": 0
+    },
+    {
+      "name": "V6 I | deep cool underwash 4",
+      "tier": "under",
+      "thickness_m": 0.019838022273264925,
+      "cross_section_n": 16,
+      "root": [
+        0.012,
+        -0.025,
+        1.608
+      ],
+      "tip": [
+        0.07618367684143114,
+        -0.137,
+        1.08
+      ],
+      "rig_chain": 12,
+      "outline_normal_offset_m": 0
+    },
+    {
+      "name": "V6 I | deep cool underwash 5",
+      "tier": "under",
+      "thickness_m": 0.019838033711847843,
+      "cross_section_n": 16,
+      "root": [
+        0.024,
+        -0.025,
+        1.608
+      ],
+      "tip": [
+        0.12918877754222866,
+        -0.146,
+        1.108
+      ],
+      "rig_chain": 14,
+      "outline_normal_offset_m": 0
+    },
+    {
+      "name": "V6 II | waterfall main 01",
+      "tier": "main",
+      "thickness_m": 0.017745027615404193,
+      "cross_section_n": 16,
+      "root": [
+        -0.042,
+        -0.04,
+        1.6105105919338338
+      ],
+      "tip": [
+        -0.16174378524886998,
+        -0.11454269996582324,
+        1.146
+      ],
+      "rig_chain": 9,
+      "outline_normal_offset_m": 0.00168
+    },
+    {
+      "name": "V6 II | waterfall main 02",
+      "tier": "main",
+      "thickness_m": 0.018382022897181043,
+      "cross_section_n": 16,
+      "root": [
+        -0.034,
+        -0.03900000000000001,
+        1.6088234414824456
+      ],
+      "tip": [
+        -0.18437849833616,
+        -0.09611211098110663,
+        1.123
+      ],
+      "rig_chain": 9,
+      "outline_normal_offset_m": 0.00168
+    },
+    {
+      "name": "V6 II | waterfall main 03",
+      "tier": "main",
+      "thickness_m": 0.01901902233336625,
+      "cross_section_n": 16,
+      "root": [
+        -0.026000000000000002,
+        -0.038000000000000006,
+        1.6082180135061193
+      ],
+      "tip": [
+        -0.10395083349810179,
+        -0.13003602101666525,
+        1.087
+      ],
+      "rig_chain": 10,
+      "outline_normal_offset_m": 0.00168
+    },
+    {
+      "name": "V6 II | waterfall main 04",
+      "tier": "main",
+      "thickness_m": 0.017745014289490234,
+      "cross_section_n": 16,
+      "root": [
+        -0.018000000000000002,
+        -0.037000000000000005,
+        1.6092509356942153
+      ],
+      "tip": [
+        -0.051707388788989686,
+        -0.127163479986675,
+        1.06
+      ],
+      "rig_chain": 10,
+      "outline_normal_offset_m": 0.00168
+    },
+    {
+      "name": "V6 II | waterfall main 05",
+      "tier": "main",
+      "thickness_m": 0.018382032118529176,
+      "cross_section_n": 16,
+      "root": [
+        -0.01,
+        -0.036000000000000004,
+        1.6109725441505627
+      ],
+      "tip": [
+        -0.057898785491980104,
+        -0.15951279485055253,
+        1.089
+      ],
+      "rig_chain": 11,
+      "outline_normal_offset_m": 0.00168
+    },
+    {
+      "name": "V6 II | waterfall main 06",
+      "tier": "main",
+      "thickness_m": 0.019019018443846576,
+      "cross_section_n": 16,
+      "root": [
+        -0.002,
+        -0.035,
+        1.6118000000000001
+      ],
+      "tip": [
+        0.04544217687237691,
+        -0.14,
+        1.024
+      ],
+      "rig_chain": 11,
+      "outline_normal_offset_m": 0.00168
+    },
+    {
+      "name": "V6 II | waterfall main 07",
+      "tier": "main",
+      "thickness_m": 0.018382031206290044,
+      "cross_section_n": 16,
+      "root": [
+        0.006,
+        -0.036000000000000004,
+        1.6109725441505627
+      ],
+      "tip": [
+        0.024967377520431433,
+        -0.14448720514944746,
+        1.065
+      ],
+      "rig_chain": 12,
+      "outline_normal_offset_m": 0.00168
+    },
+    {
+      "name": "V6 II | waterfall main 08",
+      "tier": "main",
+      "thickness_m": 0.01774502161874415,
+      "cross_section_n": 16,
+      "root": [
+        0.014,
+        -0.037000000000000005,
+        1.6092509356942153
+      ],
+      "tip": [
+        0.11558880708180921,
+        -0.11683652001332505,
+        1.048
+      ],
+      "rig_chain": 12,
+      "outline_normal_offset_m": 0.00168
+    },
+    {
+      "name": "V6 II | waterfall main 09",
+      "tier": "main",
+      "thickness_m": 0.019019030032427473,
+      "cross_section_n": 16,
+      "root": [
+        0.022,
+        -0.038000000000000006,
+        1.6082180135061193
+      ],
+      "tip": [
+        0.08771531511140843,
+        -0.13796397898333476,
+        1.095
+      ],
+      "rig_chain": 13,
+      "outline_normal_offset_m": 0.00168
+    },
+    {
+      "name": "V6 II | waterfall main 10",
+      "tier": "main",
+      "thickness_m": 0.018382025964779593,
+      "cross_section_n": 16,
+      "root": [
+        0.03,
+        -0.03900000000000001,
+        1.6088234414824456
+      ],
+      "tip": [
+        0.17670126378117823,
+        -0.12388788901889336,
+        1.129
+      ],
+      "rig_chain": 14,
+      "outline_normal_offset_m": 0.00168
+    },
+    {
+      "name": "V6 II | waterfall main 11",
+      "tier": "main",
+      "thickness_m": 0.01774502930676948,
+      "cross_section_n": 16,
+      "root": [
+        0.038,
+        -0.04,
+        1.6105105919338338
+      ],
+      "tip": [
+        0.15067809371954244,
+        -0.12945730003417677,
+        1.166
+      ],
+      "rig_chain": 14,
+      "outline_normal_offset_m": 0.00168
+    },
+    {
+      "name": "V6 II | raised wave crest 1",
+      "tier": "main",
+      "thickness_m": 0.016198033811570065,
+      "cross_section_n": 16,
+      "root": [
+        -0.028800000000000003,
+        -0.03,
+        1.613
+      ],
+      "tip": [
+        -0.13779999999999998,
+        -0.172,
+        1.159
+      ],
+      "rig_chain": 9,
+      "outline_normal_offset_m": 0.00168
+    },
+    {
+      "name": "V6 II | raised wave crest 2",
+      "tier": "main",
+      "thickness_m": 0.014560016398252254,
+      "cross_section_n": 16,
+      "root": [
+        -0.0057599999999999995,
+        -0.03,
+        1.613
+      ],
+      "tip": [
+        -0.013959999999999997,
+        -0.188,
+        1.116
+      ],
+      "rig_chain": 11,
+      "outline_normal_offset_m": 0.00168
+    },
+    {
+      "name": "V6 II | raised wave crest 3",
+      "tier": "main",
+      "thickness_m": 0.016198050880693815,
+      "cross_section_n": 16,
+      "root": [
+        0.028399999999999998,
+        -0.03,
+        1.613
+      ],
+      "tip": [
+        0.16964999999999997,
+        -0.17099999999999999,
+        1.158
+      ],
+      "rig_chain": 14,
+      "outline_normal_offset_m": 0.00168
+    },
+    {
+      "name": "V6 II | fringe petal 01",
+      "tier": "middle",
+      "thickness_m": 0.009828023254758735,
+      "cross_section_n": 16,
+      "root": [
+        -0.009,
+        0.031,
+        1.613
+      ],
+      "tip": [
+        -0.001,
+        0.089,
+        1.442
+      ],
+      "rig_chain": 0,
+      "outline_normal_offset_m": 0.00162
+    },
+    {
+      "name": "V6 II | fringe petal 02",
+      "tier": "middle",
+      "thickness_m": 0.009282047194976254,
+      "cross_section_n": 16,
+      "root": [
+        0.014,
+        0.026,
+        1.613
+      ],
+      "tip": [
+        0.055,
+        0.08,
+        1.465
+      ],
+      "rig_chain": 0,
+      "outline_normal_offset_m": 0.00162
+    },
+    {
+      "name": "V6 II | fringe petal 03",
+      "tier": "middle",
+      "thickness_m": 0.008918062583456832,
+      "cross_section_n": 16,
+      "root": [
+        0.034,
+        0.018,
+        1.608
+      ],
+      "tip": [
+        0.064,
+        0.073,
+        1.488
+      ],
+      "rig_chain": 0,
+      "outline_normal_offset_m": 0.00162
+    },
+    {
+      "name": "V6 II | fringe petal 04",
+      "tier": "middle",
+      "thickness_m": 0.009555050188389914,
+      "cross_section_n": 16,
+      "root": [
+        -0.02,
+        0.022,
+        1.616
+      ],
+      "tip": [
+        -0.044,
+        0.078,
+        1.468
+      ],
+      "rig_chain": 0,
+      "outline_normal_offset_m": 0.00162
+    },
+    {
+      "name": "V6 II | fringe petal 05",
+      "tier": "middle",
+      "thickness_m": 0.009646058435603113,
+      "cross_section_n": 16,
+      "root": [
+        -0.031,
+        0.018,
+        1.612
+      ],
+      "tip": [
+        -0.075,
+        0.068,
+        1.477
+      ],
+      "rig_chain": 0,
+      "outline_normal_offset_m": 0.00162
+    },
+    {
+      "name": "V6 II | fringe petal 06",
+      "tier": "middle",
+      "thickness_m": 0.009464025122045127,
+      "cross_section_n": 16,
+      "root": [
+        0.05,
+        0.014,
+        1.603
+      ],
+      "tip": [
+        0.078,
+        0.065,
+        1.438
+      ],
+      "rig_chain": 0,
+      "outline_normal_offset_m": 0.00162
+    },
+    {
+      "name": "V6 II | sculpted temple cheek 1",
+      "tier": "middle",
+      "thickness_m": 0.009828015466855529,
+      "cross_section_n": 16,
+      "root": [
+        -0.047,
+        0.019,
+        1.61
+      ],
+      "tip": [
+        -0.064,
+        0.053,
+        1.336
+      ],
+      "rig_chain": 0,
+      "outline_normal_offset_m": 0.00162
+    },
+    {
+      "name": "V6 III | rounded pinna bridge 1",
+      "tier": "main",
+      "thickness_m": 0.01519703839429342,
+      "cross_section_n": 16,
+      "root": [
+        -0.039,
+        -0.013,
+        1.607
+      ],
+      "tip": [
+        -0.149,
+        -0.136,
+        1.163
+      ],
+      "rig_chain": 9,
+      "outline_normal_offset_m": 0.00168
+    },
+    {
+      "name": "V6 II | sculpted temple cheek 2",
+      "tier": "middle",
+      "thickness_m": 0.009828015466855529,
+      "cross_section_n": 16,
+      "root": [
+        0.047,
+        0.019,
+        1.61
+      ],
+      "tip": [
+        0.064,
+        0.053,
+        1.347
+      ],
+      "rig_chain": 0,
+      "outline_normal_offset_m": 0.00162
+    },
+    {
+      "name": "V6 III | rounded pinna bridge 2",
+      "tier": "main",
+      "thickness_m": 0.01519703839429342,
+      "cross_section_n": 16,
+      "root": [
+        0.039,
+        -0.013,
+        1.607
+      ],
+      "tip": [
+        0.149,
+        -0.156,
+        1.191
+      ],
+      "rig_chain": 14,
+      "outline_normal_offset_m": 0.00168
+    },
+    {
+      "name": "V6 II | close left pinna wisp 1",
+      "tier": "ear_detail",
+      "thickness_m": 0.003913025098766389,
+      "cross_section_n": 16,
+      "root": [
+        -0.069,
+        -0.011,
+        1.601
+      ],
+      "tip": [
+        -0.103,
+        -0.024,
+        1.444
+      ],
+      "rig_chain": 0,
+      "outline_normal_offset_m": 0.00162
+    },
+    {
+      "name": "V6 II | close left pinna wisp 2",
+      "tier": "ear_detail",
+      "thickness_m": 0.003913035427250478,
+      "cross_section_n": 16,
+      "root": [
+        -0.077,
+        -0.036,
+        1.594
+      ],
+      "tip": [
+        -0.111,
+        -0.028,
+        1.454
+      ],
+      "rig_chain": 0,
+      "outline_normal_offset_m": 0.00162
+    },
+    {
+      "name": "V6 III | free filigree 1",
+      "tier": "wisps",
+      "thickness_m": 0.004368028990123574,
+      "cross_section_n": 16,
+      "root": [
+        -0.03395,
+        -0.032,
+        1.611
+      ],
+      "tip": [
+        -0.22454999999999997,
+        -0.12799999999999997,
+        1.11
+      ],
+      "rig_chain": 9,
+      "outline_normal_offset_m": 0.00155
+    },
+    {
+      "name": "V6 III | free filigree 2",
+      "tier": "wisps",
+      "thickness_m": 0.004368043265928229,
+      "cross_section_n": 16,
+      "root": [
+        -0.025900000000000003,
+        -0.032,
+        1.611
+      ],
+      "tip": [
+        -0.17509999999999998,
+        -0.155,
+        1.087
+      ],
+      "rig_chain": 9,
+      "outline_normal_offset_m": 0.00155
+    },
+    {
+      "name": "V6 III | free filigree 3",
+      "tier": "wisps",
+      "thickness_m": 0.004368035711599855,
+      "cross_section_n": 16,
+      "root": [
+        -0.01015,
+        -0.032,
+        1.611
+      ],
+      "tip": [
+        -0.07835,
+        -0.147,
+        1.129
+      ],
+      "rig_chain": 10,
+      "outline_normal_offset_m": 0.00155
+    },
+    {
+      "name": "V6 III | free filigree 4",
+      "tier": "wisps",
+      "thickness_m": 0.004368014089621367,
+      "cross_section_n": 16,
+      "root": [
+        0.0126,
+        -0.032,
+        1.611
+      ],
+      "tip": [
+        0.0934,
+        -0.12499999999999999,
+        1.135
+      ],
+      "rig_chain": 12,
+      "outline_normal_offset_m": 0.00155
+    },
+    {
+      "name": "V6 III | free filigree 5",
+      "tier": "wisps",
+      "thickness_m": 0.004368027975069142,
+      "cross_section_n": 16,
+      "root": [
+        0.02695,
+        -0.032,
+        1.611
+      ],
+      "tip": [
+        0.18155,
+        -0.13199999999999998,
+        1.109
+      ],
+      "rig_chain": 13,
+      "outline_normal_offset_m": 0.00155
+    },
+    {
+      "name": "V6 III | free filigree 6",
+      "tier": "wisps",
+      "thickness_m": 0.004368039791329204,
+      "cross_section_n": 16,
+      "root": [
+        0.035,
+        -0.032,
+        1.611
+      ],
+      "tip": [
+        0.23099999999999998,
+        -0.15899999999999997,
+        1.15
+      ],
+      "rig_chain": 14,
+      "outline_normal_offset_m": 0.00155
+    },
+    {
+      "name": "V6 III | signature crown curl",
+      "tier": "wisps",
+      "thickness_m": 0.0038220088642536005,
+      "cross_section_n": 16,
+      "root": [
+        0.012,
+        0.007,
+        1.61
+      ],
+      "tip": [
+        -0.037,
+        0.0,
+        1.665
+      ],
+      "rig_chain": 0,
+      "outline_normal_offset_m": 0.00155
+    },
+    {
+      "name": "V6 III | high pony overpass 01",
+      "tier": "main",
+      "thickness_m": 0.012740032643378682,
+      "cross_section_n": 16,
+      "root": [
+        -0.1080000028014183,
+        -0.04899999871850014,
+        1.5509999990463257
+      ],
+      "tip": [
+        -0.23900000751018524,
+        -0.1488991230726242,
+        1.2350000143051147
+      ],
+      "rig_chain": 9,
+      "outline_normal_offset_m": 0.00168
+    },
+    {
+      "name": "V6 III | high pony overpass 02",
+      "tier": "main",
+      "thickness_m": 0.015470053931124661,
+      "cross_section_n": 16,
+      "root": [
+        -0.1080000028014183,
+        -0.04899999871850014,
+        1.5509999990463257
+      ],
+      "tip": [
+        -0.22787217795848846,
+        -0.13680057227611542,
+        1.2624775171279907
+      ],
+      "rig_chain": 9,
+      "outline_normal_offset_m": 0.00168
+    },
+    {
+      "name": "V6 III | high pony overpass 03",
+      "tier": "main",
+      "thickness_m": 0.017290042990834645,
+      "cross_section_n": 16,
+      "root": [
+        -0.1080000028014183,
+        -0.04899999871850014,
+        1.5509999990463257
+      ],
+      "tip": [
+        -0.22786757349967957,
+        -0.13187932968139648,
+        1.2497587203979492
+      ],
+      "rig_chain": 9,
+      "outline_normal_offset_m": 0.00168
+    },
+    {
+      "name": "V6 III | high pony overpass 04",
+      "tier": "main",
+      "thickness_m": 0.018928070497196452,
+      "cross_section_n": 16,
+      "root": [
+        -0.1080000028014183,
+        -0.04899999871850014,
+        1.5509999990463257
+      ],
+      "tip": [
+        -0.22943660616874695,
+        -0.1320309340953827,
+        1.2387019395828247
+      ],
+      "rig_chain": 9,
+      "outline_normal_offset_m": 0.00168
+    },
+    {
+      "name": "V6 III | high pony overpass 05",
+      "tier": "main",
+      "thickness_m": 0.017290038711869276,
+      "cross_section_n": 16,
+      "root": [
+        -0.1080000028014183,
+        -0.04899999871850014,
+        1.5509999990463257
+      ],
+      "tip": [
+        -0.22010506689548492,
+        -0.12868160009384155,
+        1.2273454666137695
+      ],
+      "rig_chain": 9,
+      "outline_normal_offset_m": 0.00168
+    },
+    {
+      "name": "V6 III | high pony overpass 06",
+      "tier": "main",
+      "thickness_m": 0.015470029591771715,
+      "cross_section_n": 16,
+      "root": [
+        -0.1080000028014183,
+        -0.04899999871850014,
+        1.5509999990463257
+      ],
+      "tip": [
+        -0.20765770971775055,
+        -0.11772225052118301,
+        1.255630373954773
+      ],
+      "rig_chain": 9,
+      "outline_normal_offset_m": 0.00168
+    },
+    {
+      "name": "V6 III | high pony overpass 07",
+      "tier": "main",
+      "thickness_m": 0.01365004434141622,
+      "cross_section_n": 16,
+      "root": [
+        -0.1080000028014183,
+        -0.04899999871850014,
+        1.5509999990463257
+      ],
+      "tip": [
+        -0.20567014813423157,
+        -0.10474872589111328,
+        1.2662237882614136
+      ],
+      "rig_chain": 9,
+      "outline_normal_offset_m": 0.00168
+    },
+    {
+      "name": "V6 III | high pony overpass 08",
+      "tier": "main",
+      "thickness_m": 0.012740025147560228,
+      "cross_section_n": 16,
+      "root": [
+        -0.1080000028014183,
+        -0.04899999871850014,
+        1.5509999990463257
+      ],
+      "tip": [
+        -0.20827817916870117,
+        -0.09792552143335342,
+        1.2681736946105957
+      ],
+      "rig_chain": 9,
+      "outline_normal_offset_m": 0.00168
+    },
+    {
+      "name": "V6 root | pony tied bundle",
+      "tier": "under",
+      "thickness_m": 0.017290029457160853,
+      "cross_section_n": 16,
+      "root": [
+        -0.093,
+        -0.037,
+        1.549
+      ],
+      "tip": [
+        -0.136,
+        -0.075,
+        1.572
+      ],
+      "rig_chain": 0,
+      "outline_normal_offset_m": 0
+    }
+  ],
+  "attachments": {
+    "tie_root": [
+      -0.108,
+      -0.049,
+      1.551
+    ],
+    "bow_mount": [
+      -0.12800000607967377,
+      -0.04800000041723251,
+      1.5509999990463257
+    ],
+    "old_mount": [
+      -0.13099999725818634,
+      0.02500000037252903,
+      1.5499999523162842
+    ],
+    "y_move_m": -0.07300000078976154,
+    "crescent_outer_diameter_m": 0.028,
+    "crescent_center": [
+      -0.14149999618530273,
+      -0.04479999840259552,
+      1.5791000127792358
+    ],
+    "crescent_tilt_from_true_left_plane_deg": 26.7,
+    "relative_rotation_deg_world_z": 69,
+    "temple_clip_y_adjust_m": -0.0475808650970459,
+    "moved_attachment_meshes": [
+      "V5 relief-beveled gilt crescent",
+      "V5 crescent fitted mount",
+      "V5 crescent fitted mount / cold contour",
+      "V5 satin bow loop -1",
+      "V5 satin bow loop outline -1",
+      "V5 satin bow loop 1",
+      "V5 satin bow loop outline 1",
+      "V5 satin bow centre folded knot",
+      "V5 satin bow centre folded knot / cold contour",
+      "V5 silk bow ribbon A",
+      "V5 silk bow ribbon A / cold contour",
+      "V5 silk bow ribbon B",
+      "V5 silk bow ribbon B / cold contour",
+      "V5 faceted sapphire with solid gilt seat",
+      "V5 twin polished clip 0",
+      "V5 twin polished clip 1"
+    ]
+  },
+  "palette_srgb": {
+    "silver_base": "#DDD7EE",
+    "silver_crest": "#E6E2F5",
+    "ice_tip": "#B0CEF8",
+    "shade_valley": "#B5AED2",
+    "cel_shadow": "#C0B9D8",
+    "ink": "#524E76"
+  },
+  "occipital_anti_gap_shell_posterior_recess_m": 0.007,
+  "closed_eye_body_and_actions_unchanged": true
+}

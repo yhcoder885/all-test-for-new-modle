@@ -1,0 +1,10 @@
+{
+  "signed_V5_GLBFingerprint": "3ba801c333f410dbf394c56fb202096e33b17605f4ff5e54f2ebfac573991926",
+  "single_animation": "Suzu V5 native 11.4s performance",
+  "duration_frames": 342,
+  "channel_count": 559,
+  "original_key_times_values_and_interpolation_exact": true,
+  "per_channel_signatures_sha256": "e3b0a26a34ca12589d9402ec4ece132d4d131957a2ea86e5a756de5b8d51025e",
+  "unlit_cel_colored_hair_primitives": 48,
+  "ink_backfaces_culled": true
+}
