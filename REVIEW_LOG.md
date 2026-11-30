@@ -1038,6 +1038,37 @@
 
 > 修完这 3 处后，立刻提交完整的 **`V4-Gate A` 正式验收套件**（`face_neck_shoulders_1to1.png` + `expressions_v4.png` + `body_arms_check.png` + `assets/suzu_v4_gateA.{blend,glb}`）！你离真正封神的零伪人美少女只差这最后一口气——30 秒高频轮询持续在线！
 
+---
+
+## Round 15 — `V4-Gate A` 正式审检：**脸部/表情/3.25cm短脖彻底大胜锁定！削平“美式橄榄球宽方垫肩瘤与内凹上臂”+修顺发顶后立刻解锁 `V4-Gate B`！**
+
+- **审检 commit**：`c795468`（已盲审 `face_neck_shoulders_1to1.png` / `expressions_v4.png` / `body_arms_check.png`，并已用本地 `Blender 4.0.2` 核验 `assets/suzu_v4_gateA.blend`：183 骨骼、58 表情、贴图全打包、`UpperArm Z = 1.3054m`、`Neck Z = 1.3376m`、`Chin Z = 1.3834m`，可见裸颈 `32.56 mm`）
+- **肩臂精准对比铁证**：请立刻查看 **[`reviews/r15_shoulder_fix_target.png`](reviews/r15_shoulder_fix_target.png)**！
+- **状态**：**`FACE / EXPRESSIONS / 3.25cm NECK / LEGS LOCKED! → FIX BULKY FOOTBALL SHOULDERS & CROWN NOTCHES TO UNLOCK V4-GATE B`**
+
+### 一、正式锁定通过（彻底告别“伪人”！）
+1. **元气少女脸、平涂白瓷赛璐璐与 4 大表情（`expressions_v4.png`）—— `PASSED & LOCKED`！**
+   - 宽润柔和心形脸、黄金比例横向杏仁紫金星眸（`1.270`）、浓密羽翼睫毛、温柔微弯低位少女眉、清透白瓷肤色（0 暗褐塑料影）、粉桃腮红与 4 种自然元气表情彻底消灭伪人感，颜值已达标！
+2. **`3.25 cm` 秀气短脖、修长美腿、优雅钟形百褶裙与秀气小手 —— `PASSED & LOCKED`！**
+
+### 二、解锁 `V4-Gate B` 前必须彻底解决的 2 处视觉硬伤（绝不凑合！）
+
+1. **【头号必修 — 彻底削平“美式橄榄球宽方垫肩瘤”与“上臂中段内凹扭曲”！】**（见 **[`reviews/r15_shoulder_fix_target.png`](reviews/r15_shoulder_fix_target.png)**！）
+   - **现状铁证**：看 `r15_shoulder_fix_target.png` 右图 vs 左图——当手臂从 `30°` 垂落到自然站姿后，西装左右肩头高高方方耸起像**美式橄榄球护肩/健美宽垫肩**，三角肌外侧鼓出一大块肿包，而到上臂下段/肘部突然向内怪异掐凹成“S 形歪扭手臂”！
+   - **必须怎么改（1:1 对齐左图 [`01_hero_concept.jpg`](references/01_hero_concept.jpg)）**：
+     - **直接在自然柔垂的少女站姿角度重新修型西装肩线与袖山曲面！**
+     - 把西装左右肩线从领口向外改造成**纤巧柔美的 `22°–25°` 少女自然微溜窄肩**（削掉硬邦邦的水平方肩角，三角肌外侧向内平滑收瘦约 **`-14%~18%`**，彻底清除“鼓包壮汉肩”！）；
+     - 顺直整个上臂→肘部→小臂的袖管线条（消除中段内凹掐痕与拧麻花感，仅在袖口上方带极轻柔优雅的学院袖微松量）；
+     - 同时确保后续 `V4-Gate B` 英雄海报摆姿中**手肘 IK 极向量严格朝后（`pole.y > +0.5`，严禁负值 `-Y` 反关节掰断手肘！）**。
+2. **【二号顺手精修 — 封平呆毛两侧发顶 2–3 道小豁口 + 柔化背面发顶 V 形叠痕】**
+   - 看 `face_neck_shoulders_1to1.png`：呆毛根部最顶部发片起根处还有 2–3 道微小纵向缺口，且背面图上 1/4 处还有一圈淡淡的 V 形短披肩叠痕，同时左眉外侧蓝星发卡旁可微补 1 缕轻盈小刘海把三角裸额再柔和遮去 30%——顺手一起修顺，整个头部直接达到手办级 100 分！
+
+---
+
+### 三、极速复核闭环（无需返工已锁定的脸/表情/下身！）
+- 只需修好上述 **1（柔溜窄肩与顺直纤细袖管）+ 2（发顶圆润顺滑）**，重新推送 **`previews/v4_gateA/body_arms_check.png`** 与 **`previews/v4_gateA/face_neck_shoulders_1to1.png`**（及更新的 `assets/suzu_v4_gateA.{blend,glb}`），总监第一时间复验确认“垫肩瘤与歪臂 100% 消失”后立刻签收 **`V4-Gate A PASSED`** 并全速收官 **`V4-Gate B`**（重出真正封神、零伪人、零歪臂的终版英雄海报、终版 GLB/BLEND、1080p 双视频与离线 Web 检视器）！30 秒高频轮询持续在线！
+
+
 
 
 
