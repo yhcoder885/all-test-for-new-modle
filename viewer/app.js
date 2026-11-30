@@ -1,24 +1,25 @@
-import { createViewer } from './viewer-engine.js';
+import { createViewer, STARLIGHT_SECONDS } from './viewer-engine.js';
 
 const $ = (selector) => document.querySelector(selector);
 const controls = [...document.querySelectorAll('.controls button, .controls input')];
 const timeline = $('#timeline'), play = $('#play'), retry = $('#retry');
-const labels = {view:{full:'全身',half:'半身',face:'脸部特写',back:'背面'},mode:{shaded:'二次元着色',clay:'哑光灰模',wire:'线框叠加'}};
+const labels = {view:{full:'正面全身',half:'半身',face:'星眸特写',back:'纯背面',side:'左侧 90°'},mode:{shaded:'二次元着色',clay:'哑光灰模',wire:'线框叠加'}};
 const handlers = {view:'setView',mode:'setMode',light:'setLight',expression:'setExpression'};
 let viewer, following = true, playing = false;
-let state = {view:'full',mode:'shaded',light:'front',expression:'neutral',time:0,duration:11.4,playing:false};
+let state = {view:'full',mode:'shaded',light:'front',expression:'neutral',time:0,duration:STARLIGHT_SECONDS,playing:false};
 for (const el of controls) el.disabled = true;
 for (const axis of Object.keys(handlers)) {
  for (const btn of document.querySelectorAll(`[data-${axis}]`)) {
   btn.addEventListener('click', () => {
    const value = btn.dataset[axis];
    viewer[handlers[axis]](value);
-   synchronize({[axis]:value});
+
   });
  }
 }
 play.addEventListener('click', () => { viewer.setPlaying(!playing); });
 timeline.addEventListener('pointerdown', () => {following = false;});
+timeline.addEventListener('keydown', (e) => { if (e.code === 'Space') e.stopPropagation(); });
 for (const event of ['pointerup','pointercancel','change','blur']) timeline.addEventListener(event, () => { following = true; });
 timeline.addEventListener('input', () => {
  const time = Number(timeline.value);
@@ -40,6 +41,7 @@ function synchronize(patch = {}) {
   playing = Boolean(state.playing);
   play.dataset.initialized = 'yes';
   play.setAttribute('aria-label', playing ? '暂停' : '播放');
+  play.setAttribute('aria-pressed', String(playing));
   $('#play-icon').setAttribute('d', playing ? 'M7 5h4v14H7zm7 0h4v14h-4z' : 'M8 5v14l11-7Z');
  }
  const seconds = Number(state.duration);
@@ -51,6 +53,7 @@ function synchronize(patch = {}) {
  if (Number.isFinite(t)) {
   if (following) timeline.value = String(t);
   $('#now').value = t.toFixed(2);
+  timeline.setAttribute('aria-valuetext', `${t.toFixed(2)} 秒，共 ${state.duration.toFixed(2)} 秒`);
  }
 }
 
@@ -72,7 +75,7 @@ try {
  synchronize(viewer.getState());
  $('#loading').hidden = true;
  $('.ready').dataset.state = 'ready';
- $('#status').textContent = '模型已加载';
+ $('#status').textContent = 'V6 终版已加载';
  if (new URLSearchParams(location.search).has('check')) {
   window.suzuViewer = viewer;
  }

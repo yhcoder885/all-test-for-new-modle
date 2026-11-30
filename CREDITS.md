@@ -47,3 +47,7 @@
 
 - **Alice Chan (Uniform ver.)**，作者 **yuna0x0**。文件 `Alice.Chan.Uniform.ver.1.0.2.vrm`，来自[官方 v1.0.4 发布页](https://github.com/yuna0x0/AliceChan/releases/tag/v1.0.4)；SHA-256：`f04f0585aa73d47843ffe1a3042e776d679e345a3d7301c349f4d81e641b19bd`。
 - 原作品与 V5 AliceChan 衍生模型及其改作纹理遵循 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。改作内容包括虹膜、肤色、眉睫纹理、头发与发饰造型、校服与鞋袜、次级骨骼及动画；Face 顶点及原生形态键坐标保持原样。未借用的其他项目资产不在此许可声明范围内。
+
+## V6 终版
+
+V6 继续使用上文 AliceChan 许可。改作增加独立体积发束、星夜至熔金虹膜和眼区处理、制服与玛丽珍鞋侧廓重做，以及原创 15 秒《星光圆舞曲》骨骼动作。V6 衍生模型及改作纹理依 CC BY-SA 4.0；Three.js 依仓库所附 MIT 许可。两支舞蹈验收视频只有动作画面，无第三方音轨。

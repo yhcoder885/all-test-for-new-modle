@@ -1,0 +1,1255 @@
+{
+  "schema": "suzu_v6_round27_offline_live_viewer_QA",
+  "asset": {
+    "file": "suzu_final.glb",
+    "bytes": 12428904,
+    "sha256": "c487e99304f3b11984d174fd52b34f91342eed2b574c74e167e94b232ba8e603",
+    "clip": "Suzu V6 | Starlight Step",
+    "native_morph_count": 57,
+    "native_bone_count": 186,
+    "clip_time": [
+      0.0,
+      15.0
+    ],
+    "channels": 153
+  },
+  "exact_packaged_dependencies_copied": true,
+  "desktop": {
+    "unique_states": 9,
+    "canonical_legacy_9": {
+      "full": {
+        "canvas_sha256": "85730c9bb6ab9fa3e1eb813d052c3cfe469ff1665b4645865006644b72590089",
+        "state": {
+          "ready": true,
+          "view": "full",
+          "mode": "shaded",
+          "light": "front",
+          "clipName": "Suzu V6 | Starlight Step",
+          "playing": false,
+          "time": 0,
+          "duration": 15,
+          "expression": "neutral",
+          "expressionMode": "timeline",
+          "meshCount": 207,
+          "boneCount": 186,
+          "morphTargetCount": 57,
+          "morphWeights": {
+            "BRW_Fun": 0.1599999964237213,
+            "MTH_Up": 0.3400000035762787,
+            "MTH_Fun": 0.19012895226478577
+          },
+          "anatomicalOpeningFrontAxis": [
+            0.07759537486362417,
+            0,
+            -0.99698493358715
+          ],
+          "irisViewportNDC": null,
+          "cameraPosition": [
+            0.19808150085106624,
+            0.9022935143423599,
+            -3.1308249379859148
+          ],
+          "orbitTarget": [
+            -0.04589362586009011,
+            0.8299769887218726,
+            0.0038918660573458823
+          ]
+        }
+      },
+      "back": {
+        "canvas_sha256": "f585aa58dbd74ced32e0563dc5182d316d28641a2ef99226b120915fea004d02",
+        "state": {
+          "ready": true,
+          "view": "back",
+          "mode": "shaded",
+          "light": "front",
+          "clipName": "Suzu V6 | Starlight Step",
+          "playing": false,
+          "time": 0,
+          "duration": 15,
+          "expression": "neutral",
+          "expressionMode": "timeline",
+          "meshCount": 207,
+          "boneCount": 186,
+          "morphTargetCount": 57,
+          "morphWeights": {
+            "BRW_Fun": 0.1599999964237213,
+            "MTH_Up": 0.3400000035762787,
+            "MTH_Fun": 0.19012895226478577
+          },
+          "anatomicalOpeningFrontAxis": [
+            0.07759537486362417,
+            0,
+            -0.99698493358715
+          ],
+          "irisViewportNDC": null,
+          "cameraPosition": [
+            -0.28986875257124606,
+            0.9022935143423599,
+            3.138608670100606
+          ],
+          "orbitTarget": [
+            -0.04589362586009011,
+            0.8299769887218726,
+            0.0038918660573458823
+          ]
+        }
+      },
+      "face": {
+        "canvas_sha256": "a8cbe83fb2a731a2dd331a2b6ba7e97e2ac14fc3b2e3bc08e80d722187921e32",
+        "state": {
+          "ready": true,
+          "view": "face",
+          "mode": "shaded",
+          "light": "front",
+          "clipName": "Suzu V6 | Starlight Step",
+          "playing": false,
+          "time": 0,
+          "duration": 15,
+          "expression": "neutral",
+          "expressionMode": "timeline",
+          "meshCount": 207,
+          "boneCount": 186,
+          "morphTargetCount": 57,
+          "morphWeights": {
+            "BRW_Fun": 0.1599999964237213,
+            "MTH_Up": 0.3400000035762787,
+            "MTH_Fun": 0.19012895226478577
+          },
+          "anatomicalOpeningFrontAxis": [
+            0.07759537486362417,
+            0,
+            -0.99698493358715
+          ],
+          "irisViewportNDC": [
+            [
+              0.11671380971739917,
+              -0.09730188927039396,
+              0.5348010730404145
+            ],
+            [
+              -0.11585452566831057,
+              -0.12342541889164493,
+              0.5384210301603344
+            ]
+          ],
+          "cameraPosition": [
+            0.015153681488068338,
+            1.4774488566303317,
+            -0.734498748781154
+          ],
+          "orbitTarget": [
+            -0.03940691347301329,
+            1.4746362871926275,
+            -0.03347641027997928
+          ]
+        }
+      },
+      "laugh": {
+        "canvas_sha256": "215ad4ef7ba33ea5ba71f418f91942e60cb3ab7f64a405968f4b9b760d08529e",
+        "state": {
+          "ready": true,
+          "view": "face",
+          "mode": "shaded",
+          "light": "front",
+          "clipName": "Suzu V6 | Starlight Step",
+          "playing": false,
+          "time": 0,
+          "duration": 15,
+          "expression": "laugh",
+          "expressionMode": "manual",
+          "meshCount": 207,
+          "boneCount": 186,
+          "morphTargetCount": 57,
+          "morphWeights": {
+            "MTH_Joy": 1
+          },
+          "anatomicalOpeningFrontAxis": [
+            0.07759537486362417,
+            0,
+            -0.99698493358715
+          ],
+          "irisViewportNDC": [
+            [
+              0.11671380971739923,
+              -0.09730188927039396,
+              0.5348010730404145
+            ],
+            [
+              -0.11585452566831052,
+              -0.12342541889164493,
+              0.5384210301603344
+            ]
+          ],
+          "cameraPosition": [
+            0.015153681488068338,
+            1.4774488566303317,
+            -0.734498748781154
+          ],
+          "orbitTarget": [
+            -0.03940691347301329,
+            1.4746362871926275,
+            -0.03347641027997928
+          ]
+        }
+      },
+      "joy": {
+        "canvas_sha256": "46ab7e08a253358d311492cb61a150fb5a564be58b61c97da98cada9a929815b",
+        "state": {
+          "ready": true,
+          "view": "face",
+          "mode": "shaded",
+          "light": "front",
+          "clipName": "Suzu V6 | Starlight Step",
+          "playing": false,
+          "time": 0,
+          "duration": 15,
+          "expression": "joy",
+          "expressionMode": "manual",
+          "meshCount": 207,
+          "boneCount": 186,
+          "morphTargetCount": 57,
+          "morphWeights": {
+            "EYE_Joy": 1
+          },
+          "anatomicalOpeningFrontAxis": [
+            0.07759537486362417,
+            0,
+            -0.99698493358715
+          ],
+          "irisViewportNDC": [
+            [
+              0.11671380971739923,
+              -0.09730188927039396,
+              0.5348010730404145
+            ],
+            [
+              -0.11585452566831052,
+              -0.12342541889164493,
+              0.5384210301603344
+            ]
+          ],
+          "cameraPosition": [
+            0.015153681488068338,
+            1.4774488566303317,
+            -0.734498748781154
+          ],
+          "orbitTarget": [
+            -0.03940691347301329,
+            1.4746362871926275,
+            -0.03347641027997928
+          ]
+        }
+      },
+      "backlight": {
+        "canvas_sha256": "db1a9cc0c6e358e46681b48125d54eb20852999440f92ad7b77fa61304a10f15",
+        "state": {
+          "ready": true,
+          "view": "face",
+          "mode": "shaded",
+          "light": "back",
+          "clipName": "Suzu V6 | Starlight Step",
+          "playing": false,
+          "time": 0,
+          "duration": 15,
+          "expression": "joy",
+          "expressionMode": "manual",
+          "meshCount": 207,
+          "boneCount": 186,
+          "morphTargetCount": 57,
+          "morphWeights": {
+            "EYE_Joy": 1
+          },
+          "anatomicalOpeningFrontAxis": [
+            0.07759537486362417,
+            0,
+            -0.99698493358715
+          ],
+          "irisViewportNDC": [
+            [
+              0.11671380971739923,
+              -0.09730188927039396,
+              0.5348010730404145
+            ],
+            [
+              -0.11585452566831052,
+              -0.12342541889164493,
+              0.5384210301603344
+            ]
+          ],
+          "cameraPosition": [
+            0.015153681488068338,
+            1.4774488566303317,
+            -0.734498748781154
+          ],
+          "orbitTarget": [
+            -0.03940691347301329,
+            1.4746362871926275,
+            -0.03347641027997928
+          ]
+        }
+      },
+      "clay": {
+        "canvas_sha256": "c8103ebbf5a569df70ba379c773b3d5c018801bfc8259f8a1eb4b2f110f3ffa1",
+        "state": {
+          "ready": true,
+          "view": "face",
+          "mode": "clay",
+          "light": "back",
+          "clipName": "Suzu V6 | Starlight Step",
+          "playing": false,
+          "time": 0,
+          "duration": 15,
+          "expression": "joy",
+          "expressionMode": "manual",
+          "meshCount": 207,
+          "boneCount": 186,
+          "morphTargetCount": 57,
+          "morphWeights": {
+            "EYE_Joy": 1
+          },
+          "anatomicalOpeningFrontAxis": [
+            0.07759537486362417,
+            0,
+            -0.99698493358715
+          ],
+          "irisViewportNDC": [
+            [
+              0.11671380971739923,
+              -0.09730188927039396,
+              0.5348010730404145
+            ],
+            [
+              -0.11585452566831052,
+              -0.12342541889164493,
+              0.5384210301603344
+            ]
+          ],
+          "cameraPosition": [
+            0.015153681488068338,
+            1.4774488566303317,
+            -0.734498748781154
+          ],
+          "orbitTarget": [
+            -0.03940691347301329,
+            1.4746362871926275,
+            -0.03347641027997928
+          ]
+        }
+      },
+      "wire": {
+        "canvas_sha256": "023d81cc784b63c44c3b1713ff8d92e0e24009dee9a73d6d2290567e8d135791",
+        "state": {
+          "ready": true,
+          "view": "face",
+          "mode": "wire",
+          "light": "back",
+          "clipName": "Suzu V6 | Starlight Step",
+          "playing": false,
+          "time": 0,
+          "duration": 15,
+          "expression": "joy",
+          "expressionMode": "manual",
+          "meshCount": 207,
+          "boneCount": 186,
+          "morphTargetCount": 57,
+          "morphWeights": {
+            "EYE_Joy": 1
+          },
+          "anatomicalOpeningFrontAxis": [
+            0.07759537486362417,
+            0,
+            -0.99698493358715
+          ],
+          "irisViewportNDC": [
+            [
+              0.11671380971739923,
+              -0.09730188927039396,
+              0.5348010730404145
+            ],
+            [
+              -0.11585452566831052,
+              -0.12342541889164493,
+              0.5384210301603344
+            ]
+          ],
+          "cameraPosition": [
+            0.015153681488068338,
+            1.4774488566303317,
+            -0.734498748781154
+          ],
+          "orbitTarget": [
+            -0.03940691347301329,
+            1.4746362871926275,
+            -0.03347641027997928
+          ]
+        }
+      },
+      "scrub": {
+        "canvas_sha256": "04021515e921819e22db83ec1e4695fcbae2547227de0e365824162f84c37737",
+        "state": {
+          "ready": true,
+          "view": "face",
+          "mode": "wire",
+          "light": "back",
+          "clipName": "Suzu V6 | Starlight Step",
+          "playing": false,
+          "time": 6,
+          "duration": 15,
+          "expression": "neutral",
+          "expressionMode": "timeline",
+          "meshCount": 207,
+          "boneCount": 186,
+          "morphTargetCount": 57,
+          "morphWeights": {
+            "BRW_Fun": 0.1601216048002243,
+            "EYE_Close": 0.1603633314371109,
+            "MTH_Up": 0.32582733035087585,
+            "MTH_Fun": 0.20138131082057953,
+            "MTH_Joy": 0.000313548487611115
+          },
+          "anatomicalOpeningFrontAxis": [
+            0.07759537486362417,
+            0,
+            -0.99698493358715
+          ],
+          "irisViewportNDC": [
+            [
+              0.11669294965230205,
+              -0.09735184481898307,
+              0.5348288092109303
+            ],
+            [
+              -0.1158661711458617,
+              -0.12336348132460288,
+              0.5384482933972604
+            ]
+          ],
+          "cameraPosition": [
+            -0.1138821972505641,
+            1.4448983559756312,
+            -0.7077575431222893
+          ],
+          "orbitTarget": [
+            -0.12909005952282615,
+            1.432212652116957,
+            -0.004849000179528551
+          ]
+        }
+      }
+    },
+    "extra_v6": {
+      "camera_dots": {
+        "front_back": -1.0,
+        "front_side": 2.7755575615628914e-17
+      },
+      "macro_orbit_distance_ratio": 0.22357445412463034,
+      "actual_native_iris_projections": {
+        "0": {
+          "ndc": [
+            [
+              0.11671380971739917,
+              -0.09730188927039395,
+              0.5348010730404146
+            ],
+            [
+              -0.11585452566831055,
+              -0.12342541889164492,
+              0.5384210301603344
+            ]
+          ],
+          "eye_distance_css_px": 125.12176443751181
+        },
+        "4.83": {
+          "ndc": [
+            [
+              0.10916202359352174,
+              -0.12252342191776987,
+              0.5347123013351972
+            ],
+            [
+              -0.12347454990556275,
+              -0.09674936026722182,
+              0.5383036590506849
+            ]
+          ],
+          "eye_distance_css_px": 125.15847654250747
+        },
+        "9.1": {
+          "ndc": [
+            [
+              0.11674170386891752,
+              -0.09712168061571401,
+              0.5348649639477892
+            ],
+            [
+              -0.11578475330494009,
+              -0.1235757172718708,
+              0.538484165375269
+            ]
+          ],
+          "eye_distance_css_px": 125.0992339595354
+        },
+        "14.75": {
+          "ndc": [
+            [
+              0.09860962811462215,
+              -0.14864533772701727,
+              0.5347923349549254
+            ],
+            [
+              -0.12974840788597602,
+              -0.06487854326184217,
+              0.5383490798927064
+            ]
+          ],
+          "eye_distance_css_px": 122.85662336832182
+        }
+      },
+      "manual_native_expressions": {
+        "smile": {
+          "weights": {
+            "MTH_Up": 0.35,
+            "MTH_Fun": 0.2
+          },
+          "canvas_sha256": "2ff4693445c2af084e4a4bc2387a4ffd329a955a1fa4d5daca7d51ec6da2ae2b"
+        },
+        "laugh": {
+          "weights": {
+            "MTH_Joy": 1
+          },
+          "canvas_sha256": "1c8bfc0ef720009e1f213ed36c2951b74ac68322088b1583053e7ebaa45d894f"
+        },
+        "joy": {
+          "weights": {
+            "EYE_Joy": 1
+          },
+          "canvas_sha256": "46ab7e08a253358d311492cb61a150fb5a564be58b61c97da98cada9a929815b"
+        },
+        "wink": {
+          "weights": {
+            "EYE_Close_L": 1,
+            "MTH_Up": 0.35,
+            "MTH_Fun": 0.2
+          },
+          "canvas_sha256": "a6cc579cde66d9d95aa1d21701d2d792eb140839d800ad689d90ee81d5eb9ed6"
+        },
+        "closed": {
+          "weights": {
+            "EYE_Close": 1
+          },
+          "canvas_sha256": "f2edee46bf5f3f2c3ab28470f5afa38594eacb08e99162fb4ae4ec95ab451756"
+        }
+      },
+      "authored_clip_morphs": {
+        "6.0s": {
+          "BRW_Fun": 0.1601216048002243,
+          "EYE_Close": 0.1603633314371109,
+          "MTH_Up": 0.32582733035087585,
+          "MTH_Fun": 0.20138131082057953,
+          "MTH_Joy": 0.000313548487611115
+        },
+        "8.2s": {
+          "BRW_Fun": 0.16011889278863123,
+          "MTH_Up": 0.33554936957247455,
+          "MTH_Fun": 0.15954913423175143
+        },
+        "15.0s": {
+          "BRW_Fun": 0.19506323337554932,
+          "EYE_Joy": 0.009523313492536545,
+          "MTH_Up": 0.33591562509536743,
+          "MTH_Fun": 0.17381130158901215,
+          "MTH_Joy": 0.13647793233394623
+        }
+      },
+      "pointer_selected_seconds": 9.44,
+      "play_restart_from_exact_terminal": true,
+      "paused_seconds": 1.4996000000003733
+    },
+    "live_screenshot": {
+      "path": "viewer_web_live.png",
+      "sha256": "fe3b998f06c9fcf5b1faed202704e458f57669207eeaf2ea1eef0b03d309fc09",
+      "bytes": 449676,
+      "state": {
+        "ready": true,
+        "view": "full",
+        "mode": "shaded",
+        "light": "front",
+        "clipName": "Suzu V6 | Starlight Step",
+        "playing": false,
+        "time": 4.83,
+        "duration": 15,
+        "expression": "neutral",
+        "expressionMode": "timeline",
+        "meshCount": 207,
+        "boneCount": 186,
+        "morphTargetCount": 57,
+        "morphWeights": {
+          "BRW_Fun": 0.1601230397822647,
+          "EYE_Joy_L": 0.9040632744955495,
+          "MTH_Up": 0.3533620364281439,
+          "MTH_Fun": 0.1226840472903411
+        },
+        "anatomicalOpeningFrontAxis": [
+          0.07759537486362417,
+          0,
+          -0.99698493358715
+        ],
+        "irisViewportNDC": null,
+        "cameraPosition": [
+          0.19808150085106624,
+          0.9022935143423599,
+          -3.1308249379859148
+        ],
+        "orbitTarget": [
+          -0.04589362586009011,
+          0.8299769887218726,
+          0.0038918660573458823
+        ]
+      }
+    },
+    "request_log": [
+      "/assets/suzu_final.glb",
+      "/viewer/",
+      "/viewer/app.js",
+      "/viewer/mark.svg",
+      "/viewer/style.css",
+      "/viewer/vendor/three/addons/controls/OrbitControls.js",
+      "/viewer/vendor/three/addons/loaders/GLTFLoader.js",
+      "/viewer/vendor/three/addons/utils/BufferGeometryUtils.js",
+      "/viewer/vendor/three/build/three.core.min.js",
+      "/viewer/vendor/three/build/three.module.min.js",
+      "/viewer/viewer-engine.js"
+    ],
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": [],
+    "external_requests": [],
+    "http_errors": [],
+    "console_warnings_seen": []
+  },
+  "mobile": {
+    "unique_states": 9,
+    "canonical_legacy_9": {
+      "full": {
+        "canvas_sha256": "4e85fc81f2a901bb033408526ea2ce0ee70c6dd4018ea16e1248fbabf9980f0d",
+        "state": {
+          "ready": true,
+          "view": "full",
+          "mode": "shaded",
+          "light": "front",
+          "clipName": "Suzu V6 | Starlight Step",
+          "playing": false,
+          "time": 0,
+          "duration": 15,
+          "expression": "neutral",
+          "expressionMode": "timeline",
+          "meshCount": 207,
+          "boneCount": 186,
+          "morphTargetCount": 57,
+          "morphWeights": {
+            "BRW_Fun": 0.1599999964237213,
+            "MTH_Up": 0.3400000035762787,
+            "MTH_Fun": 0.19012895226478577
+          },
+          "anatomicalOpeningFrontAxis": [
+            0.07759537486362417,
+            0,
+            -0.99698493358715
+          ],
+          "irisViewportNDC": null,
+          "cameraPosition": [
+            0.19808150085106624,
+            0.9022935143423599,
+            -3.1308249379859148
+          ],
+          "orbitTarget": [
+            -0.04589362586009011,
+            0.8299769887218726,
+            0.0038918660573458823
+          ]
+        }
+      },
+      "back": {
+        "canvas_sha256": "01c71e1d9716cd049c4d1fcdde8989ff15c2d6f1f348603a2d64cff58afdbf2a",
+        "state": {
+          "ready": true,
+          "view": "back",
+          "mode": "shaded",
+          "light": "front",
+          "clipName": "Suzu V6 | Starlight Step",
+          "playing": false,
+          "time": 0,
+          "duration": 15,
+          "expression": "neutral",
+          "expressionMode": "timeline",
+          "meshCount": 207,
+          "boneCount": 186,
+          "morphTargetCount": 57,
+          "morphWeights": {
+            "BRW_Fun": 0.1599999964237213,
+            "MTH_Up": 0.3400000035762787,
+            "MTH_Fun": 0.19012895226478577
+          },
+          "anatomicalOpeningFrontAxis": [
+            0.07759537486362417,
+            0,
+            -0.99698493358715
+          ],
+          "irisViewportNDC": null,
+          "cameraPosition": [
+            -0.28986875257124606,
+            0.9022935143423599,
+            3.138608670100606
+          ],
+          "orbitTarget": [
+            -0.04589362586009011,
+            0.8299769887218726,
+            0.0038918660573458823
+          ]
+        }
+      },
+      "face": {
+        "canvas_sha256": "a33abed92974bada7a7de244e1a03f16146d04ff4452c0998ac2608af8810d07",
+        "state": {
+          "ready": true,
+          "view": "face",
+          "mode": "shaded",
+          "light": "front",
+          "clipName": "Suzu V6 | Starlight Step",
+          "playing": false,
+          "time": 0,
+          "duration": 15,
+          "expression": "neutral",
+          "expressionMode": "timeline",
+          "meshCount": 207,
+          "boneCount": 186,
+          "morphTargetCount": 57,
+          "morphWeights": {
+            "BRW_Fun": 0.1599999964237213,
+            "MTH_Up": 0.3400000035762787,
+            "MTH_Fun": 0.19012895226478577
+          },
+          "anatomicalOpeningFrontAxis": [
+            0.07759537486362417,
+            0,
+            -0.99698493358715
+          ],
+          "irisViewportNDC": [
+            [
+              0.2311216009826605,
+              -0.09730188927039396,
+              0.5348010730404145
+            ],
+            [
+              -0.22942001052301317,
+              -0.12342541889164493,
+              0.5384210301603344
+            ]
+          ],
+          "cameraPosition": [
+            0.015153681488068338,
+            1.4774488566303317,
+            -0.734498748781154
+          ],
+          "orbitTarget": [
+            -0.03940691347301329,
+            1.4746362871926275,
+            -0.03347641027997928
+          ]
+        }
+      },
+      "laugh": {
+        "canvas_sha256": "4967d403abe4fd2a39770792cfd91e314fda2bcef9116e7641c893d77becc233",
+        "state": {
+          "ready": true,
+          "view": "face",
+          "mode": "shaded",
+          "light": "front",
+          "clipName": "Suzu V6 | Starlight Step",
+          "playing": false,
+          "time": 0,
+          "duration": 15,
+          "expression": "laugh",
+          "expressionMode": "manual",
+          "meshCount": 207,
+          "boneCount": 186,
+          "morphTargetCount": 57,
+          "morphWeights": {
+            "MTH_Joy": 1
+          },
+          "anatomicalOpeningFrontAxis": [
+            0.07759537486362417,
+            0,
+            -0.99698493358715
+          ],
+          "irisViewportNDC": [
+            [
+              0.23112160098266063,
+              -0.09730188927039396,
+              0.5348010730404145
+            ],
+            [
+              -0.22942001052301308,
+              -0.12342541889164493,
+              0.5384210301603344
+            ]
+          ],
+          "cameraPosition": [
+            0.015153681488068338,
+            1.4774488566303317,
+            -0.734498748781154
+          ],
+          "orbitTarget": [
+            -0.03940691347301329,
+            1.4746362871926275,
+            -0.03347641027997928
+          ]
+        }
+      },
+      "joy": {
+        "canvas_sha256": "63bf75c9a7c09842b6cb77cedb8e58a9ca4d61ea34f53cabd96cda679c7d13ff",
+        "state": {
+          "ready": true,
+          "view": "face",
+          "mode": "shaded",
+          "light": "front",
+          "clipName": "Suzu V6 | Starlight Step",
+          "playing": false,
+          "time": 0,
+          "duration": 15,
+          "expression": "joy",
+          "expressionMode": "manual",
+          "meshCount": 207,
+          "boneCount": 186,
+          "morphTargetCount": 57,
+          "morphWeights": {
+            "EYE_Joy": 1
+          },
+          "anatomicalOpeningFrontAxis": [
+            0.07759537486362417,
+            0,
+            -0.99698493358715
+          ],
+          "irisViewportNDC": [
+            [
+              0.23112160098266063,
+              -0.09730188927039396,
+              0.5348010730404145
+            ],
+            [
+              -0.22942001052301308,
+              -0.12342541889164493,
+              0.5384210301603344
+            ]
+          ],
+          "cameraPosition": [
+            0.015153681488068338,
+            1.4774488566303317,
+            -0.734498748781154
+          ],
+          "orbitTarget": [
+            -0.03940691347301329,
+            1.4746362871926275,
+            -0.03347641027997928
+          ]
+        }
+      },
+      "backlight": {
+        "canvas_sha256": "b054f8c6ae959e78cc04ae5f025123246aa5e61be9bf1f754daf7a8fd24e23de",
+        "state": {
+          "ready": true,
+          "view": "face",
+          "mode": "shaded",
+          "light": "back",
+          "clipName": "Suzu V6 | Starlight Step",
+          "playing": false,
+          "time": 0,
+          "duration": 15,
+          "expression": "joy",
+          "expressionMode": "manual",
+          "meshCount": 207,
+          "boneCount": 186,
+          "morphTargetCount": 57,
+          "morphWeights": {
+            "EYE_Joy": 1
+          },
+          "anatomicalOpeningFrontAxis": [
+            0.07759537486362417,
+            0,
+            -0.99698493358715
+          ],
+          "irisViewportNDC": [
+            [
+              0.23112160098266063,
+              -0.09730188927039396,
+              0.5348010730404145
+            ],
+            [
+              -0.22942001052301308,
+              -0.12342541889164493,
+              0.5384210301603344
+            ]
+          ],
+          "cameraPosition": [
+            0.015153681488068338,
+            1.4774488566303317,
+            -0.734498748781154
+          ],
+          "orbitTarget": [
+            -0.03940691347301329,
+            1.4746362871926275,
+            -0.03347641027997928
+          ]
+        }
+      },
+      "clay": {
+        "canvas_sha256": "2486bd09cd8682209ce38e23f55ec0f8f788386665e3e44d37678bce489b15f6",
+        "state": {
+          "ready": true,
+          "view": "face",
+          "mode": "clay",
+          "light": "back",
+          "clipName": "Suzu V6 | Starlight Step",
+          "playing": false,
+          "time": 0,
+          "duration": 15,
+          "expression": "joy",
+          "expressionMode": "manual",
+          "meshCount": 207,
+          "boneCount": 186,
+          "morphTargetCount": 57,
+          "morphWeights": {
+            "EYE_Joy": 1
+          },
+          "anatomicalOpeningFrontAxis": [
+            0.07759537486362417,
+            0,
+            -0.99698493358715
+          ],
+          "irisViewportNDC": [
+            [
+              0.23112160098266063,
+              -0.09730188927039396,
+              0.5348010730404145
+            ],
+            [
+              -0.22942001052301308,
+              -0.12342541889164493,
+              0.5384210301603344
+            ]
+          ],
+          "cameraPosition": [
+            0.015153681488068338,
+            1.4774488566303317,
+            -0.734498748781154
+          ],
+          "orbitTarget": [
+            -0.03940691347301329,
+            1.4746362871926275,
+            -0.03347641027997928
+          ]
+        }
+      },
+      "wire": {
+        "canvas_sha256": "13ea4c3f353fbe1a4afaf0b9841694bb323693745e6b91f298c4f86054f13be1",
+        "state": {
+          "ready": true,
+          "view": "face",
+          "mode": "wire",
+          "light": "back",
+          "clipName": "Suzu V6 | Starlight Step",
+          "playing": false,
+          "time": 0,
+          "duration": 15,
+          "expression": "joy",
+          "expressionMode": "manual",
+          "meshCount": 207,
+          "boneCount": 186,
+          "morphTargetCount": 57,
+          "morphWeights": {
+            "EYE_Joy": 1
+          },
+          "anatomicalOpeningFrontAxis": [
+            0.07759537486362417,
+            0,
+            -0.99698493358715
+          ],
+          "irisViewportNDC": [
+            [
+              0.23112160098266063,
+              -0.09730188927039396,
+              0.5348010730404145
+            ],
+            [
+              -0.22942001052301308,
+              -0.12342541889164493,
+              0.5384210301603344
+            ]
+          ],
+          "cameraPosition": [
+            0.015153681488068338,
+            1.4774488566303317,
+            -0.734498748781154
+          ],
+          "orbitTarget": [
+            -0.03940691347301329,
+            1.4746362871926275,
+            -0.03347641027997928
+          ]
+        }
+      },
+      "scrub": {
+        "canvas_sha256": "c03eb09dc9882ba9233901b73d7fa5f5f7b644931633bd2f4ae3db33190a4c44",
+        "state": {
+          "ready": true,
+          "view": "face",
+          "mode": "wire",
+          "light": "back",
+          "clipName": "Suzu V6 | Starlight Step",
+          "playing": false,
+          "time": 6,
+          "duration": 15,
+          "expression": "neutral",
+          "expressionMode": "timeline",
+          "meshCount": 207,
+          "boneCount": 186,
+          "morphTargetCount": 57,
+          "morphWeights": {
+            "BRW_Fun": 0.1601216048002243,
+            "EYE_Close": 0.1603633314371109,
+            "MTH_Up": 0.32582733035087585,
+            "MTH_Fun": 0.20138131082057953,
+            "MTH_Joy": 0.000313548487611115
+          },
+          "anatomicalOpeningFrontAxis": [
+            0.07759537486362417,
+            0,
+            -0.99698493358715
+          ],
+          "irisViewportNDC": [
+            [
+              0.23108029300330893,
+              -0.09735184481898307,
+              0.5348288092109303
+            ],
+            [
+              -0.22944307138806713,
+              -0.12336348132460288,
+              0.5384482933972604
+            ]
+          ],
+          "cameraPosition": [
+            -0.1138821972505641,
+            1.4448983559756312,
+            -0.7077575431222893
+          ],
+          "orbitTarget": [
+            -0.12909005952282615,
+            1.432212652116957,
+            -0.004849000179528551
+          ]
+        }
+      }
+    },
+    "extra_v6": {
+      "camera_dots": {
+        "front_back": -1.0,
+        "front_side": 2.7755575615628914e-17
+      },
+      "macro_orbit_distance_ratio": 0.22357445412463034,
+      "actual_native_iris_projections": {
+        "0": {
+          "ndc": [
+            [
+              0.23112160098266052,
+              -0.09730188927039395,
+              0.5348010730404146
+            ],
+            [
+              -0.2294200105230131,
+              -0.12342541889164492,
+              0.5384210301603344
+            ]
+          ],
+          "eye_distance_css_px": 84.73965651704395
+        },
+        "4.83": {
+          "ndc": [
+            [
+              0.21616723608397964,
+              -0.12252342191776987,
+              0.5347123013351972
+            ],
+            [
+              -0.24450950340740024,
+              -0.09674936026722182,
+              0.5383036590506849
+            ]
+          ],
+          "eye_distance_css_px": 84.7645200664139
+        },
+        "9.1": {
+          "ndc": [
+            [
+              0.23117683815615853,
+              -0.09712168061571401,
+              0.5348649639477892
+            ],
+            [
+              -0.22928184435085605,
+              -0.1235757172718708,
+              0.538484165375269
+            ]
+          ],
+          "eye_distance_css_px": 84.72439758129069
+        },
+        "14.75": {
+          "ndc": [
+            [
+              0.19527093818066577,
+              -0.14864533772701727,
+              0.5347923349549254
+            ],
+            [
+              -0.25693326118106835,
+              -0.06487854326184217,
+              0.5383490798927064
+            ]
+          ],
+          "eye_distance_css_px": 83.20557268255908
+        }
+      },
+      "manual_native_expressions": {
+        "smile": {
+          "weights": {
+            "MTH_Up": 0.35,
+            "MTH_Fun": 0.2
+          },
+          "canvas_sha256": "0e4547103aaf538c96ac801f6646144f1ba53a886151ce50229721934686aae2"
+        },
+        "laugh": {
+          "weights": {
+            "MTH_Joy": 1
+          },
+          "canvas_sha256": "4967d403abe4fd2a39770792cfd91e314fda2bcef9116e7641c893d77becc233"
+        },
+        "joy": {
+          "weights": {
+            "EYE_Joy": 1
+          },
+          "canvas_sha256": "a4e458d2ccf51441b5f94d333a733021eac25fcb83a7cfe5f446891db56187a7"
+        },
+        "wink": {
+          "weights": {
+            "EYE_Close_L": 1,
+            "MTH_Up": 0.35,
+            "MTH_Fun": 0.2
+          },
+          "canvas_sha256": "e0428314087f622fd081dac3e97a9c3ab944515dd661079d44e32f78466c3640"
+        },
+        "closed": {
+          "weights": {
+            "EYE_Close": 1
+          },
+          "canvas_sha256": "d202252d5538c5170ce234ef2c67aaab2fc740eb3e944169859b2c3c3d9a92fc"
+        }
+      },
+      "authored_clip_morphs": {
+        "6.0s": {
+          "BRW_Fun": 0.1601216048002243,
+          "EYE_Close": 0.1603633314371109,
+          "MTH_Up": 0.32582733035087585,
+          "MTH_Fun": 0.20138131082057953,
+          "MTH_Joy": 0.000313548487611115
+        },
+        "8.2s": {
+          "BRW_Fun": 0.16011889278863123,
+          "MTH_Up": 0.33554936957247455,
+          "MTH_Fun": 0.15954913423175143
+        },
+        "15.0s": {
+          "BRW_Fun": 0.19506323337554932,
+          "EYE_Joy": 0.009523313492536545,
+          "MTH_Up": 0.33591562509536743,
+          "MTH_Fun": 0.17381130158901215,
+          "MTH_Joy": 0.13647793233394623
+        }
+      },
+      "pointer_selected_seconds": 9.4,
+      "play_restart_from_exact_terminal": true,
+      "paused_seconds": 3.783234
+    },
+    "live_screenshot": {
+      "path": "viewer_mobile_live.png",
+      "sha256": "43ced291e6ed018b4e17cd7899aa94ea31958812bd21990e599553d94b496633",
+      "bytes": 559379,
+      "state": {
+        "ready": true,
+        "view": "face",
+        "mode": "shaded",
+        "light": "front",
+        "clipName": "Suzu V6 | Starlight Step",
+        "playing": false,
+        "time": 4.83,
+        "duration": 15,
+        "expression": "smile",
+        "expressionMode": "manual",
+        "meshCount": 207,
+        "boneCount": 186,
+        "morphTargetCount": 57,
+        "morphWeights": {
+          "MTH_Up": 0.35,
+          "MTH_Fun": 0.2
+        },
+        "anatomicalOpeningFrontAxis": [
+          0.07759537486362417,
+          0,
+          -0.99698493358715
+        ],
+        "irisViewportNDC": [
+          [
+            0.21616723608397964,
+            -0.12252342191776987,
+            0.5347123013351972
+          ],
+          [
+            -0.24450950340740024,
+            -0.09674936026722182,
+            0.5383036590506849
+          ]
+        ],
+        "cameraPosition": [
+          -0.021834985524073952,
+          1.448907188692977,
+          -0.7183753469939624
+        ],
+        "orbitTarget": [
+          0.17462564791707236,
+          1.4829092838612705,
+          -0.04424102982983303
+        ]
+      }
+    },
+    "request_log": [
+      "/assets/suzu_final.glb",
+      "/viewer/",
+      "/viewer/app.js",
+      "/viewer/mark.svg",
+      "/viewer/style.css",
+      "/viewer/vendor/three/addons/controls/OrbitControls.js",
+      "/viewer/vendor/three/addons/loaders/GLTFLoader.js",
+      "/viewer/vendor/three/addons/utils/BufferGeometryUtils.js",
+      "/viewer/vendor/three/build/three.core.min.js",
+      "/viewer/vendor/three/build/three.module.min.js",
+      "/viewer/viewer-engine.js"
+    ],
+    "console_errors": [],
+    "page_errors": [],
+    "failed_requests": [],
+    "external_requests": [],
+    "http_errors": [],
+    "console_warnings_seen": []
+  },
+  "chromium": "158.0.8127.88"
+}

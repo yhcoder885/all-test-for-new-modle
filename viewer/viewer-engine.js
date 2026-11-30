@@ -3,22 +3,27 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 
 const DEFAULT_MODEL_URL = '../assets/suzu_final.glb';
-const SAMPLE_RATE = 30;
+export const STARLIGHT_CLIP = 'Suzu V6 | Starlight Step';
+export const STARLIGHT_SECONDS = 15.0;
 const FACE_TRACK = 'Fcl_';
 const CAMERA_FRAME = Object.freeze({
-  full: { focus: .495, height: 1.095, width: .69, angle: 180, elevation: .022 },
-  half: { focus: .772, height: .57, width: .52, angle: 188, elevation: .022 },
-  face: { focus: .870, height: .345, width: .34, angle: 182.5, elevation: .018 },
-  back: { focus: .495, height: 1.095, width: .68, angle: 0, elevation: .025 },
+  full: { focus: .493, height: 1.075, width: .70, angle: 180, elevation: .023 },
+  back: { focus: .493, height: 1.075, width: .70, angle: 0, elevation: .023 },
+  side: { focus: .493, height: 1.075, width: .67, angle: 270, elevation: 0 },
+  half: { focus: .765, height: .568, width: .49, angle: 188, elevation: .019 },
+  face: { focus: .869, height: .216, width: .190, angle: 180, elevation: .004 },
 });
 
-// Presets from the native AliceChan expression rig, evaluated on the actual GLB.
+// Gate 3 signed native morph presets. "closed" drives only EYE_Close, not
+// a squint mixture, iris hiding, alpha changes, or a baked face image.
 const FACE_PRESET = Object.freeze({
   neutral: {},
-  smile: { MTH_Fun: .45, MTH_Up: .20, EYE_Fun: .18, BRW_Fun: .17 },
-  laugh: { MTH_Joy: .90, EYE_Fun: .50, BRW_Joy: .43 },
-  closed: { MTH_Fun: .68, MTH_Up: .13, EYE_Joy: .85, EYE_Close: .15, BRW_Fun: .22 },
-  surprise: { MTH_O: .72, MTH_Small: .68, MTH_U: .09, EYE_Surprised: .65, BRW_Surprised: .58 },
+  smile: { MTH_Fun: .20, MTH_Up: .35 },
+  laugh: { MTH_Joy: 1.0 },
+  joy: { EYE_Joy: 1.0 },
+  wink: { EYE_Close_L: 1.0, MTH_Fun: .20, MTH_Up: .35 },
+  closed: { EYE_Close: 1.0 },
+  surprise: { ALL_Surprised: 1.0 },
 });
 
 const LIGHT_RIG = Object.freeze({
@@ -216,30 +221,44 @@ export async function createViewer(canvas, {
       // The rest-pose box is not valid for the late wrist, dress and hair motion.
       object.frustumCulled = false;
     }
+    // glTF BLEND primitives share a pivot; object-center sorting can draw the
+    // native iris over its own star/glint layer. Order only the face decals.
+    // Keep the GLB's depth test: opaque eyelids must still occlude closed eyes.
+    const role = surfaceRole(first);
+    if (first.transparent && role === 'highlight') object.renderOrder = 1;
+    if (first.transparent && role === 'line') object.renderOrder = 2;
     const shaded = slot;
     surfaces.push({ object, original: slot, shaded, clay: undefined, wire: undefined,
       card: first.transparent });
   });
 
   const morphs = readMorphPrimitives(model);
-  const rawClip = gltf.animations[0];
-  if (!rawClip || !morphs.length) {
+  const rawClip = gltf.animations.find((clip) => clip.name === STARLIGHT_CLIP);
+  const nativeMorphCount = Object.keys(morphs[0]?.indices ?? {}).length;
+  if (!rawClip || gltf.animations.length !== 1 || Math.abs(rawClip.duration - STARLIGHT_SECONDS) > .00002 ||
+      bones.size !== 186 || nativeMorphCount !== 57) {
     orbit.dispose();
     renderer.dispose();
-    throw new Error('The character needs its continuous clip and native face targets.');
+    throw new Error('需要正式 V6 终版 GLB（15.0 秒星光舞蹈、186 骨和 57 原生表情目标）。');
+  }
+  for (const {indices} of morphs) {
+    for (const keys of Object.values(FACE_PRESET)) {
+      for (const name of Object.keys(keys)) {
+        if (!Object.hasOwn(indices, name)) throw new Error('缺少原生面部目标 '+name);
+      }
+    }
   }
   const mixer = new THREE.AnimationMixer(model);
   const action = mixer.clipAction(rawClip);
   action.setLoop(THREE.LoopOnce, 1);
   action.clampWhenFinished = true;
   action.play();
-  // The final sample occupies one 30 fps display frame after the last key.
-  const duration = Math.round(rawClip.duration * SAMPLE_RATE) / SAMPLE_RATE;
+  // This GLB already has the t=15.000 terminal pose. Never add 1/30s.
+  const duration = STARLIGHT_SECONDS;
   const state = {
-    ready: true, view: 'full', mode: 'shaded', light: 'front',
+    ready: true, view: 'full', mode: 'shaded', light: 'front', clipName: STARLIGHT_CLIP,
     playing: false, time: 0, duration, expression: 'neutral', expressionMode: 'timeline',
-    meshCount: surfaces.length, boneCount: bones.size,
-    morphTargetCount: Object.keys(morphs[0].indices).length,
+    meshCount: surfaces.length, boneCount: bones.size, morphTargetCount: nativeMorphCount,
   };
 
   const surfaceMaterials = new Set();
@@ -265,6 +284,7 @@ export async function createViewer(canvas, {
   let lastHeight = 0;
   let followsPreset = true;
   let manual = null;
+  let eyeAnchors = null;
 
   function restoreAuthoredMorphs() {
     if (!manual) return;
@@ -278,6 +298,7 @@ export async function createViewer(canvas, {
     restoreAuthoredMorphs();
     action.time = Math.min(time, rawClip.duration);
     mixer.update(0);
+    if (eyeAnchors && state.view === 'face' && followsPreset) applyFrame('face', false);
   }
 
   sample(0);
@@ -286,6 +307,36 @@ export async function createViewer(canvas, {
   const size = bounds.getSize(new THREE.Vector3());
   const center = bounds.getCenter(new THREE.Vector3());
   const modelHeight = size.y;
+  // glTF Y-up: the character's Blender +Y front is toward GLB -Z.
+  // Use the actual opening anatomical hip rail to align the two opposite
+  // camera views and true left 90°. These axes stay fixed during the dance.
+  const openingRail = model.getObjectByName('J_Bip_R_UpperLeg').getWorldPosition(new THREE.Vector3())
+    .sub(model.getObjectByName('J_Bip_L_UpperLeg').getWorldPosition(new THREE.Vector3()));
+  const privateFrontAxis = new THREE.Vector3(openingRail.z, 0, -openingRail.x).normalize();
+  const openingAngle = Math.atan2(privateFrontAxis.x, privateFrontAxis.z) - Math.PI;
+
+  // Frame actual V6 iris geometry, not an estimated world-X=0 rectangle.
+  // The actor can move laterally or turn completely during the 15 s clip.
+  const head = model.getObjectByName('J_Bip_C_Head');
+  const irisPoints = [];
+  const scratch = new THREE.Vector3();
+  for (const {object, original} of surfaces) {
+    if (Array.isArray(original) || surfaceRole(original) !== 'iris') continue;
+    const positions = object.geometry.getAttribute('position');
+    for (let i = 0; i < positions.count; i++) {
+      object.getVertexPosition(i, scratch);
+      irisPoints.push(head.worldToLocal(scratch.clone().applyMatrix4(object.matrixWorld)));
+    }
+  }
+  if (!irisPoints.length) throw new Error('V6 虹膜几何未随模型导入。');
+  const centerLocal = new THREE.Box3().setFromPoints(irisPoints).getCenter(new THREE.Vector3());
+  const irisLeft = new THREE.Box3().setFromPoints(irisPoints.filter(p => p.x < centerLocal.x)).getCenter(new THREE.Vector3());
+  const irisRight = new THREE.Box3().setFromPoints(irisPoints.filter(p => p.x >= centerLocal.x)).getCenter(new THREE.Vector3());
+  const openingHeadInverse = head.getWorldQuaternion(new THREE.Quaternion()).invert();
+  const frontLocal = privateFrontAxis.clone().applyQuaternion(openingHeadInverse);
+  const faceFocusLocal = centerLocal.clone().add(new THREE.Vector3(0, .023, 0).applyQuaternion(openingHeadInverse));
+  eyeAnchors = { head, center: faceFocusLocal, directions: frontLocal, iris: [irisLeft, irisRight] };
+  const eyeQuaternion = new THREE.Quaternion();
   if (contactShadow) {
     contactShadow.position.set(center.x * .33, bounds.min.y - .001, center.z * .32);
   }
@@ -300,7 +351,11 @@ export async function createViewer(canvas, {
       const value = mesh.morphTargetInfluences[index];
       if (Math.abs(value) > .0001) morphWeights[name] = value;
     }
-    return { ...state, morphWeights, cameraPosition: camera.position.toArray(), orbitTarget: orbit.target.toArray() };
+    const irisViewportNDC = state.view === 'face' && eyeAnchors
+      ? eyeAnchors.iris.map(p => eyeAnchors.head.localToWorld(p.clone()).project(camera).toArray())
+      : undefined;
+    return { ...state, morphWeights, anatomicalOpeningFrontAxis: privateFrontAxis.toArray(),
+      irisViewportNDC, cameraPosition: camera.position.toArray(), orbitTarget: orbit.target.toArray() };
   }
 
   function notify() {
@@ -350,21 +405,30 @@ export async function createViewer(canvas, {
   orbit.addEventListener('start', orbitStart);
   orbit.addEventListener('change', orbitChange);
 
-  function applyFrame(view) {
+  function applyFrame(view, remember = true) {
     const preset = CAMERA_FRAME[view];
     const h = modelHeight * preset.height;
     const w = modelHeight * preset.width;
     const fov = THREE.MathUtils.degToRad(camera.fov);
     const distance = Math.max(h, w / camera.aspect) / (2 * Math.tan(fov / 2)) + size.z * .18;
-    const angle = THREE.MathUtils.degToRad(preset.angle);
+    const angle = THREE.MathUtils.degToRad(preset.angle) + openingAngle;
     const y = bounds.min.y + preset.focus * modelHeight;
-    const x = view === 'face' ? 0 : center.x * .42;
-    const targetZ = view === 'face' ? bounds.min.z * .22 : center.z * .18;
-    orbit.target.set(x, y, targetZ);
-    camera.position.set(x + Math.sin(angle) * distance, y + preset.elevation * distance,
-      targetZ + Math.cos(angle) * distance);
+    const x = center.x * .42;
+    const targetZ = center.z * .18;
+    if (view === 'face' && eyeAnchors) {
+      model.updateMatrixWorld(true);
+      orbit.target.copy(eyeAnchors.head.localToWorld(eyeAnchors.center.clone()));
+      const fromFace = eyeAnchors.directions.clone().applyQuaternion(eyeAnchors.head.getWorldQuaternion(eyeQuaternion));
+      camera.position.copy(orbit.target).addScaledVector(fromFace, distance);
+      camera.position.y += preset.elevation * distance;
+    } else {
+      orbit.target.set(x, y, targetZ);
+      camera.position.set(x + Math.sin(angle) * distance, y + preset.elevation * distance,
+        targetZ + Math.cos(angle) * distance);
+    }
     orbit.update();
-    orbit.saveState();
+    camera.updateMatrixWorld(true);
+    if (remember) orbit.saveState();
   }
 
   function resize() {
@@ -383,9 +447,13 @@ export async function createViewer(canvas, {
 
   function setView(view) {
     if (!inOptions(CAMERA_FRAME, view)) return;
+    const damping = orbit.enableDamping;
+    orbit.enableDamping = false;
+    orbit.update(); // clear any residual manual orbit velocity before selecting an exact axis
     state.view = view;
     followsPreset = true;
     applyFrame(view);
+    orbit.enableDamping = damping;
     requestFrame();
     notify();
   }
@@ -470,6 +538,13 @@ export async function createViewer(canvas, {
   function setExpression(expression) {
     if (!inOptions(FACE_PRESET, expression)) return;
     restoreAuthoredMorphs();
+    if (expression === 'neutral') {
+      useTimeline();
+      sample(state.time);
+      requestFrame();
+      notify();
+      return;
+    }
     state.playing = false;
     state.expression = expression;
     state.expressionMode = 'manual';

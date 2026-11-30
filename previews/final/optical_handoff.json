@@ -1,0 +1,187 @@
+{
+  "scope": "Stage4B real optical poster and new static 360 turntable; no replacement of the signed model or validated dance bytes.",
+  "round_27_verified_ref": "37a51279",
+  "concept_reference_git_blob": "7ce6688b7a20aa9273100fdc0a04c2dc88afb512",
+  "poster": {
+    "artifact_sha256": "70aa211f6e1e622c8a64893f09c754b9cbcd4457b85a73b941b8c849b0cbcf5b",
+    "artifact_bytes": 810871,
+    "native_dimensions_px": [
+      1800,
+      2400
+    ],
+    "full_model_input_sha256": "6bb618ce8372daab8ddc7e0b908ec8d9822569be8f5281173ed066dbeaef6ad0",
+    "physical_render": {
+      "render": "Blender Cycles model and physically cast contact shadow; no figure composite",
+      "size_px": [
+        1800,
+        2400
+      ],
+      "raw_sha256": "fcb2f883cc614bff07fea8fb082849287935428160c01e492f87e5f387bd8811",
+      "samples_limit": 96,
+      "adaptive_noise_threshold": 0.01,
+      "known_hero_render_pose_sha256": "3b61132ca11d18d3a923192ac58575c079b2b8353292eff2dedf9d9a5fb819d6",
+      "input_blend_sha256": "6bb618ce8372daab8ddc7e0b908ec8d9822569be8f5281173ed066dbeaef6ad0",
+      "camera_azimuth_deg": 16.0,
+      "camera_elevation_deg": 2.5,
+      "fixed_orthographic_height_m": 1.8,
+      "camera_target_m": [
+        0.02199999988079071,
+        0.0,
+        0.8199999928474426
+      ]
+    },
+    "captured_pose_sha256": "3b61132ca11d18d3a923192ac58575c079b2b8353292eff2dedf9d9a5fb819d6",
+    "photo_color_only_denoising_sha256": "70aa211f6e1e622c8a64893f09c754b9cbcd4457b85a73b941b8c849b0cbcf5b",
+    "alpha_bit_exact": true,
+    "mode": "same photographed pose, no resize or substitution",
+    "full_color_difference_mean_0_to_255": 0.0981179012345679,
+    "eye_and_fringe_readback": {
+      "mean_absolute_RGB_code_difference_0_to_255": 0.015593939460814,
+      "p99_RGB_difference_0_to_255": 1.0,
+      "strong_horizontal_edge_energy_ratio": 0.998331606388092,
+      "y_gradient_p99_before_after": [
+        62.0,
+        62.0
+      ]
+    },
+    "ankle_floor_neighborhood": {
+      "mean_absolute_RGB_code_difference_0_to_255": 0.7060404419898987,
+      "p99_RGB_difference_0_to_255": 4.0,
+      "strong_horizontal_edge_energy_ratio": 0.9828816652297974,
+      "y_gradient_p99_before_after": [
+        29.0,
+        29.0
+      ]
+    },
+    "geometry_summary": {
+      "shoe_sole_min_m": {
+        "L": 0.0,
+        "R": 2.0116567611694336e-07
+      },
+      "actual_hair_and_jacket_shell_intersections": [],
+      "actual_opposed_shoe_intersections": []
+    },
+    "coverage_note": "Physical contact checked on actual signed meshes; no force-fitting in image space."
+  },
+  "turntable": {
+    "source_g_sha256": "c487e99304f3b11984d174fd52b34f91342eed2b574c74e167e94b232ba8e603",
+    "capture": "75f3dbca1019c809d76f95b8d81dd4b6ca6be37703052949d5988917573754b0",
+    "actual_held_pose_sha256": "2e66066424cd8c26e258853d03372b21312b1558af87ca86030a243026fe72e1",
+    "same_YUV420P_after_SPS_header_tagging_all_frames": true,
+    "true_absolute_camera_pose_lock_verified": true,
+    "video": {
+      "sha256": "17466e28e7089269690139d931d6505ffa6bd1983cd8e9fb2ff7977f0f2b2d5c",
+      "bytes": 4600176,
+      "all_frame_pts_exact": true,
+      "exact_duration_s": "12/1",
+      "optical_frames_unique": 360,
+      "matrix": "BT.709 limited range",
+      "h264_profile": "High",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "frames": 360,
+      "audio_tracks": 0,
+      "faststart": true,
+      "real_frame_MAD": {
+        "min": 0.28368055555555555,
+        "median": 0.35222800925925923,
+        "max": 0.4980497685185185,
+        "last_to_first": 0.37474537037037037
+      }
+    }
+  },
+  "camera_pose_geometry": {
+    "source_sha256": "6bb618ce8372daab8ddc7e0b908ec8d9822569be8f5281173ed066dbeaef6ad0",
+    "geometry": {
+      "shoe_sole_min_m": {
+        "L": 0.0,
+        "R": 2.0116567611694336e-07
+      },
+      "actual_hair_and_jacket_shell_intersections": [],
+      "actual_opposed_shoe_intersections": []
+    },
+    "exposed_actual_triangle_contacts": {
+      "legs_vs_dress": [],
+      "hands_vs_dress": [],
+      "hands_vs_outer_jacket": [
+        {
+          "part": "hands",
+          "other": "Step 2A slim continuous sleeve L",
+          "triangle_pairs": 1,
+          "unique_part_triangle_centers": 1,
+          "xyz_bounds_m": [
+            [
+              -0.19965201616287231,
+              -0.19965201616287231
+            ],
+            [
+              -0.0008555315434932709,
+              -0.0008555315434932709
+            ],
+            [
+              0.8711792826652527,
+              0.8711792826652527
+            ]
+          ]
+        },
+        {
+          "part": "hands",
+          "other": "Step 2A slim continuous sleeve R",
+          "triangle_pairs": 19,
+          "unique_part_triangle_centers": 6,
+          "xyz_bounds_m": [
+            [
+              0.2864081859588623,
+              0.30229148268699646
+            ],
+            [
+              0.027528686448931694,
+              0.04612429440021515
+            ],
+            [
+              0.9087256193161011,
+              0.9122216105461121
+            ]
+          ]
+        },
+        {
+          "part": "hands",
+          "other": "Step 2A slim continuous sleeve R / navy hull",
+          "triangle_pairs": 17,
+          "unique_part_triangle_centers": 5,
+          "xyz_bounds_m": [
+            [
+              0.2864081859588623,
+              0.30229148268699646
+            ],
+            [
+              0.027528686448931694,
+              0.03864402696490288
+            ],
+            [
+              0.9087256193161011,
+              0.9122216105461121
+            ]
+          ]
+        }
+      ],
+      "legs_vs_stocking_L_below_opening": [],
+      "legs_vs_stocking_R_below_opening": []
+    },
+    "normal_skin_cuff_only_center_distances_m": [
+      0.0095121050641734,
+      0.019369281325554332,
+      0.022510567315620584
+    ]
+  },
+  "source_files": {
+    "tools/v6/STAGE4B_OPTICAL_USAGE.md": "b2a1231db1d7de3d976f28afa742a62da0d90bf0788eee021c38d51ec9ccfea5",
+    "tools/v6/capture_stage4b_turntable.mjs": "4c0397f1a2ffa569aae787957f5e4103dc9e91aac9370b96ac310886c68a7322",
+    "tools/v6/capture_stage4b_turntable_scene.mjs": "7b7d1dc70048026787b9d699bf6432075a167aab3def880ad3a10eda37eb3f31",
+    "tools/v6/finish_stage4b_previews.py": "ecd8cb15664cb80021f4fae4608a1a49bcc830203cd3432e222e4acaacdb84ab",
+    "tools/v6/render_stage4b_hero.py": "82953803d546e046bdc5518845d1174a729880caa5ae45c3ead290b6df5e9ed7",
+    "tools/v6/verify_stage4b_hero.py": "9003549b5397e162d41a05322a169fec48fbee3a5846faca609f545c70288c1e",
+    "tools/v6/verify_stage4b_static_pose.py": "94ece823b3a597765f9617e52391d53a9f5afefca5be4739763511e9fbe18095"
+  }
+}
