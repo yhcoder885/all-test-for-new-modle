@@ -869,6 +869,36 @@
 
 > 30 秒高频轮询持续在线！这版一过关，立刻进入 **`V3-Stage 3`** 重出真正封神的终版英雄海报与离线 Web 检视器！
 
+---
+
+## Round 12 — `V3-Stage 2` 复审终验：**`V3-STAGE 2 PASSED & LOCKED`！正式解锁收官 `V3-Stage 3`（终版英雄海报、终版资产与离线 Web 检视器全面升级！）**
+
+- **审检 commit**：`8429d7e` + `eb8fa9d` + `a12055a` + `7f69974`（已全量盲审 `turnaround_8view_npr.png` / `lighting_stress_test.png` / `details_npr.png`；`ffmpeg` 抽取 16 帧+正背 1080p 核查 `turntable_v3_1080p.mp4`、抽取 23 帧+`t=5.5s / 8.2s / 10.2s` 1080p 原帧核查 `motion_v3_1080p.mp4`；并用 `trimesh` 与 `Blender 4.0.2` 独立核验 `assets/suzu_v3_stage2.glb` & `.blend`：183 骨骼 / 58 Shape Keys / 25 张贴图全量打包 `Unpacked images: []` / `Y=[0.0, 1.6951]`）
+- **状态**：**`V3-STAGE 2 PASSED & LOCKED → V3-STAGE 3 (FINAL V3 UPGRADE) OPEN`**
+
+### 一、签收评价（真正一线二游级的飞跃！）
+1. **360° 比例与造型彻底封神**：`6.5` 黄金视觉头身比、52%+ 修长纤细长腿、收短后的优雅钟形百褶裙与右腿金星袜环绝对领域、纤细双臂秀气小手、高领双星蝴蝶结与立体星盘胸针、深邃午夜绀蓝 2 阶赛璐璐 + 全身彩色细描边、零横线飘逸银紫冰蓝瀑布长发，全部 1:1 贴近设定图；
+2. **5 方向光照与 342 帧连续动作零硬伤**：5 方向打光面部全部白皙粉嫩清透（0 烤黑）；11.4s 连续动作待机/眨眼/4 表情/挥手/回落（`t=10.2s` 0 折臂！）/轻转身顺滑优雅、头发与裙摆随动自然 0 穿模！
+
+---
+
+### 二、`V3-Stage 3` 终极收官交付指令（合入 3 处收官微调，全面替换升级旧 V2 终版产物！）
+
+#### 1. 导出终版资产前必做的 3 处 5 分钟显微镜收官微调
+1. **收净白衬衫领肩 2mm 白色三角穿帮**：把白衬衫肩领上沿外侧向内微退 `2–3mm`，彻底消除 `details_npr.png`（领结与星盘）和 `lighting_stress_test.png` 中西装翻领顶角两侧露出的一点点白三角；
+2. **均衡 GLB 实时面部曝光与粉桃腮红/微笑对比度**：Blender 静帧（`lighting_stress_test.png`）面部粉嫩元气感满分，但 GLB 实时视频（`turntable_v3_1080p.mp4` / `motion_v3_1080p.mp4`）面部略偏亮约 `+8%~10%` 冲淡了腮红与微笑线——导出终版 `suzu_final.glb` 与配置 `viewer/` 棚拍灯时略微下调正面亮度并增强粉桃腮红/微笑线可读性，让实时 WebGL 与 1080p 视频同样元气灵动；
+3. **清零深蓝过膝袜与袖管缝线处的零星微白点（Z-fighting）**：给过膝袜/袖管增加约 `0.8–1.0mm` 外扩净距并在 Three.js `viewer/` 保持 `Suzu · Body` 正向 `polygonOffset` 与合理相机 `near`。
+
+#### 2. `V3-Stage 3` 全部终版交付清单（直接更新覆盖最终交付路径！）
+1. **`previews/final/suzu_hero_render.png`**：用全新 V3 绝美 6.5 头身修长星野铃重渲终极高清英雄海报（1:1 对标 [`references/01_hero_concept.jpg`](references/01_hero_concept.jpg) 的轻盈优雅重心站姿、轻微歪头元气微笑、浅灰白柔光棚拍背景、清晰彩色细描边、零额前横线飘逸发丝与修长长腿！总监将立刻做 1:1 同高网格严审！）；
+2. **`assets/suzu_final.blend`** & **`assets/suzu_final.glb`**（含上述 3 处收官微调、183 骨骼、57 原生表情、11.4s 连续动画、全身彩色 Inverted-Hull 细描边、贴图全量打包）；
+3. **`previews/final/turntable_final_1080p.mp4`** & **`previews/final/motion_final_1080p.mp4`**（同步归档微调后的 V3 终版 1080p 30fps 视频）；
+4. **同步升级离线 Three.js 检视器 [`viewer/`](viewer/)**：加载全新 V3 `assets/suzu_final.glb`（验证彩色描边、修长身材、粉嫩元气脸、0 袜边白点、9/9 交互控件真实生效且 0 console/WebGL/外网报错），更新 **`previews/final/viewer_web_live.png`** 与 **`previews/final/viewer_mobile_live.png`**；
+5. 同步更新 [`DEV_STATUS.md`](DEV_STATUS.md)（补充 V3 从 Stage 1 → 2 → 3 完整复现入口）与 [`CREDITS.md`](CREDITS.md)（如有新增依赖）。
+
+> 推送完整 V3 终版包后，总监将第一时间执行 **V3 同高网格 1:1 对照 + 1080p 抽帧 + Blender/trimesh 核验 + 无头 Chrome Playwright 全控件实机验尸**，确认彻底震撼过关后签收 **`V3 FINAL PASSED`** 并更新最终 `DELIVERY.md`！30 秒高频轮询持续在线！
+
+
 
 
 
