@@ -22,7 +22,7 @@ const FACE_PRESET = Object.freeze({
 });
 
 const LIGHT_RIG = Object.freeze({
-  front: { pos: [-1.15, 2.60, 3.30], key: 1.7672, fill: .86, rim: .93, hemi: 1.14, lift: .30, gain: .94 },
+  front: { pos: [-1.15, 2.60, 3.30], key: 1.66, fill: .82, rim: .94, hemi: 1.08, lift: .30, gain: .90 },
   left: { pos: [-2.72, 2.75, 2.68], key: 2.02, fill: .77, rim: .86, hemi: 1.21, lift: .28 },
   right: { pos: [2.72, 2.75, 2.68], key: 2.02, fill: .77, rim: .86, hemi: 1.21, lift: .28 },
   back: { pos: [-.62, 2.65, -3.13], key: 1.55, fill: 1.40, rim: .89, hemi: 1.37, lift: .41 },
@@ -69,10 +69,11 @@ function studioMaterialFor(original, studio) {
         || name.includes('sapphire') || name.includes('shoe')) ? null : 'cloth';
   if (!pass || !original.isMeshStandardMaterial) return original;
 
+  const usesEmissiveAtlas = !original.map && original.emissiveMap && ['skin','body','detail'].includes(pass);
   const material = new THREE.MeshBasicMaterial({
     name: original.name,
-    color: original.color,
-    map: original.map,
+    color: usesEmissiveAtlas ? original.emissive : original.color,
+    map: usesEmissiveAtlas ? original.emissiveMap : original.map,
     alphaMap: original.alphaMap,
     opacity: original.opacity,
     transparent: original.transparent,
@@ -150,7 +151,7 @@ function studioMaterialFor(original, studio) {
       #include <opaque_fragment>
     `);
   };
-  material.customProgramCacheKey = () => `suzu-studio-${pass}`;
+  material.customProgramCacheKey = () => `suzu-v3-studio-${pass}`;
   return material;
 }
 
@@ -236,14 +237,14 @@ export async function createViewer(canvas, {
   if (!(canvas instanceof HTMLCanvasElement)) throw new TypeError('A canvas is required.');
   onProgress(0, { phase: 'loading' });
   const renderer = new THREE.WebGLRenderer({
-    canvas, antialias: false, alpha: true, powerPreference: 'high-performance',
+    canvas, antialias: true, alpha: true, powerPreference: 'high-performance',
   });
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.NoToneMapping;
   renderer.setClearColor(0x000000, 0);
 
   const scene = new THREE.Scene();
-  const camera = new THREE.PerspectiveCamera(33, 1, .12, 13);
+  const camera = new THREE.PerspectiveCamera(33, 1, .17, 13);
   camera.position.set(0, .83, 3.5);
   const orbit = new OrbitControls(camera, canvas);
   orbit.enableDamping = true;
@@ -314,6 +315,13 @@ export async function createViewer(canvas, {
     if (cardOrder[role]) object.renderOrder = cardOrder[role];
     const shaded = Array.isArray(slot) ? slot.map(stagePass) : stagePass(slot);
     object.material = shaded;
+    if (role === 'body' || first.name.toLowerCase().includes('inverted hull')) {
+      for (const m of (Array.isArray(shaded) ? shaded : [shaded])) {
+        m.polygonOffset = true;
+        m.polygonOffsetFactor = role === 'body' ? 1.5 : 3.;
+        m.polygonOffsetUnits = role === 'body' ? 1.5 : 4.;
+      }
+    }
     surfaces.push({ object, original: slot, shaded, clay: undefined, wire: undefined,
       card: first.transparent });
   });
