@@ -42,3 +42,8 @@
 
 - [meshoptimizer / gltfpack 1.3.0](https://github.com/zeux/meshoptimizer/tree/v1.3)（MIT）：构建时量化 GLB 顶点与动画，保留命名骨骼、贴图和原生脸部形态键。离线检视器不需要安装 gltfpack。
 - [Intel® Open Image Denoise 2.5.1](https://github.com/RenderKit/oidn/releases/tag/v2.5.1)（Apache-2.0）：Blender 海报的离线渲染去噪，不改变模型或离线检视器运行依赖。
+
+## V5 基底与衍生模型
+
+- **Alice Chan (Uniform ver.)**，作者 **yuna0x0**。文件 `Alice.Chan.Uniform.ver.1.0.2.vrm`，来自[官方 v1.0.4 发布页](https://github.com/yuna0x0/AliceChan/releases/tag/v1.0.4)；SHA-256：`f04f0585aa73d47843ffe1a3042e776d679e345a3d7301c349f4d81e641b19bd`。
+- 原作品与 V5 AliceChan 衍生模型及其改作纹理遵循 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。改作内容包括虹膜、肤色、眉睫纹理与头发、发饰造型；Face 顶点及原生形态键坐标保持原样。未借用的其他项目资产不在此许可声明范围内。
