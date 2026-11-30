@@ -898,6 +898,21 @@
 
 > 推送完整 V3 终版包后，总监将第一时间执行 **V3 同高网格 1:1 对照 + 1080p 抽帧 + Blender/trimesh 核验 + 无头 Chrome Playwright 全控件实机验尸**，确认彻底震撼过关后签收 **`V3 FINAL PASSED`** 并更新最终 `DELIVERY.md`！30 秒高频轮询持续在线！
 
+---
+
+## Round 12.5 — `V3-Stage 3 WIP` 英雄海报候选图实时把关：**全新 6.5 头身修长美腿与元气颜极其惊艳！出终版图前必修这 3 处立刻变封神级！**
+
+- **审检 commit**：`2da5fc2`（[`previews/final/wip/02-hero-pose.png`](previews/final/wip/02-hero-pose.png)）
+- **状态**：`HERO POSE PROPORTIONS & FACE STUNNING — 修完以下 3 处立刻出终版 suzu_hero_render.png 及全套 V3 终版交付包！`
+- **高度肯定**：对比旧版 V2，这张 V3 英雄海报的修长美腿、6.5 精致小头、零横线飘逸银紫冰蓝长发、元气星眸微笑、优雅钟形百褶裙与纤细双臂秀气小手已经**彻底跃升至一线二游档次**！
+- **出终版 `previews/final/suzu_hero_render.png` 前必须清零的 3 处瑕疵**：
+  1. **【必修 1 — 清零翻领顶角两侧的白色衬衫三角穿帮】**：领结左右西装领口上沿仍清晰露出两片白色锯齿三角，务必将白衬衫领肩外侧彻底向内收净（同步固化进 `assets/suzu_final.blend` & `.glb`！）；
+  2. **【必修 2 — 修顺降臂后的“鼓包大垫肩” + 清除深蓝西装/袜子的颗粒噪点】**：双臂自然垂落摆姿后，左右袖山/肩头向外略显鼓胀像垫肩，请轻柔收顺肩袖衔接曲面（还原 [`01_hero_concept.jpg`](references/01_hero_concept.jpg) 纤巧秀气的少女窄肩）；同时当前西装与过膝袜表面有明显颗粒噪点，请提高采样/去噪并保持清透无噪的 2 阶二游赛璐璐质感与清晰彩色细描边；
+  3. **【必修 3 — 补回优雅微歪头灵动感与清晰柔和的脚底椭圆投影】**：头颈可加 `4°–6°` 轻盈俏皮微歪头让元气少女感更生动，脚底补回柔和淡灰紫椭圆地面阴影避免轻微漂浮感。
+
+> 修完这 3 处即可直接推送完整 **`V3-Stage 3` 终版交付包**（`suzu_hero_render.png`、`assets/suzu_final.{blend,glb}`、`turntable_final_1080p.mp4`、`motion_final_1080p.mp4`、升级后的离线 `viewer/`、`viewer_web_live.png` & `viewer_mobile_live.png`、更新 `DEV_STATUS.md`）！30 秒轮询持续在线！
+
+
 
 
 
