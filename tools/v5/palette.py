@@ -37,11 +37,19 @@ def put(k,mode):
   q[:]=.82*q+.18*color('FFF4EC')
   blush=(np.exp(-((x-.30)/.080)**2-((y-.665)/.046)**2)+np.exp(-((x-.69)/.080)**2-((y-.665)/.046)**2))*.13
   q[:]=q*(1-blush[...,None])+color('F4AA9D')*blush[...,None]
+  # Follow the authored skin-atlas line: narrow, softly tapered colour, no shape change.
+  smile=np.exp(-((x-.50)/.052)**4-((y-.758)/.0035)**2)*.19
+  nose=np.exp(-((x-.501)/.0045)**2-((y-.661)/.008)**2)*.12
+  q[:]=q*(1-smile[...,None])+color('9C585E')*smile[...,None]
+  q[:]=q*(1-nose[...,None])+color('B98372')*nose[...,None]
  elif mode=='brow':q[:]=q*.11+color('6E6888')*.89
  elif mode=='lash':q[:]=q*.10+color('331B30')*.90
  else:
   tones=ramp(gray,[(.08,'847F9E'),(.28,'A29AB8'),(.52,'BEB6D5'),(.73,'DED8EF'),(.91,'EEE9F8'),(1,'FBF8FF')])
   strand=(q[:,:,0]-q[:,:,1])[...,None]
   q[:]=tones+strand*.045
+  if k==15:
+   ice=np.clip((y-.57)/.41,0,1)*.46
+   q[:]=q*(1-ice[...,None])+color('BBD0F5')*ice[...,None]
  Image.fromarray(rgb(a),'RGBA').save(tex/f'{k:02}.png',optimize=True)
 for k,tag in [(1,'iris'),(3,'skin'),(5,'brow'),(6,'lash'),(7,'lash'),(9,'hair'),(15,'hair')]:put(k,tag)

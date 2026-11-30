@@ -1,7 +1,7 @@
 """Actual orthographic Step 1 renders, no geometry deformation."""
 import bpy,math,sys,os
 from pathlib import Path
-from mathutils import Vector
+from mathutils import Vector,Quaternion
 from bpy_extras.object_utils import world_to_camera_view
 D=Path.cwd();S=bpy.context.scene
 S.render.engine='CYCLES';S.cycles.samples=int(os.getenv('SAMPLES','22'));S.cycles.use_denoising=False
@@ -16,6 +16,12 @@ light('V5 soft mirror',(-2.,-3.,3.3),160,2.5)
 light('V5 ambient pack',(1.4,1.9,2.4),65,2.1)
 c=bpy.data.cameras.new('V5 comparison');c.type='ORTHO';camera=bpy.data.objects.new(c.name,c);S.collection.objects.link(camera);S.camera=camera
 f=S.objects['Face'];keys=f.data.shape_keys.key_blocks
+# The head inspection does not need the original inspection T-pose below the neckline.
+rig=next(o for o in S.objects if o.type=='ARMATURE')
+for side in ('L','R'):
+ b=rig.pose.bones[f'J_Bip_{side}_UpperArm']
+ p=b.head.copy();m=(Quaternion((0,1,0),math.radians(62 if p.x>=0 else -62))@b.matrix.to_quaternion()).to_matrix().to_4x4();m.translation=p;b.matrix=m
+bpy.context.view_layer.update()
 out=D/'renders';out.mkdir(exist_ok=True)
 def shot(name,az,scale=.475,center=1.465):
  a=math.radians(az);t=Vector((0,-.004,center));camera.location=t+Vector((-math.sin(a),math.cos(a),0))*3

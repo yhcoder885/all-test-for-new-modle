@@ -15,3 +15,16 @@ blender -b --python-exit-code 1 --python "$here/import_locked.py"
 python3 "$here/palette.py"
 blender -b alice-pristine.blend --python-exit-code 1 --python "$here/looks.py"
 blender -b v5-palette.blend --python-exit-code 1 --python "$here/render_check.py" -- wip
+blender -b v5-palette.blend --python-exit-code 1 --python "$here/hair_and_ornaments.py"
+blender -b v5-styled.blend --python-exit-code 1 --python "$here/render_check.py" -- views
+blender -b v5-styled.blend --python-exit-code 1 --python "$here/render_check.py" -- expr
+blender -b v5-styled.blend --python-exit-code 1 --python "$here/grid_landmarks.py"
+reference="$here/../../references/03_face_expressions_props.jpg"
+if [ ! -f inputs/03_face_expressions_props.jpg ]; then cp "$reference" inputs/; fi
+python3 "$here/grid_review.py"
+blender -b v5-styled.blend --python-exit-code 1 --python "$here/export_locked.py"
+blender -b v5-styled.blend --python-exit-code 1 --python "$here/verify_locked.py" -- blend
+blender -b alice-pristine.blend --python-exit-code 1 --python "$here/verify_locked.py" -- glb
+mkdir -p release/assets
+cp v5-styled.blend release/assets/suzu_v5_step1.blend
+cp step1-native.glb release/assets/suzu_v5_step1.glb
