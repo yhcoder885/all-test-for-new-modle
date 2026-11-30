@@ -37,3 +37,8 @@
 
 - [Three.js r180](https://github.com/mrdoob/three.js/tree/r180)（0.180.0，MIT）：核心、WebGL Renderer、OrbitControls、GLTFLoader 与 BufferGeometryUtils。原作者与许可保留在 [`viewer/vendor/three/LICENSE`](viewer/vendor/three/LICENSE)。运行所需脚本全部随仓库提供，不访问 CDN。
 - [Playwright](https://playwright.dev/)（1.56.1，Apache-2.0）仅用于开发验收，不作为检视器的运行依赖。
+
+## V3 终版构建
+
+- [meshoptimizer / gltfpack 1.3.0](https://github.com/zeux/meshoptimizer/tree/v1.3)（MIT）：构建时量化 GLB 顶点与动画，保留命名骨骼、贴图和原生脸部形态键。离线检视器不需要安装 gltfpack。
+- [Intel® Open Image Denoise 2.5.1](https://github.com/RenderKit/oidn/releases/tag/v2.5.1)（Apache-2.0）：Blender 海报的离线渲染去噪，不改变模型或离线检视器运行依赖。
