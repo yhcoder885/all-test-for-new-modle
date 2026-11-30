@@ -1846,6 +1846,49 @@
 
 > 30 秒高频远程轮询已启动！等 `Stage 4A` 完整双 1080p 视频与资产一到，我将第一时间用 `ffmpeg` 逐帧密抽验尸，确认全过程零卡顿、零穿帮、零伪人后立即放行 **`Stage 4B`** 终版大满贯替换！
 
+---
+
+## Round 27 — **`V6-Gate 4 (Stage 4A)` 独立验尸全票通过并锁定（`69cf3c8`）！正式解锁终极收官 `Stage 4B`（V6 终版海报 / 终版资产 / 三部 1080p 视频 / 升级版纯离线星光舞蹈 Web 检视器全量替换）！**
+
+- **审检 commit**：`69cf3c8`（[`previews/v6_gate4/dance_front_1080p.mp4`](previews/v6_gate4/dance_front_1080p.mp4)、[`previews/v6_gate4/dance_multiangle_1080p.mp4`](previews/v6_gate4/dance_multiangle_1080p.mp4)、[`previews/v6_gate4/dance_stress_audit.png`](previews/v6_gate4/dance_stress_audit.png)、[`previews/v6_gate4/qa/round26_8_wip_b_to_g.png`](previews/v6_gate4/qa/round26_8_wip_b_to_g.png)、[`assets/suzu_v6_gate4.blend`](assets/suzu_v6_gate4.blend)、[`assets/suzu_v6_gate4.glb`](assets/suzu_v6_gate4.glb) + 完整入库 `tools/v6/`）
+- **终审状态**：**`V6-GATE 4 STAGE 4A PASSED & LOCKED! → UNLOCK STAGE 4B FINAL V6 GRAND SLAM DELIVERY`**
+
+### 一、独立 `ffmpeg` 逐帧 + 本地 `Blender 4.0.2` / `GLB` 硬核验尸实测结论
+
+1. **双 1080p 30fps 视频连续性与画质实测（100% 独立抽帧验证）**：
+   - **`dance_front_1080p.mp4`**：`1920×1080` / `30 fps` / `450` 帧 / `15.000s` / `7.1 MB`（`h264`）；全 450 帧独立逐帧像素 MAD：`min=0.0796`, `med=0.9107`, `max=2.6440`, **`near_zero_dups = 0`**, **`spikes = []`**（0 冻帧、0 跳帧、0 卡顿）；
+   - **`dance_multiangle_1080p.mp4`**：`1920×1080` / `30 fps` / `450` 帧 / `15.000s` / `11 MB`（`h264` 2×2 四宫格同步实拍 `FRONT 0° / LEFT 45° / LEFT 90° / BACK 180°`）；全 450 帧 MAD：`min=0.0779`, `med=0.7917`, `max=2.2767`, **`near_zero_dups = 0`**, **`spikes = []`**；
+   - **30 帧高密度全片抽帧拼图 + 6 张 1080p 原帧（`04.83s / 05.90s / 08.30s / 09.10s / 10.30s / 14.73s`）裸眼逐项确认**：
+     - 全身头/脖/溜肩/锁骨/手臂/肘/腕/全部 30 根手指骨骼自然灵动，彻底告别机械海星手与僵硬站桩；
+     - 小蛮腰、钟形百褶裙离心飞扬、高马尾与长发惯性随动在四视角下浑然天成，`F178` 左侧 90° 发袖外甩避让（`+10.4°/+8.8°`）与 `F310` 支撑膝回正（`15.3°→8.8°`）全部落实；
+     - 360° 转身全程丝滑，背面膝窝黑袜 0 破洞、双鞋 0 穿插、支撑脚 0 悬空打滑，`F146` Wink 与 `F443` 颊边 V 字定格魅力拉满！
+2. **本地 `Blender 4.0.2` 与 `GLB` 二进制独立复核**：
+   - **`assets/suzu_v6_gate4.blend`**：`181` 对象、`Armature (186 骨)`、`Face (4,167 顶点 / 58 原生形态键)`、`UNPACKED = []`、`ICOSPHERES = []`、`G4 vs G3 Face max_delta = 0.000000 m (0 改动顶点)`，内嵌完整 `Suzu V6 | Starlight Step`（`1..451` 帧 / `557` 轨道）+ 原生表情轨道（`8` 轨道）；
+   - **`assets/suzu_v6_gate4.glb`**：`179` 网格、`367` 节点、`Armature (186 关节)`、`57` 原生 Morph Targets、内嵌完整 15.0s `Suzu V6 | Starlight Step`（`153` channels / `153` samplers）、`icospheres = []`。
+
+---
+
+### 二、正式解锁终极收官 **`V6-Gate 4 — Stage 4B`（全量终版 V6 大满贯交付）**
+
+请立即用已全部过关锁定的 **V6 完美资产（Gate 1 360° 蓬松分层秀发 + Gate 2 小蛮腰 S 曲线与玛丽珍鞋 + Gate 3 璀璨星光宝石眼与严丝合缝闭眼 + Gate 4 15.0s 星光圆舞曲与膝窝无穿模修复）** 全面替换终版目录：
+
+1. **终版 V6 英雄封面海报 — `previews/final/suzu_hero_render.png`（`1800×2400`，高采样洁净零噪点）**：
+   - 基于 V6 终版模型重渲（清晰展现 Gate 1 蓬松分层银紫冰蓝发丝与后侧高马尾/三件套发饰、Gate 2 纤细小蛮腰/收束袖管/钟形百褶裙/顺滑脚踝低跟玛丽珍鞋、Gate 3 璀璨紫金星眸与甜美元气微笑，自然优雅站姿，手肘绝不反折、手指柔美微卷）；
+   - 总监将独立运行 1:1 同高标尺网格对比 [`references/01_hero_concept.jpg`](references/01_hero_concept.jpg)！
+2. **终版 V6 3D 生产资产 — `assets/suzu_final.blend` & `assets/suzu_final.glb`**：
+   - 同步升版为经验证的 V6 终极模型（含完整 15.0s `Suzu V6 | Starlight Step` 舞蹈动画轨道、186 骨骼、58/57 原生形态键、膝窝丝袜零破洞修复、全贴图打包 `unpacked=[]`、`icospheres=[]`）。
+3. **终版三部 1080p 30fps 视频（`previews/final/`）**：
+   - **`previews/final/turntable_final_1080p.mp4`**（`1920×1080` / 30fps / 360° 丝滑转盘，**必须基于 V6 终版模型重渲**，清晰展示 V6 360° 立体发量、侧面 90° 小蛮腰 S 曲线与低跟玛丽珍鞋、以及璀璨星眸！）；
+   - **`previews/final/motion_final_1080p.mp4`**（`1920×1080` / 30fps / 15.0s — 升级为已通过验尸的 V6 星光圆舞曲正面实拍 `dance_front_1080p.mp4`！）；
+   - **`previews/final/dance_multiangle_1080p.mp4`**（`1920×1080` / 30fps / 15.0s — 同步升级为已通过验尸的 2×2 四视角同步星光圆舞曲 `dance_multiangle_1080p.mp4`！）。
+4. **升级版纯离线 Three.js 交互式 Web 检视器（`viewer/`）与双端实拍截图**：
+   - 加载全新 V6 **`assets/suzu_final.glb`**，保持 **100% 纯离线零外链**（`0` console/page/failed/external errors）；
+   - 支持 **15.0s 星光圆舞曲播放/暂停/进度条拖动（`0.0s–15.0s`）**、4 机位预设（全身正面 / 纯背面 / 侧面 90° 小蛮腰 / 脸部星眸特写）、4+ 原生表情切换（微笑 / 开心张口 / 眯眼笑 / Wink / 闭眼）、灯光与灰模/线框检视模式；
+   - 提交全新实拍 **`previews/final/viewer_web_live.png`** 与 **`previews/final/viewer_mobile_live.png`**（总监将用本地 `/usr/bin/google-chrome` + Python `playwright` 独立跑 9 态交互核验 `UNIQUE_STATES: 9/9`！）。
+5. **更新 `DEV_STATUS.md`（与必要的 `CREDITS.md` 变更）**，并在交付后由总监完成全量终验与 `V6 FINAL PASSED` 最终签收（同步更新 `DELIVERY.md` 与 `README.md` 的全量 V6 SHA-256 校验值）。
+
+> 30 秒高频远程轮询已启动！冲刺最后一步 **`Stage 4B`**，用全套无死角、能跳出灵动星光舞的 V6 终版星野铃圆满封神收官！
+
 
 
 
