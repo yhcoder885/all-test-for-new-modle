@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8"><style>html,body{margin:0;overflow:hidden;background:#303643}</style>
+<script type="importmap">{"imports":{"three":"../viewer/vendor/three/build/three.module.min.js","three/addons/":"../viewer/vendor/three/addons/"}}</script>
+<script type="module">
+import * as T from 'three';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+const fmt={w:980,h:1080};const r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setSize(fmt.w,fmt.h);r.setClearColor(0x303643);r.outputColorSpace=T.SRGBColorSpace;r.toneMapping=T.NoToneMapping;document.body.appendChild(r.domElement);
+const s=new T.Scene(),h=1.88,w=h*fmt.w/fmt.h,c=new T.OrthographicCamera(-w/2,w/2,h/2,-h/2,.12,14);
+s.add(new T.HemisphereLight(0xfff2f2,0xc3c3e2,1.37));
+for(const p of [[-3,3,-4,1.65],[3,3,3,1.2],[1,1,-4,.83]]){const l=new T.DirectionalLight(0xfff0e8,p[3]);l.position.set(...p.slice(0,3));s.add(l)}
+const g=await new GLTFLoader().loadAsync('../assets/suzu_final.glb');s.add(g.scene);
+if(g.animations.length!==1)throw Error('missing combined skeletal and face performance');
+const clip=g.animations[0],m=new T.AnimationMixer(g.scene),a=m.clipAction(clip);a.setLoop(T.LoopOnce,1);a.clampWhenFinished=true;a.play();
+const bones=new Set();g.scene.traverse(o=>{if(o.isSkinnedMesh){o.skeleton.bones.forEach(b=>bones.add(b));o.frustumCulled=false;}});
+window.draw=(i,kind)=>{
+ const ang=kind==='turn'?i*Math.PI*2/228:0.055*Math.sin(i/110);
+ m.setTime(kind==='turn'?0:Math.min(clip.duration,i/30));
+ c.position.set(-4*Math.sin(ang),.805,-4*Math.cos(ang));c.lookAt(0,.805,0);
+ r.render(s,c);return r.domElement.toDataURL('image/jpeg',.94).split(',')[1];
+};
+window.report=()=>({bones:bones.size,tracks:clip.tracks.length,seconds:clip.duration});
+window.draw(0,'motion');document.body.dataset.ready='yes';
+</script>

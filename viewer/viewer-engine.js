@@ -6,13 +6,13 @@ const DEFAULT_MODEL_URL = '../assets/suzu_final.glb';
 const SAMPLE_RATE = 30;
 const FACE_TRACK = 'Fcl_';
 const CAMERA_FRAME = Object.freeze({
-  full: { focus: .495, height: 1.095, width: .69, angle: 0, elevation: .022 },
-  half: { focus: .772, height: .57, width: .52, angle: 8, elevation: .022 },
-  face: { focus: .870, height: .345, width: .34, angle: 2.5, elevation: .018 },
-  back: { focus: .495, height: 1.095, width: .68, angle: 180, elevation: .025 },
+  full: { focus: .495, height: 1.095, width: .69, angle: 180, elevation: .022 },
+  half: { focus: .772, height: .57, width: .52, angle: 188, elevation: .022 },
+  face: { focus: .870, height: .345, width: .34, angle: 182.5, elevation: .018 },
+  back: { focus: .495, height: 1.095, width: .68, angle: 0, elevation: .025 },
 });
 
-// Presets from the approved Phase A expression sculpt, evaluated on the actual GLB.
+// Presets from the native AliceChan expression rig, evaluated on the actual GLB.
 const FACE_PRESET = Object.freeze({
   neutral: {},
   smile: { MTH_Fun: .45, MTH_Up: .20, EYE_Fun: .18, BRW_Fun: .17 },
@@ -48,6 +48,15 @@ function readMorphPrimitives(model) {
 
 function surfaceRole(material) {
   const name = material.name.toLowerCase();
+  if (/hair|lavender strand|satin rear palette|silver angel glints/.test(name)) return 'hair';
+  if (name.includes('face_00_skin')) return 'skin';
+  if (name.includes('body_00_skin')) return 'body';
+  if (name.includes('eyehighlight')) return 'highlight';
+  if (name.includes('eyewhite')) return 'white';
+  if (name.includes('eyeiris')) return 'iris';
+  if (name.includes('facebrow')) return 'brow';
+  if (name.includes('facemouth')) return 'mouth';
+  if (/faceeye(line|lash)/.test(name)) return 'line';
   if (name.startsWith('suzu b ')) return 'hair';
   if (name.startsWith('suzu a ')) {
     for (const role of ['mouth', 'iris', 'skin', 'white', 'line', 'brow', 'highlight', 'body']) {
@@ -55,104 +64,6 @@ function surfaceRole(material) {
     }
   }
   return 'other';
-}
-
-// Runtime showroom pass. Original albedo maps, alpha and vertex data remain
-// the source of truth. Trim, stones and patent leather retain their glTF PBR;
-// the large fabric/skin/hair surfaces use shallow, two-stage cel lighting.
-function studioMaterialFor(original, studio) {
-  const role = surfaceRole(original);
-  const name = original.name.toLowerCase();
-  const pass = role === 'skin' || role === 'body' ? 'skin' : role === 'hair' ? 'hair'
-    : ['iris', 'white', 'brow', 'line', 'highlight', 'mouth'].includes(role) ? 'detail'
-    : (name.includes('gold') || name.includes('gilt') || name.includes('brass')
-        || name.includes('sapphire') || name.includes('shoe')) ? null : 'cloth';
-  if (!pass || !original.isMeshStandardMaterial) return original;
-
-  const usesEmissiveAtlas = !original.map && original.emissiveMap && ['skin','body','detail'].includes(pass);
-  const material = new THREE.MeshBasicMaterial({
-    name: original.name,
-    color: usesEmissiveAtlas ? original.emissive : original.color,
-    map: usesEmissiveAtlas ? original.emissiveMap : original.map,
-    alphaMap: original.alphaMap,
-    opacity: original.opacity,
-    transparent: original.transparent,
-    alphaTest: original.alphaTest,
-    side: original.side,
-    vertexColors: original.vertexColors,
-    depthTest: original.depthTest,
-    depthWrite: original.depthWrite,
-    forceSinglePass: true,
-  });
-
-  if (role === 'body') {
-    material.polygonOffset = true;
-    material.polygonOffsetFactor = 1.5;
-    material.polygonOffsetUnits = 1.5;
-  }
-
-  const ramps = {
-    skin: `
-      vec3 ramp = mix(vec3(.825,.673,.647),vec3(1.008,.989,.992),lightLevel);
-      outgoingLight *= ramp * (1.0-(1.0-suzuKeyGain)*sqrt(primaryLevel));
-    `,
-    hair: `
-      vec3 ramp = mix(vec3(.586,.579,.735),vec3(1.009,1.006,1.015),lightLevel);
-      float edge = pow(clamp(1.0-dot(shadeN,normalize(suzuView)),0.0,1.0),3.0);
-      float rimLevel = smoothstep(.03,.72,dot(shadeN,rimDir));
-      outgoingLight = outgoingLight*ramp + vec3(.038,.049,.089)*edge*rimLevel;
-    `,
-    detail: `
-      outgoingLight *= mix(.86,.998,lightLevel);
-    `,
-    cloth: `
-      float edge = pow(clamp(1.0-dot(shadeN,normalize(suzuView)),0.0,1.0),3.5);
-      float rimLevel = smoothstep(.04,.82,dot(shadeN,rimDir));
-      float fabricKey = smoothstep(.14,.93,dot(shadeN,keyDir))*suzuKeyGain;
-      float fabricFill = smoothstep(-.05,.80,dot(shadeN,fillDir))*suzuLift*.67;
-      float fabricLevel = fabricKey + (1.0-fabricKey)*fabricFill;
-      vec3 ramp = mix(vec3(.48,.51,.64),vec3(1.22,1.24,1.26),fabricLevel);
-      outgoingLight *= ramp + vec3(.22,.26,.37)*edge*rimLevel;
-    `,
-  };
-
-  material.onBeforeCompile = (shader) => {
-    Object.assign(shader.uniforms, studio);
-    shader.vertexShader = shader.vertexShader.replace('#include <common>', `
-      #include <common>
-      varying vec3 suzuNormal;
-      varying vec3 suzuView;
-    `).replace('#if defined ( USE_ENVMAP ) || defined ( USE_SKINNING )', '#if 1')
-      .replace('#include <defaultnormal_vertex>', `
-        #include <defaultnormal_vertex>
-        suzuNormal = transformedNormal;
-      `).replace('#include <project_vertex>', `
-        #include <project_vertex>
-        suzuView = -mvPosition.xyz;
-      `);
-    shader.fragmentShader = shader.fragmentShader.replace('#include <common>', `
-      #include <common>
-      varying vec3 suzuNormal;
-      varying vec3 suzuView;
-      uniform vec3 suzuKey;
-      uniform vec3 suzuFill;
-      uniform vec3 suzuRim;
-      uniform float suzuLift;
-      uniform float suzuKeyGain;
-    `).replace('#include <opaque_fragment>', `
-      vec3 shadeN = normalize(suzuNormal) * (gl_FrontFacing ? 1.0 : -1.0);
-      vec3 keyDir = normalize((viewMatrix*vec4(suzuKey,0.0)).xyz);
-      vec3 fillDir = normalize((viewMatrix*vec4(suzuFill,0.0)).xyz);
-      vec3 rimDir = normalize((viewMatrix*vec4(suzuRim,0.0)).xyz);
-      float primaryLevel = smoothstep(-.035,.73,dot(shadeN,keyDir))*suzuKeyGain;
-      float returnLevel = smoothstep(-.15,.70,dot(shadeN,fillDir))*suzuLift;
-      float lightLevel = primaryLevel + (1.0-primaryLevel)*returnLevel;
-      ${ramps[pass]}
-      #include <opaque_fragment>
-    `);
-  };
-  material.customProgramCacheKey = () => `suzu-v3-studio-${pass}`;
-  return material;
 }
 
 function clayMaterialFor(original) {
@@ -296,12 +207,6 @@ export async function createViewer(canvas, {
   scene.add(model);
   const surfaces = [];
   const bones = new Set();
-  const passMaterials = new Map();
-  const stagePass = (original) => {
-    if (!passMaterials.has(original)) passMaterials.set(original, studioMaterialFor(original, studio));
-    return passMaterials.get(original);
-  };
-  const cardOrder = { iris: 11, line: 12, brow: 13, highlight: 14 };
   model.traverse((object) => {
     if (!object.isMesh) return;
     const slot = object.material;
@@ -311,17 +216,7 @@ export async function createViewer(canvas, {
       // The rest-pose box is not valid for the late wrist, dress and hair motion.
       object.frustumCulled = false;
     }
-    const role = surfaceRole(first);
-    if (cardOrder[role]) object.renderOrder = cardOrder[role];
-    const shaded = Array.isArray(slot) ? slot.map(stagePass) : stagePass(slot);
-    object.material = shaded;
-    if (role === 'body' || first.name.toLowerCase().includes('inverted hull')) {
-      for (const m of (Array.isArray(shaded) ? shaded : [shaded])) {
-        m.polygonOffset = true;
-        m.polygonOffsetFactor = role === 'body' ? 1.5 : 3.;
-        m.polygonOffsetUnits = role === 'body' ? 1.5 : 4.;
-      }
-    }
+    const shaded = slot;
     surfaces.push({ object, original: slot, shaded, clay: undefined, wire: undefined,
       card: first.transparent });
   });
@@ -339,7 +234,7 @@ export async function createViewer(canvas, {
   action.clampWhenFinished = true;
   action.play();
   // The final sample occupies one 30 fps display frame after the last key.
-  const duration = Math.round((rawClip.duration + 1 / SAMPLE_RATE) * SAMPLE_RATE) / SAMPLE_RATE;
+  const duration = Math.round(rawClip.duration * SAMPLE_RATE) / SAMPLE_RATE;
   const state = {
     ready: true, view: 'full', mode: 'shaded', light: 'front',
     playing: false, time: 0, duration, expression: 'neutral', expressionMode: 'timeline',
@@ -348,10 +243,12 @@ export async function createViewer(canvas, {
   };
 
   const surfaceMaterials = new Set();
+  const nativeTint = new Map();
   const originalTextures = new Set();
   for (const surface of surfaces) {
     for (const m of [].concat(surface.original, surface.shaded)) {
       surfaceMaterials.add(m);
+      if (m.isMeshBasicMaterial && m.color && ['skin','body','hair'].includes(surfaceRole(m))) nativeTint.set(m, m.color.clone());
       for (const value of Object.values(m)) if (value?.isTexture) originalTextures.add(value);
     }
   }
@@ -462,7 +359,7 @@ export async function createViewer(canvas, {
     const angle = THREE.MathUtils.degToRad(preset.angle);
     const y = bounds.min.y + preset.focus * modelHeight;
     const x = view === 'face' ? 0 : center.x * .42;
-    const targetZ = view === 'face' ? bounds.max.z * .22 : center.z * .18;
+    const targetZ = view === 'face' ? bounds.min.z * .22 : center.z * .18;
     orbit.target.set(x, y, targetZ);
     camera.position.set(x + Math.sin(angle) * distance, y + preset.elevation * distance,
       targetZ + Math.cos(angle) * distance);
@@ -495,11 +392,12 @@ export async function createViewer(canvas, {
 
   function applyLight(name) {
     const preset = LIGHT_RIG[name];
-    key.position.set(...preset.pos);
+    const [x,y,z] = preset.pos;
+    key.position.set(-x,y,-z);
     key.intensity = preset.key;
-    fill.position.set(name === 'right' ? -1.73 : 1.73, 1.71, 3.1);
+    fill.position.set(name === 'right' ? -1.73 : 1.73, 1.71, -3.1);
     fill.intensity = preset.fill;
-    rim.position.set(name === 'left' ? 1.7 : -1.45, 2.2, name === 'back' ? -2.96 : -2.5);
+    rim.position.set(name === 'left' ? 1.7 : -1.45, 2.2, name === 'back' ? 2.96 : 2.5);
     rim.intensity = preset.rim;
     hemi.intensity = preset.hemi;
     studio.suzuKey.value.copy(key.position).sub(key.target.position).normalize();
@@ -507,6 +405,13 @@ export async function createViewer(canvas, {
     studio.suzuRim.value.copy(rim.position).sub(rim.target.position).normalize();
     studio.suzuLift.value = preset.lift;
     studio.suzuKeyGain.value = preset.gain ?? 1;
+    const tint = {
+      front: [1, 1, 1], left: [.98, .962, .946],
+      right: [.936, .964, 1], back: [.874, .891, .952],
+    }[name];
+    for (const [material, original] of nativeTint) {
+      material.color.copy(original).multiply(new THREE.Color(...tint));
+    }
   }
   applyLight(state.light);
 

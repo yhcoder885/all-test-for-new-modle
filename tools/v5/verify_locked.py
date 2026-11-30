@@ -20,7 +20,7 @@ if sys.argv[-1]=='blend':
 else:
  bpy.ops.wm.read_factory_settings(use_empty=True)
  bpy.ops.import_scene.gltf(filepath=str(D/os.getenv('SUZU_GLB','step1-native.glb')))
- obj=bpy.data.objects['Face'];copy=points(obj)
+ obj=bpy.data.objects['Face'];obj=obj if obj.type=='MESH' else next(o for o in bpy.data.objects if o.type=='MESH' and o.name.startswith('Face (merged)') and o.data.shape_keys);copy=points(obj)
  assert set(native)==set(copy),(len(native),len(copy))
  def diff(xs,ys):
   k=KDTree(len(ys))

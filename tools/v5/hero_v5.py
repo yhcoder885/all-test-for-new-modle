@@ -6,19 +6,20 @@ from mathutils import Vector,Quaternion
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from pose_lib import qxyz,assign,turn_world,chain,sample_chain,solve_chain,studio,camera
 s=bpy.context.scene;r=next(o for o in s.objects if o.type=='ARMATURE');f=s.objects['Face'];P=r.pose.bones
-for b in P:b.matrix_basis.identity()
+for b in P:
+ if not any(w in b.name for w in ("Thumb","Index","Middle","Ring","Little")):b.matrix_basis.identity()
 bpy.context.view_layer.update()
 legs={side:sample_chain(P,side,True) for side in ('L','R')}
 arms={side:sample_chain(P,side,False) for side in ('L','R')}
 # In the imported Alice scene +world Y faces the camera; poster +Y means rear.
 def from_poster(p):return Vector((p[0],-p[1],p[2]))
-h=P['J_Bip_C_Hips'];shift=Vector((-.012,-.004,-.020))
+h=P['J_Bip_C_Hips'];shift=Vector((.018,-.003,-.025))
 assign(h,qxyz(y=-2.6,z=-6.1)@h.matrix.to_quaternion(),h.head+shift);bpy.context.view_layer.update()
 dist={}
 for side in ('L','R'):
  b=chain(P,side,True);a=legs[side][2].translation
  sg=-1 if side=='L' else 1
- step=Vector((-.028 if side=='R' else -.007,.043 if side=='R' else -.028,.002 if side=='R' else 0.))
+ step=Vector((.004 if side=='R' else .026,-.027 if side=='R' else .077,.001 if side=='R' else .006))
  tip=qxyz(x=4.8 if side=='R' else 0,z=sg*6.2)
  dist[side]=solve_chain(b,legs[side],a+step,from_poster((sg*.04,-1.,.025)),tip=tip)
 for n,v in [('Spine',(-1,1.1,-1.0)),('Chest',(.6,1.4,.8)),('UpperChest',(.6,2.0,.9)),('Neck',(.2,.7,1.0)),('Head',(-.4,4.8,-1.6))]:

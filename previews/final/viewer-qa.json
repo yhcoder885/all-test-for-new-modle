@@ -1,0 +1,20 @@
+{
+  "ready": true,
+  "duration": 11.4,
+  "viewModes": 3,
+  "presets": 4,
+  "expressions": [
+    "smile",
+    "laugh",
+    "closed",
+    "surprise"
+  ],
+  "verifiedOrbitZoomPan": true,
+  "verifiedPlayPauseScrub": true,
+  "verifiedMobile": true,
+  "verifiedTouchPinchPan": true,
+  "network": [],
+  "blocked": [],
+  "errors": [],
+  "glErrors": []
+}
