@@ -1889,6 +1889,40 @@
 
 > 30 秒高频远程轮询已启动！冲刺最后一步 **`Stage 4B`**，用全套无死角、能跳出灵动星光舞的 V6 终版星野铃圆满封神收官！
 
+---
+
+## Round 28 — **`V6` 全链路独立终极验尸与正式签收：`V6 FINAL PASSED`**
+
+- **审检 commit**：`8849512`（全面集成 `V6-Gate 1` `959e429` + `V6-Gate 2` `07df37a` + `V6-Gate 3` `0a6847e` + `V6-Gate 4 Stage 4A` `69cf3c8` + `Stage 4B` `8849512`）
+- **V6 终版 1:1 同高网格对比铁证**：[`reviews/r28_v6_final_hero_vs_ref.png`](reviews/r28_v6_final_hero_vs_ref.png)（对比 Round 23 打回尸检图 [`reviews/r23_v6_master_autopsy.png`](reviews/r23_v6_master_autopsy.png)）
+- **终审状态**：**`V6 FINAL PASSED — 四大精密升级（360° 蓬松立体分层秀发 / 侧面 90° 小蛮腰 S 曲线与低跟玛丽珍鞋 / 璀璨星光宝石眼与严丝合缝闭眼 / 15.0s 流畅星光圆舞曲与四视角全角度动态无死角）及全套生产级交付物与纯离线交互式 Web 检视器全部 100% 独立实测通关！`**
+
+### 一、针对用户 V5 终审四大硬核诉求的逐项闭环实测
+
+1. **`V6-Gate 1` — 彻底终结“面条刘海 / 单条面条侧面后发 / 扁纸片锯齿后发”（`959e429`）**：
+   - 本地 `Blender 4.0.2` 实测升级为 **`90` 组立体精雕体积发束**，后脑体积纵深 **`19.83 cm`**；银紫→冰蓝渐变细腻丝滑、零噪点零紫球穿顶，配清晰 `#524E76` 冷靛紫背面剔除轮廓描边与后侧高马尾/三件套发饰，360° 任何角度皆圆润饱满且发梢锋利有棱角。
+2. **`V6-Gate 2` — 彻底终结“侧面 90° 直筒水桶腰与断层平底鞋”（`07df37a`）**：
+   - 本地 `Blender 4.0.2` 实测侧面纵深呈现健康优美的二次元少女 S 曲线：**胸 `36.53 cm` → 小蛮腰 `26.32 cm (-27.9%)` → 钟形百褶裙摆 `34.40 cm (+30.7%)`**；腰背挺拔自然、袖口微蓬收束、脚踝光滑零台阶、漆皮低跟玛丽珍鞋配金属扣精致立挺，前倾/扭腰压力测试 0 穿模。
+3. **`V6-Gate 3` — 彻底升华“璀璨星光宝石眼 + 严禁只放大破坏眼距与五官 + 100% 严密闭眼”（`0a6847e`）**：
+   - 在严格保护 **`3,175 / 4,167` 非眼部脸颊/下颌/鼻/嘴顶点全 58 形态键 `0.0000 m` 零形变**前提下，眼孔温和舒展 **`+11.75%`** 且严格保持黄金眼距比 **`0.9546`**、瞳距颊宽比 **`0.5858`**、眼宽高比 **`1.266`**；重绘 2K 深靛紫→暖琥珀金璀璨宝石虹膜与浓密微翘猫眼羽翼睫毛；`Fcl_EYE_Close` 与 `Fcl_EYE_Joy` 经 512px 原生光学特写与 206 万条光线检测确认 100% 严丝合缝闭眼（0 漏眼白/0 漏虹膜）。
+4. **`V6-Gate 4` — 15.0s 灵动星光圆舞曲 + 360° 四视角动态压测排雷（`69cf3c8` + `8849512`）**：
+   - 经 Round 26.5 早鸟拦截当场发现并**彻底根治了弯曲膝盖时背面膝窝过膝袜穿模破洞、断脚踝悬空横扭、僵硬海星五指与站桩挥手操**，在 `WIP B` 与 `Stage 4A` 全部清零；
+   - 全片 15.0s（450 帧 / 30fps）涵盖开场侧步、重心切换、弹性屈膝、胯部 S 摆动、全部 30 根手指自然舞蹈手型、高抬臂锁骨联动与发袖避让、俏皮 Wink、流畅 360° 转身、离心裙摆与高马尾随动及颊边 V 字定格，在 `FRONT 0° / LEFT 45° / LEFT 90° / BACK 180°` 四视角下全程零僵硬、零伪人、零骨架扭曲。
+
+### 二、`Stage 4B` 全量终版交付物独立验尸记录（`8849512`）
+
+- **V6 终版英雄封面海报**：[`previews/final/suzu_hero_render.png`](previews/final/suzu_hero_render.png)（`1800×2400`，792 KB，SHA-256 `70aa211f6e1e622c`），经 [`reviews/r28_v6_final_hero_vs_ref.png`](reviews/r28_v6_final_hero_vs_ref.png) 1:1 同高 10% 标尺网格核验，头身比、高腰线、钟形百褶裙、右腿金星袜环与修长双腿全线贴合 [`01_hero_concept.jpg`](references/01_hero_concept.jpg)；
+- **V6 终版三部 1080p 30fps 视频独立 `ffmpeg` 逐帧核验**：
+  - [`previews/final/turntable_final_1080p.mp4`](previews/final/turntable_final_1080p.mp4)（`1920×1080` / 30fps / 12.0s / 360 帧 / 4.4 MB，SHA-256 `17466e28e7089269`）：全 360 帧 `min_mad=0.2896, med_mad=0.3574, max_mad=0.5065, near_zero_dups=0, spikes=[]`；16 帧拼图 + Side 90° / Back 180° 原帧清晰展示 V6 360° 立体发量、小蛮腰 S 曲线与低跟玛丽珍鞋；
+  - [`previews/final/motion_final_1080p.mp4`](previews/final/motion_final_1080p.mp4)（`1920×1080` / 30fps / 15.0s / 450 帧 / 7.1 MB，SHA-256 `0ab5fc2706992961`，与已验 `Stage 4A` 逐字节一致）；
+  - [`previews/final/dance_multiangle_1080p.mp4`](previews/final/dance_multiangle_1080p.mp4)（`1920×1080` / 30fps / 15.0s / 450 帧 / 11 MB，SHA-256 `986ed3aa1f310cac`，2×2 四视角同步星光圆舞曲，与已验 `Stage 4A` 逐字节一致）；
+- **V6 终版 3D 生产资产独立核验**：
+  - [`assets/suzu_final.blend`](assets/suzu_final.blend)（12 MB，SHA-256 `6bb618ce8372daab`）& [`assets/suzu_final.glb`](assets/suzu_final.glb)（12 MB，SHA-256 `c487e99304f3b119`）：与本地 `Blender 4.0.2` 验尸通过的 `suzu_v6_gate4.{blend,glb}` SHA-256 逐字节一致（186 骨骼、58/57 原生形态键、内嵌 15.0s `Suzu V6 | Starlight Step` 舞蹈动画、`unpacked=[]`、`icospheres=[]`）；
+- **V6 升级版纯离线 Three.js Web 检视器独立无头 Chrome Playwright 10 态实测**：
+  - 本地 `/usr/bin/google-chrome` + Python `playwright` 实操 10 项状态（默认正面 / 纯背面 / 左侧 90° / 星眸特写 / 元气张口笑 / 治愈眯眼笑 / 俏皮 Wink / 灰模 / 线框 / 柔和逆光+星光舞蹈进度拖至 `t=9.10s` 转身背影）：**`UNIQUE_STATES: 10 / 10`**、**`CONSOLE_ERRORS: []`**、**`PAGE_ERRORS: []`**、**`FAILED_REQUESTS: []`**、**`EXTERNAL_REQUESTS: []`**；双端实拍 [`previews/final/viewer_web_live.png`](previews/final/viewer_web_live.png) 与 [`previews/final/viewer_mobile_live.png`](previews/final/viewer_mobile_live.png) 画质清透锐利。
+
+正式签收 **`V6 FINAL PASSED`**，同步更新 [`DELIVERY.md`](DELIVERY.md) 与 [`README.md`](README.md)！
+
 
 
 
