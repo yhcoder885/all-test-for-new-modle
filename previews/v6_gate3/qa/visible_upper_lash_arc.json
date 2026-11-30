@@ -1,0 +1,41 @@
+{
+  "input_blend_sha256": "9cab3333a6a69f4fd3e6d9f3e26d9f101716878b9ea095194f0a949a7787277d",
+  "actual_neutral_front_png_sha256": "a4dbee42ec62150ad3481df4eda23fdcffd135ff1538b8242f12644315f63a11",
+  "physical_non_warped_camera_sampling_px_per_m": 895.2006502737526,
+  "dark_warm_plum_mask_rgba": "A\u2265240,R\u2264115,G\u226486,B\u2264119,B\u2212R\u226427, central arch only.",
+  "definition_y_relative_to_grid": "Head pane-local raw image, crown 95px/chin345px.",
+  "by_eye_geometry_order_anatomical_left_then_right": [
+    {
+      "projected_skin_eyelid_aperture_uppermost_y_px": 243.47020792796445,
+      "measured_render_rect_xyxy": [
+        234,
+        238,
+        263,
+        254
+      ],
+      "eyelash_dark_pixel_count": 126,
+      "columns_with_warm_dark_lash": 29,
+      "total_central_arch_columns": 29,
+      "max_uninterrupted_dark_arch_columns": 29,
+      "max_break_central_upper_lash_px": 0,
+      "actual_render_dark_arc_crest_y_px": 241,
+      "is_native_color_measurement_not_material_opacity_assumption": true
+    },
+    {
+      "projected_skin_eyelid_aperture_uppermost_y_px": 243.47052807666503,
+      "measured_render_rect_xyxy": [
+        158,
+        238,
+        187,
+        254
+      ],
+      "eyelash_dark_pixel_count": 124,
+      "columns_with_warm_dark_lash": 29,
+      "total_central_arch_columns": 29,
+      "max_uninterrupted_dark_arch_columns": 29,
+      "max_break_central_upper_lash_px": 0,
+      "actual_render_dark_arc_crest_y_px": 241,
+      "is_native_color_measurement_not_material_opacity_assumption": true
+    }
+  ]
+}

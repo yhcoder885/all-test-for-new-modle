@@ -1,0 +1,924 @@
+{
+  "signed_Gate2_SHA256": "6f78602ba1d463be2546ead9571f1172c0fbec68601a1812abc9d6b83e599182",
+  "all_other_meshes_unchanged": 178,
+  "old_rig_sha256": "e49a03e4807ebc0cbd69d96f636ac6e920d80b7d94a4b38f31f87286b604cdec",
+  "old_action_sha256": "4960268e4aadd233619cbaa4a54350df65148606e0efdbd5571b0fec136387a8",
+  "iris_image_atlas": {
+    "1": {
+      "source_material": "N00_000_00_EyeIris_00_EYE (Instance)",
+      "source_native_atlas": "01.png",
+      "replacement": "EyeIris_UV_2K.png",
+      "sha256": "26451ab900dc15687ea06462849630a92ca0caabfa8f34b3a73d1a47e44cb297",
+      "actual_resolution": [
+        2048,
+        2048
+      ],
+      "native_uv_loops_preserved": true
+    },
+    "2": {
+      "source_material": "N00_000_00_EyeHighlight_00_EYE (Instance)",
+      "source_native_atlas": "_03",
+      "replacement": "EyeHighlight_UV_2K.png",
+      "sha256": "18dd785f89d9b1d7285ef4e3ec0a9c503df6d7e5bd86a7659e0ba7fd3b05f9b5",
+      "actual_resolution": [
+        2048,
+        2048
+      ],
+      "native_uv_loops_preserved": true
+    },
+    "6": {
+      "source_material": "N00_000_00_FaceEyelash_00_FACE (Instance)",
+      "source_native_atlas": "06.png",
+      "replacement": "FaceEyelash_UV_2K.png",
+      "sha256": "991ac6018b4abd2f970a9200c3b271a86cc4e8b5fd04518aa2fbe901fa3f8ccb",
+      "actual_resolution": [
+        2048,
+        2048
+      ],
+      "native_uv_loops_preserved": true
+    },
+    "7": {
+      "source_material": "N00_000_00_FaceEyeline_00_FACE (Instance)",
+      "source_native_atlas": "07.png",
+      "replacement": "FaceEyeline_UV_2K.png",
+      "sha256": "7b94d9d327b6e7557e8a7ee27b15e9bb728905df955136d6c55040fa7611326c",
+      "actual_resolution": [
+        2048,
+        2048
+      ],
+      "native_uv_loops_preserved": true
+    },
+    "5": {
+      "source_material": "N00_000_00_FaceBrow_00_FACE (Instance)",
+      "source_native_atlas": "05.png",
+      "replacement": "FaceBrow_UV_2K.png",
+      "sha256": "9b539693dd6fdfd8d5046327eecbf7f4e12ebf4ba81b3f71a88f9aa519b1f2c6",
+      "actual_resolution": [
+        2048,
+        2048
+      ],
+      "native_uv_loops_preserved": true
+    },
+    "4": {
+      "source_material": "N00_000_00_EyeWhite_00_EYE (Instance)",
+      "source_native_atlas": "_06",
+      "replacement": "EyeWhite_UV_2K.png",
+      "sha256": "c40c513055a8f1b997a5573e7d3cdd6b6c5a99d4ea7f099b92521fde1a528c34",
+      "actual_resolution": [
+        2048,
+        2048
+      ],
+      "native_uv_loops_preserved": true
+    },
+    "3": {
+      "source_material": "N00_000_00_Face_00_SKIN (Instance)",
+      "source_native_atlas": "03.png",
+      "replacement": "Face_00_SKIN_UV_2K.png",
+      "sha256": "a19c937f0fa15093fa240a7b3a5028a98348192d77157650dd6ddd2642879bf4",
+      "actual_resolution": [
+        2048,
+        2048
+      ],
+      "native_uv_loops_preserved": true
+    }
+  },
+  "skin_uv_paint_anchors": [
+    {
+      "rest_world_XZ_m": [
+        -0.055,
+        1.407
+      ],
+      "native_center_UV": [
+        0.6921912818052799,
+        0.3347515353674319
+      ],
+      "radii_m": [
+        0.018,
+        0.0104
+      ],
+      "srgb_color": "F4A298",
+      "alpha_max": 0.34
+    },
+    {
+      "rest_world_XZ_m": [
+        -0.062,
+        1.463
+      ],
+      "native_center_UV": [
+        0.7127750977662906,
+        0.5205622760993788
+      ],
+      "radii_m": [
+        0.014,
+        0.0061
+      ],
+      "srgb_color": "F8BEAF",
+      "alpha_max": 0.164
+    },
+    {
+      "rest_world_XZ_m": [
+        -0.011,
+        1.3857
+      ],
+      "native_center_UV": [
+        0.550236917639416,
+        0.25274991972845645
+      ],
+      "radii_m": [
+        0.0037,
+        0.0018
+      ],
+      "srgb_color": "B96773",
+      "alpha_max": 0.152
+    },
+    {
+      "rest_world_XZ_m": [
+        0.055,
+        1.407
+      ],
+      "native_center_UV": [
+        0.30780865082431536,
+        0.33475153020745196
+      ],
+      "radii_m": [
+        0.018,
+        0.0104
+      ],
+      "srgb_color": "F4A298",
+      "alpha_max": 0.34
+    },
+    {
+      "rest_world_XZ_m": [
+        0.062,
+        1.463
+      ],
+      "native_center_UV": [
+        0.2872249698212319,
+        0.520562242832901
+      ],
+      "radii_m": [
+        0.014,
+        0.0061
+      ],
+      "srgb_color": "F8BEAF",
+      "alpha_max": 0.164
+    },
+    {
+      "rest_world_XZ_m": [
+        0.011,
+        1.3857
+      ],
+      "native_center_UV": [
+        0.4497627392133302,
+        0.25274956515493924
+      ],
+      "radii_m": [
+        0.0037,
+        0.0018
+      ],
+      "srgb_color": "B96773",
+      "alpha_max": 0.152
+    },
+    {
+      "rest_world_XZ_m": [
+        0.0,
+        1.41165
+      ],
+      "native_center_UV": [
+        0.4999984473520098,
+        0.3473996245390797
+      ],
+      "radii_m": [
+        0.0029,
+        0.00225
+      ],
+      "srgb_color": "FFF7ED",
+      "alpha_max": 0.67
+    },
+    {
+      "rest_world_XZ_m": [
+        0.0,
+        1.4092
+      ],
+      "native_center_UV": [
+        0.499978273019744,
+        0.3395105675080574
+      ],
+      "radii_m": [
+        0.0024,
+        0.00148
+      ],
+      "srgb_color": "E9A2A2",
+      "alpha_max": 0.13
+    },
+    {
+      "rest_world_XZ_m": [
+        0.0,
+        1.38082
+      ],
+      "native_center_UV": [
+        0.5000256073926039,
+        0.23263716183951114
+      ],
+      "radii_m": [
+        0.0094,
+        0.0027
+      ],
+      "srgb_color": "F8ADB3",
+      "alpha_max": 0.195
+    },
+    {
+      "rest_world_XZ_m": [
+        0.0,
+        1.38172
+      ],
+      "native_center_UV": [
+        0.5000258610985003,
+        0.23575070881272925
+      ],
+      "radii_m": [
+        0.0041,
+        0.00088
+      ],
+      "srgb_color": "FFE8D8",
+      "alpha_max": 0.24
+    },
+    {
+      "rest_world_XZ_m": [
+        -0.0119,
+        1.38285
+      ],
+      "native_center_UV": [
+        0.5543672301100506,
+        0.2376194576396014
+      ],
+      "radii_m": [
+        0.00117,
+        0.00042
+      ],
+      "srgb_color": "8F4C54",
+      "alpha_max": 0.265
+    },
+    {
+      "rest_world_XZ_m": [
+        -0.009916666666666667,
+        1.3827228580117163
+      ],
+      "native_center_UV": [
+        0.5463592050181421,
+        0.2379645463211666
+      ],
+      "radii_m": [
+        0.00117,
+        0.00042
+      ],
+      "srgb_color": "8F4C54",
+      "alpha_max": 0.25666666666666665
+    },
+    {
+      "rest_world_XZ_m": [
+        -0.007933333333333336,
+        1.3826130558344467
+      ],
+      "native_center_UV": [
+        0.5377096449838771,
+        0.238080642891316
+      ],
+      "radii_m": [
+        0.00117,
+        0.00042
+      ],
+      "srgb_color": "8F4C54",
+      "alpha_max": 0.24833333333333335
+    },
+    {
+      "rest_world_XZ_m": [
+        -0.00595,
+        1.3825216824197537
+      ],
+      "native_center_UV": [
+        0.5286058935396127,
+        0.23808340741402706
+      ],
+      "radii_m": [
+        0.00117,
+        0.00042
+      ],
+      "srgb_color": "8F4C54",
+      "alpha_max": 0.24
+    },
+    {
+      "rest_world_XZ_m": [
+        -0.003966666666666668,
+        1.382450255137366
+      ],
+      "native_center_UV": [
+        0.5189556213109462,
+        0.23804513789529147
+      ],
+      "radii_m": [
+        0.00117,
+        0.00042
+      ],
+      "srgb_color": "8F4C54",
+      "alpha_max": 0.23166666666666666
+    },
+    {
+      "rest_world_XZ_m": [
+        -0.0019833333333333343,
+        1.382401178548643
+      ],
+      "native_center_UV": [
+        0.5091254555605812,
+        0.23797968695402472
+      ],
+      "radii_m": [
+        0.00117,
+        0.00042
+      ],
+      "srgb_color": "8F4C54",
+      "alpha_max": 0.22333333333333333
+    },
+    {
+      "rest_world_XZ_m": [
+        0.0,
+        1.38238
+      ],
+      "native_center_UV": [
+        0.5000264452307909,
+        0.2379541687130011
+      ],
+      "radii_m": [
+        0.00117,
+        0.00042
+      ],
+      "srgb_color": "8F4C54",
+      "alpha_max": 0.215
+    },
+    {
+      "rest_world_XZ_m": [
+        0.0019833333333333317,
+        1.382401178548643
+      ],
+      "native_center_UV": [
+        0.4908860076009992,
+        0.2379797569656124
+      ],
+      "radii_m": [
+        0.00117,
+        0.00042
+      ],
+      "srgb_color": "8F4C54",
+      "alpha_max": 0.22333333333333333
+    },
+    {
+      "rest_world_XZ_m": [
+        0.003966666666666666,
+        1.382450255137366
+      ],
+      "native_center_UV": [
+        0.4810440525732519,
+        0.23804497521666157
+      ],
+      "radii_m": [
+        0.00117,
+        0.00042
+      ],
+      "srgb_color": "8F4C54",
+      "alpha_max": 0.23166666666666666
+    },
+    {
+      "rest_world_XZ_m": [
+        0.00595,
+        1.3825216824197537
+      ],
+      "native_center_UV": [
+        0.47139379573874807,
+        0.23808326312491931
+      ],
+      "radii_m": [
+        0.00117,
+        0.00042
+      ],
+      "srgb_color": "8F4C54",
+      "alpha_max": 0.24
+    },
+    {
+      "rest_world_XZ_m": [
+        0.007933333333333332,
+        1.3826130558344467
+      ],
+      "native_center_UV": [
+        0.4622900134043043,
+        0.23808068575940664
+      ],
+      "radii_m": [
+        0.00117,
+        0.00042
+      ],
+      "srgb_color": "8F4C54",
+      "alpha_max": 0.24833333333333332
+    },
+    {
+      "rest_world_XZ_m": [
+        0.009916666666666666,
+        1.3827228580117163
+      ],
+      "native_center_UV": [
+        0.4536404599845537,
+        0.23796450691662951
+      ],
+      "radii_m": [
+        0.00117,
+        0.00042
+      ],
+      "srgb_color": "8F4C54",
+      "alpha_max": 0.25666666666666665
+    },
+    {
+      "rest_world_XZ_m": [
+        0.0119,
+        1.38285
+      ],
+      "native_center_UV": [
+        0.44563247987662513,
+        0.2376193053145912
+      ],
+      "radii_m": [
+        0.00117,
+        0.00042
+      ],
+      "srgb_color": "8F4C54",
+      "alpha_max": 0.265
+    }
+  ],
+  "eye_local_lift_m": 0.0057,
+  "bilateral_pupil_center_native_uv": [
+    [
+      0.250244,
+      0.488
+    ],
+    [
+      0.749756,
+      0.488
+    ]
+  ],
+  "2K_full_composite_Iris_attachment_sha256": "524bc4f00cf653ca0b41e91421278b054768a39511538468e2cb535e63b7b6df",
+  "non_eye_vertices_unchanged_in_every_key": 3175,
+  "all_58_native_morphs": {
+    "Basis": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_ALL_Neutral": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_ALL_Angry": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.010290524446051623,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.003568800412416459
+    },
+    "Fcl_ALL_Fun": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.010317403491307435,
+      "re_seated_native_existing_eyeline_vertices": 75,
+      "max_vertex_seating_adjustment_m": 0.003229992710351945
+    },
+    "Fcl_ALL_Joy": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.011674161278986607,
+      "re_seated_native_existing_eyeline_vertices": 96,
+      "max_vertex_seating_adjustment_m": 0.004879145057201384
+    },
+    "Fcl_ALL_Sorrow": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01025854889702924,
+      "re_seated_native_existing_eyeline_vertices": 79,
+      "max_vertex_seating_adjustment_m": 0.0025232604372501383
+    },
+    "Fcl_ALL_Surprised": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.010701729137476827,
+      "re_seated_native_existing_eyeline_vertices": 66,
+      "max_vertex_seating_adjustment_m": 0.0038364438939094553
+    },
+    "Fcl_BRW_Angry": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_BRW_Fun": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_BRW_Joy": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_BRW_Sorrow": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_BRW_Surprised": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_EYE_Natural": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_EYE_Angry": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.010290524446051623,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.003568800412416459
+    },
+    "Fcl_EYE_Close": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.018113720581208553,
+      "re_seated_native_existing_eyeline_vertices": 56,
+      "max_vertex_seating_adjustment_m": 0.0032150766479969034
+    },
+    "Fcl_EYE_Close_R": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.018113720581208553,
+      "re_seated_native_existing_eyeline_vertices": 66,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_EYE_Close_L": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.018097996163909048,
+      "re_seated_native_existing_eyeline_vertices": 66,
+      "max_vertex_seating_adjustment_m": 0.003495706491470338
+    },
+    "Fcl_EYE_Fun": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.010317403491307435,
+      "re_seated_native_existing_eyeline_vertices": 75,
+      "max_vertex_seating_adjustment_m": 0.003229992710351945
+    },
+    "Fcl_EYE_Joy": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.011674161278986607,
+      "re_seated_native_existing_eyeline_vertices": 96,
+      "max_vertex_seating_adjustment_m": 0.004879145057201384
+    },
+    "Fcl_EYE_Joy_R": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 86,
+      "max_vertex_seating_adjustment_m": 0.004879145057201384
+    },
+    "Fcl_EYE_Joy_L": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 86,
+      "max_vertex_seating_adjustment_m": 0.0048790854525566085
+    },
+    "Fcl_EYE_Sorrow": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01025854889702924,
+      "re_seated_native_existing_eyeline_vertices": 79,
+      "max_vertex_seating_adjustment_m": 0.0025232604372501383
+    },
+    "Fcl_EYE_Surprised": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.010701729137476827,
+      "re_seated_native_existing_eyeline_vertices": 66,
+      "max_vertex_seating_adjustment_m": 0.0038364438939094553
+    },
+    "Fcl_EYE_Spread": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.010776441241223407,
+      "re_seated_native_existing_eyeline_vertices": 72,
+      "max_vertex_seating_adjustment_m": 0.004007490597963334
+    },
+    "Fcl_EYE_Iris_Hide": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 66,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_EYE_Highlight_Hide": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_MTH_Close": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_MTH_Up": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_MTH_Down": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_MTH_Angry": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_MTH_Small": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_MTH_Large": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_MTH_Neutral": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_MTH_Fun": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_MTH_Joy": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_MTH_Sorrow": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_MTH_Surprised": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_MTH_SkinFung": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_MTH_SkinFung_R": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_MTH_SkinFung_L": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_MTH_A": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_MTH_I": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_MTH_U": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_MTH_E": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_MTH_O": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_HA_Hide": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_HA_Fung1": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_HA_Fung1_Low": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_HA_Fung1_Up": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_HA_Fung2": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_HA_Fung2_Low": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_HA_Fung2_Up": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_HA_Fung3": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_HA_Fung3_Up": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_HA_Fung3_Low": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_HA_Short": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_HA_Short_Up": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    },
+    "Fcl_HA_Short_Low": {
+      "changed_vertices": 992,
+      "unchanged_vertices_exact": 3175,
+      "max_displacement_m": 0.01036164170353019,
+      "re_seated_native_existing_eyeline_vertices": 76,
+      "max_vertex_seating_adjustment_m": 0.0034957362937927255
+    }
+  },
+  "actual_mesh_aperture_measurements": {
+    "1": {
+      "before": {
+        "inner_x_m": 0.02599654160439968,
+        "outer_x_m": 0.06579407304525375,
+        "width_m": 0.03979753144085407,
+        "height_m": 0.029642939567565918,
+        "area_m2": 0.000928111418029065
+      },
+      "after": {
+        "inner_x_m": 0.020610172301530838,
+        "outer_x_m": 0.06379049271345139,
+        "width_m": 0.04318032041192055,
+        "height_m": 0.03411900997161865,
+        "area_m2": 0.0011590583901065488
+      },
+      "linear_equivalent_growth_percent": 11.75130405627105,
+      "axis_growth_percent_x_z": [
+        8.499996981204427,
+        15.099954556970685
+      ],
+      "inner_corner_gap_over_width": 0.9546095121536479,
+      "width_over_height": 1.2655795243718795
+    },
+    "-1": {
+      "before": {
+        "inner_x_m": 0.02599651739001274,
+        "outer_x_m": 0.06579406559467316,
+        "width_m": 0.039797548204660416,
+        "height_m": 0.029643654823303223,
+        "area_m2": 0.0009281191910827102
+      },
+      "after": {
+        "inner_x_m": 0.02061014622449875,
+        "outer_x_m": 0.06379048526287079,
+        "width_m": 0.04318033903837204,
+        "height_m": 0.03411984443664551,
+        "area_m2": 0.0011590679052100317
+      },
+      "linear_equivalent_growth_percent": 11.751294792687638,
+      "axis_growth_percent_x_z": [
+        8.499998081076487,
+        15.099992359321025
+      ],
+      "inner_corner_gap_over_width": 0.9546078925495987,
+      "width_over_height": 1.2655491181546932
+    }
+  }
+}

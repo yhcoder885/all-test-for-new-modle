@@ -1,0 +1,1078 @@
+{
+  "source_blend_sha256": "6f78602ba1d463be2546ead9571f1172c0fbec68601a1812abc9d6b83e599182",
+  "frame": 1,
+  "method": "Visible rays through actual Blender Face RGBA alpha via UV; physical aperture uses original 24-point skin boundary of each eye; cheek is locked world section, no hair can hide a leaked iris.",
+  "pupil_method": "UV atlas pupil-derived centers projected through actual triangular iris geometry. Supply true authored UVs if center is moved from standard paired islands.",
+  "raster_orthographic_world_pitch_mm": 0.55,
+  "angles_from_front_degrees": [
+    -55,
+    -35,
+    -18,
+    0,
+    18,
+    35,
+    55
+  ],
+  "alpha_cutoff_for_first_visible_surface": 0.5,
+  "neutral": {
+    "ratios": {
+      "inner_gap_mm": 51.99306644499302,
+      "eye_width_each_mm": [
+        39.797551929950714,
+        39.79753516614437
+      ],
+      "eye_height_each_mm": [
+        29.6328067779541,
+        29.632091522216797
+      ],
+      "inner_gap_to_average_width": 1.3064390866793532,
+      "inner_gap_to_width_each": [
+        1.3064388115255965,
+        1.306439361833226
+      ],
+      "pupil_distance_mm": 83.89544692982814,
+      "cheek_width_mm": 149.4090161922049,
+      "pupil_distance_to_cheek_width": 0.5615152891569954,
+      "width_to_height_each": [
+        1.3430233669109897,
+        1.3430552189104163
+      ]
+    },
+    "actual_eye_aperture_skin_vertex_indices": [
+      [
+        2791,
+        2792,
+        2796,
+        2802,
+        2806,
+        2809,
+        2815,
+        2822,
+        3079,
+        3080,
+        3082,
+        3086,
+        3087,
+        3091,
+        3092,
+        3093,
+        3096,
+        3101,
+        3104,
+        3106,
+        3109,
+        3110,
+        3111,
+        3112
+      ],
+      [
+        1584,
+        1587,
+        1589,
+        1596,
+        1605,
+        1609,
+        1623,
+        1628,
+        1635,
+        1638,
+        1656,
+        1657,
+        1663,
+        1678,
+        1689,
+        1699,
+        1705,
+        1739,
+        1741,
+        1769,
+        1777,
+        1788,
+        1797,
+        1807
+      ]
+    ],
+    "eye_aperture_bboxes_world_xyz_m": [
+      [
+        [
+          -0.06579407304525375,
+          -0.02599652111530304
+        ],
+        [
+          0.04483615234494209,
+          0.060910698026418686
+        ],
+        [
+          1.4246450662612915,
+          1.4542778730392456
+        ]
+      ],
+      [
+        [
+          0.02599654532968998,
+          0.06579408049583435
+        ],
+        [
+          0.04483618959784508,
+          0.060910727828741074
+        ],
+        [
+          1.4246455430984497,
+          1.4542776346206665
+        ]
+      ]
+    ],
+    "pupil_anchors": [
+      {
+        "world_x_side": -1,
+        "pupil_atlas_uv": [
+          0.75,
+          0.5
+        ],
+        "world_projection_center_xyz_m": [
+          -0.04194771212816458,
+          0.0554381508011735,
+          1.442202667580203
+        ]
+      },
+      {
+        "world_x_side": 1,
+        "pupil_atlas_uv": [
+          0.25,
+          0.5
+        ],
+        "world_projection_center_xyz_m": [
+          0.041947734801663555,
+          0.05543811483255638,
+          1.442202548363591
+        ]
+      }
+    ],
+    "cheek_plane_m": {
+      "z": 1.414,
+      "minimum_y": 0.0
+    },
+    "cheek_slice_bbox_world_m": [
+      [
+        -0.07470450809610245,
+        0.07470450809610245
+      ],
+      [
+        0.0017943299411406063,
+        0.08280760379581724
+      ],
+      [
+        1.414,
+        1.414
+      ]
+    ],
+    "conservative_visible_cheek_cut_y_ge_25mm_width_m": 0.14241357159300438
+  },
+  "native_closure_masks": {
+    "natural": {
+      "active_native_keys": {},
+      "metrics_per_angle": {
+        "0": {
+          "sampled_rays": 33702,
+          "first_opaque_surfaces": {
+            "skin": 25673,
+            "EyeWhite": 2317,
+            "FaceEyeline": 1596,
+            "EyeIris": 3389,
+            "EyeHighlight": 368,
+            "FaceEyelash": 359
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 12838,
+              "EyeWhite": 1162,
+              "FaceEyeline": 797,
+              "EyeIris": 1669,
+              "EyeHighlight": 206,
+              "FaceEyelash": 179
+            },
+            "negative_x": {
+              "skin": 12835,
+              "FaceEyeline": 799,
+              "EyeWhite": 1155,
+              "EyeIris": 1720,
+              "EyeHighlight": 162,
+              "FaceEyelash": 180
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {
+            "EyeHighlight": 555,
+            "EyeIris": 30
+          },
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                0.051165,
+                0.045158,
+                1.42505
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.050615,
+                0.045416,
+                1.42505
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.050065,
+                0.045674,
+                1.42505
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.049515,
+                0.045932,
+                1.42505
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.048965,
+                0.046172,
+                1.42505
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.048415,
+                0.046412,
+                1.42505
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.047865,
+                0.046652,
+                1.42505
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.047315,
+                0.046866,
+                1.42505
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.046765,
+                0.047081,
+                1.42505
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.046215,
+                0.047295,
+                1.42505
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.045665,
+                0.047509,
+                1.42505
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.045115,
+                0.047734,
+                1.42505
+              ],
+              1.0
+            ]
+          ]
+        }
+      },
+      "visible_total_iris_rays": 3389,
+      "visible_total_sclera_rays": 2317
+    },
+    "complete_close": {
+      "active_native_keys": {
+        "Fcl_EYE_Close": 1.0
+      },
+      "metrics_per_angle": {
+        "-55": {
+          "sampled_rays": 20418,
+          "first_opaque_surfaces": {
+            "skin": 19368,
+            "FaceEyeline": 774,
+            "EyeWhite": 7,
+            "FaceEyelash": 24
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 3319,
+              "FaceEyeline": 138,
+              "FaceEyelash": 13
+            },
+            "negative_x": {
+              "skin": 16049,
+              "FaceEyeline": 636,
+              "EyeWhite": 7,
+              "FaceEyelash": 11
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {},
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                -0.054159,
+                0.042195,
+                1.43055
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.055386,
+                0.041712,
+                1.4311
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.055263,
+                0.041626,
+                1.43165
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.055928,
+                0.04142,
+                1.43165
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.055802,
+                0.041332,
+                1.4322
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.056466,
+                0.041125,
+                1.4322
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.057683,
+                0.040634,
+                1.43385
+              ],
+              1.0
+            ]
+          ]
+        },
+        "-35": {
+          "sampled_rays": 27921,
+          "first_opaque_surfaces": {
+            "skin": 26351,
+            "FaceEyeline": 1045,
+            "EyeWhite": 5,
+            "FaceEyelash": 58
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 8521,
+              "FaceEyeline": 336,
+              "FaceEyelash": 34
+            },
+            "negative_x": {
+              "skin": 17830,
+              "FaceEyeline": 709,
+              "EyeWhite": 5,
+              "FaceEyelash": 24
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {},
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                -0.057264,
+                0.041257,
+                1.43055
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.057743,
+                0.040981,
+                1.4311
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.058293,
+                0.040809,
+                1.4311
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.058819,
+                0.040601,
+                1.43165
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.058784,
+                0.04055,
+                1.4322
+              ],
+              1.0
+            ]
+          ]
+        },
+        "-18": {
+          "sampled_rays": 32103,
+          "first_opaque_surfaces": {
+            "skin": 30593,
+            "FaceEyeline": 1204,
+            "EyeWhite": 9,
+            "FaceEyelash": 76
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 12707,
+              "FaceEyeline": 500,
+              "EyeWhite": 3,
+              "FaceEyelash": 41
+            },
+            "negative_x": {
+              "skin": 17886,
+              "FaceEyeline": 704,
+              "EyeWhite": 6,
+              "FaceEyelash": 35
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {},
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                -0.026576,
+                0.060659,
+                1.42835
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.063474,
+                0.03981,
+                1.43055
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.058857,
+                0.040761,
+                1.43055
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.059382,
+                0.040597,
+                1.43055
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.064697,
+                0.039605,
+                1.4311
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.064103,
+                0.039655,
+                1.4311
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.059897,
+                0.040401,
+                1.4311
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.060433,
+                0.040272,
+                1.4311
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.060952,
+                0.040088,
+                1.43165
+              ],
+              1.0
+            ]
+          ]
+        },
+        "0": {
+          "sampled_rays": 33579,
+          "first_opaque_surfaces": {
+            "skin": 32219,
+            "FaceEyeline": 1269,
+            "EyeWhite": 6,
+            "FaceEyelash": 85
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 16046,
+              "FaceEyeline": 637,
+              "EyeWhite": 3,
+              "FaceEyelash": 42
+            },
+            "negative_x": {
+              "skin": 16173,
+              "FaceEyeline": 632,
+              "EyeWhite": 3,
+              "FaceEyelash": 43
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {},
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                0.061,
+                0.040195,
+                1.43055
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.0611,
+                0.040171,
+                1.43055
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.0621,
+                0.039872,
+                1.4311
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.0622,
+                0.039848,
+                1.4311
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.0632,
+                0.039632,
+                1.43165
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.0633,
+                0.039624,
+                1.43165
+              ],
+              1.0
+            ]
+          ]
+        },
+        "18": {
+          "sampled_rays": 32103,
+          "first_opaque_surfaces": {
+            "skin": 30563,
+            "FaceEyeline": 1207,
+            "EyeWhite": 7,
+            "FaceEyelash": 77
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 17769,
+              "FaceEyeline": 706,
+              "EyeWhite": 4,
+              "FaceEyelash": 35
+            },
+            "negative_x": {
+              "skin": 12794,
+              "FaceEyeline": 501,
+              "EyeWhite": 3,
+              "FaceEyelash": 42
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {},
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                0.059408,
+                0.040589,
+                1.43055
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.058883,
+                0.040753,
+                1.43055
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.063446,
+                0.039811,
+                1.43055
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.059923,
+                0.040395,
+                1.4311
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.064074,
+                0.039658,
+                1.4311
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.064668,
+                0.039607,
+                1.4311
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.060978,
+                0.040082,
+                1.43165
+              ],
+              1.0
+            ]
+          ]
+        },
+        "35": {
+          "sampled_rays": 27921,
+          "first_opaque_surfaces": {
+            "skin": 26350,
+            "FaceEyeline": 1041,
+            "EyeWhite": 5,
+            "FaceEyelash": 59
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 17828,
+              "FaceEyeline": 706,
+              "EyeWhite": 5,
+              "FaceEyelash": 24
+            },
+            "negative_x": {
+              "skin": 8522,
+              "FaceEyeline": 335,
+              "FaceEyelash": 35
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {},
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                0.057242,
+                0.041265,
+                1.43055
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.058271,
+                0.040816,
+                1.4311
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.05772,
+                0.040988,
+                1.4311
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.059371,
+                0.040469,
+                1.43165
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.058796,
+                0.040607,
+                1.43165
+              ],
+              1.0
+            ]
+          ]
+        },
+        "55": {
+          "sampled_rays": 20418,
+          "first_opaque_surfaces": {
+            "skin": 19325,
+            "FaceEyeline": 769,
+            "EyeWhite": 6,
+            "FaceEyelash": 25
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 15974,
+              "FaceEyeline": 633,
+              "EyeWhite": 6,
+              "FaceEyelash": 11
+            },
+            "negative_x": {
+              "skin": 3351,
+              "FaceEyeline": 136,
+              "FaceEyelash": 14
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {},
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                0.054417,
+                0.04212,
+                1.43055
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.054969,
+                0.041835,
+                1.4311
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.056181,
+                0.041341,
+                1.43165
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.055518,
+                0.041548,
+                1.43165
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.05672,
+                0.041047,
+                1.4322
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.056055,
+                0.041253,
+                1.4322
+              ],
+              1.0
+            ]
+          ]
+        }
+      },
+      "visible_total_iris_rays": 0,
+      "visible_total_sclera_rays": 45
+    },
+    "closed_joy": {
+      "active_native_keys": {
+        "Fcl_EYE_Joy": 1.0
+      },
+      "metrics_per_angle": {
+        "-55": {
+          "sampled_rays": 20418,
+          "first_opaque_surfaces": {
+            "skin": 19434,
+            "FaceEyelash": 53,
+            "FaceEyeline": 714
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 3349,
+              "FaceEyelash": 14,
+              "FaceEyeline": 158
+            },
+            "negative_x": {
+              "skin": 16085,
+              "FaceEyeline": 556,
+              "FaceEyelash": 39
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {},
+          "first_12_eye_surface_hits": []
+        },
+        "-35": {
+          "sampled_rays": 27921,
+          "first_opaque_surfaces": {
+            "skin": 26404,
+            "FaceEyelash": 87,
+            "FaceEyeline": 1017
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 8528,
+              "FaceEyelash": 30,
+              "FaceEyeline": 366
+            },
+            "negative_x": {
+              "skin": 17876,
+              "FaceEyeline": 651,
+              "FaceEyelash": 57
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {},
+          "first_12_eye_surface_hits": []
+        },
+        "-18": {
+          "sampled_rays": 31980,
+          "first_opaque_surfaces": {
+            "skin": 30464,
+            "FaceEyelash": 116,
+            "FaceEyeline": 1183
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 12691,
+              "FaceEyelash": 53,
+              "FaceEyeline": 513
+            },
+            "negative_x": {
+              "skin": 17773,
+              "FaceEyeline": 670,
+              "FaceEyelash": 63
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {},
+          "first_12_eye_surface_hits": []
+        },
+        "0": {
+          "sampled_rays": 33579,
+          "first_opaque_surfaces": {
+            "skin": 32203,
+            "FaceEyelash": 132,
+            "FaceEyeline": 1244
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 16036,
+              "FaceEyelash": 68,
+              "FaceEyeline": 624
+            },
+            "negative_x": {
+              "skin": 16167,
+              "FaceEyeline": 620,
+              "FaceEyelash": 64
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {},
+          "first_12_eye_surface_hits": []
+        },
+        "18": {
+          "sampled_rays": 31980,
+          "first_opaque_surfaces": {
+            "skin": 30455,
+            "FaceEyelash": 117,
+            "FaceEyeline": 1187
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 17757,
+              "FaceEyelash": 65,
+              "FaceEyeline": 669
+            },
+            "negative_x": {
+              "skin": 12698,
+              "FaceEyeline": 518,
+              "FaceEyelash": 52
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {},
+          "first_12_eye_surface_hits": []
+        },
+        "35": {
+          "sampled_rays": 27921,
+          "first_opaque_surfaces": {
+            "skin": 26360,
+            "FaceEyelash": 93,
+            "FaceEyeline": 1021
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 17817,
+              "FaceEyelash": 58,
+              "FaceEyeline": 648
+            },
+            "negative_x": {
+              "skin": 8543,
+              "FaceEyeline": 373,
+              "FaceEyelash": 35
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {},
+          "first_12_eye_surface_hits": []
+        },
+        "55": {
+          "sampled_rays": 20418,
+          "first_opaque_surfaces": {
+            "skin": 19375,
+            "FaceEyelash": 58,
+            "FaceEyeline": 711
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 15991,
+              "FaceEyelash": 44,
+              "FaceEyeline": 553
+            },
+            "negative_x": {
+              "skin": 3384,
+              "FaceEyelash": 14,
+              "FaceEyeline": 158
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {},
+          "first_12_eye_surface_hits": []
+        }
+      },
+      "visible_total_iris_rays": 0,
+      "visible_total_sclera_rays": 0
+    }
+  }
+}

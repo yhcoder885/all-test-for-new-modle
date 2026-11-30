@@ -1,0 +1,82 @@
+{
+  "candidate_blend_sha256": "9cab3333a6a69f4fd3e6d9f3e26d9f101716878b9ea095194f0a949a7787277d",
+  "raw_manifest_sha256": "9df2816a6c0c297c3ecc1005f2b9644bdcbf3bb4cb36da5f49afde090f90ca20",
+  "original_reference_sha256": "83741e8541695d4684872d1d087f208f32f0f547099f1c113490b92090a2cb49",
+  "reference_isotropic_2d_transform": {
+    "uniform_scale_xy": [
+      0.8445945945945946,
+      0.8445945945945946
+    ],
+    "translation_xy": [
+      16.58783783783784,
+      35.03378378378378
+    ],
+    "cap_chin_y_original": [
+      71,
+      367
+    ],
+    "prelocked_reference_symmetry_axis_x_not_eye_based": 229.0
+  },
+  "layout_neutral": [
+    "ref_front",
+    "neutral_front",
+    "overlay",
+    "neutral_left_3q",
+    "neutral_left",
+    "iris_comparison"
+  ],
+  "layout_expressions": [
+    "natural_smile",
+    "open_smile",
+    "joy",
+    "surprised",
+    "close"
+  ],
+  "exact_panel_grid_y": [
+    95,
+    120,
+    145,
+    170,
+    195,
+    220,
+    245,
+    270,
+    295,
+    320,
+    345
+  ],
+  "comparison_head_size_px": 250,
+  "actual_render_size_px": [
+    420,
+    450
+  ],
+  "render_display_xy_scale": [
+    1,
+    1
+  ],
+  "ref_macro_fixed_box": [
+    996,
+    477,
+    1209,
+    748
+  ],
+  "candidate_native_macro_pixel_size_no_resampling": [
+    512,
+    512
+  ],
+  "macro_fixed_scale": [
+    4.0,
+    4.0
+  ],
+  "overlay_blend_weights": [
+    0.5,
+    0.5
+  ],
+  "png_sha256": "ea8640c08ecda4baad7bb47a0b82c81a50bb1b52621330f7f5d99249b69ac175",
+  "output_px": [
+    3024,
+    1354
+  ],
+  "wip": false,
+  "diagnostic_gate2_baseline": false
+}

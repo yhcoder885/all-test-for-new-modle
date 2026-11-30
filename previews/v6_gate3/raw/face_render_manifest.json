@@ -1,0 +1,747 @@
+{
+  "asset_name": "suzu_v6_gate3.blend",
+  "input_blend_sha256": "9cab3333a6a69f4fd3e6d9f3e26d9f101716878b9ea095194f0a949a7787277d",
+  "frame": 1,
+  "renderer": "Cycles",
+  "samples": 32,
+  "blender_version": "4.3.2",
+  "studio": {
+    "softboxes_xyz_W_diameter_m": [
+      [
+        -3.0,
+        4.0,
+        5.0,
+        425.0,
+        5.0
+      ],
+      [
+        3.0,
+        3.2,
+        3.6,
+        245.0,
+        4.5
+      ],
+      [
+        2.2,
+        -4.0,
+        4.7,
+        435.0,
+        5.0
+      ],
+      [
+        -3.0,
+        -3.3,
+        3.5,
+        245.0,
+        4.5
+      ]
+    ],
+    "other_lights_hidden_in_audit_memory_only": [],
+    "fixed_view_transform": "Standard",
+    "exposure": 0.0,
+    "gamma": 1.0
+  },
+  "preserved_source_bytes_without_saving": true,
+  "geometry_anchors_actual": {
+    "main_hair_crown_ink": {
+      "object": "V6 Ink | Crown | fitted directional scalp with ear coverage",
+      "raw_world_z_m": 1.6280640363693237
+    },
+    "chin_outline": {
+      "object": "V5 warm lower face silhouette",
+      "raw_world_z_m": 1.34879732131958
+    }
+  },
+  "camera_lock": {
+    "pixel_size": [
+      420,
+      450
+    ],
+    "world_center_xyz_m": [
+      0.0,
+      0.0,
+      1.48284516
+    ],
+    "world_span_m_vertical": 0.5026805996894836,
+    "world_span_m_horizontal": 0.4691685736179352,
+    "px_per_m_xy": [
+      895.200624289948,
+      895.2006508267366
+    ],
+    "anchors_y": [
+      95,
+      345
+    ],
+    "anchors_world_z_m": [
+      1.628064,
+      1.348797
+    ],
+    "hair_crown_reference_excludes_signature_flyaway": true,
+    "centerline_not_from_eye_pupils": true,
+    "height_locked_from_approved_Gate2_world_axes": true
+  },
+  "macro_camera_lock": {
+    "is_new_true_native_orthographic_camera_optics_no_resampling": true,
+    "pixel_size": [
+      512,
+      512
+    ],
+    "world_center_xyz_m": [
+      0.053,
+      0.0,
+      1.447
+    ],
+    "world_span_m_vertical": 0.14298470399999996,
+    "px_per_m": 3580.8026010950102,
+    "multiplier_vs_portrait": 4.0
+  },
+  "captures": {
+    "neutral_front": {
+      "filename": "neutral_front.png",
+      "sha256": "a4dbee42ec62150ad3481df4eda23fdcffd135ff1538b8242f12644315f63a11",
+      "native_active_morphs": {},
+      "cardinal_axis_from_subject": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "projection": "ORTHOGRAPHIC",
+      "camera_to_world_matrix": [
+        [
+          -1.0,
+          -1.5099580252808664e-07,
+          1.1399865765455465e-14,
+          0.0
+        ],
+        [
+          0.0,
+          7.549790126404332e-08,
+          1.0,
+          5.0
+        ],
+        [
+          -1.5099580252808664e-07,
+          1.0,
+          -7.549790126404332e-08,
+          1.4828451871871948
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_mode": "locked_face_board",
+      "output_px_wh": [
+        420,
+        450
+      ],
+      "world_vertical_span_m": 0.5026805996894836,
+      "world_horizontal_span_m": 0.4691685736179352,
+      "px_per_m_xy": [
+        895.200624289948,
+        895.2006508267366
+      ]
+    },
+    "macro_eye": {
+      "filename": "macro_eye.png",
+      "sha256": "e07526dd30e1d020e1cfbc47be7496d1b587b27979c4c54d78b883c13226b5f3",
+      "native_active_morphs": {},
+      "cardinal_axis_from_subject": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "projection": "ORTHOGRAPHIC",
+      "camera_to_world_matrix": [
+        [
+          -1.0,
+          -1.5099580252808664e-07,
+          1.1399865765455465e-14,
+          0.05299999937415123
+        ],
+        [
+          0.0,
+          7.549790126404332e-08,
+          1.0,
+          5.0
+        ],
+        [
+          -1.5099580252808664e-07,
+          1.0,
+          -7.549790126404332e-08,
+          1.4470000267028809
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_mode": "independent_native_macro",
+      "output_px_wh": [
+        512,
+        512
+      ],
+      "world_vertical_span_m": 0.14298470318317413,
+      "world_horizontal_span_m": 0.14298470318317413,
+      "px_per_m_xy": [
+        3580.802621550989,
+        3580.802621550989
+      ]
+    },
+    "neutral_left_3q": {
+      "filename": "neutral_left_3q.png",
+      "sha256": "67c480276fdb6d0f96551770b2aac03114d00f86fbae0db7a7beb18f5155a1c9",
+      "native_active_morphs": {},
+      "cardinal_axis_from_subject": [
+        -0.7071067811865476,
+        0.7071067811865476,
+        0.0
+      ],
+      "projection": "ORTHOGRAPHIC",
+      "camera_to_world_matrix": [
+        [
+          -0.7071067690849304,
+          4.696859434716316e-08,
+          -0.7071067690849304,
+          -3.535533905029297
+        ],
+        [
+          -0.7071067690849304,
+          1.0878583367457395e-07,
+          0.7071067690849304,
+          3.535533905029297
+        ],
+        [
+          1.1013501222123523e-07,
+          1.0,
+          -4.371138828673793e-08,
+          1.4828451871871948
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_mode": "locked_face_board",
+      "output_px_wh": [
+        420,
+        450
+      ],
+      "world_vertical_span_m": 0.5026805996894836,
+      "world_horizontal_span_m": 0.4691685736179352,
+      "px_per_m_xy": [
+        895.200624289948,
+        895.2006508267366
+      ]
+    },
+    "neutral_left": {
+      "filename": "neutral_left.png",
+      "sha256": "ab34cb7c6bc8d1dfd514726b404751b12982d1b10e4d7f2c11e34a1036a29f8f",
+      "native_active_morphs": {},
+      "cardinal_axis_from_subject": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "projection": "ORTHOGRAPHIC",
+      "camera_to_world_matrix": [
+        [
+          -4.371138828673793e-08,
+          -4.371138828673793e-08,
+          -1.0,
+          -5.0
+        ],
+        [
+          -1.0,
+          1.910685676922942e-15,
+          4.371138828673793e-08,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -4.371138828673793e-08,
+          1.4828451871871948
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_mode": "locked_face_board",
+      "output_px_wh": [
+        420,
+        450
+      ],
+      "world_vertical_span_m": 0.5026805996894836,
+      "world_horizontal_span_m": 0.4691685736179352,
+      "px_per_m_xy": [
+        895.200624289948,
+        895.2006508267366
+      ]
+    },
+    "close": {
+      "filename": "close.png",
+      "sha256": "0bbc67c9e19235e993de2663a04eb86a28c1790a162f1aae10dbba0e6810c665",
+      "native_active_morphs": {
+        "Fcl_EYE_Close": 1.0
+      },
+      "cardinal_axis_from_subject": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "projection": "ORTHOGRAPHIC",
+      "camera_to_world_matrix": [
+        [
+          -1.0,
+          -1.5099580252808664e-07,
+          1.1399865765455465e-14,
+          0.0
+        ],
+        [
+          0.0,
+          7.549790126404332e-08,
+          1.0,
+          5.0
+        ],
+        [
+          -1.5099580252808664e-07,
+          1.0,
+          -7.549790126404332e-08,
+          1.4828451871871948
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_mode": "locked_face_board",
+      "output_px_wh": [
+        420,
+        450
+      ],
+      "world_vertical_span_m": 0.5026805996894836,
+      "world_horizontal_span_m": 0.4691685736179352,
+      "px_per_m_xy": [
+        895.200624289948,
+        895.2006508267366
+      ]
+    },
+    "joy": {
+      "filename": "joy.png",
+      "sha256": "bbec025be31a37150c4d85ba8784550ac9efcea2454081cc3711f725264d4d7e",
+      "native_active_morphs": {
+        "Fcl_EYE_Joy": 1.0
+      },
+      "cardinal_axis_from_subject": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "projection": "ORTHOGRAPHIC",
+      "camera_to_world_matrix": [
+        [
+          -1.0,
+          -1.5099580252808664e-07,
+          1.1399865765455465e-14,
+          0.0
+        ],
+        [
+          0.0,
+          7.549790126404332e-08,
+          1.0,
+          5.0
+        ],
+        [
+          -1.5099580252808664e-07,
+          1.0,
+          -7.549790126404332e-08,
+          1.4828451871871948
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_mode": "locked_face_board",
+      "output_px_wh": [
+        420,
+        450
+      ],
+      "world_vertical_span_m": 0.5026805996894836,
+      "world_horizontal_span_m": 0.4691685736179352,
+      "px_per_m_xy": [
+        895.200624289948,
+        895.2006508267366
+      ]
+    },
+    "open_smile": {
+      "filename": "open_smile.png",
+      "sha256": "987e182a2e36cafec6f295d266a13e3ff2b0867630a44fc3857e7895765c8b1e",
+      "native_active_morphs": {
+        "Fcl_MTH_Joy": 1.0
+      },
+      "cardinal_axis_from_subject": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "projection": "ORTHOGRAPHIC",
+      "camera_to_world_matrix": [
+        [
+          -1.0,
+          -1.5099580252808664e-07,
+          1.1399865765455465e-14,
+          0.0
+        ],
+        [
+          0.0,
+          7.549790126404332e-08,
+          1.0,
+          5.0
+        ],
+        [
+          -1.5099580252808664e-07,
+          1.0,
+          -7.549790126404332e-08,
+          1.4828451871871948
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_mode": "locked_face_board",
+      "output_px_wh": [
+        420,
+        450
+      ],
+      "world_vertical_span_m": 0.5026805996894836,
+      "world_horizontal_span_m": 0.4691685736179352,
+      "px_per_m_xy": [
+        895.200624289948,
+        895.2006508267366
+      ]
+    },
+    "surprised": {
+      "filename": "surprised.png",
+      "sha256": "3cc2b3ba8a2f1d0cf9a2b17982b1dce8ef64dcf1c648d27bb852004536515a84",
+      "native_active_morphs": {
+        "Fcl_ALL_Surprised": 1.0
+      },
+      "cardinal_axis_from_subject": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "projection": "ORTHOGRAPHIC",
+      "camera_to_world_matrix": [
+        [
+          -1.0,
+          -1.5099580252808664e-07,
+          1.1399865765455465e-14,
+          0.0
+        ],
+        [
+          0.0,
+          7.549790126404332e-08,
+          1.0,
+          5.0
+        ],
+        [
+          -1.5099580252808664e-07,
+          1.0,
+          -7.549790126404332e-08,
+          1.4828451871871948
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_mode": "locked_face_board",
+      "output_px_wh": [
+        420,
+        450
+      ],
+      "world_vertical_span_m": 0.5026805996894836,
+      "world_horizontal_span_m": 0.4691685736179352,
+      "px_per_m_xy": [
+        895.200624289948,
+        895.2006508267366
+      ]
+    },
+    "close_left_3q": {
+      "filename": "close_left_3q.png",
+      "sha256": "361af01324edbc5ba388c1198726602aec8d3774ef3a237d9ad1c7761c1b8375",
+      "native_active_morphs": {
+        "Fcl_EYE_Close": 1.0
+      },
+      "cardinal_axis_from_subject": [
+        -0.7071067811865476,
+        0.7071067811865476,
+        0.0
+      ],
+      "projection": "ORTHOGRAPHIC",
+      "camera_to_world_matrix": [
+        [
+          -0.7071067690849304,
+          4.696859434716316e-08,
+          -0.7071067690849304,
+          -3.535533905029297
+        ],
+        [
+          -0.7071067690849304,
+          1.0878583367457395e-07,
+          0.7071067690849304,
+          3.535533905029297
+        ],
+        [
+          1.1013501222123523e-07,
+          1.0,
+          -4.371138828673793e-08,
+          1.4828451871871948
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_mode": "locked_face_board",
+      "output_px_wh": [
+        420,
+        450
+      ],
+      "world_vertical_span_m": 0.5026805996894836,
+      "world_horizontal_span_m": 0.4691685736179352,
+      "px_per_m_xy": [
+        895.200624289948,
+        895.2006508267366
+      ]
+    },
+    "joy_left_3q": {
+      "filename": "joy_left_3q.png",
+      "sha256": "02f1393c12b9d322d82feac4a54e19eaf67ddb7ad0576330bd34d1d048f6fd9e",
+      "native_active_morphs": {
+        "Fcl_EYE_Joy": 1.0
+      },
+      "cardinal_axis_from_subject": [
+        -0.7071067811865476,
+        0.7071067811865476,
+        0.0
+      ],
+      "projection": "ORTHOGRAPHIC",
+      "camera_to_world_matrix": [
+        [
+          -0.7071067690849304,
+          4.696859434716316e-08,
+          -0.7071067690849304,
+          -3.535533905029297
+        ],
+        [
+          -0.7071067690849304,
+          1.0878583367457395e-07,
+          0.7071067690849304,
+          3.535533905029297
+        ],
+        [
+          1.1013501222123523e-07,
+          1.0,
+          -4.371138828673793e-08,
+          1.4828451871871948
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_mode": "locked_face_board",
+      "output_px_wh": [
+        420,
+        450
+      ],
+      "world_vertical_span_m": 0.5026805996894836,
+      "world_horizontal_span_m": 0.4691685736179352,
+      "px_per_m_xy": [
+        895.200624289948,
+        895.2006508267366
+      ]
+    },
+    "macro_close": {
+      "filename": "macro_close.png",
+      "sha256": "af21b4681d518dc100ca7aa29f11d3eaa96b01a8b406270660b510e8a35e1b34",
+      "native_active_morphs": {
+        "Fcl_EYE_Close": 1.0
+      },
+      "cardinal_axis_from_subject": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "projection": "ORTHOGRAPHIC",
+      "camera_to_world_matrix": [
+        [
+          -1.0,
+          -1.5099580252808664e-07,
+          1.1399865765455465e-14,
+          0.05299999937415123
+        ],
+        [
+          0.0,
+          7.549790126404332e-08,
+          1.0,
+          5.0
+        ],
+        [
+          -1.5099580252808664e-07,
+          1.0,
+          -7.549790126404332e-08,
+          1.4470000267028809
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_mode": "independent_native_macro",
+      "output_px_wh": [
+        512,
+        512
+      ],
+      "world_vertical_span_m": 0.14298470318317413,
+      "world_horizontal_span_m": 0.14298470318317413,
+      "px_per_m_xy": [
+        3580.802621550989,
+        3580.802621550989
+      ]
+    },
+    "macro_joy": {
+      "filename": "macro_joy.png",
+      "sha256": "b72d594d17591b3828ec75c04ec5347539b1c9281e344042275283f73d8d247b",
+      "native_active_morphs": {
+        "Fcl_EYE_Joy": 1.0
+      },
+      "cardinal_axis_from_subject": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "projection": "ORTHOGRAPHIC",
+      "camera_to_world_matrix": [
+        [
+          -1.0,
+          -1.5099580252808664e-07,
+          1.1399865765455465e-14,
+          0.05299999937415123
+        ],
+        [
+          0.0,
+          7.549790126404332e-08,
+          1.0,
+          5.0
+        ],
+        [
+          -1.5099580252808664e-07,
+          1.0,
+          -7.549790126404332e-08,
+          1.4470000267028809
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_mode": "independent_native_macro",
+      "output_px_wh": [
+        512,
+        512
+      ],
+      "world_vertical_span_m": 0.14298470318317413,
+      "world_horizontal_span_m": 0.14298470318317413,
+      "px_per_m_xy": [
+        3580.802621550989,
+        3580.802621550989
+      ]
+    },
+    "natural_smile": {
+      "filename": "natural_smile.png",
+      "sha256": "31093682b305bd15a0f39fb55b69d5577a99e81361baf078d12e64f9c073602e",
+      "native_active_morphs": {
+        "Fcl_MTH_Up": 0.3499999940395355,
+        "Fcl_MTH_Fun": 0.20000000298023224
+      },
+      "cardinal_axis_from_subject": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "projection": "ORTHOGRAPHIC",
+      "camera_to_world_matrix": [
+        [
+          -1.0,
+          -1.5099580252808664e-07,
+          1.1399865765455465e-14,
+          0.0
+        ],
+        [
+          0.0,
+          7.549790126404332e-08,
+          1.0,
+          5.0
+        ],
+        [
+          -1.5099580252808664e-07,
+          1.0,
+          -7.549790126404332e-08,
+          1.4828451871871948
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "camera_mode": "locked_face_board",
+      "output_px_wh": [
+        420,
+        450
+      ],
+      "world_vertical_span_m": 0.5026805996894836,
+      "world_horizontal_span_m": 0.4691685736179352,
+      "px_per_m_xy": [
+        895.200624289948,
+        895.2006508267366
+      ],
+      "requested_native_morph_weights": {
+        "Fcl_MTH_Up": 0.35,
+        "Fcl_MTH_Fun": 0.2
+      }
+    }
+  }
+}
