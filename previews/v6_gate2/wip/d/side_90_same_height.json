@@ -1,0 +1,86 @@
+{
+  "candidate_asset_sha256": "2e7050ab1a884a132638f2e4a11efdd2fe350e36046d78b61ddc420efc36b679",
+  "capture_manifest_sha256": "3d5b9945257af1a140361ef8cfb72c20ff2d46309d55283b4efec00b6df91049",
+  "art_reference_jpg_sha256": "9f8b782b728b797a7e1fc87ce7fe5e0dd1d0f2f0aec59f55427a65716114583e",
+  "gate1_approved_asset_sha256": "2187c1f32fadea9655a6faeebbac3d0a52d97560b727c4f5ef0f2a7c936f456d",
+  "diagnostic_baseline_only": false,
+  "is_early_side_wip": true,
+  "main_order": [
+    "ref_side",
+    "base_left",
+    "left"
+  ],
+  "main_panel_original_pixel_crop_xyxy": [
+    94,
+    0,
+    514,
+    1040
+  ],
+  "main_render_scale_xy": [
+    1,
+    1
+  ],
+  "capture_opaque_bounds_xyxy": {
+    "left": [
+      210,
+      52,
+      426,
+      999
+    ]
+  },
+  "verified_camera_axis": {
+    "left": [
+      -1.0,
+      4.371138828673793e-08,
+      -4.371138828673793e-08
+    ]
+  },
+  "common_3d_grid_on_reference_height": [
+    52,
+    1000
+  ],
+  "original_reference_isotropy": {
+    "ref_side": {
+      "scale_x_y": [
+        1.3221757322175731,
+        1.3221757322175731
+      ],
+      "shift_x_y": [
+        99.06276150627616,
+        13.65690376569038
+      ],
+      "shown_original_column": [
+        688,
+        1032
+      ]
+    }
+  },
+  "zoom_details_original_xyxy": {
+    "torso_skirt": [
+      186,
+      204,
+      422,
+      600
+    ],
+    "ankle_shoes": [
+      186,
+      821,
+      422,
+      1020
+    ]
+  },
+  "zoom_views": [
+    "ref_side",
+    "base_left",
+    "left"
+  ],
+  "detail_integer_scale_xy": [
+    1,
+    1
+  ],
+  "output_wh": [
+    1340,
+    2058
+  ],
+  "png_sha256": "7616b646ffb867f4a37fff413b95eb35500099e56e72b5a15a8c8f3e3fda3f92"
+}
