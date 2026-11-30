@@ -1,0 +1,180 @@
+{
+  "input_blend_name": "suzu_v6_gate1.blend",
+  "input_blend_sha256": "5f5c76eb8b44f2db8897724067cd2f3550b89a6f8855a11120d3df4a6486dfdc",
+  "asset_tag": "V6",
+  "blender_version": "4.3.2",
+  "frame": 1,
+  "geometry_unchanged_source_not_saved": true,
+  "scene": {
+    "evaluated_renderable_geometry_count": 162,
+    "full_model_world_aabb_xyz_m": [
+      [
+        -0.30725133419036865,
+        -0.21983405947685242,
+        -0.031644999980926514
+      ],
+      [
+        0.30725133419036865,
+        0.16620326042175293,
+        1.6807019710540771
+      ]
+    ],
+    "pose_frame": 1
+  },
+  "studio": {
+    "softboxes_xyz_W_diameter_m": [
+      [
+        -3.0,
+        4.0,
+        5.0,
+        425.0,
+        5.0
+      ],
+      [
+        3.0,
+        3.2,
+        3.6,
+        245.0,
+        4.5
+      ],
+      [
+        2.2,
+        -4.0,
+        4.7,
+        435.0,
+        5.0
+      ],
+      [
+        -3.0,
+        -3.3,
+        3.5,
+        245.0,
+        4.5
+      ]
+    ],
+    "other_lights_hidden_in_audit_memory_only": [],
+    "fixed_view_transform": "Standard",
+    "exposure": 0.0,
+    "gamma": 1.0
+  },
+  "engine": "BLENDER_EEVEE_NEXT",
+  "samples_requested": 8,
+  "camera_contract": {
+    "front_looks_from": "+Y",
+    "anatomical_left_looks_from": "-X",
+    "anatomical_right_looks_from": "+X",
+    "back_looks_from": "-Y",
+    "horizontal_vertical_span_m": 1.88,
+    "horizontal_frame_center_xyz_m": [
+      0.0,
+      0.0,
+      0.835
+    ],
+    "horizontal_size_px": [
+      360,
+      620
+    ],
+    "top_vertical_span_m": 0.61,
+    "top_front_points_up": true,
+    "whole_pose_held_across_views": true,
+    "fit_is_fixed_not_recalculated_from_silhouette": true
+  },
+  "views": {
+    "left": {
+      "file": "left_90.png",
+      "sha256": "f1051127e6bdb608cce00b3e16f004b20be95f27b87f82523847daa9518f8920",
+      "width_px": 360,
+      "height_px": 620,
+      "projection": "ORTHOGRAPHIC",
+      "signed_anatomical_turn_deg": 90,
+      "axis_from_subject": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "elevation_deg": 0,
+      "view_vertical_span_m": 1.8799999952316284,
+      "view_horizontal_span_m": 1.0916128158569336,
+      "pixels_per_metre_xy": [
+        329.7872604375703,
+        329.78723487901493
+      ],
+      "ortho_scale_implementation_m": 1.8799999952316284,
+      "body_comparison_scale": true,
+      "camera_to_world_matrix_row_major": [
+        [
+          -4.371138828673793e-08,
+          -4.371138828673793e-08,
+          -1.0,
+          -5.0
+        ],
+        [
+          -1.0,
+          1.910685676922942e-15,
+          4.371138828673793e-08,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -4.371138828673793e-08,
+          0.8349999785423279
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "back": {
+      "file": "back_180.png",
+      "sha256": "ce8cbebb3eb06d6c7c515b19cba4a3596935e23359f04fba477d4ab6d29c29c0",
+      "width_px": 360,
+      "height_px": 620,
+      "projection": "ORTHOGRAPHIC",
+      "signed_anatomical_turn_deg": 180,
+      "axis_from_subject": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "elevation_deg": 0,
+      "view_vertical_span_m": 1.8799999952316284,
+      "view_horizontal_span_m": 1.0916128158569336,
+      "pixels_per_metre_xy": [
+        329.7872604375703,
+        329.78723487901493
+      ],
+      "ortho_scale_implementation_m": 1.8799999952316284,
+      "body_comparison_scale": true,
+      "camera_to_world_matrix_row_major": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.6292068494294654e-07,
+          -1.0,
+          -5.0
+        ],
+        [
+          0.0,
+          1.0,
+          -1.6292068494294654e-07,
+          0.8349999785423279
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  }
+}
