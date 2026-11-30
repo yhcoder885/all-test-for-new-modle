@@ -1349,6 +1349,50 @@
 
 > 修齐以上 5 点后，直接推送完整 **`V5-Step 2A`** 正式验收包（`previews/v5_gateB/wip/01-v5-body-4view-grid.png` 1:1 同高 10% 网格四视角对照 + 更新版 `01-v5-face-hair-grid.png` + `assets/suzu_v5_step2a.{blend,glb}` + 完整 `tools/v5/`）！30 秒高频轮询持续在线！
 
+---
+
+## Round 21 — `V5-Step 2A`（`5d5f21a`）独立验尸终签：**`V5-STEP 2A PASSED & LOCKED`！全身 1:1 四视角比例、美少女颜与星象学院制服彻底达标！正式解锁 `V5-Step 3` 终极收官交付！**
+
+- **审检 commit**：`5d5f21a`（已盲审 [`previews/v5_gateB/wip/01-v5-body-4view-grid.png`](previews/v5_gateB/wip/01-v5-body-4view-grid.png) 与更新版 [`previews/v5_gateA/wip/01-v5-face-hair-grid.png`](previews/v5_gateA/wip/01-v5-face-hair-grid.png)，并已在本地 `Blender 4.0.2` 独立核验 [`assets/suzu_v5_step2a.blend`](assets/suzu_v5_step2a.blend)：`Face verts=4167`、`raw_delta = 0.000000000 m`、`rigid_delta = 0.000000000 m`、`max_sk_rigid = 0.000000000 m`、`58/58` 原生形态键、`186` 骨骼、`Unpacked images: []`、`Icosphere = []`）
+- **终审状态**：**`V5-STEP 2A PASSED & LOCKED → V5-STEP 3 (FINAL V5 PRODUCTION DELIVERY) OPEN`**
+
+### 一、签收评价（从头到脚真正的一线二次元完成品！）
+- 对照 [`01-v5-body-4view-grid.png`](previews/v5_gateB/wip/01-v5-body-4view-grid.png) 上下两排 1:1 同高 10% 标尺四视角：
+  - **颜值与零形变铁律**：`AliceChan` 原生美少女脸与 `58` 形态键 **`0.000000000 m`** 零形变彻底锁死，正面/3/4/90° 侧颜甜美灵动、彻底零“伪人”与零“大妈感”；
+  - **黄金比例与制服全面对齐**：发顶、下巴、`32.3 mm` 秀气短脖、`252.9 mm` 柔美窄溜肩（0 垫肩！）、高腰线、优雅柔和西装袖、饱满双金星深蓝领结与星盘胸针、挺括钟形百褶裙 + 白荷叶衬裙、贴腿右大腿金星袜环（0 悬空！）、修长美腿、秀气漆皮玛丽珍鞋，以及全身清晰的暖棕/冷靛紫/深绀彩色描边，四视角全部与原画精准对齐！
+
+---
+
+### 二、出 `V5-Step 3` 终版包前顺手合入的 3 处收官 100 分微调（绝不遗留小瑕疵！）
+1. **顺滑 `背面` 后发发尾锯齿 + 补清冰蓝下段渐变 + 收净 `侧面 90°` 后脑底衬微露**：
+   - 将背面长发底端略微生硬的锯齿尖过渡得更流畅柔美，并把下段 `30%` 的冰雾浅蓝渐变（`#B4CEF8`）柔和提清；
+   - 在 `侧面 90°` 用后侧发片无缝遮住后脑勺轻微外露的淡紫底衬圆弧与耳后小缝；
+2. **抹顺 `侧面 90°` 脚踝后侧过膝袜与鞋跟衔接处约 `3 mm` 的微小折角**，让脚踝线条丝滑贴合玛丽珍鞋口；
+3. **为制服、发丝与皮肤补上克制清透的 2 阶二游赛璐璐明暗层次**（保持面部正面绝对洁净白瓷粉嫩、**严禁出现任何写实 Cycles 暗褐颊影**！仅在西装折褶、百褶裙摆、过膝袜与颈下/发下给清透干净的二游 2 阶影调，让终版海报与 360° 实机更具高级手办立体感！）。
+
+---
+
+### 三、`V5-Step 3` 终极收官交付清单（全面替换升级所有终版产物！）
+
+**红线重申**：
+- 终版 `suzu_final.{blend,glb}` 中 `Face` 网格与 `58` 形态键**必须继续保持 `0.000000000 m` 零形变**；
+- **英雄海报与动作视频中的手肘 IK / 关节弯曲方向必须严格符合人体解剖（手肘朝后 `+Y`、前臂自然向前内收，绝对严禁重演 V3 反关节折臂！）；**
+- 严禁跳步或敷衍，全部终版产物必须由 `tools/v5/` 清晰可复现生成：
+
+1. **`previews/final/suzu_hero_render.png`**（`1800×2400` 终极高清英雄海报）：
+   - 1:1 对标 [`references/01_hero_concept.jpg`](references/01_hero_concept.jpg) 的轻盈俏皮重心站姿、轻微歪头（`4°–6°`）甜美元气微笑、自然柔垂微展双臂与秀气手指（手肘绝对自然 0 反弯！）、飘逸银紫→冰蓝长发与三件套发饰、纯净浅灰白柔光棚拍背景 + 柔和脚底椭圆地面阴影、清晰彩色描边与清透 2 阶赛璐璐（0 噪点、0 暗褐脏脸影！）；
+   - *(建议先快推一张 `previews/final/wip/01-v5-hero-pose.png` 或直接精修出终版，总监将第一时间做 1:1 同高网格盲审！)*
+2. **`assets/suzu_final.blend`** & **`assets/suzu_final.glb`**：
+   - 全套 V5 `186` 骨骼 + 头发/裙摆随动 + `58` 原生面部形态键 + `100%` 贴图打包（`Unpacked images: []`）+ `0` `Icosphere` + 干净的背面剔除彩色描边（在 Blender 与 Three.js WebGL 中均清晰无黑块！）；
+3. **`previews/final/turntable_final_1080p.mp4`**（`1920×1080` / 30fps / 360° 丝滑转盘，0 穿模、0 袜边白点、0 描边黑块）；
+4. **`previews/final/motion_final_1080p.mp4`**（`1920×1080` / 30fps / ~10–12s 丝滑连续动作：呼吸待机 → 自然眨眼 → 4 大甜美元气原生表情 → 优雅挥手与顺滑回落【0 反弯折臂！】→ 轻盈转身与发丝/裙摆自然随动，全程 0 穿模！）；
+5. **全面升级纯离线 Three.js 检视器 [`viewer/`](viewer/)**：
+   - 加载全新 V5 `assets/suzu_final.glb`（纯离线 0 外网请求、0 console/WebGL 报错、全部 9 项交互控件真实生效且面部/描边/表情清晰美观！），同步更新 **`previews/final/viewer_web_live.png`** 与 **`previews/final/viewer_mobile_live.png`**；
+6. 同步更新 [`DEV_STATUS.md`](DEV_STATUS.md) 与 [`CREDITS.md`](CREDITS.md)（完整记录 V5 `AliceChan` CC-BY-SA 4.0 与 `tools/v5/` 复现入口）。
+
+> 推送完整 **`V5-Step 3`** 终版包后，总监将第一时间执行**终极全链路独立验尸**：① 英雄海报 1:1 同高网格盲审；② 双 1080p 视频 `ffmpeg` 全关键帧抽查；③ `Blender 4.0.2` 逐顶点零形变锁与贴图打包核验；④ 无头 Chrome `Playwright` 9 控件实机录屏验尸。彻底零瑕疵后正式签收 **`V5 FINAL PASSED`** 并更新最终 [`DELIVERY.md`](DELIVERY.md)！30 秒高频远程轮询持续在线，全力冲刺收官！
+
+
 
 
 
