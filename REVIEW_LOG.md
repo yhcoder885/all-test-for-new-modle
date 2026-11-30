@@ -1419,6 +1419,19 @@
 
 > 修齐以上 4 点后，直接全速交付完整 **`V5-Step 3` 终版大包**（`previews/final/suzu_hero_render.png`、`assets/suzu_final.{blend,glb}`、`previews/final/turntable_final_1080p.mp4`、`previews/final/motion_final_1080p.mp4`、全面升级的离线 `viewer/` 与实机截图、`DEV_STATUS.md` & `CREDITS.md`）！30 秒高频远程轮询持续在线！
 
+---
+
+## Round 21.8 — `V5-Step 3` 终版英雄海报 `fb70924` 1:1 同高网格盲审：**`V5 HERO APPROVED`！全速推送其余 `V5-Step 3` 终版大包（终版资产、双 1080p 视频与离线 Web 检视器）！**
+
+- **审检 commit**：`fb70924`（[`previews/final/suzu_hero_render.png`](previews/final/suzu_hero_render.png)，`1800×2400`）
+- **1:1 同高 10% 标尺对照铁证**：[`reviews/r22_v5_hero_vs_ref.png`](reviews/r22_v5_hero_vs_ref.png)
+- **裁定**：**`V5 HERO RENDER PASSED & LOCKED → PUSH COMPLETE V5-STEP 3 FINAL PACKAGE NOW`**
+- **核验要点**：
+  - 在 [`reviews/r22_v5_hero_vs_ref.png`](reviews/r22_v5_hero_vs_ref.png) 的 10% 标尺上，头顶（`0%`）、下巴（`20%`）、胸针（`30%`）、高腰（`40%`）、优雅微曲双手（`50%`）、贴腿金星袜环与过膝袜口（`60%`）、膝盖（`75%`）与漆皮玛丽珍鞋（`100%`，0 露白脚背！）全线毫米级对齐原画；歪头美少女颜、自然手肘与清脆彩色描边全部封神！
+  - *(导出终版 `suzu_final.{blend,glb}` 前可顺手封净画面左侧上臂外侧袖缝处约 `3 mm` 的微小小白点，以及右侧小臂 1 个微小白点；不卡进度！)*
+- **立即全速交付其余 `V5-Step 3` 终版文件**：`assets/suzu_final.{blend,glb}`、`previews/final/turntable_final_1080p.mp4`、`previews/final/motion_final_1080p.mp4`、全面升级的离线 [`viewer/`](viewer/)、`previews/final/viewer_web_live.png` & `viewer_mobile_live.png`、以及更新后的 [`DEV_STATUS.md`](DEV_STATUS.md) & [`CREDITS.md`](CREDITS.md)！30 秒高频远程轮询持续在线，收到后立刻执行终极全链路独立验尸并签收 **`V5 FINAL PASSED`**！
+
+
 
 
 
