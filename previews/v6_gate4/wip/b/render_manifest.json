@@ -1,0 +1,532 @@
+{
+  "schema": "suzu_v6_gate4a_round26_5_wip_boards_v1",
+  "nonfinal_stage4a_stills_only": true,
+  "internal_negative_control": false,
+  "no_videos": true,
+  "stage4_b_not_started": true,
+  "approved_reference_scope": "Round 26.5 poses only; requires reviewer authorization before any 30fps delivery",
+  "glb_source_sha256": "1f928a991b51415ce675105c4f24b200ef117199cfb31727ece33c915ae4e484",
+  "blend_source_sha256": "43cc3c10dc7f22db5ca1d296ac9e328e004918bb893de4d447570a07ec4bca65",
+  "capture_manifest_sha256": "047c031221afe9c03e46b745eab8b7bf2d56bb1ee13dc8f6fff38c7018987f3e",
+  "native_witness_sha256": "cb04bd0c2c2f89e2518ae8508cd513d0c5220453b107bb601338c799fabe2b6e",
+  "same_source_native_vs_portable": {
+    "compared_frame_count": 8,
+    "joint_witnesses_per_frame": 13,
+    "face_morphs_per_frame": 10,
+    "max_joint_error_mm": 0.0007729123903141744,
+    "max_joint_error_probe": {
+      "frame": 273,
+      "joint": "R_Foot"
+    },
+    "median_joint_error_mm": 6.122569878182125e-05,
+    "max_morph_weight_error": 2.6513940358796617e-06,
+    "max_morph_error_probe": {
+      "frame": 273,
+      "native_morph": "Fcl_EYE_Close"
+    }
+  },
+  "stage": {
+    "background": {
+      "palette_srgb": [
+        "#e1d9e9",
+        "#eeeaf3",
+        "#e6deeb"
+      ],
+      "no_hard_horizon": true,
+      "contact_shadow": "real animated shadow projection, raised diffuse stage key"
+    },
+    "cameras": {
+      "front": {
+        "glTF_xyz": [
+          0,
+          1.0916797812147192,
+          -4.993147673772869
+        ],
+        "blender_xyz": [
+          0,
+          4.993147673772869,
+          1.0916797812147192
+        ],
+        "ortho_matrix": [
+          0.551470588235294,
+          0,
+          0,
+          0,
+          0,
+          0.9803921568627451,
+          0,
+          0,
+          0,
+          0,
+          -0.040016006402561026,
+          0,
+          0,
+          0,
+          -1.0008003201280513,
+          1
+        ],
+        "yaw_degrees": 0
+      },
+      "left45": {
+        "glTF_xyz": [
+          -3.5306885795906306,
+          1.0916797812147192,
+          -3.530688579590631
+        ],
+        "blender_xyz": [
+          -3.5306885795906306,
+          3.530688579590631,
+          1.0916797812147192
+        ],
+        "ortho_matrix": [
+          0.551470588235294,
+          0,
+          0,
+          0,
+          0,
+          0.9803921568627451,
+          0,
+          0,
+          0,
+          0,
+          -0.040016006402561026,
+          0,
+          0,
+          0,
+          -1.0008003201280513,
+          1
+        ],
+        "yaw_degrees": 45
+      },
+      "left90": {
+        "glTF_xyz": [
+          -4.993147673772869,
+          1.0916797812147192,
+          -3.0574211581779985e-16
+        ],
+        "blender_xyz": [
+          -4.993147673772869,
+          3.0574211581779985e-16,
+          1.0916797812147192
+        ],
+        "ortho_matrix": [
+          0.551470588235294,
+          0,
+          0,
+          0,
+          0,
+          0.9803921568627451,
+          0,
+          0,
+          0,
+          0,
+          -0.040016006402561026,
+          0,
+          0,
+          0,
+          -1.0008003201280513,
+          1
+        ],
+        "yaw_degrees": 90
+      },
+      "back": {
+        "glTF_xyz": [
+          -6.114842316355997e-16,
+          1.0916797812147192,
+          4.993147673772869
+        ],
+        "blender_xyz": [
+          -6.114842316355997e-16,
+          -4.993147673772869,
+          1.0916797812147192
+        ],
+        "ortho_matrix": [
+          0.551470588235294,
+          0,
+          0,
+          0,
+          0,
+          0.9803921568627451,
+          0,
+          0,
+          0,
+          0,
+          -0.040016006402561026,
+          0,
+          0,
+          0,
+          -1.0008003201280513,
+          1
+        ],
+        "yaw_degrees": 180
+      }
+    },
+    "locked_target_gltf_xyz": [
+      0,
+      0.83,
+      0
+    ],
+    "view_height_m": 2.04,
+    "view_distance_m": 5,
+    "pitch_degrees": 3,
+    "no_auto_frame": true,
+    "grid_front": "from same native 1920x1080 optical frame, half scaled by Canvas2D",
+    "grid_other_cameras": "true independent 960x540 camera viewports",
+    "light_intensities": {
+      "hemisphere": 2.1,
+      "key": 2.2,
+      "fill": 0.7
+    },
+    "shadow_size": 1024
+  },
+  "actual_glb_body_motion": {
+    "turn_phrase_heading_delta": 375.38882842149667,
+    "turn_phrase_heading_delta_abs": 375.38882842149667,
+    "hip_span_xz_m": [
+      0.3268103414629777,
+      0.1288181370130023
+    ],
+    "left_step_range_xz_m": 0.522602336210043,
+    "right_step_range_xz_m": 0.7822639608813649,
+    "wrist_y_span_m": [
+      0.5846944910712089,
+      0.5909205123097954
+    ],
+    "ankle_y_span_m": [
+      0.1375200431326204,
+      0.13620969764199392
+    ],
+    "yaw_degrees_at_native_f1_f226_f274_f346_f450": [
+      -4.45036110052839,
+      -16.59183954322119,
+      187.80448667707978,
+      358.7969888782755,
+      363.9295423204721
+    ],
+    "method": "Per-source-sample bony world witness over exact 30 fps; angles from independent hip rail"
+  },
+  "photo_outputs": [
+    {
+      "file": "dance_peak_scout_v2.jpg",
+      "sha256": "2e2c27e1a68a5e9d48bfa102d28e6db7cb58a03b747c62b736530a9df8526129",
+      "size": [
+        3471,
+        2059
+      ],
+      "panels": [
+        {
+          "frame": 26,
+          "view": "left45",
+          "title": "启幕 · 侧身点步",
+          "note": "前后脚错开，手指曲线与肩颈同时审查",
+          "native_blender_frame": 27,
+          "source_pose_fingerprint": "fd8b88fd82542c72b731b5c7d1cf2b0b50bd663ddec89bbeaf7835bc4d721211",
+          "actual_from_1080p_raw_sha256": "434ce362fc1a25a5562f555ee8a739fddd5148637162a59050b7b94b9abc9db9",
+          "silhouette_dark_edge_framing_proxy": {
+            "bbox_ltrb_native_px": [
+              818,
+              112,
+              1187,
+              985
+            ],
+            "figure_height_percent": 80.92592592592592,
+            "head_margin_percent": 10.37037037037037,
+            "toe_margin_percent": 8.703703703703704
+          },
+          "source_crop_ltrb": [
+            370,
+            0,
+            1550,
+            1080
+          ],
+          "panel_photo_xywh": [
+            46,
+            208,
+            826,
+            756
+          ]
+        },
+        {
+          "frame": 53,
+          "view": "front",
+          "title": "第一乐句 · 重心换侧",
+          "note": "看支撑膝的弹性、脚尖与搭配手势",
+          "native_blender_frame": 54,
+          "source_pose_fingerprint": "97110e51e779c09e4362491b334d760519120e546b85f81c5f626af1199c8c6e",
+          "actual_from_1080p_raw_sha256": "d42deed9d6d1fb4894fda96505d34d16e43938b4e57bae7ada04a455eaa71fd7",
+          "silhouette_dark_edge_framing_proxy": {
+            "bbox_ltrb_native_px": [
+              565,
+              110,
+              1112,
+              982
+            ],
+            "figure_height_percent": 80.83333333333333,
+            "head_margin_percent": 10.185185185185185,
+            "toe_margin_percent": 8.981481481481481
+          },
+          "source_crop_ltrb": [
+            370,
+            0,
+            1550,
+            1080
+          ],
+          "panel_photo_xywh": [
+            897,
+            208,
+            826,
+            756
+          ]
+        },
+        {
+          "frame": 89,
+          "view": "left45",
+          "title": "节拍 · 低高动作对照",
+          "note": "看换肩、手型和胯部，不遮腿",
+          "native_blender_frame": 90,
+          "source_pose_fingerprint": "2987cdfff0c400bf7e6781f958245ff6e683b8c7a1b50de86d3ec6823e59b36f",
+          "actual_from_1080p_raw_sha256": "d7b314e271d0ae434a7eb58e590ceb93d31d7c00113645ffd27370196a17ad79",
+          "silhouette_dark_edge_framing_proxy": {
+            "bbox_ltrb_native_px": [
+              798,
+              109,
+              1181,
+              985
+            ],
+            "figure_height_percent": 81.20370370370371,
+            "head_margin_percent": 10.092592592592593,
+            "toe_margin_percent": 8.703703703703704
+          },
+          "source_crop_ltrb": [
+            370,
+            0,
+            1550,
+            1080
+          ],
+          "panel_photo_xywh": [
+            1748,
+            208,
+            826,
+            756
+          ]
+        },
+        {
+          "frame": 145,
+          "view": "front",
+          "title": "侧段 · 划星与 Wink",
+          "note": "看眼嘴变化与胯、肘、腕的相位",
+          "native_blender_frame": 146,
+          "source_pose_fingerprint": "db1459baad3ef6b0e6c7dd0780d2900596445e2f32787106261a97da5f9be365",
+          "actual_from_1080p_raw_sha256": "61b821fbf9b5617858d9b9e8619a44ff603224cfb7c0d6c51890539ba91feae4",
+          "silhouette_dark_edge_framing_proxy": {
+            "bbox_ltrb_native_px": [
+              609,
+              83,
+              1145,
+              983
+            ],
+            "figure_height_percent": 83.42592592592592,
+            "head_margin_percent": 7.685185185185185,
+            "toe_margin_percent": 8.88888888888889
+          },
+          "source_crop_ltrb": [
+            370,
+            0,
+            1550,
+            1080
+          ],
+          "panel_photo_xywh": [
+            2599,
+            208,
+            826,
+            756
+          ]
+        },
+        {
+          "frame": 177,
+          "view": "left45",
+          "title": "大幅侧步 · 伸臂近侧",
+          "note": "筛支撑转换、衣袖、骨盆与舞裙",
+          "native_blender_frame": 178,
+          "source_pose_fingerprint": "1a66ea9ae8af062b6bb290b06a5fce09deca642474767c40c41c3336f99d9b57",
+          "actual_from_1080p_raw_sha256": "68c4340b778496a4c3275c6e14ba450f5c3e375e5c2127f552359cb953ba675c",
+          "silhouette_dark_edge_framing_proxy": {
+            "bbox_ltrb_native_px": [
+              797,
+              121,
+              1216,
+              986
+            ],
+            "figure_height_percent": 80.18518518518519,
+            "head_margin_percent": 11.203703703703704,
+            "toe_margin_percent": 8.61111111111111
+          },
+          "source_crop_ltrb": [
+            370,
+            0,
+            1550,
+            1080
+          ],
+          "panel_photo_xywh": [
+            46,
+            1105,
+            826,
+            756
+          ]
+        },
+        {
+          "frame": 273,
+          "view": "front",
+          "title": "转身背面 · 膝窝与双鞋",
+          "note": "保留旧赤框的原时间和正机位",
+          "native_blender_frame": 274,
+          "source_pose_fingerprint": "be68dc9cb889ffa686eb2643b2dbeeb36053f67976eebeae6897ec25817296b2",
+          "actual_from_1080p_raw_sha256": "2d8aa61c70ff2b1ce86dea952eb3c58c344c691d262e1ba6a874704c5da18578",
+          "silhouette_dark_edge_framing_proxy": {
+            "bbox_ltrb_native_px": [
+              674,
+              91,
+              1124,
+              988
+            ],
+            "figure_height_percent": 83.14814814814815,
+            "head_margin_percent": 8.425925925925926,
+            "toe_margin_percent": 8.425925925925926
+          },
+          "source_crop_ltrb": [
+            370,
+            0,
+            1550,
+            1080
+          ],
+          "panel_photo_xywh": [
+            897,
+            1105,
+            826,
+            756
+          ]
+        },
+        {
+          "frame": 309,
+          "view": "front",
+          "title": "旋后展开 · 脚踝检视",
+          "note": "原 F310 时间；查看托力、膝和鞋面",
+          "native_blender_frame": 310,
+          "source_pose_fingerprint": "cee424c103d8224b6f661a2784f7ae95ff5d3698b0c4e52530593d4dc2120cd2",
+          "actual_from_1080p_raw_sha256": "087a2d1fdaaad8a4cf7b49e10c94b1b5df13384d1b242c7c4257e3ee18ee0c38",
+          "silhouette_dark_edge_framing_proxy": {
+            "bbox_ltrb_native_px": [
+              578,
+              81,
+              1193,
+              983
+            ],
+            "figure_height_percent": 83.61111111111111,
+            "head_margin_percent": 7.5,
+            "toe_margin_percent": 8.88888888888889
+          },
+          "source_crop_ltrb": [
+            370,
+            0,
+            1550,
+            1080
+          ],
+          "panel_photo_xywh": [
+            1748,
+            1105,
+            826,
+            756
+          ]
+        },
+        {
+          "frame": 442,
+          "view": "front",
+          "title": "尾姿 · 一腿承重",
+          "note": "看另一脚轻点与颊边手指的造型",
+          "native_blender_frame": 443,
+          "source_pose_fingerprint": "79aecb47b0683145d70076e75e786e36e7f3c04edfe151597a976373faa16512",
+          "actual_from_1080p_raw_sha256": "5e2dad9e345a06490a29476a9d0b5ba2dbbf0071e840cb43a572e2d9ca628e45",
+          "silhouette_dark_edge_framing_proxy": {
+            "bbox_ltrb_native_px": [
+              638,
+              92,
+              1116,
+              985
+            ],
+            "figure_height_percent": 82.77777777777777,
+            "head_margin_percent": 8.518518518518519,
+            "toe_margin_percent": 8.703703703703704
+          },
+          "source_crop_ltrb": [
+            370,
+            0,
+            1550,
+            1080
+          ],
+          "panel_photo_xywh": [
+            2599,
+            1105,
+            826,
+            756
+          ]
+        }
+      ]
+    },
+    {
+      "file": "dance_4view_check.jpg",
+      "sha256": "d10e99e65416c6895083fa5d8d5f49b966c5b88da364843bfa006e8844639368",
+      "size": [
+        2028,
+        2634
+      ],
+      "panels": [
+        {
+          "frame": 177,
+          "title": "大幅侧步与衣袖伸展",
+          "note": "同瞬间前与后三角度验证支撑转换、小蛮腰和布发",
+          "native_blender_frame": 178,
+          "source_mixer_time": 5.9,
+          "one_shared_pose_fingerprint": "1a66ea9ae8af062b6bb290b06a5fce09deca642474767c40c41c3336f99d9b57",
+          "actual_mosaic_raw_sha256": "e7b4b66f11b831bb480ed0850275ec5e04a0bcbd1d2f89e6ba846de190115542",
+          "four_angles": [
+            "front",
+            "left45",
+            "left90",
+            "back"
+          ],
+          "source_photo_pixels": [
+            1920,
+            1080
+          ],
+          "left_top_content_px": [
+            54,
+            279
+          ]
+        },
+        {
+          "frame": 273,
+          "title": "旋转半周 · 背膝、鞋及发衣",
+          "note": "同瞬间四固定机位对照，注意侧面的膝盖与鞋跟距离",
+          "native_blender_frame": 274,
+          "source_mixer_time": 9.1,
+          "one_shared_pose_fingerprint": "be68dc9cb889ffa686eb2643b2dbeeb36053f67976eebeae6897ec25817296b2",
+          "actual_mosaic_raw_sha256": "4b5c95c9481e8d96bc953efa3d6032bf64761f5528f6febb94380596be2ae862",
+          "four_angles": [
+            "front",
+            "left45",
+            "left90",
+            "back"
+          ],
+          "source_photo_pixels": [
+            1920,
+            1080
+          ],
+          "left_top_content_px": [
+            54,
+            1471
+          ]
+        }
+      ]
+    }
+  ]
+}
