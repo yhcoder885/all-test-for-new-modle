@@ -1431,6 +1431,33 @@
   - *(导出终版 `suzu_final.{blend,glb}` 前可顺手封净画面左侧上臂外侧袖缝处约 `3 mm` 的微小小白点，以及右侧小臂 1 个微小白点；不卡进度！)*
 - **立即全速交付其余 `V5-Step 3` 终版文件**：`assets/suzu_final.{blend,glb}`、`previews/final/turntable_final_1080p.mp4`、`previews/final/motion_final_1080p.mp4`、全面升级的离线 [`viewer/`](viewer/)、`previews/final/viewer_web_live.png` & `viewer_mobile_live.png`、以及更新后的 [`DEV_STATUS.md`](DEV_STATUS.md) & [`CREDITS.md`](CREDITS.md)！30 秒高频远程轮询持续在线，收到后立刻执行终极全链路独立验尸并签收 **`V5 FINAL PASSED`**！
 
+---
+
+## Round 22 — `V5` 全链路终极独立验尸与最终签收：**`V5 FINAL PASSED`**
+
+- **审检 commit**：`fb70924` + `fee6721`
+- **V5 终版 1:1 同高网格对照铁证**：[`reviews/r22_v5_hero_vs_ref.png`](reviews/r22_v5_hero_vs_ref.png)（对比 Round 18 作弊与基底尸检铁证 [`reviews/r18_cheat_and_reset_proof.png`](reviews/r18_cheat_and_reset_proof.png)）
+- **终审状态**：**`V5 FINAL PASSED — 彻底根除“大妈睿智脸 / 伪人 / 大脸配小脸 / 垫肩 / 长颈鹿脖 / 反关节折臂”，全链路独立实测 100% 通过！`**
+
+### 一、五大维度独立验尸实测记录
+
+1. **终版高清英雄海报（[`previews/final/suzu_hero_render.png`](previews/final/suzu_hero_render.png)）**：
+   - `1800×2400`，3.5 MB，SHA-256 `c81ce1409e9b6747...`；
+   - 在 [`reviews/r22_v5_hero_vs_ref.png`](reviews/r22_v5_hero_vs_ref.png) 1:1 同高 10% 标尺上，头顶（`0%`）、下巴（`20%`）、胸针（`30%`）、高腰（`40%`）、优雅微曲双手（`50%`）、贴腿右大腿金星袜环与过膝袜口（`60%`）、膝盖（`75%`）、零露白漆皮玛丽珍鞋（`100%`）全线毫米级对齐原画；歪头美少女颜、自然手肘、柔和重心站姿与清晰彩色描边全面达标。
+2. **原始 3D 资产逐顶点零形变与规范核验（`Blender 4.0.2` + `trimesh`）**：
+   - [`assets/suzu_final.blend`](assets/suzu_final.blend)（6.7 MB，SHA-256 `73dfebaebe40f6f6...`）：与原版 `AliceChan v1.0.2`（CC-BY-SA 4.0）逐顶点刚体比对：**`Face verts = 4,167`**、**`raw_delta = 0.000000000 m`**、**`rigid_delta = 0.000000000 m`**、**`max_sk_rigid = 0.000000000 m`**、`58/58` 原生表情形态键完整、`186` 绑定骨骼完整、`Unpacked images: []`、`Icosphere: []`、2 条完整 342 帧动画轨；
+   - [`assets/suzu_final.glb`](assets/suzu_final.glb)（7.7 MB，SHA-256 `3ba801c333f410db...`）：`186` 关节、`57` 原生 Morph Targets、`1` 段 11.4s（559 通道）连续表演动画、`0` `Icosphere`、`Y=[-0.0316, 1.6644]`。
+3. **双 1080p 30fps 实机视频 `ffmpeg` 全关键帧抽查**：
+   - [`previews/final/turntable_final_1080p.mp4`](previews/final/turntable_final_1080p.mp4)（`1920×1080` / 30fps / 7.6s / 228 帧，2.0 MB，SHA-256 `294ae55902890779...`）：抽 16 帧全角拼图 + 正背 1080p 原帧，360° 丝滑流畅、0 穿模、0 描边黑块、0 袜边白点；
+   - [`previews/final/motion_final_1080p.mp4`](previews/final/motion_final_1080p.mp4)（`1920×1080` / 30fps / 11.4s / 342 帧，2.2 MB，SHA-256 `e8547bc66b6ca3ec...`）：抽 20 帧全周期拼图 + `t=5.5s / 7.6s / 8.9s` 1080p 原帧，呼吸、眨眼、4 表情、举手挥手峰值与顺滑回落全部自然灵动，**0 反弯折臂、0 穿模**。
+4. **纯离线 Three.js 检视器（[`viewer/`](viewer/)）独立无头 Chrome `Playwright` 实机测试**：
+   - 本地 `/usr/bin/google-chrome` + Python `playwright` 实操 9 项控件（全身/背面/脸部特写/元气张口笑/治愈眯眼笑/柔和逆光/灰模/线框/拖动动画至 `t=6.0s`）：**`UNIQUE_STATES: 9 / 9`**、`CONSOLE_ERRORS: []`、`PAGE_ERRORS: []`、`FAILED_REQUESTS: []`、`EXTERNAL_REQUESTS: []`；桌面端 [`viewer_web_live.png`](previews/final/viewer_web_live.png) 与移动端 [`viewer_mobile_live.png`](previews/final/viewer_mobile_live.png) 实机视觉清透精致。
+5. **工程可复现与开源合规**：
+   - 全套 `tools/v5/` 模块化脚本与 `tools/v5/rebuild_final.sh` 完整入库；[`CREDITS.md`](CREDITS.md) 规范记录 `AliceChan v1.0.2`（`yuna0x0`，CC-BY-SA 4.0，SHA-256 `f04f0585...`）与 Three.js r180（MIT）。
+
+正式签收 **`V5 FINAL PASSED`**，同步更新 [`DELIVERY.md`](DELIVERY.md) 与 [`README.md`](README.md)。
+
+
 
 
 
