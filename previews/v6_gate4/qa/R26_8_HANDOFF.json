@@ -1,0 +1,170 @@
+{
+  "scope": "Round 26.8, Stage 4A model certification only. Full-length video renderer/media QA independently owns the 450-frame views; no Stage 4B.",
+  "stage4a_model": {
+    "blend": {
+      "release_path": "assets/suzu_v6_gate4.blend",
+      "sha256": "6bb618ce8372daab8ddc7e0b908ec8d9822569be8f5281173ed066dbeaef6ad0",
+      "bytes": 12439213
+    },
+    "glb": {
+      "release_path": "assets/suzu_v6_gate4.glb",
+      "sha256": "c487e99304f3b11984d174fd52b34f91342eed2b574c74e167e94b232ba8e603",
+      "bytes": 12428904
+    }
+  },
+  "models_verified_local": true,
+  "production_gate3_input_approved_sha256": "9cab3333a6a69f4fd3e6d9f3e26d9f101716878b9ea095194f0a949a7787277d",
+  "native_overlay_scope": {
+    "source_F_sha256": "43cc3c10dc7f22db5ca1d296ac9e328e004918bb893de4d447570a07ec4bca65",
+    "source_G_sha256": "6bb618ce8372daab8ddc7e0b908ec8d9822569be8f5281173ed066dbeaef6ad0",
+    "samples": 450,
+    "joint_count": 186,
+    "face_maxtuple_abs_drift": 0.0,
+    "windows": {
+      "hair": {
+        "active_frames": [
+          166,
+          194
+        ],
+        "peak_frame": 178,
+        "actual_moved_world_bones": [
+          "J_Sec_Hair1_09",
+          "J_Sec_Hair2_09",
+          "J_Sec_Hair3_09",
+          "J_Sec_Hair4_09",
+          "J_Sec_Hair5_09",
+          "J_Sec_Hair6_09",
+          "J_Sec_Hair7_09",
+          "J_Sec_Hair1_10",
+          "J_Sec_Hair2_10",
+          "J_Sec_Hair3_10",
+          "J_Sec_Hair4_10",
+          "J_Sec_Hair5_10",
+          "J_Sec_Hair6_10"
+        ],
+        "peak_translation_m": 0.07462556376307207,
+        "chain_9_actual_root_to_distal_angle_deg": 10.39924390287403,
+        "chain_10_actual_root_to_distal_angle_deg": 8.793100160109791
+      },
+      "support_knee": {
+        "active_frames": [
+          307,
+          316
+        ],
+        "peak_frame": 310,
+        "actual_moved_world_bones": [
+          "J_Bip_L_UpperLeg",
+          "J_Bip_L_LowerLeg"
+        ],
+        "peak_translation_m": 0.016498538143130945
+      }
+    },
+    "locked_world_matrix_max_abs_delta_outside_overlays": 2.4586915969848633e-07,
+    "unweighted_unattached_legacy_coat_helpers_follow_thigh_parent_without_render_effect": [
+      "J_Sec_L_CoatSkirtBack_01",
+      "J_Sec_L_CoatSkirtBack_end_01",
+      "J_Sec_L_CoatSkirtFront_01",
+      "J_Sec_L_CoatSkirtFront_end_01",
+      "J_Sec_L_CoatSkirtSide1_01",
+      "J_Sec_L_CoatSkirtSide2_01",
+      "J_Sec_L_CoatSkirtSide2_end_01",
+      "J_Sec_L_CoatSkirtBack_02",
+      "J_Sec_L_CoatSkirtBack_end_02",
+      "J_Sec_L_CoatSkirtFront_02",
+      "J_Sec_L_CoatSkirtFront_end_02",
+      "J_Sec_L_CoatSkirtSide1_02",
+      "J_Sec_L_CoatSkirtSide2_02",
+      "J_Sec_L_CoatSkirtSide2_end_02"
+    ],
+    "cold_F310_toe_alignment": [
+      15.331784523539218,
+      8.831788276758024,
+      6.499996246781194
+    ],
+    "true_shoe_max_world_matrix_abs_drift_each": {
+      "L": 2.384185791015625e-07,
+      "R": 0.0
+    }
+  },
+  "portable_clip": {
+    "native_source_sha256": "6bb618ce8372daab8ddc7e0b908ec8d9822569be8f5281173ed066dbeaef6ad0",
+    "actual_GLB_sha256": "c487e99304f3b11984d174fd52b34f91342eed2b574c74e167e94b232ba8e603",
+    "active_single_portable_clip": "Suzu V6 | Starlight Step",
+    "legacy_clips_not_exported": true,
+    "zero_based_actual_render_samples": 450,
+    "time_domain_s": [
+      0.0,
+      15.0
+    ],
+    "actual_root_rotation_turn_degrees_during_phrase_3": 382.3305686824652,
+    "absolute_native_accessor_frame_origins": {
+      "1": 152,
+      "0": 1
+    },
+    "duration_endpoint_only_repeats_last_pose": true,
+    "total_native_channels": 153,
+    "native_skeleton_joints": 186
+  },
+  "focal_F178_left_sleeve_to_pony_true_vertex_triangle_probe_mm": {
+    "f": 104.46327924728394,
+    "g": 123.7393245100975
+  },
+  "cold_scene_collision_frames_450": {
+    "hair_vs_jacket": 0,
+    "hair_vs_hands": 0,
+    "leg_vs_skirt": 0,
+    "opposed_solid_mary_janes": 0,
+    "leg_vs_left_sock_below_opening": 0,
+    "leg_vs_right_sock_below_opening": 0
+  },
+  "normal_shirt_cuff_join_cluster_centers_from_wrist_mm": [
+    11.559628370541123,
+    24.81254741941969
+  ],
+  "actual_shoe_contact": {
+    "frozen_blend_sha256": "6bb618ce8372daab8ddc7e0b908ec8d9822569be8f5281173ed066dbeaef6ad0",
+    "all_frames_tested": 450,
+    "shoe_intersection_frames": {},
+    "airborne_both_over_1mm_frames": [],
+    "below_floor_1mm_frames": [],
+    "worst_shoe_delta_each_deg": {
+      "L": [
+        297,
+        13.098376714738512
+      ],
+      "R": [
+        312,
+        13.849451636629794
+      ]
+    },
+    "maximum_shin_inclinations_deg": {
+      "L": [
+        76,
+        28.264277304449273
+      ],
+      "R": [
+        269,
+        28.14859097538218
+      ]
+    },
+    "maximum_baked_actual_support_anchor_error_m": {
+      "L": 0.0005525294415855996,
+      "R": 0.0006642756092923832
+    }
+  },
+  "clean_two_stage_rebuilt_GLB_same_bytes": true,
+  "rebuild_GLB_sha256": "c487e99304f3b11984d174fd52b34f91342eed2b574c74e167e94b232ba8e603",
+  "source_file_sha256": {
+    "tools/v6/dance/apply_round268.py": "bef9ca6d8bd94153c40239ea8d4923426e629673d3d08257861d1cfafbd7d869",
+    "tools/v6/dance/build_starlight_step.py": "17e41a1a8c7d93c03366d19563a08443201baa7c0f4199442133ce01da5116ad",
+    "tools/v6/dance/choreography.py": "b5acd8dfb334711a8abbd9e917f73f77a7b14e24e6743038efe3a0c5c4d16c51",
+    "tools/v6/dance/export_starlight_glb.py": "60782073a793e04ce19a60ace06bb701cfb3373dfc627cc530faa21031d8d518",
+    "tools/v6/dance/motion_clearance.py": "c707584069f69844363cf1c7be54afc4fe7eefebb31481b34360cb75c66ee245",
+    "tools/v6/dance/render_native_dance.py": "72110f56188be1af16c00226d77fbfa026c67bfcb16978288e900dd4d2dd86dd",
+    "tools/v6/dance/test_choreography.py": "11a4b68a0daf7a5604069591e0ec714328e0c3e753a03c855df061657b5f11bc",
+    "tools/v6/dance/test_dance_pose.py": "e0247ab8a8baa201b58c167c8583848fd55eca21d83629ad27c88554b320c0ef",
+    "tools/v6/dance/verify_round268.py": "76f29fc88872192447af85811f53f485af33b8b452226c91c65575f27cfff8b3",
+    "tools/v6/dance/verify_stance.py": "3509bd51448bde0e3a3ed7c695f382478cf8ab3bdfe1a773a05cd8cc4a4403a1",
+    "tools/v6/dance/README.md": "f6b35ea16cbe26cdf1b9fbfcdfaa7489410fbbaa42e97c7004bdfc963af92db1"
+  }
+}

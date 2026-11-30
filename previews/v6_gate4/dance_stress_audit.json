@@ -1,0 +1,329 @@
+{
+  "schema": "suzu_v6_gate4a_peak_board_v1",
+  "image": "dance_stress_audit.png",
+  "sha256": "2f832d22fb47943776553a8bf03a6c0529ff8b0f932d18ed63b92a5d90ed0d0e",
+  "dimensions": [
+    2320,
+    3384
+  ],
+  "sourced_from_actual_GLB": "c487e99304f3b11984d174fd52b34f91342eed2b574c74e167e94b232ba8e603",
+  "nonfinal_wip": false,
+  "independently_resought_and_rendered": true,
+  "peak_pose_fingerprints_match_main_media": true,
+  "capture_manifest_sha256": "8625fb79ae1e909e9048c3167c54576e8257c01f85c94c7f271c8587d8b773ef",
+  "main_capture_manifest_sha256": "c5906ddc0e6cfe14021e7a2cae4bd01f6cf0820c740db6410100de0cfc7d32b2",
+  "panels": [
+    {
+      "frame": 26,
+      "view": "left45",
+      "title": "启幕 · 侧身点步",
+      "note": "两腿分工与指尖星光起势",
+      "source_sha256": "434ce362fc1a25a5562f555ee8a739fddd5148637162a59050b7b94b9abc9db9",
+      "pose_digest": "fd8b88fd82542c72b731b5c7d1cf2b0b50bd663ddec89bbeaf7835bc4d721211",
+      "original_pixels": [
+        1920,
+        1080
+      ],
+      "crop_ltrb_exclusive": [
+        360,
+        25,
+        1560,
+        1050
+      ],
+      "output_xywh": [
+        52,
+        216,
+        720,
+        615
+      ],
+      "source_elapsed": "13/15",
+      "source_native_blender_frame": 27
+    },
+    {
+      "frame": 53,
+      "view": "front",
+      "title": "第一乐句 · 重心换边",
+      "note": "脚底、骨盆、反向换肩与手腕",
+      "source_sha256": "c21db62d316e9d13707fff9720a31975dbd6a40a4b0e07fbcda591acdefe3816",
+      "pose_digest": "97110e51e779c09e4362491b334d760519120e546b85f81c5f626af1199c8c6e",
+      "original_pixels": [
+        1920,
+        1080
+      ],
+      "crop_ltrb_exclusive": [
+        360,
+        25,
+        1560,
+        1050
+      ],
+      "output_xywh": [
+        800,
+        216,
+        720,
+        615
+      ],
+      "source_elapsed": "53/30",
+      "source_native_blender_frame": 54
+    },
+    {
+      "frame": 89,
+      "view": "back",
+      "title": "弹性回落 · 看背部开肩",
+      "note": "真实固定后机验证下肢弹性",
+      "source_sha256": "67f50b11c3bd984f5da05aabde7597c9771cce1386b68a3a91fd8237c8312c17",
+      "pose_digest": "2987cdfff0c400bf7e6781f958245ff6e683b8c7a1b50de86d3ec6823e59b36f",
+      "original_pixels": [
+        1920,
+        1080
+      ],
+      "crop_ltrb_exclusive": [
+        360,
+        25,
+        1560,
+        1050
+      ],
+      "output_xywh": [
+        1548,
+        216,
+        720,
+        615
+      ],
+      "source_elapsed": "89/30",
+      "source_native_blender_frame": 90
+    },
+    {
+      "frame": 145,
+      "view": "front",
+      "title": "侧步变化 · Wink",
+      "note": "看一眼微闭、鞋尖角度与支撑",
+      "source_sha256": "eaaec0e729d45285b186c55a946e198308f34c09d31bfc409590a243280e91ec",
+      "pose_digest": "db1459baad3ef6b0e6c7dd0780d2900596445e2f32787106261a97da5f9be365",
+      "original_pixels": [
+        1920,
+        1080
+      ],
+      "crop_ltrb_exclusive": [
+        360,
+        25,
+        1560,
+        1050
+      ],
+      "output_xywh": [
+        52,
+        985,
+        720,
+        615
+      ],
+      "source_elapsed": "29/6",
+      "source_native_blender_frame": 146
+    },
+    {
+      "frame": 177,
+      "view": "left90",
+      "title": "高举左臂 · 发袖避让峰",
+      "note": "R26.8 真侧面 90° 新避让",
+      "source_sha256": "31ad5eeb7ed409483b0c28382c5c11079afcbc064b56dbcae0ef0c820b15d343",
+      "pose_digest": "d9c0760c84e6840938632a10d34c9924cdfa11a3a4d4db79bce2113afb1bcbc6",
+      "original_pixels": [
+        1920,
+        1080
+      ],
+      "crop_ltrb_exclusive": [
+        360,
+        25,
+        1560,
+        1050
+      ],
+      "output_xywh": [
+        800,
+        985,
+        720,
+        615
+      ],
+      "source_elapsed": "59/10",
+      "source_native_blender_frame": 178
+    },
+    {
+      "frame": 190,
+      "view": "left45",
+      "title": "放臂过渡 · 波浪回落",
+      "note": "发梢滞后与袖口仍有净空",
+      "source_sha256": "348aebb96ea3f7f4b2d9868be86528f7852e4250b66bd6bc11f1608d44decca2",
+      "pose_digest": "74a5012b5edfa787cf51339326218793d6b6037089b7da7dbedc72e84d1cd929",
+      "original_pixels": [
+        1920,
+        1080
+      ],
+      "crop_ltrb_exclusive": [
+        360,
+        25,
+        1560,
+        1050
+      ],
+      "output_xywh": [
+        1548,
+        985,
+        720,
+        615
+      ],
+      "source_elapsed": "19/3",
+      "source_native_blender_frame": 191
+    },
+    {
+      "frame": 232,
+      "view": "left90",
+      "title": "旋转起势 · 近身收臂",
+      "note": "侧面看腰胯先行与角动量收紧",
+      "source_sha256": "eb0087162bddc156b1f82f4268f2bd92c8becc17678916d75bac2283490459c0",
+      "pose_digest": "d6275bab5e9abd5b408a0df27ac7da71a1f40fc3f21c921ffdb3151bff0fb235",
+      "original_pixels": [
+        1920,
+        1080
+      ],
+      "crop_ltrb_exclusive": [
+        360,
+        25,
+        1560,
+        1050
+      ],
+      "output_xywh": [
+        52,
+        1754,
+        720,
+        615
+      ],
+      "source_elapsed": "116/15",
+      "source_native_blender_frame": 233
+    },
+    {
+      "frame": 273,
+      "view": "front",
+      "title": "一圈中段 · 真身背面",
+      "note": "正摄不换位，背膝与双鞋全露",
+      "source_sha256": "2d8aa61c70ff2b1ce86dea952eb3c58c344c691d262e1ba6a874704c5da18578",
+      "pose_digest": "be68dc9cb889ffa686eb2643b2dbeeb36053f67976eebeae6897ec25817296b2",
+      "original_pixels": [
+        1920,
+        1080
+      ],
+      "crop_ltrb_exclusive": [
+        360,
+        25,
+        1560,
+        1050
+      ],
+      "output_xywh": [
+        800,
+        1754,
+        720,
+        615
+      ],
+      "source_elapsed": "91/10",
+      "source_native_blender_frame": 274
+    },
+    {
+      "frame": 280,
+      "view": "left45",
+      "title": "转身换脚 · 发摆裙翼",
+      "note": "裙下前后深度和离心弧",
+      "source_sha256": "ac62160acb091ba34d434c9d0d40ae43928197fcad780221bfc18934434ef7b1",
+      "pose_digest": "3ee5bbf9075641d855f26010ccb86177496262eb63bc879febd84edf4c62fda6",
+      "original_pixels": [
+        1920,
+        1080
+      ],
+      "crop_ltrb_exclusive": [
+        360,
+        25,
+        1560,
+        1050
+      ],
+      "output_xywh": [
+        1548,
+        1754,
+        720,
+        615
+      ],
+      "source_elapsed": "28/3",
+      "source_native_blender_frame": 281
+    },
+    {
+      "frame": 309,
+      "view": "front",
+      "title": "后段展开 · 承重膝归正",
+      "note": "R26.8 画面右鞋脚底原地锁定",
+      "source_sha256": "2fc35ed01c23012f0064ce5d7187b2053ce7cb03df7587d3e4da8e016f930a63",
+      "pose_digest": "0509f7407db43e7411ce482e28acfbb07f03d286997017b3d461dc8b93948f17",
+      "original_pixels": [
+        1920,
+        1080
+      ],
+      "crop_ltrb_exclusive": [
+        360,
+        25,
+        1560,
+        1050
+      ],
+      "output_xywh": [
+        52,
+        2523,
+        720,
+        615
+      ],
+      "source_elapsed": "103/10",
+      "source_native_blender_frame": 310
+    },
+    {
+      "frame": 387,
+      "view": "back",
+      "title": "尾句轻踏 · 百褶裙高应力",
+      "note": "真后机验证弹膝与安稳裙边",
+      "source_sha256": "525d123baf934eeab8601fc4adb5447ab070711bdaad32bd7262aa09b8d94941",
+      "pose_digest": "ba777449307b53c0a17dc8a6958c4cc36f4e324fb54c38173215d9324a904860",
+      "original_pixels": [
+        1920,
+        1080
+      ],
+      "crop_ltrb_exclusive": [
+        360,
+        25,
+        1560,
+        1050
+      ],
+      "output_xywh": [
+        800,
+        2523,
+        720,
+        615
+      ],
+      "source_elapsed": "129/10",
+      "source_native_blender_frame": 388
+    },
+    {
+      "frame": 442,
+      "view": "front",
+      "title": "星光定格 · 颊边 V 手",
+      "note": "单腿承重、点脚、歪头及微笑",
+      "source_sha256": "313619d4ce952104a825be8c25ee54e9ab19d5d877421346ce359552d923ca87",
+      "pose_digest": "79aecb47b0683145d70076e75e786e36e7f3c04edfe151597a976373faa16512",
+      "original_pixels": [
+        1920,
+        1080
+      ],
+      "crop_ltrb_exclusive": [
+        360,
+        25,
+        1560,
+        1050
+      ],
+      "output_xywh": [
+        1548,
+        2523,
+        720,
+        615
+      ],
+      "source_elapsed": "221/15",
+      "source_native_blender_frame": 443
+    }
+  ]
+}

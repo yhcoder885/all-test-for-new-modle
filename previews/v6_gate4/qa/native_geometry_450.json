@@ -1,0 +1,161 @@
+{
+  "schema": "suzu_stage4a_G_native_geometric_verdict",
+  "source_blend_sha256": "6bb618ce8372daab8ddc7e0b908ec8d9822569be8f5281173ed066dbeaef6ad0",
+  "actual_full_geometry_checked_frame_count": 450,
+  "source_scope_checked_against_original_WIP_B_exact": true,
+  "raw_native_geometry_schema_sha256": "36be692ad140b99a02591f16c3aaecbe55b1bb1be11dd50ce83fe7386886d20a",
+  "hair_jacket_or_hands_skin_below_sock_shoes_and_skirt": {
+    "hair_vs_jacket": 0,
+    "hair_vs_hands": 0,
+    "arms_vs_jacket": 450,
+    "leg_vs_skirt": 0,
+    "opposed_solid_mary_janes": 0,
+    "leg_vs_left_sock_below_opening": 0,
+    "leg_vs_right_sock_below_opening": 0
+  },
+  "skin_to_sleeve_internal_join_clusters": {
+    "number": 1615,
+    "max_center_to_true_wrist_distance_mm": 24.546459178674034
+  },
+  "at_least_one_actual_shoe_ground_z_mm_min_max": [
+    -0.12831389904022217,
+    0.09497255086898804
+  ],
+  "double_elevated_over_one_mm_frames": [],
+  "flat_unchanging_authored_anchor_groups_actual_lowest_sole_cluster_1_5mm_xy_witness": {
+    "L": {
+      "held_windows": [
+        {
+          "frames": [
+            1,
+            38
+          ],
+          "foot_bottom_actual_xy_max_excursion_mm": 0.752357402268324
+        },
+        {
+          "frames": [
+            71,
+            127
+          ],
+          "foot_bottom_actual_xy_max_excursion_mm": 0.6540402247907185
+        },
+        {
+          "frames": [
+            171,
+            212
+          ],
+          "foot_bottom_actual_xy_max_excursion_mm": 0.7034045515041737
+        },
+        {
+          "frames": [
+            339,
+            381
+          ],
+          "foot_bottom_actual_xy_max_excursion_mm": 0.5390198604905251
+        },
+        {
+          "frames": [
+            409,
+            433
+          ],
+          "foot_bottom_actual_xy_max_excursion_mm": 1.9675814039766333
+        }
+      ],
+      "frame_count": 205,
+      "worst_geometric_contact_center_excursion_mm": 1.9675814039766333
+    },
+    "R": {
+      "held_windows": [
+        {
+          "frames": [
+            1,
+            12
+          ],
+          "foot_bottom_actual_xy_max_excursion_mm": 0.6850362997617327
+        },
+        {
+          "frames": [
+            38,
+            73
+          ],
+          "foot_bottom_actual_xy_max_excursion_mm": 0.44784882162532347
+        },
+        {
+          "frames": [
+            100,
+            105
+          ],
+          "foot_bottom_actual_xy_max_excursion_mm": 0.3423873823279359
+        },
+        {
+          "frames": [
+            123,
+            176
+          ],
+          "foot_bottom_actual_xy_max_excursion_mm": 0.6129958480459853
+        },
+        {
+          "frames": [
+            194,
+            199
+          ],
+          "foot_bottom_actual_xy_max_excursion_mm": 0.47024014121569047
+        },
+        {
+          "frames": [
+            212,
+            224
+          ],
+          "foot_bottom_actual_xy_max_excursion_mm": 0.2755241147581959
+        },
+        {
+          "frames": [
+            344,
+            351
+          ],
+          "foot_bottom_actual_xy_max_excursion_mm": 0.2898508912229603
+        },
+        {
+          "frames": [
+            379,
+            410
+          ],
+          "foot_bottom_actual_xy_max_excursion_mm": 0.3415249076735445
+        },
+        {
+          "frames": [
+            434,
+            450
+          ],
+          "foot_bottom_actual_xy_max_excursion_mm": 2.251280891194254
+        }
+      ],
+      "frame_count": 184,
+      "worst_geometric_contact_center_excursion_mm": 2.251280891194254
+    }
+  },
+  "F274_unchanged_pose_pipeline_control": {
+    "front": {
+      "B_source_rgb_PNG_sha256": "2d8aa61c70ff2b1ce86dea952eb3c58c344c691d262e1ba6a874704c5da18578",
+      "G_source_rgb_PNG_sha256": "2d8aa61c70ff2b1ce86dea952eb3c58c344c691d262e1ba6a874704c5da18578",
+      "1280x720_not_used": true,
+      "changed_full_1080p_pixels": 0,
+      "max_rgb_code_delta": 0,
+      "xyz_changes_bbox_native_px": null
+    },
+    "multi": {
+      "B_source_rgb_PNG_sha256": "4b5c95c9481e8d96bc953efa3d6032bf64761f5528f6febb94380596be2ae862",
+      "G_source_rgb_PNG_sha256": "9dfa69a9d69b989ccdbf70be1188719c7fb1badaa21e4433bba0de217a7f9abc",
+      "1280x720_not_used": true,
+      "changed_full_1080p_pixels": 37,
+      "max_rgb_code_delta": 6,
+      "xyz_changes_bbox_native_px": [
+        1431,
+        643,
+        1459,
+        650
+      ]
+    }
+  },
+  "continuity_not_a_stage4b_approval": true
+}

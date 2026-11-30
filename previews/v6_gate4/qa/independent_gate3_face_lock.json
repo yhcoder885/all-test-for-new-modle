@@ -1,0 +1,36 @@
+{
+  "from_gate3_approved_blend": "9cab3333a6a69f4fd3e6d9f3e26d9f101716878b9ea095194f0a949a7787277d",
+  "onto_stage4a_blend": "6bb618ce8372daab8ddc7e0b908ec8d9822569be8f5281173ed066dbeaef6ad0",
+  "by_component_exact": {
+    "face_data_uv_topology_weights_and_58_native_vectors": true,
+    "rig_binding": true,
+    "all_packed_images": true,
+    "face_vertices": true,
+    "face_key_count": true,
+    "rig_bones": true
+  },
+  "actual_frozen_components": {
+    "face_data_uv_topology_weights_and_58_native_vectors": "61f0f6188d54c5e3798eb5f5c4d24ada6e6079a2b7eb9d5b24088be27de64b15",
+    "rig_binding": "994858a6d57b095bb9dd46936a63d30a4aa9dd58fd93369610c22949bd4a2b64",
+    "all_packed_images": {
+      "09.png": "9fcc097f6619ecbe128dad4929ce68d6ce2965e6e79c4bf7ead2873610b0ed53",
+      "_01": "c269010c9bb6057e65198cc667117ec5bd551aafcc286aabc5aabc9d0031c2d5",
+      "_10": "e110a103c17725f64e660785b4727ae9a3e99562a52d77c53cefdc7a0cfdbf3e",
+      "_13": "6f8091cb29ea9f86e5a4df816948b61f59e486dafdc8aa02b0e97eb94922b1ba",
+      "_14": "aff94f649c0b8ea13c34d1a9d1348d5ce1b8f31ba4b332c138e1027f230f1443",
+      "_15": "c7902ae0935e9018be85ee09a4c941e6275299927725308e7cf66ee947d2912d",
+      "_16": "0d2039357078554503113659e6bd68648f002f2c0a5efa883c01260c1badb748",
+      "_17": "ffb33d4e10a1135c27c9f864544cdb399eafd2145d651d673a811759c87d5313",
+      "EyeHighlight_UV_2K.png": "18dd785f89d9b1d7285ef4e3ec0a9c503df6d7e5bd86a7659e0ba7fd3b05f9b5",
+      "EyeIris_UV_2K.png": "26451ab900dc15687ea06462849630a92ca0caabfa8f34b3a73d1a47e44cb297",
+      "EyeWhite_UV_2K.png": "c40c513055a8f1b997a5573e7d3cdd6b6c5a99d4ea7f099b92521fde1a528c34",
+      "Face_00_SKIN_UV_2K.png": "a19c937f0fa15093fa240a7b3a5028a98348192d77157650dd6ddd2642879bf4",
+      "FaceBrow_UV_2K.png": "9b539693dd6fdfd8d5046327eecbf7f4e12ebf4ba81b3f71a88f9aa519b1f2c6",
+      "FaceEyelash_UV_2K.png": "991ac6018b4abd2f970a9200c3b271a86cc4e8b5fd04518aa2fbe901fa3f8ccb",
+      "FaceEyeline_UV_2K.png": "7b94d9d327b6e7557e8a7ee27b15e9bb728905df955136d6c55040fa7611326c"
+    },
+    "face_vertices": 4167,
+    "face_key_count": 58,
+    "rig_bones": 186
+  }
+}

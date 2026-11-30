@@ -1,0 +1,758 @@
+{
+  "schema": "suzu_v6_gate4a_r268_f_to_g_scope",
+  "reviewed_WIP_B_native_sha256": "43cc3c10dc7f22db5ca1d296ac9e328e004918bb893de4d447570a07ec4bca65",
+  "candidate_native_sha256": "6bb618ce8372daab8ddc7e0b908ec8d9822569be8f5281173ed066dbeaef6ad0",
+  "body_armature_rest_exact": true,
+  "mesh_rest_coordinates_topology_weights_uv_material_assignment_and_58_shape_vectors_changed": [],
+  "all_packed_texture_bytes_changed": [],
+  "full_face_key_animation_max_weight_difference": 0.0,
+  "raw_pose_matrix_max_difference": 0.09227649122476578,
+  "unscoped_pose_frames_by_bone": {},
+  "native_frames_compared": 450,
+  "changed_pose_bones": {
+    "J_Bip_L_Foot": {
+      "frames": [
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316
+      ],
+      "max_local_rotation_difference_deg": 2.1776015016173367,
+      "max_at_frame": 310,
+      "max_matrix_element_difference": 0.035538919270038605,
+      "group": "knee"
+    },
+    "J_Bip_L_LowerLeg": {
+      "frames": [
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316
+      ],
+      "max_local_rotation_difference_deg": 4.612311277548359,
+      "max_at_frame": 310,
+      "max_matrix_element_difference": 0.07543779909610748,
+      "group": "knee"
+    },
+    "J_Bip_L_UpperLeg": {
+      "frames": [
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316
+      ],
+      "max_local_rotation_difference_deg": 2.558039679397145,
+      "max_at_frame": 310,
+      "max_matrix_element_difference": 0.043588146567344666,
+      "group": "knee"
+    },
+    "J_Sec_Hair1_09": {
+      "frames": [
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194
+      ],
+      "max_local_rotation_difference_deg": 5.7199963795420254,
+      "max_at_frame": 178,
+      "max_matrix_element_difference": 0.09227649122476578,
+      "group": "hair"
+    },
+    "J_Sec_Hair1_10": {
+      "frames": [
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194
+      ],
+      "max_local_rotation_difference_deg": 4.839996001615876,
+      "max_at_frame": 178,
+      "max_matrix_element_difference": 0.078108049929142,
+      "group": "hair"
+    },
+    "J_Sec_Hair2_09": {
+      "frames": [
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194
+      ],
+      "max_local_rotation_difference_deg": 4.680004613347132,
+      "max_at_frame": 178,
+      "max_matrix_element_difference": 0.07515370845794678,
+      "group": "hair"
+    },
+    "J_Sec_Hair2_10": {
+      "frames": [
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194
+      ],
+      "max_local_rotation_difference_deg": 3.9600085311743607,
+      "max_at_frame": 178,
+      "max_matrix_element_difference": 0.06366966664791107,
+      "group": "hair"
+    },
+    "J_Sec_Hair5_09": {
+      "frames": [
+        190
+      ],
+      "max_local_rotation_difference_deg": 3.388814127555966e-05,
+      "max_at_frame": 190,
+      "max_matrix_element_difference": 5.811452865600586e-07,
+      "group": "hair"
+    },
+    "J_Sec_L_SkirtBack_01": {
+      "frames": [
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316
+      ],
+      "max_local_rotation_difference_deg": 2.5580392039635274,
+      "max_at_frame": 310,
+      "max_matrix_element_difference": 0.0432395339012146,
+      "group": "knee"
+    },
+    "J_Sec_L_SkirtFront_01": {
+      "frames": [
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316
+      ],
+      "max_local_rotation_difference_deg": 2.5580409913236597,
+      "max_at_frame": 310,
+      "max_matrix_element_difference": 0.04332682490348816,
+      "group": "knee"
+    },
+    "J_Sec_L_SkirtSide_01": {
+      "frames": [
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316
+      ],
+      "max_local_rotation_difference_deg": 2.5580387849242574,
+      "max_at_frame": 310,
+      "max_matrix_element_difference": 0.043330904096364975,
+      "group": "knee"
+    }
+  },
+  "world_stability_of_support_foot_toe_and_three_skirt_roots_all450": {
+    "J_Bip_L_Foot": {
+      "max_abs_full_matrix_component_difference": 2.384185791015625e-07,
+      "maximum_world_position_shift_mm": 0.00023888378927949816
+    },
+    "J_Bip_L_ToeBase": {
+      "max_abs_full_matrix_component_difference": 2.4586915969848633e-07,
+      "maximum_world_position_shift_mm": 0.00024632029817439616
+    },
+    "J_Sec_L_SkirtBack_01": {
+      "max_abs_full_matrix_component_difference": 1.7881393432617188e-07,
+      "maximum_world_position_shift_mm": 0.00018326005374547094
+    },
+    "J_Sec_L_SkirtFront_01": {
+      "max_abs_full_matrix_component_difference": 1.1920928955078125e-07,
+      "maximum_world_position_shift_mm": 0.00013270611816551536
+    },
+    "J_Sec_L_SkirtSide_01": {
+      "max_abs_full_matrix_component_difference": 1.7881393432617188e-07,
+      "maximum_world_position_shift_mm": 0.00018685961549635977
+    }
+  },
+  "explicit_allowed_native_windows": {
+    "hair": [
+      165,
+      195
+    ],
+    "knee": [
+      306,
+      317
+    ]
+  },
+  "F_and_G_native_knee_to_toe_anchors": {
+    "reviewed_F": {
+      "295": {
+        "L": {
+          "signed_planar_knee_offset_from_shoe_toe_deg": -1.1639567195938072,
+          "signed_lateral_knee_from_shoe_axis_mm": -5.31327210297487,
+          "world_xyz_m": {
+            "ankle": [
+              -0.05821689963340759,
+              0.20257815718650818,
+              0.19151467084884644
+            ],
+            "knee": [
+              0.11103155463933945,
+              0.003152459394186735,
+              0.5379955172538757
+            ],
+            "toe": [
+              -0.004628688097000122,
+              0.14197474718093872,
+              0.09126754105091095
+            ]
+          }
+        },
+        "R": {
+          "signed_planar_knee_offset_from_shoe_toe_deg": 3.6697685928813812,
+          "signed_lateral_knee_from_shoe_axis_mm": 12.471873139192754,
+          "world_xyz_m": {
+            "ankle": [
+              -0.3141530156135559,
+              -0.13708427548408508,
+              0.10998687148094177
+            ],
+            "knee": [
+              -0.12339465320110321,
+              -0.17683230340480804,
+              0.4979248642921448
+            ],
+            "toe": [
+              -0.21314725279808044,
+              -0.16498175263404846,
+              0.03506341576576233
+            ]
+          }
+        }
+      },
+      "304": {
+        "L": {
+          "signed_planar_knee_offset_from_shoe_toe_deg": -11.220353960861821,
+          "signed_lateral_knee_from_shoe_axis_mm": -37.518554668688054,
+          "world_xyz_m": {
+            "ankle": [
+              -0.25997990369796753,
+              0.04718370735645294,
+              0.11441752314567566
+            ],
+            "knee": [
+              -0.08438301086425781,
+              0.12682975828647614,
+              0.5033735036849976
+            ],
+            "toe": [
+              -0.1756788194179535,
+              0.10757770389318466,
+              0.03799862414598465
+            ]
+          }
+        },
+        "R": {
+          "signed_planar_knee_offset_from_shoe_toe_deg": 14.67249284761358,
+          "signed_lateral_knee_from_shoe_axis_mm": 57.27700116396571,
+          "world_xyz_m": {
+            "ankle": [
+              -0.31406599283218384,
+              -0.1371086686849594,
+              0.1093950867652893
+            ],
+            "knee": [
+              -0.08795760571956635,
+              -0.14015795290470123,
+              0.47997596859931946
+            ],
+            "toe": [
+              -0.2128433883190155,
+              -0.16507582366466522,
+              0.03479094058275223
+            ]
+          }
+        }
+      },
+      "310": {
+        "L": {
+          "signed_planar_knee_offset_from_shoe_toe_deg": -15.33057651693166,
+          "signed_lateral_knee_from_shoe_axis_mm": -33.72863719149873,
+          "world_xyz_m": {
+            "ankle": [
+              -0.23036149144172668,
+              0.013575751334428787,
+              0.11615440249443054
+            ],
+            "knee": [
+              -0.12676583230495453,
+              0.08802514523267746,
+              0.5311119556427002
+            ],
+            "toe": [
+              -0.16622428596019745,
+              0.0928737074136734,
+              0.03746381402015686
+            ]
+          }
+        },
+        "R": {
+          "signed_planar_knee_offset_from_shoe_toe_deg": -0.3748718535196838,
+          "signed_lateral_knee_from_shoe_axis_mm": -1.69334015362885,
+          "world_xyz_m": {
+            "ankle": [
+              -0.12175887078046799,
+              -0.10954330116510391,
+              0.1792146861553192
+            ],
+            "knee": [
+              0.13322092592716217,
+              -0.06516101956367493,
+              0.527754545211792
+            ],
+            "toe": [
+              -0.04027380049228668,
+              -0.09480992704629898,
+              0.08053810894489288
+            ]
+          }
+        }
+      },
+      "316": {
+        "L": {
+          "signed_planar_knee_offset_from_shoe_toe_deg": -7.026480821089975,
+          "signed_lateral_knee_from_shoe_axis_mm": -15.196198381566202,
+          "world_xyz_m": {
+            "ankle": [
+              -0.1995725929737091,
+              -0.005411043763160706,
+              0.10954612493515015
+            ],
+            "knee": [
+              -0.13104790449142456,
+              0.09820462763309479,
+              0.5255181193351746
+            ],
+            "toe": [
+              -0.15280939638614655,
+              0.08858022838830948,
+              0.034894950687885284
+            ]
+          }
+        },
+        "R": {
+          "signed_planar_knee_offset_from_shoe_toe_deg": 0.5531098926854814,
+          "signed_lateral_knee_from_shoe_axis_mm": 1.0120354022888487,
+          "world_xyz_m": {
+            "ankle": [
+              0.07200499624013901,
+              -0.07188450545072556,
+              0.11232858896255493
+            ],
+            "knee": [
+              0.11004388332366943,
+              0.025807835161685944,
+              0.5336049795150757
+            ],
+            "toe": [
+              0.11073455959558487,
+              0.024810366332530975,
+              0.03653891384601593
+            ]
+          }
+        }
+      },
+      "325": {
+        "L": {
+          "signed_planar_knee_offset_from_shoe_toe_deg": 4.681212953534361,
+          "signed_lateral_knee_from_shoe_axis_mm": 16.039595466966084,
+          "world_xyz_m": {
+            "ankle": [
+              -0.17024637758731842,
+              -0.023297205567359924,
+              0.1688087284564972
+            ],
+            "knee": [
+              -0.16839179396629333,
+              0.17322950065135956,
+              0.5558983683586121
+            ],
+            "toe": [
+              -0.16224709153175354,
+              0.06422971934080124,
+              0.07463333010673523
+            ]
+          }
+        },
+        "R": {
+          "signed_planar_knee_offset_from_shoe_toe_deg": 9.35013628444049,
+          "signed_lateral_knee_from_shoe_axis_mm": 22.096947025348765,
+          "world_xyz_m": {
+            "ankle": [
+              0.10988450795412064,
+              -0.08344481140375137,
+              0.11253312230110168
+            ],
+            "knee": [
+              0.10518268495798111,
+              0.0524824783205986,
+              0.5248026847839355
+            ],
+            "toe": [
+              0.12317802757024765,
+              0.019344687461853027,
+              0.036037661135196686
+            ]
+          }
+        }
+      }
+    },
+    "candidate_G": {
+      "295": {
+        "L": {
+          "signed_planar_knee_offset_from_shoe_toe_deg": -1.1639567195938072,
+          "signed_lateral_knee_from_shoe_axis_mm": -5.31327210297487,
+          "world_xyz_m": {
+            "ankle": [
+              -0.05821689963340759,
+              0.20257815718650818,
+              0.19151467084884644
+            ],
+            "knee": [
+              0.11103155463933945,
+              0.003152459394186735,
+              0.5379955172538757
+            ],
+            "toe": [
+              -0.004628688097000122,
+              0.14197474718093872,
+              0.09126754105091095
+            ]
+          }
+        },
+        "R": {
+          "signed_planar_knee_offset_from_shoe_toe_deg": 3.6697685928813812,
+          "signed_lateral_knee_from_shoe_axis_mm": 12.471873139192754,
+          "world_xyz_m": {
+            "ankle": [
+              -0.3141530156135559,
+              -0.13708427548408508,
+              0.10998687148094177
+            ],
+            "knee": [
+              -0.12339465320110321,
+              -0.17683230340480804,
+              0.4979248642921448
+            ],
+            "toe": [
+              -0.21314725279808044,
+              -0.16498175263404846,
+              0.03506341576576233
+            ]
+          }
+        }
+      },
+      "304": {
+        "L": {
+          "signed_planar_knee_offset_from_shoe_toe_deg": -11.220353960861821,
+          "signed_lateral_knee_from_shoe_axis_mm": -37.518554668688054,
+          "world_xyz_m": {
+            "ankle": [
+              -0.25997990369796753,
+              0.04718370735645294,
+              0.11441752314567566
+            ],
+            "knee": [
+              -0.08438301086425781,
+              0.12682975828647614,
+              0.5033735036849976
+            ],
+            "toe": [
+              -0.1756788194179535,
+              0.10757770389318466,
+              0.03799862414598465
+            ]
+          }
+        },
+        "R": {
+          "signed_planar_knee_offset_from_shoe_toe_deg": 14.67249284761358,
+          "signed_lateral_knee_from_shoe_axis_mm": 57.27700116396571,
+          "world_xyz_m": {
+            "ankle": [
+              -0.31406599283218384,
+              -0.1371086686849594,
+              0.1093950867652893
+            ],
+            "knee": [
+              -0.08795760571956635,
+              -0.14015795290470123,
+              0.47997596859931946
+            ],
+            "toe": [
+              -0.2128433883190155,
+              -0.16507582366466522,
+              0.03479094058275223
+            ]
+          }
+        }
+      },
+      "310": {
+        "L": {
+          "signed_planar_knee_offset_from_shoe_toe_deg": -8.830580282393248,
+          "signed_lateral_knee_from_shoe_axis_mm": -18.294715798742494,
+          "world_xyz_m": {
+            "ankle": [
+              -0.23036155104637146,
+              0.013575665652751923,
+              0.11615440249443054
+            ],
+            "knee": [
+              -0.14208151400089264,
+              0.09363166987895966,
+              0.5336016416549683
+            ],
+            "toe": [
+              -0.16622434556484222,
+              0.09287363290786743,
+              0.037463828921318054
+            ]
+          }
+        },
+        "R": {
+          "signed_planar_knee_offset_from_shoe_toe_deg": -0.3748718535196838,
+          "signed_lateral_knee_from_shoe_axis_mm": -1.69334015362885,
+          "world_xyz_m": {
+            "ankle": [
+              -0.12175887078046799,
+              -0.10954330116510391,
+              0.1792146861553192
+            ],
+            "knee": [
+              0.13322092592716217,
+              -0.06516101956367493,
+              0.527754545211792
+            ],
+            "toe": [
+              -0.04027380049228668,
+              -0.09480992704629898,
+              0.08053810894489288
+            ]
+          }
+        }
+      },
+      "316": {
+        "L": {
+          "signed_planar_knee_offset_from_shoe_toe_deg": -6.666457664585926,
+          "signed_lateral_knee_from_shoe_axis_mm": -14.38589385942147,
+          "world_xyz_m": {
+            "ankle": [
+              -0.1995725780725479,
+              -0.005410805344581604,
+              0.10954612493515015
+            ],
+            "knee": [
+              -0.1318664252758026,
+              0.09837877005338669,
+              0.5256087779998779
+            ],
+            "toe": [
+              -0.15280938148498535,
+              0.08858047425746918,
+              0.034894950687885284
+            ]
+          }
+        },
+        "R": {
+          "signed_planar_knee_offset_from_shoe_toe_deg": 0.5531098926854814,
+          "signed_lateral_knee_from_shoe_axis_mm": 1.0120354022888487,
+          "world_xyz_m": {
+            "ankle": [
+              0.07200499624013901,
+              -0.07188450545072556,
+              0.11232858896255493
+            ],
+            "knee": [
+              0.11004388332366943,
+              0.025807835161685944,
+              0.5336049795150757
+            ],
+            "toe": [
+              0.11073455959558487,
+              0.024810366332530975,
+              0.03653891384601593
+            ]
+          }
+        }
+      },
+      "325": {
+        "L": {
+          "signed_planar_knee_offset_from_shoe_toe_deg": 4.681212953534361,
+          "signed_lateral_knee_from_shoe_axis_mm": 16.039595466966084,
+          "world_xyz_m": {
+            "ankle": [
+              -0.17024637758731842,
+              -0.023297205567359924,
+              0.1688087284564972
+            ],
+            "knee": [
+              -0.16839179396629333,
+              0.17322950065135956,
+              0.5558983683586121
+            ],
+            "toe": [
+              -0.16224709153175354,
+              0.06422971934080124,
+              0.07463333010673523
+            ]
+          }
+        },
+        "R": {
+          "signed_planar_knee_offset_from_shoe_toe_deg": 9.35013628444049,
+          "signed_lateral_knee_from_shoe_axis_mm": 22.096947025348765,
+          "world_xyz_m": {
+            "ankle": [
+              0.10988450795412064,
+              -0.08344481140375137,
+              0.11253312230110168
+            ],
+            "knee": [
+              0.10518268495798111,
+              0.0524824783205986,
+              0.5248026847839355
+            ],
+            "toe": [
+              0.12317802757024765,
+              0.019344687461853027,
+              0.036037661135196686
+            ]
+          }
+        }
+      }
+    }
+  },
+  "only_specified_pose_tweaks": true
+}

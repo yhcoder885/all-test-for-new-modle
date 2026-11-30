@@ -1,0 +1,19 @@
+{
+  "native_source_sha256": "6bb618ce8372daab8ddc7e0b908ec8d9822569be8f5281173ed066dbeaef6ad0",
+  "actual_GLB_sha256": "c487e99304f3b11984d174fd52b34f91342eed2b574c74e167e94b232ba8e603",
+  "active_single_portable_clip": "Suzu V6 | Starlight Step",
+  "legacy_clips_not_exported": true,
+  "zero_based_actual_render_samples": 450,
+  "time_domain_s": [
+    0.0,
+    15.0
+  ],
+  "actual_root_rotation_turn_degrees_during_phrase_3": 382.3305686824652,
+  "absolute_native_accessor_frame_origins": {
+    "1": 152,
+    "0": 1
+  },
+  "duration_endpoint_only_repeats_last_pose": true,
+  "total_native_channels": 153,
+  "native_skeleton_joints": 186
+}

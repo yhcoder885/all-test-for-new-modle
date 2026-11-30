@@ -1,0 +1,46 @@
+{
+  "schema": "suzu_r268_two_fixes_postview_source_crops",
+  "verified_wip_B_glb": "1f928a991b51415ce675105c4f24b200ef117199cfb31727ece33c915ae4e484",
+  "actual_G_glb": "c487e99304f3b11984d174fd52b34f91342eed2b574c74e167e94b232ba8e603",
+  "actual_board_sha": "466ef679800d4bc7c86edc960994c19dcf827c31e401bdeba5e32af9019863dc",
+  "crops": [
+    {
+      "key": "r268_hair",
+      "f": 178,
+      "angle": "左侧90°",
+      "op": "F178 · 发梢外带与左袖避让",
+      "note": "相同高臂姿势；链 09/10 峰值外甩合计各 10.4° / 8.8°",
+      "left": "wip_multi_0177.png",
+      "right": "dance_multi_0177.png",
+      "crop": [
+        300,
+        568,
+        732,
+        825
+      ],
+      "source_png_sha256": {
+        "left": "e7b4b66f11b831bb480ed0850275ec5e04a0bcbd1d2f89e6ba846de190115542",
+        "right": "da816d609e3ad7b04daee351bb511f565a20b6518bd2a05318bb34eb68d2d836"
+      }
+    },
+    {
+      "key": "r268_knee",
+      "f": 310,
+      "angle": "正面0°",
+      "op": "F310 · 画面右侧承重膝回正",
+      "note": "实际支撑鞋尖与踝位置固定；平面膝偏量 15.3° → 8.8°",
+      "left": "wip_peak_front_0309.png",
+      "right": "dance_front_0309.png",
+      "crop": [
+        620,
+        575,
+        1250,
+        1015
+      ],
+      "source_png_sha256": {
+        "left": "087a2d1fdaaad8a4cf7b49e10c94b1b5df13384d1b242c7c4257e3ee18ee0c38",
+        "right": "61319d636fd071bfc87ec5f7b49d00e91f95c0d1f4b3f615f5970a86ed7de06a"
+      }
+    }
+  ]
+}

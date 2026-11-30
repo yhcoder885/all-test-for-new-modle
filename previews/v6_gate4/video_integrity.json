@@ -1,0 +1,289 @@
+{
+  "schema": "suzu_v6_gate4a_media_qa_v1",
+  "nonfinal_fixture": false,
+  "result": "objective media and synchronization checks passed",
+  "glb_source_sha256": "c487e99304f3b11984d174fd52b34f91342eed2b574c74e167e94b232ba8e603",
+  "capture_manifest_sha256": "c5906ddc0e6cfe14021e7a2cae4bd01f6cf0820c740db6410100de0cfc7d32b2",
+  "front": {
+    "path": "dance_front_1080p.mp4",
+    "sha256": "0ab5fc27069929611278564c93e03874d17c5593739883ef329bde2a6ea6ec24",
+    "bytes": 7401578,
+    "width": 1920,
+    "height": 1080,
+    "frame_rate": "30/1",
+    "video_frames": 450,
+    "video_time_base": "1/15360",
+    "first_pts": 0,
+    "last_pts": 229888,
+    "duration_ts": 230400,
+    "exact_duration": "15",
+    "audio_streams": 0,
+    "codec": "h264",
+    "profile": "High",
+    "field_order": "progressive",
+    "pixel_format": "yuv420p",
+    "range": "tv",
+    "matrix": "bt709",
+    "transfer": "bt709",
+    "primaries": "bt709",
+    "all_frame_pts_and_durations_exact": true,
+    "strict_full_decode_ok": true,
+    "faststart": true,
+    "top_level_atoms": [
+      {
+        "atom": "ftyp",
+        "offset": 0,
+        "bytes": 32
+      },
+      {
+        "atom": "moov",
+        "offset": 32,
+        "bytes": 5294
+      },
+      {
+        "atom": "free",
+        "offset": 5326,
+        "bytes": 8
+      },
+      {
+        "atom": "mdat",
+        "offset": 5334,
+        "bytes": 7396244
+      }
+    ]
+  },
+  "multiangle": {
+    "path": "dance_multiangle_1080p.mp4",
+    "sha256": "986ed3aa1f310cac50f293aa351b3862445a632d4583887500938be7eb503579",
+    "bytes": 11352099,
+    "width": 1920,
+    "height": 1080,
+    "frame_rate": "30/1",
+    "video_frames": 450,
+    "video_time_base": "1/15360",
+    "first_pts": 0,
+    "last_pts": 229888,
+    "duration_ts": 230400,
+    "exact_duration": "15",
+    "audio_streams": 0,
+    "codec": "h264",
+    "profile": "High",
+    "field_order": "progressive",
+    "pixel_format": "yuv420p",
+    "range": "tv",
+    "matrix": "bt709",
+    "transfer": "bt709",
+    "primaries": "bt709",
+    "all_frame_pts_and_durations_exact": true,
+    "strict_full_decode_ok": true,
+    "faststart": true,
+    "top_level_atoms": [
+      {
+        "atom": "ftyp",
+        "offset": 0,
+        "bytes": 32
+      },
+      {
+        "atom": "moov",
+        "offset": 32,
+        "bytes": 5238
+      },
+      {
+        "atom": "free",
+        "offset": 5270,
+        "bytes": 8
+      },
+      {
+        "atom": "mdat",
+        "offset": 5278,
+        "bytes": 11346821
+      }
+    ]
+  },
+  "exact_source_pose_holds": [],
+  "independent_decoded_luma": {
+    "per_camera": {
+      "front": {
+        "minimum_border_downsample_px": 19,
+        "silhouette_pixel_count_downsampled": {
+          "min": 5420.0,
+          "median": 6970.0,
+          "max": 7471.0
+        },
+        "minimum_left_top_right_bottom_margin": [
+          149,
+          19,
+          159,
+          23
+        ],
+        "figure_height_fraction_of_fixed_viewport": {
+          "min": 0.8,
+          "median": 0.8296296296296296,
+          "max": 0.8407407407407408
+        },
+        "frames_with_dark_silhouette_below_80_percent": [],
+        "frames_with_dark_silhouette_over_85_percent": [],
+        "bytes_identical_to_previous_after_luma_downsampling": [],
+        "adjacent_pixels_changing_by_over_4_y": {
+          "min": 727.0,
+          "median": 3728.0,
+          "max": 6375.0
+        }
+      },
+      "left45": {
+        "minimum_border_downsample_px": 19,
+        "silhouette_pixel_count_downsampled": {
+          "min": 5768.0,
+          "median": 7072.5,
+          "max": 7500.0
+        },
+        "minimum_left_top_right_bottom_margin": [
+          168,
+          19,
+          170,
+          23
+        ],
+        "figure_height_fraction_of_fixed_viewport": {
+          "min": 0.8037037037037037,
+          "median": 0.8296296296296296,
+          "max": 0.8444444444444444
+        },
+        "frames_with_dark_silhouette_below_80_percent": [],
+        "frames_with_dark_silhouette_over_85_percent": [],
+        "bytes_identical_to_previous_after_luma_downsampling": [],
+        "adjacent_pixels_changing_by_over_4_y": {
+          "min": 1262.0,
+          "median": 4009.0,
+          "max": 6752.0
+        }
+      },
+      "left90": {
+        "minimum_border_downsample_px": 19,
+        "silhouette_pixel_count_downsampled": {
+          "min": 4958.0,
+          "median": 6062.5,
+          "max": 7193.0
+        },
+        "minimum_left_top_right_bottom_margin": [
+          180,
+          19,
+          149,
+          23
+        ],
+        "figure_height_fraction_of_fixed_viewport": {
+          "min": 0.8,
+          "median": 0.825925925925926,
+          "max": 0.8407407407407408
+        },
+        "frames_with_dark_silhouette_below_80_percent": [],
+        "frames_with_dark_silhouette_over_85_percent": [],
+        "bytes_identical_to_previous_after_luma_downsampling": [],
+        "adjacent_pixels_changing_by_over_4_y": {
+          "min": 1330.0,
+          "median": 3132.0,
+          "max": 6317.0
+        }
+      },
+      "back": {
+        "minimum_border_downsample_px": 20,
+        "silhouette_pixel_count_downsampled": {
+          "min": 5316.0,
+          "median": 5625.0,
+          "max": 6785.0
+        },
+        "minimum_left_top_right_bottom_margin": [
+          157,
+          20,
+          146,
+          20
+        ],
+        "figure_height_fraction_of_fixed_viewport": {
+          "min": 0.8037037037037037,
+          "median": 0.837037037037037,
+          "max": 0.8481481481481481
+        },
+        "frames_with_dark_silhouette_below_80_percent": [],
+        "frames_with_dark_silhouette_over_85_percent": [],
+        "bytes_identical_to_previous_after_luma_downsampling": [],
+        "adjacent_pixels_changing_by_over_4_y": {
+          "min": 1354.0,
+          "median": 3987.0,
+          "max": 6739.0
+        }
+      }
+    },
+    "normalized_foreground_mask_difference_from_front": {
+      "left45": {
+        "min": 0.4482351552355094,
+        "median": 0.5355460767318804,
+        "max": 0.6240703177822853
+      },
+      "left90": {
+        "min": 0.5302730074856892,
+        "median": 0.6449382140490143,
+        "max": 0.802861406126569
+      },
+      "back": {
+        "min": 0.4552482183838628,
+        "median": 0.7133206921097262,
+        "max": 0.9289551204297348
+      }
+    },
+    "native_front_vs_top_left_tile": {
+      "paired_active_mae": {
+        "min": 0.4568173727305091,
+        "median": 0.6712850324517039,
+        "max": 0.7464099216710183
+      },
+      "most_different_frames": [
+        311,
+        313,
+        279,
+        295,
+        276
+      ],
+      "lag_separation": {
+        "same_beats_next": {
+          "eligible_moving_pairs": 443,
+          "same_wins": 443,
+          "fraction": 1.0
+        },
+        "same_beats_previous": {
+          "eligible_moving_pairs": 443,
+          "same_wins": 443,
+          "fraction": 1.0
+        },
+        "wrong_next_active_mae": {
+          "min": 1.027344799785004,
+          "median": 7.884503811644066,
+          "max": 22.75203105902653
+        },
+        "wrong_previous_active_mae": {
+          "min": 1.033351228023084,
+          "median": 7.896644986798893,
+          "max": 22.77537641380304
+        }
+      }
+    },
+    "notes": "Independent decode at 480×270 per view. Foreground mask ignores fixed titles/rules; scale comparison is luminance, not a pose or collison verdict."
+  },
+  "native_glb_playback_binding": {
+    "compared_frame_count": 450,
+    "joint_witnesses_per_frame": 13,
+    "face_morphs_per_frame": 10,
+    "max_joint_error_mm": 0.0021104452106998524,
+    "max_joint_error_probe": {
+      "frame": 248,
+      "joint": "R_ToeBase"
+    },
+    "median_joint_error_mm": 6.883869916741108e-05,
+    "max_morph_weight_error": 5.488311553891734e-06,
+    "max_morph_error_probe": {
+      "frame": 419,
+      "native_morph": "Fcl_EYE_Close"
+    },
+    "native_witness_sha256": "e6330dcee8abb4b2fad969da8bd8d81ab2f9e2179653ae3b945d1ad6b4320532",
+    "source_blend_sha256": "6bb618ce8372daab8ddc7e0b908ec8d9822569be8f5281173ed066dbeaef6ad0"
+  },
+  "technical_not_artistic_signoff": true
+}
