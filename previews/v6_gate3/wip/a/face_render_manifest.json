@@ -1,0 +1,430 @@
+{
+  "asset_name": "suzu_v6_gate3.blend",
+  "input_blend_sha256": "0da1ccbbe0aa62d52b35d61bf99b8dee94e3d2436e26e6052659312537222e1b",
+  "frame": 1,
+  "renderer": "Cycles",
+  "samples": 32,
+  "blender_version": "4.3.2",
+  "studio": {
+    "softboxes_xyz_W_diameter_m": [
+      [
+        -3.0,
+        4.0,
+        5.0,
+        425.0,
+        5.0
+      ],
+      [
+        3.0,
+        3.2,
+        3.6,
+        245.0,
+        4.5
+      ],
+      [
+        2.2,
+        -4.0,
+        4.7,
+        435.0,
+        5.0
+      ],
+      [
+        -3.0,
+        -3.3,
+        3.5,
+        245.0,
+        4.5
+      ]
+    ],
+    "other_lights_hidden_in_audit_memory_only": [],
+    "fixed_view_transform": "Standard",
+    "exposure": 0.0,
+    "gamma": 1.0
+  },
+  "preserved_source_bytes_without_saving": true,
+  "geometry_anchors_actual": {
+    "main_hair_crown_ink": {
+      "object": "V6 Ink | Crown | fitted directional scalp with ear coverage",
+      "raw_world_z_m": 1.6280640363693237
+    },
+    "chin_outline": {
+      "object": "V5 warm lower face silhouette",
+      "raw_world_z_m": 1.34879732131958
+    }
+  },
+  "camera_lock": {
+    "pixel_size": [
+      420,
+      450
+    ],
+    "world_center_xyz_m": [
+      0.0,
+      0.0,
+      1.48284516
+    ],
+    "world_span_m_vertical": 0.5026805996894836,
+    "world_span_m_horizontal": 0.4691685736179352,
+    "px_per_m_xy": [
+      895.200624289948,
+      895.2006508267366
+    ],
+    "anchors_y": [
+      95,
+      345
+    ],
+    "anchors_world_z_m": [
+      1.628064,
+      1.348797
+    ],
+    "hair_crown_reference_excludes_signature_flyaway": true,
+    "centerline_not_from_eye_pupils": true,
+    "height_locked_from_approved_Gate2_world_axes": true
+  },
+  "captures": {
+    "neutral_front": {
+      "filename": "neutral_front.png",
+      "sha256": "e29f8308acb1cdfddc8cd8fdc41db98bef5e1b02bb45ea75a83cead2bcd76158",
+      "native_active_morphs": {},
+      "cardinal_axis_from_subject": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "projection": "ORTHOGRAPHIC",
+      "camera_to_world_matrix": [
+        [
+          -1.0,
+          -1.5099580252808664e-07,
+          1.1399865765455465e-14,
+          0.0
+        ],
+        [
+          0.0,
+          7.549790126404332e-08,
+          1.0,
+          5.0
+        ],
+        [
+          -1.5099580252808664e-07,
+          1.0,
+          -7.549790126404332e-08,
+          1.4828451871871948
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "neutral_left_3q": {
+      "filename": "neutral_left_3q.png",
+      "sha256": "b81b1c8e1bfb8237e7f28bfb8e969b3de36adc95e4580383d58f77273ae879a9",
+      "native_active_morphs": {},
+      "cardinal_axis_from_subject": [
+        -0.7071067811865476,
+        0.7071067811865476,
+        0.0
+      ],
+      "projection": "ORTHOGRAPHIC",
+      "camera_to_world_matrix": [
+        [
+          -0.7071067690849304,
+          4.696859434716316e-08,
+          -0.7071067690849304,
+          -3.535533905029297
+        ],
+        [
+          -0.7071067690849304,
+          1.0878583367457395e-07,
+          0.7071067690849304,
+          3.535533905029297
+        ],
+        [
+          1.1013501222123523e-07,
+          1.0,
+          -4.371138828673793e-08,
+          1.4828451871871948
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "neutral_left": {
+      "filename": "neutral_left.png",
+      "sha256": "af1dce28bcca03c6f4578ab3d7d15dda78c4f3cd873906991cb08b0a15e0bfbb",
+      "native_active_morphs": {},
+      "cardinal_axis_from_subject": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "projection": "ORTHOGRAPHIC",
+      "camera_to_world_matrix": [
+        [
+          -4.371138828673793e-08,
+          -4.371138828673793e-08,
+          -1.0,
+          -5.0
+        ],
+        [
+          -1.0,
+          1.910685676922942e-15,
+          4.371138828673793e-08,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -4.371138828673793e-08,
+          1.4828451871871948
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "close": {
+      "filename": "close.png",
+      "sha256": "9ac6428fe9f451d5eab9d08a27962a5ecbaf935a5ee24dc0393ac5140b4a72f1",
+      "native_active_morphs": {
+        "Fcl_EYE_Close": 1.0
+      },
+      "cardinal_axis_from_subject": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "projection": "ORTHOGRAPHIC",
+      "camera_to_world_matrix": [
+        [
+          -1.0,
+          -1.5099580252808664e-07,
+          1.1399865765455465e-14,
+          0.0
+        ],
+        [
+          0.0,
+          7.549790126404332e-08,
+          1.0,
+          5.0
+        ],
+        [
+          -1.5099580252808664e-07,
+          1.0,
+          -7.549790126404332e-08,
+          1.4828451871871948
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "joy": {
+      "filename": "joy.png",
+      "sha256": "5b644c0bcd34547b9e0d166d95dfdf104a2863785d7fbc624c64215d6c398f74",
+      "native_active_morphs": {
+        "Fcl_EYE_Joy": 1.0
+      },
+      "cardinal_axis_from_subject": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "projection": "ORTHOGRAPHIC",
+      "camera_to_world_matrix": [
+        [
+          -1.0,
+          -1.5099580252808664e-07,
+          1.1399865765455465e-14,
+          0.0
+        ],
+        [
+          0.0,
+          7.549790126404332e-08,
+          1.0,
+          5.0
+        ],
+        [
+          -1.5099580252808664e-07,
+          1.0,
+          -7.549790126404332e-08,
+          1.4828451871871948
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "open_smile": {
+      "filename": "open_smile.png",
+      "sha256": "908125b1e7ae5c2b4df628bf8bf902da76c15f5b472b7457162e30dca9e4dc15",
+      "native_active_morphs": {
+        "Fcl_MTH_Joy": 1.0
+      },
+      "cardinal_axis_from_subject": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "projection": "ORTHOGRAPHIC",
+      "camera_to_world_matrix": [
+        [
+          -1.0,
+          -1.5099580252808664e-07,
+          1.1399865765455465e-14,
+          0.0
+        ],
+        [
+          0.0,
+          7.549790126404332e-08,
+          1.0,
+          5.0
+        ],
+        [
+          -1.5099580252808664e-07,
+          1.0,
+          -7.549790126404332e-08,
+          1.4828451871871948
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "surprised": {
+      "filename": "surprised.png",
+      "sha256": "308316b4c63f708a698a5888e90af40eedc21838e7d469b3e764acf4758bd1c4",
+      "native_active_morphs": {
+        "Fcl_ALL_Surprised": 1.0
+      },
+      "cardinal_axis_from_subject": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "projection": "ORTHOGRAPHIC",
+      "camera_to_world_matrix": [
+        [
+          -1.0,
+          -1.5099580252808664e-07,
+          1.1399865765455465e-14,
+          0.0
+        ],
+        [
+          0.0,
+          7.549790126404332e-08,
+          1.0,
+          5.0
+        ],
+        [
+          -1.5099580252808664e-07,
+          1.0,
+          -7.549790126404332e-08,
+          1.4828451871871948
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "close_left_3q": {
+      "filename": "close_left_3q.png",
+      "sha256": "3b6d7ea02d98bcde6ace4bb81175bdf6cec745ddae90c4a7dcd5c89ebbcbc434",
+      "native_active_morphs": {
+        "Fcl_EYE_Close": 1.0
+      },
+      "cardinal_axis_from_subject": [
+        -0.7071067811865476,
+        0.7071067811865476,
+        0.0
+      ],
+      "projection": "ORTHOGRAPHIC",
+      "camera_to_world_matrix": [
+        [
+          -0.7071067690849304,
+          4.696859434716316e-08,
+          -0.7071067690849304,
+          -3.535533905029297
+        ],
+        [
+          -0.7071067690849304,
+          1.0878583367457395e-07,
+          0.7071067690849304,
+          3.535533905029297
+        ],
+        [
+          1.1013501222123523e-07,
+          1.0,
+          -4.371138828673793e-08,
+          1.4828451871871948
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "joy_left_3q": {
+      "filename": "joy_left_3q.png",
+      "sha256": "c1d9f5331af4d450cd8af6f871037e35d832a80ea7d7b783e98dba168a72fbfe",
+      "native_active_morphs": {
+        "Fcl_EYE_Joy": 1.0
+      },
+      "cardinal_axis_from_subject": [
+        -0.7071067811865476,
+        0.7071067811865476,
+        0.0
+      ],
+      "projection": "ORTHOGRAPHIC",
+      "camera_to_world_matrix": [
+        [
+          -0.7071067690849304,
+          4.696859434716316e-08,
+          -0.7071067690849304,
+          -3.535533905029297
+        ],
+        [
+          -0.7071067690849304,
+          1.0878583367457395e-07,
+          0.7071067690849304,
+          3.535533905029297
+        ],
+        [
+          1.1013501222123523e-07,
+          1.0,
+          -4.371138828673793e-08,
+          1.4828451871871948
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  }
+}

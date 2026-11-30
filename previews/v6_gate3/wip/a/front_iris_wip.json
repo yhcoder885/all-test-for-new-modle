@@ -1,0 +1,76 @@
+{
+  "candidate_blend_sha256": "0da1ccbbe0aa62d52b35d61bf99b8dee94e3d2436e26e6052659312537222e1b",
+  "raw_manifest_sha256": "3d79ef547ea9fb2da4ac1eaa597bc0bacfe3ce1efc2c905502266fd995c38eba",
+  "original_reference_sha256": "83741e8541695d4684872d1d087f208f32f0f547099f1c113490b92090a2cb49",
+  "reference_isotropic_2d_transform": {
+    "uniform_scale_xy": [
+      0.8445945945945946,
+      0.8445945945945946
+    ],
+    "translation_xy": [
+      16.58783783783784,
+      35.03378378378378
+    ],
+    "cap_chin_y_original": [
+      71,
+      367
+    ],
+    "prelocked_reference_symmetry_axis_x_not_eye_based": 229.0
+  },
+  "layout_neutral": [
+    "ref_front",
+    "old_front",
+    "neutral_front",
+    "iris_comparison"
+  ],
+  "layout_expressions": [],
+  "exact_panel_grid_y": [
+    95,
+    120,
+    145,
+    170,
+    195,
+    220,
+    245,
+    270,
+    295,
+    320,
+    345
+  ],
+  "comparison_head_size_px": 250,
+  "actual_render_size_px": [
+    420,
+    450
+  ],
+  "render_display_xy_scale": [
+    1,
+    1
+  ],
+  "ref_macro_fixed_box": [
+    996,
+    477,
+    1209,
+    748
+  ],
+  "candidate_macro_fixed_box": [
+    130,
+    230,
+    207,
+    295
+  ],
+  "macro_fixed_scale": [
+    4,
+    4
+  ],
+  "overlay_blend_weights": [
+    0.5,
+    0.5
+  ],
+  "png_sha256": "5ed3aba8cf21607044d1f8f742c45c62dd94fd4889ed5257cb5fcd3f217ba0f5",
+  "output_px": [
+    1998,
+    666
+  ],
+  "wip": true,
+  "diagnostic_gate2_baseline": false
+}
