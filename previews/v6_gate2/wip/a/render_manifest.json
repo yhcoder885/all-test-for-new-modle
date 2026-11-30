@@ -1,0 +1,132 @@
+{
+  "input_blend_name": "suzu_v6_gate2.blend",
+  "input_blend_sha256": "2e1e16d7492d3a9bf137ddf0a25dff20ac64f4492adda7ca023982e2a3453d37",
+  "asset_tag": "V6",
+  "blender_version": "4.3.2",
+  "frame": 1,
+  "geometry_unchanged_source_not_saved": true,
+  "scene": {
+    "evaluated_renderable_geometry_count": 173,
+    "full_model_world_aabb_xyz_m": [
+      [
+        -0.30725133419036865,
+        -0.2203010618686676,
+        -0.031644999980926514
+      ],
+      [
+        0.30725133419036865,
+        0.15497258305549622,
+        1.681886911392212
+      ]
+    ],
+    "pose_frame": 1
+  },
+  "studio": {
+    "softboxes_xyz_W_diameter_m": [
+      [
+        -3.0,
+        4.0,
+        5.0,
+        425.0,
+        5.0
+      ],
+      [
+        3.0,
+        3.2,
+        3.6,
+        245.0,
+        4.5
+      ],
+      [
+        2.2,
+        -4.0,
+        4.7,
+        435.0,
+        5.0
+      ],
+      [
+        -3.0,
+        -3.3,
+        3.5,
+        245.0,
+        4.5
+      ]
+    ],
+    "other_lights_hidden_in_audit_memory_only": [],
+    "fixed_view_transform": "Standard",
+    "exposure": 0.0,
+    "gamma": 1.0
+  },
+  "engine": "CYCLES",
+  "samples_requested": 32,
+  "camera_contract": {
+    "front_looks_from": "+Y",
+    "anatomical_left_looks_from": "-X",
+    "anatomical_right_looks_from": "+X",
+    "back_looks_from": "-Y",
+    "horizontal_vertical_span_m": 1.88,
+    "horizontal_frame_center_xyz_m": [
+      0.0,
+      0.0,
+      0.835
+    ],
+    "horizontal_size_px": [
+      608,
+      1040
+    ],
+    "top_vertical_span_m": 0.61,
+    "top_front_points_up": true,
+    "whole_pose_held_across_views": true,
+    "fit_is_fixed_not_recalculated_from_silhouette": true
+  },
+  "views": {
+    "left": {
+      "file": "left_90.png",
+      "sha256": "307fd75310532bd052c587d8a1f295922719a94003441a4075cbe979c6a34386",
+      "width_px": 608,
+      "height_px": 1040,
+      "projection": "ORTHOGRAPHIC",
+      "signed_anatomical_turn_deg": 90,
+      "axis_from_subject": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "elevation_deg": 0,
+      "view_vertical_span_m": 1.8799999952316284,
+      "view_horizontal_span_m": 1.0990769863128662,
+      "pixels_per_metre_xy": [
+        553.1914575335536,
+        553.1914907647993
+      ],
+      "ortho_scale_implementation_m": 1.8799999952316284,
+      "body_comparison_scale": true,
+      "camera_to_world_matrix_row_major": [
+        [
+          -4.371138828673793e-08,
+          -4.371138828673793e-08,
+          -1.0,
+          -5.0
+        ],
+        [
+          -1.0,
+          1.910685676922942e-15,
+          4.371138828673793e-08,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -4.371138828673793e-08,
+          0.8349999785423279
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  }
+}
