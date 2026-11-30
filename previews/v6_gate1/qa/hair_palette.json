@@ -1,0 +1,120 @@
+{
+  "blend_sha256": "2187c1f32fadea9655a6faeebbac3d0a52d97560b727c4f5ef0f2a7c936f456d",
+  "engine": "CYCLES",
+  "samples": 32,
+  "tested_input_only_no_filter_write": true,
+  "render_preset": "608x1040, locked fixed neutral studio; original alpha>=250",
+  "interpretation": "Luma finite pixel residual includes true feature boundaries; clustered interior grain is evaluated separately through actual PNGs.",
+  "regions": {
+    "back_crown": {
+      "source": "back_180.png",
+      "sha256": "eb00cf55701bf3e50b73b38a2a51fbef3c6015bd95fe02130d4dd2752735ca1f",
+      "box_xyxy_exclusive": [
+        275,
+        99,
+        338,
+        138
+      ],
+      "alpha_ge_250_pixels": 2457,
+      "channelwise_srgb_p10_p50_p90": [
+        "#E2DEF2",
+        "#E5E1F5",
+        "#E6E1F5"
+      ],
+      "rgb_all_channels_ge_250_pixels": 0,
+      "luma_abs_3x3_median_residue_p50_p90_p99": [
+        0.0,
+        0.213,
+        2.928
+      ]
+    },
+    "upper_back": {
+      "source": "back_180.png",
+      "sha256": "eb00cf55701bf3e50b73b38a2a51fbef3c6015bd95fe02130d4dd2752735ca1f",
+      "box_xyxy_exclusive": [
+        260,
+        147,
+        356,
+        192
+      ],
+      "alpha_ge_250_pixels": 4320,
+      "channelwise_srgb_p10_p50_p90": [
+        "#E4E0F4",
+        "#E5E1F5",
+        "#E6E1F5"
+      ],
+      "rgb_all_channels_ge_250_pixels": 0,
+      "luma_abs_3x3_median_residue_p50_p90_p99": [
+        0.0,
+        0.0,
+        1.715
+      ]
+    },
+    "back_mid": {
+      "source": "back_180.png",
+      "sha256": "eb00cf55701bf3e50b73b38a2a51fbef3c6015bd95fe02130d4dd2752735ca1f",
+      "box_xyxy_exclusive": [
+        257,
+        201,
+        366,
+        258
+      ],
+      "alpha_ge_250_pixels": 6213,
+      "channelwise_srgb_p10_p50_p90": [
+        "#D7D1EA",
+        "#E5E1F4",
+        "#E5E1F5"
+      ],
+      "rgb_all_channels_ge_250_pixels": 0,
+      "luma_abs_3x3_median_residue_p50_p90_p99": [
+        0.0,
+        0.213,
+        39.248
+      ]
+    },
+    "back_wave": {
+      "source": "back_180.png",
+      "sha256": "eb00cf55701bf3e50b73b38a2a51fbef3c6015bd95fe02130d4dd2752735ca1f",
+      "box_xyxy_exclusive": [
+        270,
+        268,
+        358,
+        313
+      ],
+      "alpha_ge_250_pixels": 3960,
+      "channelwise_srgb_p10_p50_p90": [
+        "#D6D3EB",
+        "#E4E1F4",
+        "#E5E1F5"
+      ],
+      "rgb_all_channels_ge_250_pixels": 0,
+      "luma_abs_3x3_median_residue_p50_p90_p99": [
+        0.0,
+        0.213,
+        62.105
+      ]
+    },
+    "front_crown": {
+      "source": "front_0.png",
+      "sha256": "4842fc677919576c0ac6abb07a47e19a537a99d7380349904f553f9204ae5a13",
+      "box_xyxy_exclusive": [
+        277,
+        85,
+        329,
+        112
+      ],
+      "alpha_ge_250_pixels": 1349,
+      "channelwise_srgb_p10_p50_p90": [
+        "#D7D2E9",
+        "#DFDAF0",
+        "#E9E5F6"
+      ],
+      "rgb_all_channels_ge_250_pixels": 0,
+      "luma_abs_3x3_median_residue_p50_p90_p99": [
+        0.0,
+        2.014,
+        39.178
+      ]
+    }
+  }
+}

@@ -1,0 +1,443 @@
+{
+  "input": "suzu_v6_gate1.blend",
+  "blend_sha256": "2187c1f32fadea9655a6faeebbac3d0a52d97560b727c4f5ef0f2a7c936f456d",
+  "units": "m",
+  "evaluated_jacket_objects": [
+    "Step 2A fitted short academy jacket",
+    "Step 2A fitted gilt jacket hem",
+    "Step 2A white raised neck stand",
+    "Step 2A slim continuous sleeve L",
+    "Step 2A slim continuous sleeve R",
+    "Step 2A continuous tailored waist facing",
+    "Step 2A fitted short academy jacket / navy hull",
+    "Step 2A slim continuous sleeve L / navy hull",
+    "Step 2A slim continuous sleeve R / navy hull",
+    "V5 closed shoulder gusset L",
+    "V5 closed shoulder gusset R"
+  ],
+  "audited_frames": [
+    1,
+    205,
+    208,
+    211,
+    233,
+    280,
+    342
+  ],
+  "jacket_triangle_intersection_pairs": {
+    "1": [],
+    "205": [],
+    "208": [],
+    "211": [],
+    "233": [],
+    "280": [],
+    "342": []
+  },
+  "back_scalp_clearance": {
+    "angle_from_back_deg_to_[posterior_skull_rays,uncovered]": {
+      "-90": [
+        358,
+        0
+      ],
+      "-80": [
+        495,
+        0
+      ],
+      "-70": [
+        618,
+        0
+      ],
+      "-60": [
+        752,
+        0
+      ],
+      "-50": [
+        866,
+        0
+      ],
+      "-40": [
+        989,
+        0
+      ],
+      "-30": [
+        1096,
+        0
+      ],
+      "-20": [
+        1182,
+        0
+      ],
+      "-10": [
+        1195,
+        0
+      ],
+      "0": [
+        1218,
+        0
+      ],
+      "10": [
+        1195,
+        0
+      ],
+      "20": [
+        1182,
+        0
+      ],
+      "30": [
+        1096,
+        0
+      ],
+      "40": [
+        989,
+        0
+      ],
+      "50": [
+        866,
+        0
+      ],
+      "60": [
+        752,
+        0
+      ],
+      "70": [
+        618,
+        0
+      ],
+      "80": [
+        495,
+        0
+      ],
+      "90": [
+        358,
+        0
+      ]
+    },
+    "worst_30_uncovered": [],
+    "uncovered": 0,
+    "min_cover_margin_m": 0.0012325048446655273
+  },
+  "unposed_y_depth_of_draped_hair_without_pony_at_real_horizontal_sections": [
+    {
+      "z_m": 1.21,
+      "span_y_m": 0.09947121912195232,
+      "range_y_m": [
+        -0.2183671161537953,
+        -0.11889589703184299
+      ]
+    },
+    {
+      "z_m": 1.23,
+      "span_y_m": 0.10430774336308808,
+      "range_y_m": [
+        -0.2171388671438366,
+        -0.11283112378074851
+      ]
+    },
+    {
+      "z_m": 1.25,
+      "span_y_m": 0.10504580698673979,
+      "range_y_m": [
+        -0.21447648245124168,
+        -0.10943067546450189
+      ]
+    },
+    {
+      "z_m": 1.27,
+      "span_y_m": 0.10238797136774073,
+      "range_y_m": [
+        -0.20931639830642843,
+        -0.10692842693868769
+      ]
+    },
+    {
+      "z_m": 1.29,
+      "span_y_m": 0.09544932484734558,
+      "range_y_m": [
+        -0.200071611134199,
+        -0.10462228628685341
+      ]
+    },
+    {
+      "z_m": 1.31,
+      "span_y_m": 0.08432089671698605,
+      "range_y_m": [
+        -0.1863884127097593,
+        -0.10206751599277326
+      ]
+    },
+    {
+      "z_m": 1.33,
+      "span_y_m": 0.07414836460122678,
+      "range_y_m": [
+        -0.17151599086489025,
+        -0.09736762626366346
+      ]
+    },
+    {
+      "z_m": 1.35,
+      "span_y_m": 0.07067670722205295,
+      "range_y_m": [
+        -0.162318124318519,
+        -0.09164141709646605
+      ]
+    },
+    {
+      "z_m": 1.37,
+      "span_y_m": 0.07095817567152157,
+      "range_y_m": [
+        -0.15571120256023452,
+        -0.08475302688871295
+      ]
+    }
+  ],
+  "closed_strand_mesh_nonmanifold_edges_and_signed_volumes": [
+    [
+      "V6 Crown | fitted directional scalp with ear coverage",
+      0,
+      0.004594229652669547
+    ],
+    [
+      "V6 I | deep cool underwash 1",
+      0,
+      0.0003776847493124956
+    ],
+    [
+      "V6 I | deep cool underwash 2",
+      0,
+      0.00043454194846964406
+    ],
+    [
+      "V6 I | deep cool underwash 3",
+      0,
+      0.0003976099710112084
+    ],
+    [
+      "V6 I | deep cool underwash 4",
+      0,
+      0.000421251918645785
+    ],
+    [
+      "V6 I | deep cool underwash 5",
+      0,
+      0.0003639128628152226
+    ],
+    [
+      "V6 II | waterfall main 01",
+      0,
+      0.0001733134450685002
+    ],
+    [
+      "V6 II | waterfall main 02",
+      0,
+      0.00021884133418856506
+    ],
+    [
+      "V6 II | waterfall main 03",
+      0,
+      0.0003302586830860091
+    ],
+    [
+      "V6 II | waterfall main 04",
+      0,
+      0.0003252209529211382
+    ],
+    [
+      "V6 II | waterfall main 05",
+      0,
+      0.00030125527897156693
+    ],
+    [
+      "V6 II | waterfall main 06",
+      0,
+      0.00039806207650519294
+    ],
+    [
+      "V6 II | waterfall main 07",
+      0,
+      0.0003610327348243375
+    ],
+    [
+      "V6 II | waterfall main 08",
+      0,
+      0.0003195289543556771
+    ],
+    [
+      "V6 II | waterfall main 09",
+      0,
+      0.00028294935708234964
+    ],
+    [
+      "V6 II | waterfall main 10",
+      0,
+      0.00023602396486786982
+    ],
+    [
+      "V6 II | waterfall main 11",
+      0,
+      0.0002026861277189188
+    ],
+    [
+      "V6 II | raised wave crest 1",
+      0,
+      0.0001315710309422875
+    ],
+    [
+      "V6 II | raised wave crest 2",
+      0,
+      0.00017578021373192246
+    ],
+    [
+      "V6 II | raised wave crest 3",
+      0,
+      0.00013101718202994264
+    ],
+    [
+      "V6 II | fringe petal 01",
+      0,
+      3.290007862949837e-05
+    ],
+    [
+      "V6 II | fringe petal 02",
+      0,
+      2.185861583313708e-05
+    ],
+    [
+      "V6 II | fringe petal 03",
+      0,
+      1.7640577842479107e-05
+    ],
+    [
+      "V6 II | fringe petal 04",
+      0,
+      2.540211892891213e-05
+    ],
+    [
+      "V6 II | fringe petal 05",
+      0,
+      2.0325095567362532e-05
+    ],
+    [
+      "V6 II | fringe petal 06",
+      0,
+      2.0936509785745536e-05
+    ],
+    [
+      "V6 II | sculpted temple cheek 1",
+      0,
+      4.462997596299291e-05
+    ],
+    [
+      "V6 III | rounded pinna bridge 1",
+      0,
+      0.00020491704709139205
+    ],
+    [
+      "V6 II | sculpted temple cheek 2",
+      0,
+      4.4471249495760425e-05
+    ],
+    [
+      "V6 III | rounded pinna bridge 2",
+      0,
+      0.00020428342806502777
+    ],
+    [
+      "V6 II | close left pinna wisp 1",
+      0,
+      3.993650516840275e-06
+    ],
+    [
+      "V6 II | close left pinna wisp 2",
+      0,
+      2.897579701098927e-06
+    ],
+    [
+      "V6 III | free filigree 1",
+      0,
+      1.0723995729445425e-05
+    ],
+    [
+      "V6 III | free filigree 2",
+      0,
+      1.2551014219941746e-05
+    ],
+    [
+      "V6 III | free filigree 3",
+      0,
+      1.2525926355798928e-05
+    ],
+    [
+      "V6 III | free filigree 4",
+      0,
+      9.591159365945201e-06
+    ],
+    [
+      "V6 III | free filigree 5",
+      0,
+      1.1954770585575373e-05
+    ],
+    [
+      "V6 III | free filigree 6",
+      0,
+      1.3160399365906249e-05
+    ],
+    [
+      "V6 III | signature crown curl",
+      0,
+      1.7279649634402164e-06
+    ],
+    [
+      "V6 III | high pony overpass 01",
+      0,
+      6.029407468028065e-05
+    ],
+    [
+      "V6 III | high pony overpass 02",
+      0,
+      8.410150002811466e-05
+    ],
+    [
+      "V6 III | high pony overpass 03",
+      0,
+      0.00010530105319668852
+    ],
+    [
+      "V6 III | high pony overpass 04",
+      0,
+      0.00014003537900486544
+    ],
+    [
+      "V6 III | high pony overpass 05",
+      0,
+      0.00013723824934573327
+    ],
+    [
+      "V6 III | high pony overpass 06",
+      0,
+      9.067954334675069e-05
+    ],
+    [
+      "V6 III | high pony overpass 07",
+      0,
+      6.608926707123786e-05
+    ],
+    [
+      "V6 III | high pony overpass 08",
+      0,
+      4.683152966065857e-05
+    ],
+    [
+      "V6 root | pony tied bundle",
+      0,
+      2.479179808437709e-05
+    ]
+  ],
+  "new_beveled_crescent": {
+    "projection": "anatomical -X 90 degrees",
+    "projected_height_m": 0.0279998779296875,
+    "projected_width_m": 0.019047830253839493,
+    "actual_cast_on_moon": 2911,
+    "unoccluded_by_other_meshes": 2911,
+    "unoccluded_fraction": 1.0
+  }
+}

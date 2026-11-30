@@ -12,7 +12,7 @@ python tools/v6/audit_board.py --renders previews/v6_gate1/wip/real --wip --outp
 最终两行五列（图中未经变形的水平正交实渲）使用独立目录。`audit_board.py` 需要 Pillow 和 Noto Sans CJK 字体；可通过 `SUZU_AUDIT_FONT` 指向自己的中文字体。
 
 ```bash
-blender -b assets/suzu_v6_gate1.blend -t 6 --python-exit-code 1 --python tools/v6/render_hair.py -- --out previews/v6_gate1/orthographic --size 608x1040 --samples 24
+blender -b assets/suzu_v6_gate1.blend -t 6 --python-exit-code 1 --python tools/v6/render_hair.py -- --out previews/v6_gate1/orthographic --size 608x1040 --samples 32 --engine CYCLES
 python tools/v6/audit_board.py --renders previews/v6_gate1/orthographic --reference references/02_turnaround_4view.jpg --output previews/v6_gate1/hair_360_audit.png
 ```
 
@@ -21,3 +21,12 @@ python tools/v6/audit_board.py --renders previews/v6_gate1/orthographic --refere
 同高对照以可见发顶到鞋底为 0–100%，所有水平图用一组 10% 测量线。原图 `1376×768` 的三个窗来自同一 `02_turnaround_4view.jpg`，使用相同的 `(y29, y746)` 锚和唯一等比系数，平移是为放在格子里；不使用分方向缩放、模型贴图或比例矫正。独立 `+Z` 俯视发顶使用 `.610 m` 竖跨度且正面朝上，不参与全身标尺。没有叠格、标签或调色的原 PNG 均在渲染目录，可以直接核对。
 
 简洁测试：`cd tools/v6 && python -m unittest -v test_audit_board`。
+
+
+本次交付整板用 Cycles 32 样本，无后处理去噪。V6 场景中真实发束的摄像机采样读取双色赛璐璐顶点色。原始 RGBA 及逐张 SHA-256 在 `orthographic/`；同级 `hair_360_audit.json` 记录十格的比例、原图高度与笔直实拍轴。通过下面的命令可读取真实网格与 PNG，独立重算证据。最后一个命令需 NumPy；默认的整帧碰撞检查覆盖第 1–342 帧。
+
+```bash
+blender -b assets/suzu_v6_gate1.blend -t 2 --python-exit-code 1 --python tools/v6/physical_capture_qa.py -- --out /tmp/suzu_hair_head.json
+blender -b assets/suzu_v6_gate1.blend -t 2 --python-exit-code 1 --python tools/v6/posed_hair_clearance.py -- --out /tmp/suzu_hair_342.json
+python tools/v6/audit_hair_pixels.py previews/v6_gate1/orthographic --out /tmp/suzu_hair_palette.json
+```
