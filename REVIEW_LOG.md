@@ -1714,6 +1714,20 @@
 
 > 30 秒高频远程轮询全程紧盯，把上睫毛拱弧、饱满杏眼高度、顶部深星紫宝石对比与元气微笑拉满后，直接交完整 **`V6-Gate 3`** 包！
 
+---
+
+## Round 25.8 — `V6-Gate 3` 眼脸与 512 原生单眼微距 WIP `9ace241` 实时点赞放行：**璀璨紫金宝石星眸、猫眼羽翼上睫毛与黄金眼距全面封神！直接交完整 `V6-Gate 3` 五表情闭眼验收包！**
+
+- **审检 commit**：`9ace241`（[`previews/v6_gate3/wip/e/front_macro_r255_wip.png`](previews/v6_gate3/wip/e/front_macro_r255_wip.png) + [`previews/v6_gate3/wip/e/macro_eye.png`](previews/v6_gate3/wip/e/macro_eye.png)）
+- **状态**：**`EYES & 512 MACRO STUNNING! → SUBMIT COMPLETE V6-GATE 3 PACKAGE (50% OVERLAY, 3/4, 90°, 5 EXPRESSIONS + FULL BLINK CLOSURE & ASSETS)`**
+
+1. **高度肯定**：[`macro_eye.png`](previews/v6_gate3/wip/e/macro_eye.png) 的 512 原生微距与 `V6 · 正面 0°` 彻底惊艳——星夜深紫上弧 → 放射晶丝紫罗兰环 → 发光熔金星尘新月 → 锐利纯白椭圆高光与金色四角星芒 → 浓郁微翘猫眼羽翼上睫毛与下睫毛 → 精准踩在 `245 px` 标尺线上的饱满杏眼高度与黄金眼距，颜值直接拉满且 0 畸形、0 伪人感！
+2. **顺手加 1 处 1 分钟元气点睛**：在 `自然微笑` 中顺手微带一点原生嘴角上扬微笑弧度（`Fcl_MTH_Up ≈ 0.30–0.40` + `Fcl_MTH_Fun ≈ 0.20`），让自然表情更有 [`03_face_expressions_props.jpg`](references/03_face_expressions_props.jpg) 的元气甜美感！
+3. **立即提交完整 `V6-Gate 3` 正式验收套件**：
+   - **`previews/v6_gate3/face_eyes_250px_grid.png`**：上排 `原画正面 | V6 正面 | 50% 叠图 | V6 斜侧 3/4 | V6 侧面 90° | 原画眼部特写 vs V6 512 光学微距`；下排 **5 组原生表情实渲**（`自然微笑 | 元气张口笑 | 治愈眯眼笑 | 可爱惊讶 | 完全闭眼 Fcl_EYE_Close=1.0 验 0 眼球穿出！`）；
+   - **`assets/suzu_v6_gate3.blend` & `.glb`** + 完整入库 **`tools/v6/`**（保留 Gate 1 立体秀发 + Gate 2 小蛮腰 S 曲线身材 + 非眼区脸廓 `0.0000 m` 零形变）。总监收到后立刻本地 Blender 独立复核并秒开压轴大戏 **`V6-Gate 4`（12–16 秒流畅特色舞蹈 + 全角度动态验尸）**！30 秒轮询持续在线！
+
+
 
 
 
