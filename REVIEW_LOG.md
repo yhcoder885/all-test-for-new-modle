@@ -912,6 +912,37 @@
 
 > 修完这 3 处即可直接推送完整 **`V3-Stage 3` 终版交付包**（`suzu_hero_render.png`、`assets/suzu_final.{blend,glb}`、`turntable_final_1080p.mp4`、`motion_final_1080p.mp4`、升级后的离线 `viewer/`、`viewer_web_live.png` & `viewer_mobile_live.png`、更新 `DEV_STATUS.md`）！30 秒轮询持续在线！
 
+---
+
+## Round 13 — `V3` 彻底重构终极独立验尸与最终签收：**`V3 FINAL PASSED`**
+
+- **审检 commit**：`6eaef65` + `6377e6d` + `24cf976` + `d146062`
+- **V3 1:1 同高网格终验铁证图**：[`reviews/r13_v3_hero_vs_ref.png`](reviews/r13_v3_hero_vs_ref.png)（对照 Round 9 打回证据 [`reviews/r9_brutal_audit_vs_ref.png`](reviews/r9_brutal_audit_vs_ref.png)）
+- **终审状态**：**`V3 FINAL PASSED — 用户反馈的头发、头身比、身材四肢、元气脸型与整体精致度全部彻底翻盘并全链路实测通过！`**
+
+### 一、针对用户反馈的 5 项彻底翻盘核验
+
+1. **头发（彻底根除额前泳帽横线与粗糙黏头皮感）**：`0` 额前横线、`0` 秃鬓角、`0` 光后脑；采用隐藏式内衬 + 独立 3D 分层尖锐空气刘海（清晰透出眉毛与双眼皮）+ 头顶一气呵成的丝滑银紫→冰蓝瀑布后披长发 + 左侧 S 浪高马尾与手办级三件套发饰 + 冷靛紫 3D 彩色细描边；
+2. **头身比（彻底根除 V2 “5.3 头身大头娃娃”）**：净高 `1.620 m`、裸脸 `0.231 m` / 含发顶 `~0.250 m` = **`6.5` 黄金一线二游视觉头身比**，在 [`reviews/r13_v3_hero_vs_ref.png`](reviews/r13_v3_hero_vs_ref.png) 的 10% 水平标尺上与原画 `01_hero_concept.jpg` 下巴（20% 红线）毫米级齐平；
+3. **身材、腿、上身、双臂与手掌（彻底修长协调美观）**：抬高骨盆与膝盖释放 `52%+` 修长少女美腿（大腿微收缝隙→灵巧膝盖→优雅小腿→极细脚踝+小巧秀气玛丽珍鞋）；高腰紧致上身 + 收窄优雅钟形百褶裙 + 纤细合身西装袖 + 缩小 `-20%` 秀气小手，在 10% 标尺上与原画高腰（38%）、裙摆与手部（50%）、金星袜环（60%）、膝盖（76%）全线对齐；
+4. **脸型与元气少女感（彻底摆脱长窄淡漠脸与脏橘褐腮红）**：大眼紫金璀璨星眸、浓密猫眼羽翼睫毛、清晰双眼皮与眉毛、饱满柔和两颊下颌、清透粉桃腮红与灵动上扬微笑唇，在静态海报与实时 WebGL 中均呈现鲜活元气少女气质；
+5. **整体精致度与 0 穿帮**：补齐全身分材质 3D Inverted-Hull 彩色细描边（皮肤暖棕、银发冷靛紫、制服深绀）；Round 12.5 查出的领肩白三角、鼓包垫肩、布料噪点与袜边微白点已 100% 清零。
+
+### 二、终版全链路独立验尸实测记录
+
+- **终版高清英雄海报**：[`previews/final/suzu_hero_render.png`](previews/final/suzu_hero_render.png)（`1800×2400`，SHA-256 `46982ff2...`），通过与原画 1:1 同高网格严审（[`reviews/r13_v3_hero_vs_ref.png`](reviews/r13_v3_hero_vs_ref.png)）；
+- **终版 1080p 双视频抽帧**：
+  - [`previews/final/turntable_final_1080p.mp4`](previews/final/turntable_final_1080p.mp4)（`1920×1080` / 30fps / 7.6s / 228 帧）：抽 16 帧+正背原帧，0 领口白三角、0 袜边白点、360° 丝滑流畅；
+  - [`previews/final/motion_final_1080p.mp4`](previews/final/motion_final_1080p.mp4)（`1920×1080` / 30fps / 11.4s / 342 帧）：抽 23 帧+`t=8.2s / 10.2s` 原帧，0 折臂、0 穿模、表情与发丝/裙摆随动自然；
+- **原始 3D 资产独立核验**：
+  - [`assets/suzu_final.glb`](assets/suzu_final.glb)（12 MB，SHA-256 `5e203a69...`）：`trimesh` 实测 242 干净几何体、183 绑定骨骼、57 面部原生 Morph Targets、1 段 11.4s 连续动画、`Y=[0.0, 1.6951]`、0 残留 `Icosphere`；
+  - [`assets/suzu_final.blend`](assets/suzu_final.blend)（12 MB，SHA-256 `4d95008b...`）：本地 `Blender 4.0.2` 无头打开 188 对象 / 183 骨骼 / 58 Shape Keys / 25 张贴图 100% 打包（`Unpacked images: []`）；
+- **纯离线 Three.js Web 检视器独立 Playwright 实测**：
+  - 本地无头 `/usr/bin/google-chrome` + Python `playwright` 实操 9 项控件（全身/背面/脸部特写/元气张口笑/治愈眯眼笑/柔和逆光/灰模/线框/拖动动画至 `t=8.2s`）：**`UNIQUE_STATES: 9 / 9`**、`CONSOLE_ERRORS: []`、`PAGE_ERRORS: []`、`FAILED_REQUESTS: []`、`EXTERNAL_REQUESTS: []`，实拍截屏确认彩色细描边、粉嫩元气表情与 0 白点全部生效。
+
+正式签收 **`V3 FINAL PASSED`**，同步更新 [`DELIVERY.md`](DELIVERY.md) 与 [`README.md`](README.md)。
+
+
 
 
 
