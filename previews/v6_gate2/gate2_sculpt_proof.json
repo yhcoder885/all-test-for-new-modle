@@ -1,0 +1,417 @@
+{
+  "signed_input_sha256": "2187c1f32fadea9655a6faeebbac3d0a52d97560b727c4f5ef0f2a7c936f456d",
+  "scout_keeps_old_shoes": false,
+  "footwear": {
+    "L": {
+      "separate_heel_height_m": 0.025,
+      "heel_rear_y_m": -0.07,
+      "toe_length_lasts_y_m": 0.15745,
+      "actual_open_shoe_collar": true,
+      "arch_midpoint_y_m": 0.011,
+      "arch_clearance_to_heel_floor_m": 0.0273,
+      "source_foot_bone": "J_Bip_L_Foot",
+      "detailed_brass_instep_and_side": true,
+      "toe_volume_local_rounding_m": 0.00262
+    },
+    "R": {
+      "separate_heel_height_m": 0.025,
+      "heel_rear_y_m": -0.07,
+      "toe_length_lasts_y_m": 0.15745,
+      "actual_open_shoe_collar": true,
+      "arch_midpoint_y_m": 0.011,
+      "arch_clearance_to_heel_floor_m": 0.0273,
+      "source_foot_bone": "J_Bip_R_Foot",
+      "detailed_brass_instep_and_side": true,
+      "toe_volume_local_rounding_m": 0.00262
+    }
+  },
+  "locked_face_4167x58_geom_sha256": "dd5a276c5113900640c0541d217b802c008b730fc99a32e525b1384e25c32b71",
+  "locked_native_action_sha256": "4960268e4aadd233619cbaa4a54350df65148606e0efdbd5571b0fec136387a8",
+  "locked_rig_sha256": "e49a03e4807ebc0cbd69d96f636ac6e920d80b7d94a4b38f31f87286b604cdec",
+  "unchanged_body_vertices_above_z_.725": 3163,
+  "locked_meshes_count": 114,
+  "locked_gate_1_hair_meshes": 90,
+  "tailored_meshes": [
+    "Body",
+    "Step 2A fitted short academy jacket",
+    "Step 2A antique gilt front seam 0",
+    "Step 2A antique gilt front seam 94",
+    "Step 2A fitted gilt jacket hem",
+    "Step 2A inward tucked Oxford blouse",
+    "Step 2A brass Oxford shank button 1.104",
+    "Step 2A brass Oxford shank button 1.126",
+    "Step 2A brass Oxford shank button 1.15",
+    "Step 2A brass Oxford shank button 1.173",
+    "Step 2A brass Oxford shank button 1.195",
+    "Step 2A brass Oxford shank button 1.216",
+    "Step 2A folded high lapel -1",
+    "Step 2A gilt lapel piping -1",
+    "Step 2A folded high lapel 1",
+    "Step 2A gilt lapel piping 1",
+    "Step 2A crisp sixteen knife pleats",
+    "Step 2A split-gold skirt rail 0.714",
+    "Step 2A split-gold skirt rail 0.729",
+    "Step 2A softly scalloped ivory underskirt",
+    "Step 2A continuous tailored waist facing",
+    "Step 2A internal high waist belt",
+    "Step 2A second skin over-knee L",
+    "Step 2A narrow gold stocking band L",
+    "Step 2A second skin over-knee R",
+    "Step 2A narrow gold stocking band R",
+    "Step 2A hugged right garter belt",
+    "Step 2A front garter connects the stocking",
+    "Step 2A fitted right gilt five-ray star",
+    "Step 2A solid gilt astronomical brooch orbit 0",
+    "Step 2A solid gilt astronomical brooch orbit 1",
+    "Step 2A solid gilt astronomical brooch orbit 2",
+    "Step 2A fitted short academy jacket / navy hull",
+    "Step 2A crisp sixteen knife pleats / navy hull",
+    "Step 2A second skin over-knee L / navy hull",
+    "Step 2A second skin over-knee R / navy hull",
+    "Step 2A exposed neck, hands and legs warm hull"
+  ],
+  "cuffs": {
+    "L": {
+      "mesh": "Step 2A slim continuous sleeve L",
+      "row_vertex_count": 60,
+      "radius_factor_per_station": [
+        1.0,
+        1.0,
+        1.004,
+        1.004,
+        1.002,
+        1.0,
+        1.013,
+        1.056,
+        1.117,
+        1.231,
+        1.248,
+        1.0
+      ],
+      "station_centres_in_rest_m": [
+        [
+          -0.0837404727935791,
+          -0.02550601027905941,
+          1.264277696609497
+        ],
+        [
+          -0.09614165872335434,
+          -0.025487210601568222,
+          1.2657548189163208
+        ],
+        [
+          -0.11593693494796753,
+          -0.025464650243520737,
+          1.2652251720428467
+        ],
+        [
+          -0.14945782721042633,
+          -0.025434575974941254,
+          1.2633095979690552
+        ],
+        [
+          -0.1997566521167755,
+          -0.02539321407675743,
+          1.2738827466964722
+        ],
+        [
+          -0.25195324420928955,
+          -0.025348100811243057,
+          1.2741498947143555
+        ],
+        [
+          -0.304097980260849,
+          -0.025302983820438385,
+          1.2741501331329346
+        ],
+        [
+          -0.3518969714641571,
+          -0.02526163123548031,
+          1.2741506099700928
+        ],
+        [
+          -0.408386766910553,
+          -0.02521275356411934,
+          1.2741507291793823
+        ],
+        [
+          -0.4518408477306366,
+          -0.02517516165971756,
+          1.2741512060165405
+        ],
+        [
+          -0.5039849281311035,
+          -0.02513004280626774,
+          1.2741516828536987
+        ],
+        [
+          -0.536575436592102,
+          -0.02510184980928898,
+          1.2741518020629883
+        ]
+      ],
+      "max_radial_increase_percent": 24.8,
+      "existing_gold_cuff_meshes": [
+        "Step 2A tapered double-gilt cuff L 0.938",
+        "Step 2A tapered double-gilt cuff L 0.976"
+      ]
+    },
+    "R": {
+      "mesh": "Step 2A slim continuous sleeve R",
+      "row_vertex_count": 60,
+      "radius_factor_per_station": [
+        1.0,
+        1.0,
+        1.004,
+        1.004,
+        1.002,
+        1.0,
+        1.013,
+        1.056,
+        1.117,
+        1.231,
+        1.248,
+        1.0
+      ],
+      "station_centres_in_rest_m": [
+        [
+          0.0837404727935791,
+          -0.02550601027905941,
+          1.264277696609497
+        ],
+        [
+          0.09614166617393494,
+          -0.025487210601568222,
+          1.2657548189163208
+        ],
+        [
+          0.11593692749738693,
+          -0.025464650243520737,
+          1.2652252912521362
+        ],
+        [
+          0.14945782721042633,
+          -0.025434574112296104,
+          1.2633095979690552
+        ],
+        [
+          0.1997566521167755,
+          -0.02539321407675743,
+          1.2738827466964722
+        ],
+        [
+          0.25195327401161194,
+          -0.025348100811243057,
+          1.2741498947143555
+        ],
+        [
+          0.304097980260849,
+          -0.025302983820438385,
+          1.2741501331329346
+        ],
+        [
+          0.3518969714641571,
+          -0.02526163123548031,
+          1.2741506099700928
+        ],
+        [
+          0.408386766910553,
+          -0.02521275356411934,
+          1.2741507291793823
+        ],
+        [
+          0.4518408477306366,
+          -0.02517516165971756,
+          1.2741512060165405
+        ],
+        [
+          0.5039849281311035,
+          -0.02513004280626774,
+          1.2741516828536987
+        ],
+        [
+          0.536575436592102,
+          -0.02510184980928898,
+          1.2741518020629883
+        ]
+      ],
+      "max_radial_increase_percent": 24.8,
+      "existing_gold_cuff_meshes": [
+        "Step 2A tapered double-gilt cuff R 0.938",
+        "Step 2A tapered double-gilt cuff R 0.976"
+      ]
+    }
+  },
+  "accessories": {
+    "sapphire_translation_m": [
+      -0.002,
+      0.002,
+      0.0
+    ],
+    "crescent_rotation_about_own_world_z_deg": -9.0
+  },
+  "sculpt_profiles": {
+    "torso": [
+      [
+        0.945,
+        1.0,
+        1.0,
+        1.0,
+        0
+      ],
+      [
+        0.965,
+        0.88,
+        0.95,
+        0.95,
+        0
+      ],
+      [
+        0.987,
+        0.8,
+        0.901,
+        0.898,
+        -0.4
+      ],
+      [
+        1.015,
+        0.79,
+        0.898,
+        0.805,
+        5.0
+      ],
+      [
+        1.045,
+        0.799,
+        0.889,
+        0.803,
+        6.7
+      ],
+      [
+        1.08,
+        0.856,
+        0.896,
+        0.837,
+        5.6
+      ],
+      [
+        1.115,
+        0.936,
+        0.94,
+        0.899,
+        2.1
+      ],
+      [
+        1.153,
+        0.978,
+        1.022,
+        0.99,
+        -1.0
+      ],
+      [
+        1.18,
+        0.995,
+        1.113,
+        1.054,
+        -1.55
+      ],
+      [
+        1.215,
+        1.0,
+        1.229,
+        1.069,
+        -1.05
+      ],
+      [
+        1.24,
+        1.0,
+        1.18,
+        1.038,
+        -0.4
+      ],
+      [
+        1.272,
+        1.0,
+        1.034,
+        1.012,
+        0.0
+      ],
+      [
+        1.305,
+        1.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      [
+        1.321,
+        1.0,
+        1.0,
+        1.0,
+        0
+      ]
+    ],
+    "skirt": [
+      [
+        0.676,
+        1.006,
+        0.988
+      ],
+      [
+        0.706,
+        1.01,
+        0.986
+      ],
+      [
+        0.732,
+        1.023,
+        0.994
+      ],
+      [
+        0.782,
+        1.043,
+        1.008
+      ],
+      [
+        0.825,
+        1.042,
+        0.991
+      ],
+      [
+        0.862,
+        1.022,
+        0.954
+      ],
+      [
+        0.905,
+        0.988,
+        0.927
+      ],
+      [
+        0.929,
+        0.949,
+        0.93
+      ],
+      [
+        0.962,
+        0.883,
+        0.982
+      ],
+      [
+        0.98,
+        0.853,
+        1.03
+      ],
+      [
+        0.993,
+        0.853,
+        1.065
+      ],
+      [
+        1.012,
+        0.853,
+        1.065
+      ]
+    ]
+  }
+}

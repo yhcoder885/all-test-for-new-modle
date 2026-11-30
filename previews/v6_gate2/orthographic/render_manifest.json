@@ -1,0 +1,301 @@
+{
+  "input_blend_name": "suzu_v6_gate2.blend",
+  "input_blend_sha256": "6f78602ba1d463be2546ead9571f1172c0fbec68601a1812abc9d6b83e599182",
+  "asset_tag": "V6",
+  "blender_version": "4.3.2",
+  "frame": 1,
+  "geometry_unchanged_source_not_saved": true,
+  "scene": {
+    "evaluated_renderable_geometry_count": 179,
+    "full_model_world_aabb_xyz_m": [
+      [
+        -0.2827683687210083,
+        -0.2203010618686676,
+        -0.031300000846385956
+      ],
+      [
+        0.2827681303024292,
+        0.1705915629863739,
+        1.681886911392212
+      ]
+    ],
+    "pose_frame": 1
+  },
+  "studio": {
+    "softboxes_xyz_W_diameter_m": [
+      [
+        -3.0,
+        4.0,
+        5.0,
+        425.0,
+        5.0
+      ],
+      [
+        3.0,
+        3.2,
+        3.6,
+        245.0,
+        4.5
+      ],
+      [
+        2.2,
+        -4.0,
+        4.7,
+        435.0,
+        5.0
+      ],
+      [
+        -3.0,
+        -3.3,
+        3.5,
+        245.0,
+        4.5
+      ]
+    ],
+    "other_lights_hidden_in_audit_memory_only": [],
+    "fixed_view_transform": "Standard",
+    "exposure": 0.0,
+    "gamma": 1.0
+  },
+  "engine": "CYCLES",
+  "samples_requested": 32,
+  "gate2_native_review_pose": {
+    "review_pose_sha256": "a355c823294066d5b41e7c2eed2a0e399ba34e53a0a4ec8addd1c23ce7a0060e",
+    "base_action_frame": 1,
+    "changed_native_bones": [
+      "J_Bip_L_Hand",
+      "J_Bip_L_LowerArm",
+      "J_Bip_L_UpperArm",
+      "J_Bip_R_Hand",
+      "J_Bip_R_LowerArm",
+      "J_Bip_R_UpperArm"
+    ],
+    "original_animation_data_unchanged_on_disk": true,
+    "measured_wrist_positions_xyz_m": {
+      "J_Bip_L_Hand": [
+        -0.2108999788761139,
+        -0.020381005480885506,
+        0.8526687622070312
+      ],
+      "J_Bip_R_Hand": [
+        0.21089988946914673,
+        -0.020381009206175804,
+        0.8526688814163208
+      ]
+    }
+  },
+  "camera_contract": {
+    "front_looks_from": "+Y",
+    "anatomical_left_looks_from": "-X",
+    "anatomical_right_looks_from": "+X",
+    "back_looks_from": "-Y",
+    "horizontal_vertical_span_m": 1.88,
+    "horizontal_frame_center_xyz_m": [
+      0.0,
+      0.0,
+      0.835
+    ],
+    "horizontal_size_px": [
+      608,
+      1040
+    ],
+    "top_vertical_span_m": 0.61,
+    "top_front_points_up": true,
+    "whole_pose_held_across_views": true,
+    "fit_is_fixed_not_recalculated_from_silhouette": true
+  },
+  "views": {
+    "left": {
+      "file": "left_90.png",
+      "sha256": "66ca63430bd5a0408d26fdbc443c00659c917ce9eb3d648730a47c2e4e0beb78",
+      "width_px": 608,
+      "height_px": 1040,
+      "projection": "ORTHOGRAPHIC",
+      "signed_anatomical_turn_deg": 90,
+      "axis_from_subject": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "elevation_deg": 0.0,
+      "body_comparison_scale": true,
+      "view_vertical_span_m": 1.8799999952316284,
+      "view_horizontal_span_m": 1.0990769863128662,
+      "pixels_per_metre_xy": [
+        553.1914575335536,
+        553.1914907647993
+      ],
+      "ortho_scale_implementation_m": 1.8799999952316284,
+      "camera_to_world_matrix_row_major": [
+        [
+          -4.371138828673793e-08,
+          -4.371138828673793e-08,
+          -1.0,
+          -5.0
+        ],
+        [
+          -1.0,
+          1.910685676922942e-15,
+          4.371138828673793e-08,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -4.371138828673793e-08,
+          0.8349999785423279
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "front": {
+      "file": "front_0.png",
+      "sha256": "79a37f4c0eaf813496a5f4bafbbe14fa6d17a4c926a92d0ef2a6b66c6995798d",
+      "width_px": 608,
+      "height_px": 1040,
+      "projection": "ORTHOGRAPHIC",
+      "signed_anatomical_turn_deg": 0,
+      "axis_from_subject": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "elevation_deg": 0.0,
+      "body_comparison_scale": true,
+      "view_vertical_span_m": 1.8799999952316284,
+      "view_horizontal_span_m": 1.0990769863128662,
+      "pixels_per_metre_xy": [
+        553.1914575335536,
+        553.1914907647993
+      ],
+      "ortho_scale_implementation_m": 1.8799999952316284,
+      "camera_to_world_matrix_row_major": [
+        [
+          -1.0,
+          -1.5099580252808664e-07,
+          1.1399865765455465e-14,
+          0.0
+        ],
+        [
+          0.0,
+          7.549790126404332e-08,
+          1.0,
+          5.0
+        ],
+        [
+          -1.5099580252808664e-07,
+          1.0,
+          -7.549790126404332e-08,
+          0.8349999785423279
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "right": {
+      "file": "right_90.png",
+      "sha256": "0aade24ebc4f33ecad692d7e397f74209124084eb707d5de654779ab2473f06b",
+      "width_px": 608,
+      "height_px": 1040,
+      "projection": "ORTHOGRAPHIC",
+      "signed_anatomical_turn_deg": -90,
+      "axis_from_subject": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "elevation_deg": 0.0,
+      "body_comparison_scale": true,
+      "view_vertical_span_m": 1.8799999952316284,
+      "view_horizontal_span_m": 1.0990769863128662,
+      "pixels_per_metre_xy": [
+        553.1914575335536,
+        553.1914907647993
+      ],
+      "ortho_scale_implementation_m": 1.8799999952316284,
+      "camera_to_world_matrix_row_major": [
+        [
+          -4.371138828673793e-08,
+          4.371138828673793e-08,
+          1.0,
+          5.0
+        ],
+        [
+          1.0,
+          1.910685676922942e-15,
+          4.371138828673793e-08,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          -4.371138828673793e-08,
+          0.8349999785423279
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "back": {
+      "file": "back_180.png",
+      "sha256": "1a89c64cfead87c165145584497c507b557015267f9acc07ee83aa6a1a306948",
+      "width_px": 608,
+      "height_px": 1040,
+      "projection": "ORTHOGRAPHIC",
+      "signed_anatomical_turn_deg": 180,
+      "axis_from_subject": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "elevation_deg": 0.0,
+      "body_comparison_scale": true,
+      "view_vertical_span_m": 1.8799999952316284,
+      "view_horizontal_span_m": 1.0990769863128662,
+      "pixels_per_metre_xy": [
+        553.1914575335536,
+        553.1914907647993
+      ],
+      "ortho_scale_implementation_m": 1.8799999952316284,
+      "camera_to_world_matrix_row_major": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.6292068494294654e-07,
+          -1.0,
+          -5.0
+        ],
+        [
+          0.0,
+          1.0,
+          -1.6292068494294654e-07,
+          0.8349999785423279
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  }
+}

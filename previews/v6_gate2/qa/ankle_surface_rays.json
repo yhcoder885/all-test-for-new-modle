@@ -1,0 +1,51 @@
+{
+  "sha256": "6f78602ba1d463be2546ead9571f1172c0fbec68601a1812abc9d6b83e599182",
+  "frame": 1,
+  "back_wall_y_interval_m": [
+    -0.069,
+    -0.0081
+  ],
+  "shoe_wall_z_interval_m": [
+    0.026,
+    0.0617
+  ],
+  "ray_pitch_m": 0.0007,
+  "detection_margin_m": 0.00055,
+  "notes": "Ray must intersect the actual shoe before it can count; normal stocking above the hollow collar and belt coverage on the forward instep are deliberately out of the tested band.",
+  "views": {
+    "l": {
+      "true_anatomical_view": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "evaluated_outer_shoe_objects": [
+        "V6 Gate2 Mary Jane L | rounded open-throat patent vamp",
+        "V6 Gate2 Mary Jane L | separate beveled 25mm low block heel",
+        "V6 Gate2 Mary Jane L | welt with real arch bridge"
+      ],
+      "rays_that_hit_real_shoe_panel": 4291,
+      "frontmost_stocking_rays_behind_the_vamp_opening": 0,
+      "stocking_outside_shoe_guard_plane_max_mm": 0.0,
+      "world_yz_bbox_of_outside_stocking_m": null,
+      "leak_samples_m": []
+    },
+    "r": {
+      "true_anatomical_view": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "evaluated_outer_shoe_objects": [
+        "V6 Gate2 Mary Jane R | rounded open-throat patent vamp",
+        "V6 Gate2 Mary Jane R | separate beveled 25mm low block heel",
+        "V6 Gate2 Mary Jane R | welt with real arch bridge"
+      ],
+      "rays_that_hit_real_shoe_panel": 4291,
+      "frontmost_stocking_rays_behind_the_vamp_opening": 0,
+      "stocking_outside_shoe_guard_plane_max_mm": 0.0,
+      "world_yz_bbox_of_outside_stocking_m": null,
+      "leak_samples_m": []
+    }
+  }
+}

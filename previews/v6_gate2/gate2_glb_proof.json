@@ -1,0 +1,8 @@
+{
+  "reference_gate_1_glb_sha256": "9602ca2507ee2811d6393d22ed03c19e1d2323da606f6df9a6bd959eb704c05a",
+  "new_exact_glb_sha256": "1a03c6010d6f4fff243c5826d10882ed55b15b96afdeb669e0e10a288a37a927",
+  "one_original_clip_name": "Suzu V5 native 11.4s performance",
+  "original_clip_channel_count": 559,
+  "original_clip_time_value_and_interpolation_preserved_bits_sha256": "e3b0a26a34ca12589d9402ec4ece132d4d131957a2ea86e5a756de5b8d51025e",
+  "same_joint_count": 186
+}

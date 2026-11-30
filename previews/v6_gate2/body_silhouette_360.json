@@ -1,0 +1,151 @@
+{
+  "candidate_asset_sha256": "6f78602ba1d463be2546ead9571f1172c0fbec68601a1812abc9d6b83e599182",
+  "capture_manifest_sha256": "0cc257b13f1d0f2d3b5b9135161976027cfe9c9e3b5876608c6133b50cab06b8",
+  "art_reference_jpg_sha256": "9f8b782b728b797a7e1fc87ce7fe5e0dd1d0f2f0aec59f55427a65716114583e",
+  "gate1_approved_asset_sha256": "2187c1f32fadea9655a6faeebbac3d0a52d97560b727c4f5ef0f2a7c936f456d",
+  "diagnostic_baseline_only": false,
+  "is_early_side_wip": false,
+  "main_order": [
+    "ref_side",
+    "left",
+    "right",
+    "ref_front",
+    "front",
+    "ref_back",
+    "back"
+  ],
+  "main_panel_original_pixel_crop_xyxy": [
+    94,
+    0,
+    514,
+    1040
+  ],
+  "main_render_scale_xy": [
+    1,
+    1
+  ],
+  "capture_opaque_bounds_xyxy": {
+    "left": [
+      210,
+      52,
+      426,
+      999
+    ],
+    "right": [
+      182,
+      52,
+      398,
+      999
+    ],
+    "front": [
+      148,
+      51,
+      460,
+      999
+    ],
+    "back": [
+      148,
+      51,
+      460,
+      999
+    ]
+  },
+  "verified_camera_axis": {
+    "left": [
+      -1.0,
+      4.371138828673793e-08,
+      -4.371138828673793e-08
+    ],
+    "right": [
+      1.0,
+      4.371138828673793e-08,
+      -4.371138828673793e-08
+    ],
+    "front": [
+      1.1399865765455465e-14,
+      1.0,
+      -7.549790126404332e-08
+    ],
+    "back": [
+      0.0,
+      -1.0,
+      -1.6292068494294654e-07
+    ]
+  },
+  "common_3d_grid_on_reference_height": [
+    51,
+    999
+  ],
+  "original_reference_isotropy": {
+    "ref_side": {
+      "scale_x_y": [
+        1.3221757322175731,
+        1.3221757322175731
+      ],
+      "shift_x_y": [
+        99.06276150627616,
+        12.65690376569038
+      ],
+      "shown_original_column": [
+        688,
+        1032
+      ]
+    },
+    "ref_front": {
+      "scale_x_y": [
+        1.3221757322175731,
+        1.3221757322175731
+      ],
+      "shift_x_y": [
+        68.65271966527197,
+        12.65690376569038
+      ],
+      "shown_original_column": [
+        0,
+        344
+      ]
+    },
+    "ref_back": {
+      "scale_x_y": [
+        1.3221757322175731,
+        1.3221757322175731
+      ],
+      "shift_x_y": [
+        92.4518828451883,
+        12.65690376569038
+      ],
+      "shown_original_column": [
+        1032,
+        1376
+      ]
+    }
+  },
+  "zoom_details_original_xyxy": {
+    "torso_skirt": [
+      186,
+      204,
+      422,
+      600
+    ],
+    "ankle_shoes": [
+      186,
+      821,
+      422,
+      1020
+    ]
+  },
+  "zoom_views": [
+    "ref_side",
+    "left",
+    "right"
+  ],
+  "detail_integer_scale_xy": [
+    2,
+    2
+  ],
+  "output_wh": [
+    3092,
+    2157
+  ],
+  "png_sha256": "9e5b140d434b6132e4f343157d191adfc6eb37666bbc1ecd927d22910cfd7e71"
+}

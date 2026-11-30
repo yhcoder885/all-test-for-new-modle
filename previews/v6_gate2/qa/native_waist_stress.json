@@ -1,0 +1,3005 @@
+{
+  "protocol": "gate2-waist-shell-poses-v1",
+  "asset_sha256": "6f78602ba1d463be2546ead9571f1172c0fbec68601a1812abc9d6b83e599182",
+  "fixture_source_action_frame": 1,
+  "test_waist_angular_distribution": [
+    {
+      "bone": "J_Bip_C_Spine",
+      "bend": 0.66,
+      "twist": 0.6
+    },
+    {
+      "bone": "J_Bip_C_Chest",
+      "bend": 0.24,
+      "twist": 0.3
+    },
+    {
+      "bone": "J_Bip_C_UpperChest",
+      "bend": 0.1,
+      "twist": 0.1
+    }
+  ],
+  "fixed_hips_and_feet": true,
+  "visible_rays_pitch_m": 0.0025,
+  "rays_waist_z_range_m": [
+    0.934,
+    1.155
+  ],
+  "diagnosis": "Overlap counts include intentional inner seams; use exterior rays and same-angle actual stress renders to distinguish new skin or white cloth through the back, tears, or new unnaturally broad overlap.",
+  "poses": {
+    "neutral": {
+      "bend_deg": 0.0,
+      "twist_deg": 0.0,
+      "bone_heads_xyz_m": {
+        "J_Bip_C_Hips": [
+          0.0,
+          0.003576100803911686,
+          0.9079954028129578
+        ],
+        "J_Bip_C_Spine": [
+          0.0,
+          0.016093527898192406,
+          0.9600663185119629
+        ],
+        "J_Bip_C_Chest": [
+          1.457167719820518e-16,
+          0.01914336532354355,
+          1.073079228401184
+        ],
+        "J_Bip_C_UpperChest": [
+          3.608224830031759e-16,
+          0.0044967117719352245,
+          1.1807233095169067
+        ],
+        "J_Bip_C_Neck": [
+          1.3322676295501878e-15,
+          -0.03385961428284645,
+          1.3130115270614624
+        ],
+        "J_Bip_L_Foot": [
+          -0.07715601474046707,
+          -0.032403089106082916,
+          0.06509137153625488
+        ],
+        "J_Bip_R_Foot": [
+          0.07715601474046707,
+          -0.032403089106082916,
+          0.06509137153625488
+        ]
+      },
+      "ordered_pairs_probe": {
+        "jacket__blouse": {
+          "triangle_pairs": 35,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.047964089860518776,
+              0.04993965228398641
+            ],
+            [
+              0.09085752815008163,
+              0.11711954822142918
+            ],
+            [
+              1.0560123125712078,
+              1.2459998925526936
+            ]
+          ]
+        },
+        "jacket__waist_facing": {
+          "triangle_pairs": 121,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.0844533344109853,
+              0.08497719963391621
+            ],
+            [
+              -0.06334865589936574,
+              0.0723322903116544
+            ],
+            [
+              1.0126455624898274,
+              1.0722274780273438
+            ]
+          ]
+        },
+        "jacket__pleats": {
+          "triangle_pairs": 0
+        },
+        "blouse__waist_facing": {
+          "triangle_pairs": 0
+        },
+        "blouse__pleats": {
+          "triangle_pairs": 0
+        },
+        "waist_facing__pleats": {
+          "triangle_pairs": 149,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.08775363365809123,
+              0.0881841853260994
+            ],
+            [
+              0.015363969219227632,
+              0.07702502111593883
+            ],
+            [
+              0.971999982992808,
+              1.0026666919390361
+            ]
+          ]
+        },
+        "pleats__ivory": {
+          "triangle_pairs": 10,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.005144278115646254,
+              0.005229018783817689
+            ],
+            [
+              -0.16436798373858133,
+              0.16154524683952332
+            ],
+            [
+              0.7166270017623901,
+              0.7273982961972555
+            ]
+          ]
+        }
+      },
+      "actual_frontmost_visible_waist": {
+        "front": {
+          "raster_rays": 9075,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 983,
+            "pleats": 1442,
+            "jacket": 2637,
+            "waist_facing": 1544,
+            "blouse": 1486,
+            "sleeve_l": 983
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back": {
+          "raster_rays": 9075,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 983,
+            "pleats": 2172,
+            "jacket": 3470,
+            "waist_facing": 1467,
+            "sleeve_r": 983
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "left": {
+          "raster_rays": 6820,
+          "visible_frontmost_triangle_hits": {
+            "blouse": 88,
+            "jacket": 2520,
+            "waist_facing": 749,
+            "pleats": 944,
+            "sleeve_l": 2519
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "right": {
+          "raster_rays": 6820,
+          "visible_frontmost_triangle_hits": {
+            "pleats": 943,
+            "jacket": 2521,
+            "waist_facing": 749,
+            "sleeve_r": 2519,
+            "blouse": 88
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "front_left": {
+          "raster_rays": 11041,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 1808,
+            "blouse": 1042,
+            "pleats": 1363,
+            "waist_facing": 1310,
+            "jacket": 3109,
+            "sleeve_l": 2409
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "front_right": {
+          "raster_rays": 11037,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 2409,
+            "pleats": 1362,
+            "jacket": 3109,
+            "waist_facing": 1307,
+            "blouse": 1042,
+            "sleeve_l": 1808
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back_left": {
+          "raster_rays": 11037,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 2210,
+            "pleats": 2021,
+            "waist_facing": 1268,
+            "jacket": 3382,
+            "blouse": 1,
+            "sleeve_r": 2155
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back_right": {
+          "raster_rays": 11041,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 2149,
+            "pleats": 2032,
+            "jacket": 3384,
+            "waist_facing": 1265,
+            "sleeve_r": 2210,
+            "blouse": 1
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        }
+      },
+      "waist_fabric_edges_vs_neutral": {
+        "jacket": {
+          "test_edge_count": 943,
+          "length_ratio_p01_p50_p99": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "max_abs_change_fraction": 0.0
+        },
+        "blouse": {
+          "test_edge_count": 58,
+          "length_ratio_p01_p50_p99": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "max_abs_change_fraction": 0.0
+        },
+        "waist_facing": {
+          "test_edge_count": 1248,
+          "length_ratio_p01_p50_p99": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "max_abs_change_fraction": 0.0
+        },
+        "pleats": {
+          "test_edge_count": 678,
+          "length_ratio_p01_p50_p99": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "max_abs_change_fraction": 0.0
+        },
+        "ivory": {
+          "test_edge_count": 0,
+          "length_ratio_p01_p50_p99": [],
+          "max_abs_change_fraction": 0.0
+        },
+        "sleeve_l": {
+          "test_edge_count": 698,
+          "length_ratio_p01_p50_p99": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "max_abs_change_fraction": 0.0
+        },
+        "sleeve_r": {
+          "test_edge_count": 698,
+          "length_ratio_p01_p50_p99": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "max_abs_change_fraction": 0.0
+        }
+      }
+    },
+    "bend_3": {
+      "bend_deg": 3.0,
+      "twist_deg": 0.0,
+      "bone_heads_xyz_m": {
+        "J_Bip_C_Hips": [
+          0.0,
+          0.003576100803911686,
+          0.9079954028129578
+        ],
+        "J_Bip_C_Spine": [
+          0.0,
+          0.016093527898192406,
+          0.9600663185119629
+        ],
+        "J_Bip_C_Chest": [
+          1.457167719820518e-16,
+          0.02304621785879135,
+          1.0729063749313354
+        ],
+        "J_Bip_C_UpperChest": [
+          2.498001805406602e-16,
+          0.013486556708812714,
+          1.1811208724975586
+        ],
+        "J_Bip_C_Neck": [
+          1.1102230246251565e-15,
+          -0.017893780022859573,
+          1.3152351379394531
+        ],
+        "J_Bip_L_Foot": [
+          -0.07715601474046707,
+          -0.032403089106082916,
+          0.06509137153625488
+        ],
+        "J_Bip_R_Foot": [
+          0.07715601474046707,
+          -0.032403089106082916,
+          0.06509137153625488
+        ]
+      },
+      "ordered_pairs_probe": {
+        "jacket__blouse": {
+          "triangle_pairs": 35,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.04796409234404564,
+              0.049939654767513275
+            ],
+            [
+              0.09678291032711665,
+              0.12673531472682953
+            ],
+            [
+              1.053515911102295,
+              1.2418781518936157
+            ]
+          ]
+        },
+        "jacket__waist_facing": {
+          "triangle_pairs": 126,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.08445333689451218,
+              0.08497720211744308
+            ],
+            [
+              -0.0645325630903244,
+              0.07353237519661586
+            ],
+            [
+              1.0120395024617512,
+              1.0746978123982747
+            ]
+          ]
+        },
+        "jacket__pleats": {
+          "triangle_pairs": 0
+        },
+        "blouse__waist_facing": {
+          "triangle_pairs": 0
+        },
+        "blouse__pleats": {
+          "triangle_pairs": 0
+        },
+        "waist_facing__pleats": {
+          "triangle_pairs": 155,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.0889676461617152,
+              0.0881841853260994
+            ],
+            [
+              0.011349550448358059,
+              0.07710846265157063
+            ],
+            [
+              0.9717107812563578,
+              1.0027087926864624
+            ]
+          ]
+        },
+        "pleats__ivory": {
+          "triangle_pairs": 10,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.005144278115646254,
+              0.005229018783817689
+            ],
+            [
+              -0.16436798373858133,
+              0.16154524683952332
+            ],
+            [
+              0.7166270017623901,
+              0.7273982961972555
+            ]
+          ]
+        }
+      },
+      "actual_frontmost_visible_waist": {
+        "front": {
+          "raster_rays": 9051,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 975,
+            "pleats": 1443,
+            "jacket": 2630,
+            "waist_facing": 1494,
+            "blouse": 1534,
+            "sleeve_l": 975
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back": {
+          "raster_rays": 9051,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 975,
+            "pleats": 2172,
+            "jacket": 3431,
+            "waist_facing": 1498,
+            "sleeve_r": 975
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "left": {
+          "raster_rays": 6824,
+          "visible_frontmost_triangle_hits": {
+            "blouse": 90,
+            "jacket": 2542,
+            "waist_facing": 747,
+            "pleats": 943,
+            "sleeve_l": 2502
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "right": {
+          "raster_rays": 6824,
+          "visible_frontmost_triangle_hits": {
+            "pleats": 942,
+            "jacket": 2542,
+            "waist_facing": 748,
+            "sleeve_r": 2502,
+            "blouse": 90
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "front_left": {
+          "raster_rays": 11067,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 1798,
+            "blouse": 1083,
+            "pleats": 1377,
+            "jacket": 3111,
+            "waist_facing": 1274,
+            "sleeve_l": 2424
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "front_right": {
+          "raster_rays": 11063,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 2424,
+            "pleats": 1377,
+            "waist_facing": 1271,
+            "jacket": 3110,
+            "blouse": 1083,
+            "sleeve_l": 1798
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back_left": {
+          "raster_rays": 11063,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 2203,
+            "pleats": 2020,
+            "jacket": 3357,
+            "blouse": 2,
+            "waist_facing": 1291,
+            "sleeve_r": 2190
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back_right": {
+          "raster_rays": 11067,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 2184,
+            "pleats": 2030,
+            "jacket": 3359,
+            "waist_facing": 1289,
+            "sleeve_r": 2203,
+            "blouse": 2
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        }
+      },
+      "waist_fabric_edges_vs_neutral": {
+        "jacket": {
+          "test_edge_count": 943,
+          "length_ratio_p01_p50_p99": [
+            0.9727653130733189,
+            1.0000004518013914,
+            1.0423670859216558
+          ],
+          "max_abs_change_fraction": 0.043742658713410654
+        },
+        "blouse": {
+          "test_edge_count": 58,
+          "length_ratio_p01_p50_p99": [
+            0.9865070728509485,
+            0.9949576336879554,
+            1.0000003161926316
+          ],
+          "max_abs_change_fraction": 0.013492927149051481
+        },
+        "waist_facing": {
+          "test_edge_count": 1248,
+          "length_ratio_p01_p50_p99": [
+            0.9684715173597022,
+            1.0000001088014085,
+            1.0371457983594141
+          ],
+          "max_abs_change_fraction": 0.03837436409618311
+        },
+        "pleats": {
+          "test_edge_count": 678,
+          "length_ratio_p01_p50_p99": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "max_abs_change_fraction": 0.0
+        },
+        "ivory": {
+          "test_edge_count": 0,
+          "length_ratio_p01_p50_p99": [],
+          "max_abs_change_fraction": 0.0
+        },
+        "sleeve_l": {
+          "test_edge_count": 698,
+          "length_ratio_p01_p50_p99": [
+            0.999965612783035,
+            0.9999991873925991,
+            1.0000318905384946
+          ],
+          "max_abs_change_fraction": 4.6401128475537234e-05
+        },
+        "sleeve_r": {
+          "test_edge_count": 698,
+          "length_ratio_p01_p50_p99": [
+            0.9999675206042847,
+            0.9999999608841584,
+            1.0000283251553315
+          ],
+          "max_abs_change_fraction": 5.0213994939429796e-05
+        }
+      }
+    },
+    "bend_6": {
+      "bend_deg": 6.0,
+      "twist_deg": 0.0,
+      "bone_heads_xyz_m": {
+        "J_Bip_C_Hips": [
+          0.0,
+          0.003576100803911686,
+          0.9079954028129578
+        ],
+        "J_Bip_C_Spine": [
+          0.0,
+          0.016093527898192406,
+          0.9600663185119629
+        ],
+        "J_Bip_C_Chest": [
+          1.457167719820518e-16,
+          0.02694074623286724,
+          1.0725988149642944
+        ],
+        "J_Bip_C_UpperChest": [
+          2.498001805406602e-16,
+          0.0224892757833004,
+          1.1811436414718628
+        ],
+        "J_Bip_C_Neck": [
+          1.1102230246251565e-15,
+          -0.0018290597945451736,
+          1.3167165517807007
+        ],
+        "J_Bip_L_Foot": [
+          -0.07715601474046707,
+          -0.032403089106082916,
+          0.06509137153625488
+        ],
+        "J_Bip_R_Foot": [
+          0.07715601474046707,
+          -0.032403089106082916,
+          0.06509137153625488
+        ]
+      },
+      "ordered_pairs_probe": {
+        "jacket__blouse": {
+          "triangle_pairs": 35,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.047964091102282204,
+              0.04993965352574984
+            ],
+            [
+              0.1002317766348521,
+              0.13641626139481863
+            ],
+            [
+              1.0507721503575642,
+              1.2372244199117024
+            ]
+          ]
+        },
+        "jacket__waist_facing": {
+          "triangle_pairs": 133,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.08445333689451218,
+              0.08497720211744308
+            ],
+            [
+              -0.0654632995525996,
+              0.07470819602409999
+            ],
+            [
+              1.0113256772359211,
+              1.0772980054219563
+            ]
+          ]
+        },
+        "jacket__pleats": {
+          "triangle_pairs": 0
+        },
+        "blouse__waist_facing": {
+          "triangle_pairs": 0
+        },
+        "blouse__pleats": {
+          "triangle_pairs": 0
+        },
+        "waist_facing__pleats": {
+          "triangle_pairs": 155,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.08896764119466145,
+              0.08818418035904567
+            ],
+            [
+              0.011807338334619999,
+              0.07719000925620396
+            ],
+            [
+              0.9714210629463196,
+              1.0027390321095784
+            ]
+          ]
+        },
+        "pleats__ivory": {
+          "triangle_pairs": 10,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.005144278115646254,
+              0.005229018783817689
+            ],
+            [
+              -0.16436798373858133,
+              0.16154524683952332
+            ],
+            [
+              0.7166270017623901,
+              0.7273982961972555
+            ]
+          ]
+        }
+      },
+      "actual_frontmost_visible_waist": {
+        "front": {
+          "raster_rays": 9025,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 965,
+            "pleats": 1443,
+            "jacket": 2617,
+            "waist_facing": 1451,
+            "blouse": 1584,
+            "sleeve_l": 965
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back": {
+          "raster_rays": 9025,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 965,
+            "pleats": 2172,
+            "jacket": 3406,
+            "waist_facing": 1517,
+            "sleeve_r": 965
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "left": {
+          "raster_rays": 6844,
+          "visible_frontmost_triangle_hits": {
+            "blouse": 94,
+            "jacket": 2581,
+            "waist_facing": 754,
+            "pleats": 945,
+            "sleeve_l": 2470
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "right": {
+          "raster_rays": 6844,
+          "visible_frontmost_triangle_hits": {
+            "pleats": 944,
+            "waist_facing": 755,
+            "jacket": 2581,
+            "sleeve_r": 2470,
+            "blouse": 94
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "front_left": {
+          "raster_rays": 11096,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 1788,
+            "blouse": 1116,
+            "pleats": 1389,
+            "jacket": 3126,
+            "waist_facing": 1249,
+            "sleeve_l": 2428
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "front_right": {
+          "raster_rays": 11093,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 2428,
+            "pleats": 1387,
+            "waist_facing": 1248,
+            "jacket": 3126,
+            "blouse": 1116,
+            "sleeve_l": 1788
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back_left": {
+          "raster_rays": 11093,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 2199,
+            "pleats": 2019,
+            "blouse": 3,
+            "jacket": 3352,
+            "waist_facing": 1308,
+            "sleeve_r": 2212
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back_right": {
+          "raster_rays": 11096,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 2206,
+            "pleats": 2029,
+            "jacket": 3352,
+            "waist_facing": 1307,
+            "sleeve_r": 2199,
+            "blouse": 3
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        }
+      },
+      "waist_fabric_edges_vs_neutral": {
+        "jacket": {
+          "test_edge_count": 943,
+          "length_ratio_p01_p50_p99": [
+            0.9463303561491874,
+            1.00000043736672,
+            1.085247833559645
+          ],
+          "max_abs_change_fraction": 0.0879816093778103
+        },
+        "blouse": {
+          "test_edge_count": 58,
+          "length_ratio_p01_p50_p99": [
+            0.9735695343802112,
+            0.989940375455712,
+            1.0000003066557168
+          ],
+          "max_abs_change_fraction": 0.02643046561978879
+        },
+        "waist_facing": {
+          "test_edge_count": 1248,
+          "length_ratio_p01_p50_p99": [
+            0.9370364142808212,
+            1.000000096854401,
+            1.074283377793761
+          ],
+          "max_abs_change_fraction": 0.07697707730650549
+        },
+        "pleats": {
+          "test_edge_count": 678,
+          "length_ratio_p01_p50_p99": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "max_abs_change_fraction": 0.0
+        },
+        "ivory": {
+          "test_edge_count": 0,
+          "length_ratio_p01_p50_p99": [],
+          "max_abs_change_fraction": 0.0
+        },
+        "sleeve_l": {
+          "test_edge_count": 698,
+          "length_ratio_p01_p50_p99": [
+            0.9999674371628862,
+            1.0000015250230159,
+            1.000030620506981
+          ],
+          "max_abs_change_fraction": 6.451320971234686e-05
+        },
+        "sleeve_r": {
+          "test_edge_count": 698,
+          "length_ratio_p01_p50_p99": [
+            0.9999625623365282,
+            1.0000003749731754,
+            1.0000341834393371
+          ],
+          "max_abs_change_fraction": 7.022553298763334e-05
+        }
+      }
+    },
+    "straight_back_4": {
+      "bend_deg": -4.0,
+      "twist_deg": 0.0,
+      "bone_heads_xyz_m": {
+        "J_Bip_C_Hips": [
+          0.0,
+          0.003576100803911686,
+          0.9079954028129578
+        ],
+        "J_Bip_C_Spine": [
+          0.0,
+          0.016093527898192406,
+          0.9600663185119629
+        ],
+        "J_Bip_C_Chest": [
+          1.734723475976807e-16,
+          0.013934699818491936,
+          1.0730997323989868
+        ],
+        "J_Bip_C_UpperChest": [
+          3.608224830031759e-16,
+          -0.007442081812769175,
+          1.1796116828918457
+        ],
+        "J_Bip_C_Neck": [
+          1.1102230246251565e-15,
+          -0.05493295192718506,
+          1.3089020252227783
+        ],
+        "J_Bip_L_Foot": [
+          -0.07715601474046707,
+          -0.032403089106082916,
+          0.06509137153625488
+        ],
+        "J_Bip_R_Foot": [
+          0.07715601474046707,
+          -0.032403089106082916,
+          0.06509137153625488
+        ]
+      },
+      "ordered_pairs_probe": {
+        "jacket__blouse": {
+          "triangle_pairs": 37,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.047964091102282204,
+              0.04993965352574984
+            ],
+            [
+              0.07429892693956693,
+              0.10458953430255254
+            ],
+            [
+              1.0591524044672649,
+              1.2506497701009114
+            ]
+          ]
+        },
+        "jacket__waist_facing": {
+          "triangle_pairs": 121,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.08445333937803905,
+              0.08497720460096995
+            ],
+            [
+              -0.062348036716381706,
+              0.0706954300403595
+            ],
+            [
+              1.0131644010543823,
+              1.0693782965342205
+            ]
+          ]
+        },
+        "jacket__pleats": {
+          "triangle_pairs": 0
+        },
+        "blouse__waist_facing": {
+          "triangle_pairs": 0
+        },
+        "blouse__pleats": {
+          "triangle_pairs": 0
+        },
+        "waist_facing__pleats": {
+          "triangle_pairs": 142,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.08775362869103749,
+              0.08671424041191737
+            ],
+            [
+              0.017101426608860493,
+              0.07691087573766708
+            ],
+            [
+              0.9722295800844828,
+              1.0034729441006978
+            ]
+          ]
+        },
+        "pleats__ivory": {
+          "triangle_pairs": 10,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.005144278115646254,
+              0.005229018783817689
+            ],
+            [
+              -0.16436798373858133,
+              0.16154524683952332
+            ],
+            [
+              0.7166270017623901,
+              0.7273982961972555
+            ]
+          ]
+        }
+      },
+      "actual_frontmost_visible_waist": {
+        "front": {
+          "raster_rays": 9115,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 996,
+            "pleats": 1491,
+            "jacket": 2668,
+            "waist_facing": 1540,
+            "blouse": 1424,
+            "sleeve_l": 996
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back": {
+          "raster_rays": 9115,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 996,
+            "pleats": 2172,
+            "jacket": 3506,
+            "waist_facing": 1445,
+            "sleeve_r": 996
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "left": {
+          "raster_rays": 6828,
+          "visible_frontmost_triangle_hits": {
+            "blouse": 80,
+            "waist_facing": 734,
+            "jacket": 2506,
+            "pleats": 948,
+            "sleeve_l": 2560
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "right": {
+          "raster_rays": 6828,
+          "visible_frontmost_triangle_hits": {
+            "jacket": 2506,
+            "pleats": 947,
+            "waist_facing": 735,
+            "sleeve_r": 2560,
+            "blouse": 80
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "front_left": {
+          "raster_rays": 11013,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 1822,
+            "pleats": 1374,
+            "blouse": 1002,
+            "waist_facing": 1301,
+            "jacket": 3108,
+            "sleeve_l": 2406
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "front_right": {
+          "raster_rays": 11011,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 2406,
+            "jacket": 3106,
+            "pleats": 1374,
+            "waist_facing": 1299,
+            "blouse": 1003,
+            "sleeve_l": 1823
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back_left": {
+          "raster_rays": 11011,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 2231,
+            "pleats": 2022,
+            "waist_facing": 1246,
+            "jacket": 3395,
+            "sleeve_r": 2117
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back_right": {
+          "raster_rays": 11013,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 2111,
+            "pleats": 2032,
+            "jacket": 3395,
+            "waist_facing": 1245,
+            "sleeve_r": 2230
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        }
+      },
+      "waist_fabric_edges_vs_neutral": {
+        "jacket": {
+          "test_edge_count": 943,
+          "length_ratio_p01_p50_p99": [
+            0.9443600203265186,
+            0.9999995742866804,
+            1.0373873307938168
+          ],
+          "max_abs_change_fraction": 0.05749785515289629
+        },
+        "blouse": {
+          "test_edge_count": 58,
+          "length_ratio_p01_p50_p99": [
+            0.9999998274029217,
+            1.006673120091854,
+            1.018605589468932
+          ],
+          "max_abs_change_fraction": 0.01880795821355985
+        },
+        "waist_facing": {
+          "test_edge_count": 1248,
+          "length_ratio_p01_p50_p99": [
+            0.9505247185136778,
+            0.9999998962196908,
+            1.0420130652000505
+          ],
+          "max_abs_change_fraction": 0.0507576730809044
+        },
+        "pleats": {
+          "test_edge_count": 678,
+          "length_ratio_p01_p50_p99": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "max_abs_change_fraction": 0.0
+        },
+        "ivory": {
+          "test_edge_count": 0,
+          "length_ratio_p01_p50_p99": [],
+          "max_abs_change_fraction": 0.0
+        },
+        "sleeve_l": {
+          "test_edge_count": 698,
+          "length_ratio_p01_p50_p99": [
+            0.9999704527196358,
+            1.0000008898327601,
+            1.0000240958973585
+          ],
+          "max_abs_change_fraction": 4.114366508056744e-05
+        },
+        "sleeve_r": {
+          "test_edge_count": 698,
+          "length_ratio_p01_p50_p99": [
+            0.9999649107631309,
+            1.0000000746690905,
+            1.0000321874787947
+          ],
+          "max_abs_change_fraction": 7.970622361919144e-05
+        }
+      }
+    },
+    "twist_left_4": {
+      "bend_deg": 0.0,
+      "twist_deg": 4.0,
+      "bone_heads_xyz_m": {
+        "J_Bip_C_Hips": [
+          0.0,
+          0.003576100803911686,
+          0.9079954028129578
+        ],
+        "J_Bip_C_Spine": [
+          0.0,
+          0.016093527898192406,
+          0.9600663185119629
+        ],
+        "J_Bip_C_Chest": [
+          -0.00012771409819833934,
+          0.019140690565109253,
+          1.073079228401184
+        ],
+        "J_Bip_C_UpperChest": [
+          0.0007919573108665645,
+          0.004522938746958971,
+          1.1807233095169067
+        ],
+        "J_Bip_C_Neck": [
+          0.0034675628412514925,
+          -0.033739954233169556,
+          1.3130115270614624
+        ],
+        "J_Bip_L_Foot": [
+          -0.07715601474046707,
+          -0.032403089106082916,
+          0.06509137153625488
+        ],
+        "J_Bip_R_Foot": [
+          0.07715601474046707,
+          -0.032403089106082916,
+          0.06509137153625488
+        ]
+      },
+      "ordered_pairs_probe": {
+        "jacket__blouse": {
+          "triangle_pairs": 35,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.053730650494496025,
+              0.04401132340232531
+            ],
+            [
+              0.09178923815488815,
+              0.11943989495436351
+            ],
+            [
+              1.0560123125712078,
+              1.2459999322891235
+            ]
+          ]
+        },
+        "jacket__waist_facing": {
+          "triangle_pairs": 121,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.08460622280836105,
+              0.08484775324662526
+            ],
+            [
+              -0.06362789124250412,
+              0.07211844871441524
+            ],
+            [
+              1.0126456022262573,
+              1.0722275177637737
+            ]
+          ]
+        },
+        "jacket__pleats": {
+          "triangle_pairs": 0
+        },
+        "blouse__waist_facing": {
+          "triangle_pairs": 0
+        },
+        "blouse__pleats": {
+          "triangle_pairs": 0
+        },
+        "waist_facing__pleats": {
+          "triangle_pairs": 149,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.08779002726078033,
+              0.08937045931816101
+            ],
+            [
+              0.00978665022800366,
+              0.0773259624838829
+            ],
+            [
+              0.972000002861023,
+              1.002666672070821
+            ]
+          ]
+        },
+        "pleats__ivory": {
+          "triangle_pairs": 10,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.005144278115646254,
+              0.005229018783817689
+            ],
+            [
+              -0.16436798373858133,
+              0.16154524683952332
+            ],
+            [
+              0.7166270017623901,
+              0.7273982961972555
+            ]
+          ]
+        }
+      },
+      "actual_frontmost_visible_waist": {
+        "front": {
+          "raster_rays": 9088,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 966,
+            "pleats": 1490,
+            "jacket": 2619,
+            "waist_facing": 1495,
+            "blouse": 1485,
+            "sleeve_l": 1033
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back": {
+          "raster_rays": 9088,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 1033,
+            "pleats": 2172,
+            "jacket": 3449,
+            "waist_facing": 1468,
+            "sleeve_r": 966
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "left": {
+          "raster_rays": 6853,
+          "visible_frontmost_triangle_hits": {
+            "blouse": 121,
+            "jacket": 2557,
+            "waist_facing": 740,
+            "pleats": 918,
+            "sleeve_l": 2517
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "right": {
+          "raster_rays": 6853,
+          "visible_frontmost_triangle_hits": {
+            "pleats": 1011,
+            "jacket": 2500,
+            "waist_facing": 710,
+            "sleeve_r": 2520,
+            "blouse": 112
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "front_left": {
+          "raster_rays": 11110,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 1803,
+            "pleats": 1485,
+            "blouse": 1095,
+            "waist_facing": 1276,
+            "jacket": 3066,
+            "sleeve_l": 2385
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "front_right": {
+          "raster_rays": 10837,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 2422,
+            "jacket": 3109,
+            "pleats": 1282,
+            "waist_facing": 1274,
+            "blouse": 1008,
+            "sleeve_l": 1742
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back_left": {
+          "raster_rays": 10837,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 2339,
+            "pleats": 2022,
+            "waist_facing": 1253,
+            "jacket": 3226,
+            "sleeve_r": 1997
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back_right": {
+          "raster_rays": 11110,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 2249,
+            "pleats": 2029,
+            "jacket": 3478,
+            "waist_facing": 1281,
+            "sleeve_r": 2062,
+            "blouse": 11
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        }
+      },
+      "waist_fabric_edges_vs_neutral": {
+        "jacket": {
+          "test_edge_count": 943,
+          "length_ratio_p01_p50_p99": [
+            0.984504962842878,
+            0.9999995737450201,
+            1.0095306121689658
+          ],
+          "max_abs_change_fraction": 0.02073713892305129
+        },
+        "blouse": {
+          "test_edge_count": 58,
+          "length_ratio_p01_p50_p99": [
+            0.9911191458014216,
+            0.9999998939647151,
+            1.0035038695477225
+          ],
+          "max_abs_change_fraction": 0.008880854198578425
+        },
+        "waist_facing": {
+          "test_edge_count": 1248,
+          "length_ratio_p01_p50_p99": [
+            0.9838744366369564,
+            0.9999997900780777,
+            1.012199360521228
+          ],
+          "max_abs_change_fraction": 0.01833913442020252
+        },
+        "pleats": {
+          "test_edge_count": 678,
+          "length_ratio_p01_p50_p99": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "max_abs_change_fraction": 0.0
+        },
+        "ivory": {
+          "test_edge_count": 0,
+          "length_ratio_p01_p50_p99": [],
+          "max_abs_change_fraction": 0.0
+        },
+        "sleeve_l": {
+          "test_edge_count": 698,
+          "length_ratio_p01_p50_p99": [
+            0.9999687813324573,
+            1.000000649510119,
+            1.0000360788141693
+          ],
+          "max_abs_change_fraction": 5.775767612581362e-05
+        },
+        "sleeve_r": {
+          "test_edge_count": 698,
+          "length_ratio_p01_p50_p99": [
+            0.9999602738337156,
+            1.0000003158434032,
+            1.0000353800361423
+          ],
+          "max_abs_change_fraction": 5.4628105587206655e-05
+        }
+      }
+    },
+    "twist_left_8": {
+      "bend_deg": 0.0,
+      "twist_deg": 8.0,
+      "bone_heads_xyz_m": {
+        "J_Bip_C_Hips": [
+          0.0,
+          0.003576100803911686,
+          0.9079954028129578
+        ],
+        "J_Bip_C_Spine": [
+          0.0,
+          0.016093527898192406,
+          0.9600663185119629
+        ],
+        "J_Bip_C_Chest": [
+          -0.00025520334020256996,
+          0.019132668152451515,
+          1.073079228401184
+        ],
+        "J_Bip_C_UpperChest": [
+          0.0015805099392309785,
+          0.004601507913321257,
+          1.1807233095169067
+        ],
+        "J_Bip_C_Neck": [
+          0.006918685045093298,
+          -0.03338153660297394,
+          1.3130115270614624
+        ],
+        "J_Bip_L_Foot": [
+          -0.07715601474046707,
+          -0.032403089106082916,
+          0.06509137153625488
+        ],
+        "J_Bip_R_Foot": [
+          0.07715601474046707,
+          -0.032403089106082916,
+          0.06509137153625488
+        ]
+      },
+      "ordered_pairs_probe": {
+        "jacket__blouse": {
+          "triangle_pairs": 36,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.059253757198651634,
+              0.038477906336387
+            ],
+            [
+              0.09021144608656566,
+              0.12165877471367519
+            ],
+            [
+              1.0560123523076375,
+              1.2460000117619832
+            ]
+          ]
+        },
+        "jacket__waist_facing": {
+          "triangle_pairs": 119,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.0847188134988149,
+              0.08467776576677959
+            ],
+            [
+              -0.0647512214879195,
+              0.07356099784374237
+            ],
+            [
+              1.0126455624898274,
+              1.0722275177637737
+            ]
+          ]
+        },
+        "jacket__pleats": {
+          "triangle_pairs": 0
+        },
+        "blouse__waist_facing": {
+          "triangle_pairs": 0
+        },
+        "blouse__pleats": {
+          "triangle_pairs": 0
+        },
+        "waist_facing__pleats": {
+          "triangle_pairs": 164,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.0864098643263181,
+              0.09098720798889796
+            ],
+            [
+              -0.010251185080657402,
+              0.07762407263120015
+            ],
+            [
+              0.9719999233881632,
+              1.002666751543681
+            ]
+          ]
+        },
+        "pleats__ivory": {
+          "triangle_pairs": 10,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.005144278115646254,
+              0.005229018783817689
+            ],
+            [
+              -0.16436798373858133,
+              0.16154524683952332
+            ],
+            [
+              0.7166270017623901,
+              0.7273982961972555
+            ]
+          ]
+        }
+      },
+      "actual_frontmost_visible_waist": {
+        "front": {
+          "raster_rays": 9173,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 984,
+            "pleats": 1443,
+            "jacket": 2627,
+            "waist_facing": 1539,
+            "blouse": 1474,
+            "sleeve_l": 1106
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back": {
+          "raster_rays": 9173,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 1106,
+            "pleats": 2172,
+            "jacket": 3440,
+            "waist_facing": 1471,
+            "sleeve_r": 984
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "left": {
+          "raster_rays": 6926,
+          "visible_frontmost_triangle_hits": {
+            "blouse": 162,
+            "jacket": 2609,
+            "waist_facing": 712,
+            "sleeve_r": 39,
+            "pleats": 905,
+            "sleeve_l": 2499
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "right": {
+          "raster_rays": 6926,
+          "visible_frontmost_triangle_hits": {
+            "pleats": 1114,
+            "jacket": 2487,
+            "waist_facing": 672,
+            "sleeve_r": 2523,
+            "blouse": 130
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "front_left": {
+          "raster_rays": 10996,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 1749,
+            "pleats": 1505,
+            "blouse": 1140,
+            "waist_facing": 1308,
+            "jacket": 3021,
+            "sleeve_l": 2273
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "front_right": {
+          "raster_rays": 10490,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 2440,
+            "jacket": 3110,
+            "waist_facing": 1262,
+            "pleats": 1125,
+            "blouse": 939,
+            "sleeve_l": 1614
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back_left": {
+          "raster_rays": 10490,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 2444,
+            "blouse": 17,
+            "pleats": 2023,
+            "waist_facing": 1233,
+            "jacket": 3003,
+            "sleeve_r": 1770
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back_right": {
+          "raster_rays": 10996,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 2213,
+            "pleats": 2028,
+            "jacket": 3547,
+            "waist_facing": 1291,
+            "sleeve_r": 1900,
+            "blouse": 17
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        }
+      },
+      "waist_fabric_edges_vs_neutral": {
+        "jacket": {
+          "test_edge_count": 943,
+          "length_ratio_p01_p50_p99": [
+            0.9705242710958348,
+            0.9999997211755848,
+            1.0190633153391622
+          ],
+          "max_abs_change_fraction": 0.03986342322791203
+        },
+        "blouse": {
+          "test_edge_count": 58,
+          "length_ratio_p01_p50_p99": [
+            0.9825245513112733,
+            0.9999998543528462,
+            1.0074598011326577
+          ],
+          "max_abs_change_fraction": 0.017475448688726747
+        },
+        "waist_facing": {
+          "test_edge_count": 1248,
+          "length_ratio_p01_p50_p99": [
+            0.9685572976225169,
+            0.9999998631352874,
+            1.02521608599229
+          ],
+          "max_abs_change_fraction": 0.03608250189490225
+        },
+        "pleats": {
+          "test_edge_count": 678,
+          "length_ratio_p01_p50_p99": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "max_abs_change_fraction": 0.0
+        },
+        "ivory": {
+          "test_edge_count": 0,
+          "length_ratio_p01_p50_p99": [],
+          "max_abs_change_fraction": 0.0
+        },
+        "sleeve_l": {
+          "test_edge_count": 698,
+          "length_ratio_p01_p50_p99": [
+            0.9999665222695064,
+            1.0000006914044672,
+            1.000031866032917
+          ],
+          "max_abs_change_fraction": 6.513152596399063e-05
+        },
+        "sleeve_r": {
+          "test_edge_count": 698,
+          "length_ratio_p01_p50_p99": [
+            0.9999654238058192,
+            0.9999998807874609,
+            1.0000277508781898
+          ],
+          "max_abs_change_fraction": 5.4095187005609446e-05
+        }
+      }
+    },
+    "twist_right_4": {
+      "bend_deg": 0.0,
+      "twist_deg": -4.0,
+      "bone_heads_xyz_m": {
+        "J_Bip_C_Hips": [
+          0.0,
+          0.003576100803911686,
+          0.9079954028129578
+        ],
+        "J_Bip_C_Spine": [
+          0.0,
+          0.016093527898192406,
+          0.9600663185119629
+        ],
+        "J_Bip_C_Chest": [
+          0.00012771408364642411,
+          0.019140690565109253,
+          1.073079228401184
+        ],
+        "J_Bip_C_UpperChest": [
+          -0.0007919574272818863,
+          0.004522938746958971,
+          1.1807233095169067
+        ],
+        "J_Bip_C_Neck": [
+          -0.003467563074082136,
+          -0.033739954233169556,
+          1.3130115270614624
+        ],
+        "J_Bip_L_Foot": [
+          -0.07715601474046707,
+          -0.032403089106082916,
+          0.06509137153625488
+        ],
+        "J_Bip_R_Foot": [
+          0.07715601474046707,
+          -0.032403089106082916,
+          0.06509137153625488
+        ]
+      },
+      "ordered_pairs_probe": {
+        "jacket__blouse": {
+          "triangle_pairs": 34,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.04198034728566805,
+              0.05564122274518013
+            ],
+            [
+              0.08737507710854213,
+              0.11948366711537044
+            ],
+            [
+              1.0560123125712078,
+              1.2459999322891235
+            ]
+          ]
+        },
+        "jacket__waist_facing": {
+          "triangle_pairs": 121,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.0842602401971817,
+              0.08506603042284648
+            ],
+            [
+              -0.06446879357099533,
+              0.07379244267940521
+            ],
+            [
+              1.0126456022262573,
+              1.0722275177637737
+            ]
+          ]
+        },
+        "jacket__pleats": {
+          "triangle_pairs": 0
+        },
+        "blouse__waist_facing": {
+          "triangle_pairs": 0
+        },
+        "blouse__pleats": {
+          "triangle_pairs": 0
+        },
+        "waist_facing__pleats": {
+          "triangle_pairs": 151,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.08900970468918483,
+              0.0867973044514656
+            ],
+            [
+              0.012154761701822281,
+              0.07672133793433507
+            ],
+            [
+              0.972000002861023,
+              1.002666672070821
+            ]
+          ]
+        },
+        "pleats__ivory": {
+          "triangle_pairs": 10,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.005144278115646254,
+              0.005229018783817689
+            ],
+            [
+              -0.16436798373858133,
+              0.16154524683952332
+            ],
+            [
+              0.7166270017623901,
+              0.7273982961972555
+            ]
+          ]
+        }
+      },
+      "actual_frontmost_visible_waist": {
+        "front": {
+          "raster_rays": 9088,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 1033,
+            "pleats": 1489,
+            "jacket": 2619,
+            "waist_facing": 1496,
+            "blouse": 1485,
+            "sleeve_l": 966
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back": {
+          "raster_rays": 9088,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 966,
+            "pleats": 2172,
+            "jacket": 3450,
+            "waist_facing": 1467,
+            "sleeve_r": 1033
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "left": {
+          "raster_rays": 6853,
+          "visible_frontmost_triangle_hits": {
+            "blouse": 112,
+            "jacket": 2500,
+            "waist_facing": 710,
+            "pleats": 1011,
+            "sleeve_l": 2520
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "right": {
+          "raster_rays": 6853,
+          "visible_frontmost_triangle_hits": {
+            "pleats": 920,
+            "jacket": 2556,
+            "waist_facing": 738,
+            "sleeve_r": 2517,
+            "blouse": 122
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "front_left": {
+          "raster_rays": 10839,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 1742,
+            "blouse": 1008,
+            "pleats": 1285,
+            "waist_facing": 1274,
+            "jacket": 3108,
+            "sleeve_l": 2422
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "front_right": {
+          "raster_rays": 11106,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 2385,
+            "pleats": 1483,
+            "jacket": 3067,
+            "waist_facing": 1274,
+            "blouse": 1094,
+            "sleeve_l": 1803
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back_left": {
+          "raster_rays": 11106,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 2062,
+            "pleats": 2019,
+            "blouse": 11,
+            "waist_facing": 1281,
+            "jacket": 3478,
+            "sleeve_r": 2255
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back_right": {
+          "raster_rays": 10839,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 1990,
+            "pleats": 2032,
+            "jacket": 3226,
+            "waist_facing": 1252,
+            "sleeve_r": 2339
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        }
+      },
+      "waist_fabric_edges_vs_neutral": {
+        "jacket": {
+          "test_edge_count": 943,
+          "length_ratio_p01_p50_p99": [
+            0.9896641865749011,
+            1.0000010064994251,
+            1.01706528270564
+          ],
+          "max_abs_change_fraction": 0.022276726206553965
+        },
+        "blouse": {
+          "test_edge_count": 58,
+          "length_ratio_p01_p50_p99": [
+            0.9961523161232422,
+            1.0000002146696434,
+            1.0087973873424996
+          ],
+          "max_abs_change_fraction": 0.00913898922890266
+        },
+        "waist_facing": {
+          "test_edge_count": 1248,
+          "length_ratio_p01_p50_p99": [
+            0.9882444370477761,
+            1.0000005585676188,
+            1.0168360579422933
+          ],
+          "max_abs_change_fraction": 0.01888700910037766
+        },
+        "pleats": {
+          "test_edge_count": 678,
+          "length_ratio_p01_p50_p99": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "max_abs_change_fraction": 0.0
+        },
+        "ivory": {
+          "test_edge_count": 0,
+          "length_ratio_p01_p50_p99": [],
+          "max_abs_change_fraction": 0.0
+        },
+        "sleeve_l": {
+          "test_edge_count": 698,
+          "length_ratio_p01_p50_p99": [
+            0.9999642181776647,
+            1.000000524427206,
+            1.0000341114011106
+          ],
+          "max_abs_change_fraction": 6.0723700183062945e-05
+        },
+        "sleeve_r": {
+          "test_edge_count": 698,
+          "length_ratio_p01_p50_p99": [
+            0.9999603365432219,
+            1.0000003161556883,
+            1.0000347430495446
+          ],
+          "max_abs_change_fraction": 7.371798679955965e-05
+        }
+      }
+    },
+    "twist_right_8": {
+      "bend_deg": 0.0,
+      "twist_deg": -8.0,
+      "bone_heads_xyz_m": {
+        "J_Bip_C_Hips": [
+          0.0,
+          0.003576100803911686,
+          0.9079954028129578
+        ],
+        "J_Bip_C_Spine": [
+          0.0,
+          0.016093527898192406,
+          0.9600663185119629
+        ],
+        "J_Bip_C_Chest": [
+          0.0002552033693064004,
+          0.019132668152451515,
+          1.073079228401184
+        ],
+        "J_Bip_C_UpperChest": [
+          -0.0015805101720616221,
+          0.004601507913321257,
+          1.1807233095169067
+        ],
+        "J_Bip_C_Neck": [
+          -0.006918685510754585,
+          -0.03338153660297394,
+          1.3130115270614624
+        ],
+        "J_Bip_L_Foot": [
+          -0.07715601474046707,
+          -0.032403089106082916,
+          0.06509137153625488
+        ],
+        "J_Bip_R_Foot": [
+          0.07715601474046707,
+          -0.032403089106082916,
+          0.06509137153625488
+        ]
+      },
+      "ordered_pairs_probe": {
+        "jacket__blouse": {
+          "triangle_pairs": 35,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.0363501546283563,
+              0.06109007199605306
+            ],
+            [
+              0.08355880777041118,
+              0.12145756185054779
+            ],
+            [
+              1.0560123523076375,
+              1.2460000117619832
+            ]
+          ]
+        },
+        "jacket__waist_facing": {
+          "triangle_pairs": 124,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.0840270568927129,
+              0.08511420587698619
+            ],
+            [
+              -0.06785483658313751,
+              0.07521686206261317
+            ],
+            [
+              1.0126455624898274,
+              1.0722275177637737
+            ]
+          ]
+        },
+        "jacket__pleats": {
+          "triangle_pairs": 0
+        },
+        "blouse__waist_facing": {
+          "triangle_pairs": 0
+        },
+        "blouse__pleats": {
+          "triangle_pairs": 0
+        },
+        "waist_facing__pleats": {
+          "triangle_pairs": 164,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.09096331646045049,
+              0.08686036616563797
+            ],
+            [
+              -0.012765500228852034,
+              0.07641500979661942
+            ],
+            [
+              0.9719999233881632,
+              1.002666751543681
+            ]
+          ]
+        },
+        "pleats__ivory": {
+          "triangle_pairs": 10,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.005144278115646254,
+              0.005229018783817689
+            ],
+            [
+              -0.16436798373858133,
+              0.16154524683952332
+            ],
+            [
+              0.7166270017623901,
+              0.7273982961972555
+            ]
+          ]
+        }
+      },
+      "actual_frontmost_visible_waist": {
+        "front": {
+          "raster_rays": 9173,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 1106,
+            "pleats": 1444,
+            "jacket": 2629,
+            "waist_facing": 1537,
+            "blouse": 1473,
+            "sleeve_l": 984
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back": {
+          "raster_rays": 9173,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 984,
+            "pleats": 2172,
+            "jacket": 3441,
+            "waist_facing": 1470,
+            "sleeve_r": 1106
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "left": {
+          "raster_rays": 6925,
+          "visible_frontmost_triangle_hits": {
+            "blouse": 129,
+            "jacket": 2486,
+            "waist_facing": 673,
+            "sleeve_l": 2523,
+            "pleats": 1114
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "right": {
+          "raster_rays": 6925,
+          "visible_frontmost_triangle_hits": {
+            "pleats": 909,
+            "jacket": 2606,
+            "waist_facing": 710,
+            "sleeve_r": 2499,
+            "sleeve_l": 39,
+            "blouse": 162
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "front_left": {
+          "raster_rays": 10493,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 1614,
+            "blouse": 939,
+            "pleats": 1127,
+            "waist_facing": 1263,
+            "jacket": 3110,
+            "sleeve_l": 2440
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "front_right": {
+          "raster_rays": 10988,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 2273,
+            "pleats": 1504,
+            "jacket": 3018,
+            "waist_facing": 1304,
+            "blouse": 1140,
+            "sleeve_l": 1749
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back_left": {
+          "raster_rays": 10988,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 1900,
+            "pleats": 2018,
+            "blouse": 17,
+            "jacket": 3544,
+            "waist_facing": 1292,
+            "sleeve_r": 2217
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back_right": {
+          "raster_rays": 10493,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 1764,
+            "pleats": 2033,
+            "jacket": 3003,
+            "waist_facing": 1232,
+            "sleeve_r": 2444,
+            "blouse": 17
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        }
+      },
+      "waist_fabric_edges_vs_neutral": {
+        "jacket": {
+          "test_edge_count": 943,
+          "length_ratio_p01_p50_p99": [
+            0.979330553333132,
+            1.000006429784954,
+            1.0358814181420495
+          ],
+          "max_abs_change_fraction": 0.04597269924060887
+        },
+        "blouse": {
+          "test_edge_count": 58,
+          "length_ratio_p01_p50_p99": [
+            0.9927563961797484,
+            1.0000002204808598,
+            1.0178830185675967
+          ],
+          "max_abs_change_fraction": 0.01854402550351586
+        },
+        "waist_facing": {
+          "test_edge_count": 1248,
+          "length_ratio_p01_p50_p99": [
+            0.9776471580271007,
+            1.0000007120592576,
+            1.0343359960544662
+          ],
+          "max_abs_change_fraction": 0.038302741323945844
+        },
+        "pleats": {
+          "test_edge_count": 678,
+          "length_ratio_p01_p50_p99": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "max_abs_change_fraction": 0.0
+        },
+        "ivory": {
+          "test_edge_count": 0,
+          "length_ratio_p01_p50_p99": [],
+          "max_abs_change_fraction": 0.0
+        },
+        "sleeve_l": {
+          "test_edge_count": 698,
+          "length_ratio_p01_p50_p99": [
+            0.9999684457773823,
+            1.0000001857735537,
+            1.000036734148646
+          ],
+          "max_abs_change_fraction": 6.415251811253686e-05
+        },
+        "sleeve_r": {
+          "test_edge_count": 698,
+          "length_ratio_p01_p50_p99": [
+            0.9999678443451502,
+            0.9999982602184344,
+            1.0000367151240288
+          ],
+          "max_abs_change_fraction": 7.435029477664834e-05
+        }
+      }
+    },
+    "bend_5_twist_left_6": {
+      "bend_deg": 5.0,
+      "twist_deg": 6.0,
+      "bone_heads_xyz_m": {
+        "J_Bip_C_Hips": [
+          0.0,
+          0.003576100803911686,
+          0.9079954028129578
+        ],
+        "J_Bip_C_Spine": [
+          0.0,
+          0.016093527898192406,
+          0.9600663185119629
+        ],
+        "J_Bip_C_Chest": [
+          -0.0005996658583171666,
+          0.02562495321035385,
+          1.072716236114502
+        ],
+        "J_Bip_C_UpperChest": [
+          0.000121980847325176,
+          0.01950538158416748,
+          1.1811773777008057
+        ],
+        "J_Bip_C_Neck": [
+          0.00319829978980124,
+          -0.007009821943938732,
+          1.31630277633667
+        ],
+        "J_Bip_L_Foot": [
+          -0.07715601474046707,
+          -0.032403089106082916,
+          0.06509137153625488
+        ],
+        "J_Bip_R_Foot": [
+          0.07715601474046707,
+          -0.032403089106082916,
+          0.06509137153625488
+        ]
+      },
+      "ordered_pairs_probe": {
+        "jacket__blouse": {
+          "triangle_pairs": 35,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.05789688229560852,
+              0.039597721149524055
+            ],
+            [
+              0.0968492403626442,
+              0.13697786629199982
+            ],
+            [
+              1.0517067114512126,
+              1.23874298731486
+            ]
+          ]
+        },
+        "jacket__waist_facing": {
+          "triangle_pairs": 133,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.08474800239006679,
+              0.08468618988990784
+            ],
+            [
+              -0.06661767512559891,
+              0.0747507040699323
+            ],
+            [
+              1.0115402936935425,
+              1.0764912366867065
+            ]
+          ]
+        },
+        "jacket__pleats": {
+          "triangle_pairs": 0
+        },
+        "blouse__waist_facing": {
+          "triangle_pairs": 0
+        },
+        "blouse__pleats": {
+          "triangle_pairs": 0
+        },
+        "waist_facing__pleats": {
+          "triangle_pairs": 162,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.087834931910038,
+              0.09023356437683105
+            ],
+            [
+              0.002320150815648958,
+              0.0776132121682167
+            ],
+            [
+              0.9715176224708557,
+              1.0031128923098247
+            ]
+          ]
+        },
+        "pleats__ivory": {
+          "triangle_pairs": 10,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.005144278115646254,
+              0.005229018783817689
+            ],
+            [
+              -0.16436798373858133,
+              0.16154524683952332
+            ],
+            [
+              0.7166270017623901,
+              0.7273982961972555
+            ]
+          ]
+        }
+      },
+      "actual_frontmost_visible_waist": {
+        "front": {
+          "raster_rays": 9085,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 969,
+            "pleats": 1442,
+            "jacket": 2597,
+            "waist_facing": 1469,
+            "blouse": 1567,
+            "sleeve_l": 1041
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back": {
+          "raster_rays": 9085,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 1041,
+            "pleats": 2172,
+            "jacket": 3413,
+            "waist_facing": 1490,
+            "sleeve_r": 969
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "left": {
+          "raster_rays": 6896,
+          "visible_frontmost_triangle_hits": {
+            "blouse": 152,
+            "jacket": 2625,
+            "waist_facing": 717,
+            "pleats": 911,
+            "sleeve_l": 2491
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "right": {
+          "raster_rays": 6896,
+          "visible_frontmost_triangle_hits": {
+            "pleats": 1039,
+            "waist_facing": 709,
+            "jacket": 2539,
+            "sleeve_r": 2477,
+            "blouse": 132
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "front_left": {
+          "raster_rays": 11092,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 1763,
+            "blouse": 1188,
+            "pleats": 1492,
+            "jacket": 3055,
+            "waist_facing": 1260,
+            "sleeve_l": 2334
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "front_right": {
+          "raster_rays": 10744,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 2441,
+            "waist_facing": 1249,
+            "jacket": 3150,
+            "pleats": 1216,
+            "blouse": 1024,
+            "sleeve_l": 1664
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back_left": {
+          "raster_rays": 10744,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 2372,
+            "blouse": 8,
+            "pleats": 2021,
+            "waist_facing": 1262,
+            "jacket": 3126,
+            "sleeve_r": 1955
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back_right": {
+          "raster_rays": 11092,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 2261,
+            "pleats": 2028,
+            "jacket": 3512,
+            "waist_facing": 1306,
+            "sleeve_r": 1967,
+            "blouse": 18
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        }
+      },
+      "waist_fabric_edges_vs_neutral": {
+        "jacket": {
+          "test_edge_count": 943,
+          "length_ratio_p01_p50_p99": [
+            0.9465560046063105,
+            1.0000002830215247,
+            1.0747258915250772
+          ],
+          "max_abs_change_fraction": 0.07728264935972295
+        },
+        "blouse": {
+          "test_edge_count": 58,
+          "length_ratio_p01_p50_p99": [
+            0.9687596859568405,
+            0.9910217796116133,
+            1.0000005047802525
+          ],
+          "max_abs_change_fraction": 0.031240314043159523
+        },
+        "waist_facing": {
+          "test_edge_count": 1248,
+          "length_ratio_p01_p50_p99": [
+            0.9403365087345095,
+            1.0000000239561928,
+            1.0656528576374793
+          ],
+          "max_abs_change_fraction": 0.06694209542521046
+        },
+        "pleats": {
+          "test_edge_count": 678,
+          "length_ratio_p01_p50_p99": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "max_abs_change_fraction": 0.0
+        },
+        "ivory": {
+          "test_edge_count": 0,
+          "length_ratio_p01_p50_p99": [],
+          "max_abs_change_fraction": 0.0
+        },
+        "sleeve_l": {
+          "test_edge_count": 698,
+          "length_ratio_p01_p50_p99": [
+            0.9999540862703347,
+            0.9999996889336962,
+            1.0000404857617593
+          ],
+          "max_abs_change_fraction": 8.665652318562422e-05
+        },
+        "sleeve_r": {
+          "test_edge_count": 698,
+          "length_ratio_p01_p50_p99": [
+            0.999959671287779,
+            0.9999987575279425,
+            1.0000354114481267
+          ],
+          "max_abs_change_fraction": 8.315479460052622e-05
+        }
+      }
+    },
+    "bend_5_twist_right_6": {
+      "bend_deg": 5.0,
+      "twist_deg": -6.0,
+      "bone_heads_xyz_m": {
+        "J_Bip_C_Hips": [
+          0.0,
+          0.003576100803911686,
+          0.9079954028129578
+        ],
+        "J_Bip_C_Spine": [
+          0.0,
+          0.016093527898192406,
+          0.9600663185119629
+        ],
+        "J_Bip_C_Chest": [
+          0.0005996658583171666,
+          0.02562495321035385,
+          1.072716236114502
+        ],
+        "J_Bip_C_UpperChest": [
+          -0.000121980847325176,
+          0.01950538158416748,
+          1.1811773777008057
+        ],
+        "J_Bip_C_Neck": [
+          -0.0031983002554625273,
+          -0.007009821943938732,
+          1.31630277633667
+        ],
+        "J_Bip_L_Foot": [
+          -0.07715601474046707,
+          -0.032403089106082916,
+          0.06509137153625488
+        ],
+        "J_Bip_R_Foot": [
+          0.07715601474046707,
+          -0.032403089106082916,
+          0.06509137153625488
+        ]
+      },
+      "ordered_pairs_probe": {
+        "jacket__blouse": {
+          "triangle_pairs": 33,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.0375429205596447,
+              0.05977167189121246
+            ],
+            [
+              0.09752555191516876,
+              0.13628876705964407
+            ],
+            [
+              1.0517125924428303,
+              1.238937536875407
+            ]
+          ]
+        },
+        "jacket__waist_facing": {
+          "triangle_pairs": 131,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.08406818409760793,
+              0.085176815589269
+            ],
+            [
+              -0.067282701532046,
+              0.07649355381727219
+            ],
+            [
+              1.0115551551183064,
+              1.076480507850647
+            ]
+          ]
+        },
+        "jacket__pleats": {
+          "triangle_pairs": 0
+        },
+        "blouse__waist_facing": {
+          "triangle_pairs": 0
+        },
+        "blouse__pleats": {
+          "triangle_pairs": 0
+        },
+        "waist_facing__pleats": {
+          "triangle_pairs": 159,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.0905683363477389,
+              0.0868655393520991
+            ],
+            [
+              -0.00019967049593105912,
+              0.07670652866363525
+            ],
+            [
+              0.9715071320533752,
+              1.0029743313789368
+            ]
+          ]
+        },
+        "pleats__ivory": {
+          "triangle_pairs": 10,
+          "shell_intersection_triangle_centroid_aabb_xyz_m": [
+            [
+              -0.005144278115646254,
+              0.005229018783817689
+            ],
+            [
+              -0.16436798373858133,
+              0.16154524683952332
+            ],
+            [
+              0.7166270017623901,
+              0.7273982961972555
+            ]
+          ]
+        }
+      },
+      "actual_frontmost_visible_waist": {
+        "front": {
+          "raster_rays": 9085,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 1041,
+            "pleats": 1440,
+            "jacket": 2597,
+            "waist_facing": 1471,
+            "blouse": 1567,
+            "sleeve_l": 969
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back": {
+          "raster_rays": 9085,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 969,
+            "pleats": 2172,
+            "jacket": 3414,
+            "waist_facing": 1489,
+            "sleeve_r": 1041
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "left": {
+          "raster_rays": 6896,
+          "visible_frontmost_triangle_hits": {
+            "blouse": 132,
+            "jacket": 2539,
+            "waist_facing": 709,
+            "pleats": 1039,
+            "sleeve_l": 2477
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "right": {
+          "raster_rays": 6896,
+          "visible_frontmost_triangle_hits": {
+            "pleats": 915,
+            "waist_facing": 713,
+            "jacket": 2625,
+            "sleeve_r": 2491,
+            "blouse": 152
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "front_left": {
+          "raster_rays": 10746,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 1664,
+            "blouse": 1024,
+            "pleats": 1220,
+            "jacket": 3148,
+            "waist_facing": 1249,
+            "sleeve_l": 2441
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "front_right": {
+          "raster_rays": 11086,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_r": 2334,
+            "pleats": 1490,
+            "waist_facing": 1256,
+            "jacket": 3055,
+            "blouse": 1188,
+            "sleeve_l": 1763
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back_left": {
+          "raster_rays": 11086,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 1967,
+            "pleats": 2018,
+            "blouse": 19,
+            "jacket": 3509,
+            "waist_facing": 1309,
+            "sleeve_r": 2264
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        },
+        "back_right": {
+          "raster_rays": 10747,
+          "visible_frontmost_triangle_hits": {
+            "sleeve_l": 1949,
+            "pleats": 2032,
+            "jacket": 3125,
+            "waist_facing": 1261,
+            "sleeve_r": 2372,
+            "blouse": 8
+          },
+          "central_exterior_skin_or_wrong_side_shirt_rays": 0,
+          "max_first_8_hits_are_world_coordinates": []
+        }
+      },
+      "waist_fabric_edges_vs_neutral": {
+        "jacket": {
+          "test_edge_count": 943,
+          "length_ratio_p01_p50_p99": [
+            0.9590400229319118,
+            1.0000006494512275,
+            1.0879832987134785
+          ],
+          "max_abs_change_fraction": 0.09021992240987231
+        },
+        "blouse": {
+          "test_edge_count": 58,
+          "length_ratio_p01_p50_p99": [
+            0.9757822415305564,
+            0.9940202468882635,
+            1.0000003681140353
+          ],
+          "max_abs_change_fraction": 0.02421775846944363
+        },
+        "waist_facing": {
+          "test_edge_count": 1248,
+          "length_ratio_p01_p50_p99": [
+            0.9477288326377548,
+            1.0000002251892737,
+            1.0745515675220683
+          ],
+          "max_abs_change_fraction": 0.07674358914003454
+        },
+        "pleats": {
+          "test_edge_count": 678,
+          "length_ratio_p01_p50_p99": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "max_abs_change_fraction": 0.0
+        },
+        "ivory": {
+          "test_edge_count": 0,
+          "length_ratio_p01_p50_p99": [],
+          "max_abs_change_fraction": 0.0
+        },
+        "sleeve_l": {
+          "test_edge_count": 698,
+          "length_ratio_p01_p50_p99": [
+            0.9999638657143055,
+            0.9999997810237437,
+            1.0000415510308618
+          ],
+          "max_abs_change_fraction": 6.660260944213459e-05
+        },
+        "sleeve_r": {
+          "test_edge_count": 698,
+          "length_ratio_p01_p50_p99": [
+            0.9999646324474034,
+            0.9999984276125911,
+            1.0000369786525545
+          ],
+          "max_abs_change_fraction": 6.511622453664323e-05
+        }
+      }
+    }
+  },
+  "capture_renders": [
+    {
+      "case": "neutral",
+      "view": "left",
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "name": "neutral__left.png",
+      "sha256": "1496f4c27669b2d0ac9358c74da61cfffcf64e1502f14feaa4d4e2da094c6890"
+    },
+    {
+      "case": "neutral",
+      "view": "left_3q",
+      "axis": [
+        -0.7071067811865476,
+        0.7071067811865476,
+        0.0
+      ],
+      "name": "neutral__left_3q.png",
+      "sha256": "7f1b1b0886f79b467f39903da6c764313b2839185d6d5dbd77b8fc72b126a5b8"
+    },
+    {
+      "case": "bend_6",
+      "view": "left",
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "name": "bend_6__left.png",
+      "sha256": "cb0f0266919387fdb16e90abc9ea32258b0f2c3adf41d62ac928b05165bbaddb"
+    },
+    {
+      "case": "bend_6",
+      "view": "left_3q",
+      "axis": [
+        -0.7071067811865476,
+        0.7071067811865476,
+        0.0
+      ],
+      "name": "bend_6__left_3q.png",
+      "sha256": "6e74211025080089ac9ba61ca7147507ee251702212a506cc80565040f869a8b"
+    },
+    {
+      "case": "bend_5_twist_left_6",
+      "view": "left",
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "name": "bend_5_twist_left_6__left.png",
+      "sha256": "c4c5fc5e96bc80c03de45044205e7cd7703d1a51050aa8a0360bd46e12b9cdb2"
+    },
+    {
+      "case": "bend_5_twist_left_6",
+      "view": "left_3q",
+      "axis": [
+        -0.7071067811865476,
+        0.7071067811865476,
+        0.0
+      ],
+      "name": "bend_5_twist_left_6__left_3q.png",
+      "sha256": "33f0fb55ac82c1f543b260f1434c2192f5590092ba3cf0feefad71c2dbd03900"
+    },
+    {
+      "case": "bend_5_twist_right_6",
+      "view": "left",
+      "axis": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "name": "bend_5_twist_right_6__left.png",
+      "sha256": "87b60c1135285db2a711f0010fd2deec9108c79d5211fe24d420d52146fbe022"
+    },
+    {
+      "case": "bend_5_twist_right_6",
+      "view": "left_3q",
+      "axis": [
+        -0.7071067811865476,
+        0.7071067811865476,
+        0.0
+      ],
+      "name": "bend_5_twist_right_6__left_3q.png",
+      "sha256": "13aa462844fd4fbc545a396d083977515af24dbaa1dca9c16bb58e3c4716e73b"
+    }
+  ],
+  "capture_render_lock": {
+    "wh": [
+      608,
+      1040
+    ],
+    "camera_center_world_z_m": 0.835,
+    "ortho_vertical_span_m": 1.8799999952316284,
+    "axes_match_static_review": true,
+    "studio": {
+      "softboxes_xyz_W_diameter_m": [
+        [
+          -3.0,
+          4.0,
+          5.0,
+          425.0,
+          5.0
+        ],
+        [
+          3.0,
+          3.2,
+          3.6,
+          245.0,
+          4.5
+        ],
+        [
+          2.2,
+          -4.0,
+          4.7,
+          435.0,
+          5.0
+        ],
+        [
+          -3.0,
+          -3.3,
+          3.5,
+          245.0,
+          4.5
+        ]
+      ],
+      "other_lights_hidden_in_audit_memory_only": [],
+      "fixed_view_transform": "Standard",
+      "exposure": 0.0,
+      "gamma": 1.0
+    },
+    "cycles_samples": 24
+  }
+}
