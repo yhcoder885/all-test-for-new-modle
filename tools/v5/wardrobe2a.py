@@ -123,7 +123,8 @@ for z,w,yf,yb in profile:
  for i in range(N+1):
   t=open_at+(math.tau-2*open_at)*i/N
   xx=w*math.sin(t);yy=-.014+(yf if math.cos(t)>=0 else yb)*math.cos(t)
-  vs.append((xx,yy,z))
+  hem=ss((math.cos(t)-.57)/.38)*.018 if z<1.040 else 0.
+  vs.append((xx,yy,z+hem))
 for j in range(len(profile)-1):
  for i in range(N):
   a=j*(N+1)+i;fs.append((a,a+1,a+N+2,a+N+1))
@@ -166,7 +167,8 @@ for side in ('L','R'):
  for t,ry,rz in [(-.09,.027,.027),(-.04,.038,.034),(.02,.041,.037),(.10,.039,.035),(.21,.034,.031),(.33,.032,.030),(.45,.031,.028),(.56,.030,.027),(.69,.029,.026),(.79,.029,.026),(.91,.026,.023),(.985,.021,.021)]:
   x=A.lerp(W,t);x.z-=.005*(1-ss(t/.23))
   def srfit(a,x=x,ry=ry,rz=rz,t=t,A=A,sg=sg):
-   p=V((x.x,x.y+ry*math.cos(a),x.z+rz*math.sin(a)))
+   ease=1+.185*ss((t-.54)/.21)*(1-ss((t-.83)/.145))
+   p=V((x.x,x.y+ry*ease*math.cos(a),x.z+rz*ease*math.sin(a)))
    if t<.42:
     q=Quaternion((0,1,0),math.radians(sg*72))
     v=A+q@(p-A); xx=abs(v.x)
@@ -210,14 +212,17 @@ band('Step 2A internal high waist belt',[lambda a:(.110*math.sin(a),-.009+.086*m
 # Stocking fit uses rays on the untouched native skin rather than hand-fitted tubes.
 for side in ('L','R'):
  U,E,A=[bone(f'J_Bip_{side}_{n}') for n in ('UpperLeg','LowerLeg','Foot')]
+ sign=1 if A.x>=0 else -1
+ own=[f for f in skin_faces if all(basev[j].x*sign>.003 for j in f)]
+ legtree=BVHTree.FromPolygons(basev,own,all_triangles=False)
  def c(z,E=E,A=A,U=U):
   a,b=(A,E) if z<E.z else (E,U);q=max(0,min(1,(z-a.z)/(b.z-a.z)));m=a.lerp(b,q);m.z=z;return m
  def leg(p,U=U,E=E,A=A,side=side):
   q=ss((p.z-(E.z-.060))/.133);return [(f'J_Bip_{side}_LowerLeg',1-q),(f'J_Bip_{side}_UpperLeg',q)]
  def sleevepoint(z,a,drop=.0028):
   cc=c(z);out=V((math.sin(a),math.cos(a),0))
-  x,*_=bvh.ray_cast(cc+out*.106,-out,.113)
-  if x is not None and (x-cc).dot(out)>.013:return tuple(x+drop*out)
+  x,*_=legtree.ray_cast(cc+out*.082,-out,.083)
+  if x is not None and (x-cc).dot(out)>.013 and sign*x.x>.005:return tuple(x+drop*out)
   rr=.036+.013*ss((z-.18)/.42);return tuple(cc+out*(rr+drop))
  zz=[.068+i*(.605-.068)/34 for i in range(35)]
  band('Step 2A second skin over-knee '+side,[lambda a,z=z:sleevepoint(z,a) for z in zz],[sock,sockshade],leg,64,lambda j,i:1 if 19<i<45 else 0)
@@ -233,11 +238,18 @@ for side in ('L','R'):
  t=V((center+(.026 if side=='R' else -.026),.076,.074))
  tube('Step 2A fine brass shoe clasp '+side,[t+V((x,0,z)) for x,z in [(-.006,-.004),(-.006,.0045),(.006,.0045),(.006,-.004),(-.006,-.004)]],.00115,gold,sockFoot)
  if side=='R':
-  p=[sleevepoint(.659,math.tau*i/80,.0037) for i in range(81)]
-  tube('Step 2A single right star garter',p,.00315,navy,leg)
-  q=sleevepoint(.660,0,.006)
-  w=.0088;r=[(q[0]+(w if i%2==0 else w*.34)*math.sin(i*math.pi/4),q[1]+.003,q[2]+(w if i%2==0 else w*.34)*math.cos(i*math.pi/4)) for i in range(8)]
-  mesh('Step 2A gilt right garter four-point star',r,[tuple(range(8))],[goldlight],leg)
+  band('Step 2A hugged right garter belt',[lambda a:sleevepoint(.654,a,.00150),lambda a:sleevepoint(.666,a,.00155)],
+       [navy,navyl],leg,88,lambda j,i:1 if i<12 or i>74 else 0)
+  pts=[];ff=[]
+  for j in range(10):
+   z=.605+(.660-.605)*j/9
+   a=sleevepoint(z,0,.0031)
+   pts.extend([(a[0]-.0037,a[1]+.00070,z),(a[0]+.0037,a[1]+.00070,z)])
+   if j:ff.append((2*j-2,2*j-1,2*j+1,2*j))
+  mesh('Step 2A front garter connects the stocking',pts,ff,[navy],leg)
+  q=sleevepoint(.660,0,.0042);w=.0077
+  r=[(q[0]+(w if i%2==0 else w*.43)*math.sin(i*math.pi/5),q[1]+.0017,q[2]+(w if i%2==0 else w*.43)*math.cos(i*math.pi/5)) for i in range(10)]
+  mesh('Step 2A fitted right gilt five-ray star',r,[tuple(range(10))],[goldlight],leg)
 # Full metal chest orrery and voluminous ribbon, with hidden sockets.
 P=V((-.064,.128,1.184))
 for k in range(3):
@@ -261,6 +273,7 @@ for sg in (-1,1):
   pts=[center+V(((r if i%2==0 else r*.40)*math.sin(i*math.pi/4),0,(r if i%2==0 else r*.40)*math.cos(i*math.pi/4))) for i in range(8)]
   mesh('Step 2A paired gold neck stars',pts,[tuple(range(8))],[ma])
 sstar(B+V((0,.011,0)),.007,goldlight);sstar(B+V((0,.029,-.036)),.005,gold)
+exec(compile(Path(__file__).with_name('refine20_5.py').read_text(encoding='utf-8'),'refine20_5.py','exec'),globals())
 assert lock()==lock0
 bpy.context.preferences.filepaths.save_version=0;bpy.ops.file.pack_all()
 bpy.ops.wm.save_as_mainfile(filepath=str(D/'v5-step2a.blend'),compress=True)

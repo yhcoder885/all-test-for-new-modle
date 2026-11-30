@@ -1,5 +1,5 @@
 """Check the exact editable hash and bidirectional GLB shape-key coordinate agreement."""
-import bpy,sys,struct,hashlib,json
+import bpy,os,sys,struct,hashlib,json
 from pathlib import Path
 from mathutils.kdtree import KDTree
 D=Path.cwd();source=bpy.data.objects['Face']
@@ -19,7 +19,7 @@ if sys.argv[-1]=='blend':
  print('V5 LOCK PASSED BLEND',len(native),len(next(iter(native.values()))),flush=True)
 else:
  bpy.ops.wm.read_factory_settings(use_empty=True)
- bpy.ops.import_scene.gltf(filepath=str(D/'step1-native.glb'))
+ bpy.ops.import_scene.gltf(filepath=str(D/os.getenv('SUZU_GLB','step1-native.glb')))
  obj=bpy.data.objects['Face'];copy=points(obj)
  assert set(native)==set(copy),(len(native),len(copy))
  def diff(xs,ys):
