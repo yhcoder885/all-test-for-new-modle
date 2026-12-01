@@ -5,7 +5,7 @@ import { ClipDeck, ACTIONS, DEMO_CHAIN, FADE_SECONDS } from '../motion-state.mjs
 const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-8,a+' != '+b);
 
 test('all ten canonical clips and original terminal times',()=>{
-  assert.deepEqual(ACTIONS.map(x=>x.frames),[600,120,146,204,120,75,60,72,60,75]);
+  assert.deepEqual(ACTIONS.map(x=>x.frames),[600,255,146,204,120,75,60,72,60,75]);
   assert.equal(new Set(ACTIONS.map(x=>x.clip)).size,10);
   const d=new ClipDeck();assert.equal(d.snapshot().id,'dance');assert.equal(d.snapshot().duration,20);
   d.seek(20);assert.equal(d.snapshot().time,20);d.setPlaying(true);assert.equal(d.snapshot().time,0);

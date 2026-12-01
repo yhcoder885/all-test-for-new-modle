@@ -5,7 +5,7 @@ const action = (id, title, label, file, frames, options = {}) => Object.freeze({
 });
 export const ACTIONS = Object.freeze([
   action('dance','偶像舞蹈','Idol Dance (20s)','Dance_20s',600,{group:'showcase'}),
-  action('idle','待机','01_Idle','01_Idle',120,{loop:true,group:'base'}),
+  action('idle','待机','01_Idle','01_Idle',255,{loop:true,group:'base'}),
   action('cheer','挥手喝彩','02_Cheer','02_EasterEgg_Cheer',146),
   action('bow','优雅鞠躬','03_Bow','03_EasterEgg_Bow',204),
   action('walk','行走','04_Walk','04_Walk',120,{loop:true,moving:true,group:'travel'}),

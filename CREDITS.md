@@ -65,7 +65,9 @@ V8 延续上文 V7 的 Alice Chan (Uniform ver.) 衍生角色，角色网格及�
 
 - **偶像舞**：tulay-hub/dance-dataset 的 [`apt.bvh`](https://github.com/tulay-hub/dance-dataset/blob/f0ee78c67826a282722d93e90a7684065be559ba/raw_bvh/original_bvh/apt.bvh)，commit `f0ee78c67826a282722d93e90a7684065be559ba`；原片约 120 Hz，使用 **46.0–66.0 秒**，30 fps 交付 600 帧，另保留独立终点。原始 SHA-256 见上。上游 README 要求核对发布许可、表演者和第三方限制；上游软件许可不自动授予该舞蹈数据和配乐的再发行权。工程仅包含重定向后的动作，不包含源 BVH 和配乐。
 - **MotionMatching 示例包**：© 2022–present **Jose Luis Ponton**，使用 [`jl_motionMatching_hd.txt`](https://github.com/JLPM22/MotionMatching/blob/35fc8ee9a0fd97f12de458ea81eaef7c8219d87a/com.jlpm.motionmatching/Samples~/Examples/Animations/BVH/jl_motionMatching_hd.txt)，commit `35fc8ee9a0fd97f12de458ea81eaef7c8219d87a`；官方示例包 [MIT 原文](https://github.com/JLPM22/MotionMatching/blob/35fc8ee9a0fd97f12de458ea81eaef7c8219d87a/LICENSE)，[随附许可](licenses/JLPM22-MotionMatching-MIT.txt)。
-- **Bandai Namco Research Motiondataset 1**：© **Bandai Namco Research Inc.**，[固定数据集](https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/tree/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1)，commit `74ead3ba1ae4696404e6086233779f60de8bf9ef`；[数据许可 CC BY-NC 4.0](https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/blob/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/LICENSE) · [许可正文](https://creativecommons.org/licenses/by-nc/4.0/legalcode)。本项目将片段裁切、降采样至 30 fps、滤波并重定向到星野铃骨架，加入关节形变修正及头发、衣料次级动画。四条衍生动作及含其演出的展示按署名、非商业使用条款保留；若用于商业产品，需替换相应动作或另取得许可。文件名中的 `feminine` 是上游动作风格标签。
+- **Bandai Namco Research Motiondataset 1**：© **Bandai Namco Research Inc.**，[固定数据集](https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/tree/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1)，commit `74ead3ba1ae4696404e6086233779f60de8bf9ef`；[数据许可 CC BY-NC 4.0](https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/blob/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/LICENSE) · [许可正文](https://creativecommons.org/licenses/by-nc/4.0/legalcode)。本项目将片段裁切、降采样至 30 fps、滤波并重定向到星野铃骨架，加入关节形变修正及头发、衣料次级动画。使用该数据的衍生动作及含其演出的展示按署名、非商业使用条款保留；若用于商业产品，需替换相应动作或另取得许可。文件名中的 `feminine` 是上游动作风格标签。
+
+- **CMU Graphics Lab Motion Capture Database**：待机以 [subject 140 trial 06（Idle，120 Hz）](https://mocap.cs.cmu.edu/search.php?subjectnumber=140) 为主体；感谢 Carnegie Mellon University Graphics Lab 与 National Science Foundation EIA-0196217 对动作捕捉数据库的支持。姿态采样来自真人记录，手指与表情由本项目校准动画；米白衬裙、头发另行求解。上游[使用说明](https://mocap.cs.cmu.edu/)。
 
 ### 九条游戏动作来源窗口
 
@@ -73,8 +75,8 @@ V8 延续上文 V7 的 Alice Chan (Uniform ver.) 衍生角色，角色网格及�
 
 | 动作 | 固定来源 | 原采样 | 原帧窗口 |
 | --- | --- | ---: | --- |
-| `01_Idle` | [`jl_motionMatching_hd.txt`](https://github.com/JLPM22/MotionMatching/blob/35fc8ee9a0fd97f12de458ea81eaef7c8219d87a/com.jlpm.motionmatching/Samples~/Examples/Animations/BVH/jl_motionMatching_hd.txt) | 60 Hz | `[105, 345)` |
-| `02_EasterEgg_Cheer` | [`dataset-1_byebye_happy_001.bvh`](https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/blob/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_byebye_happy_001.bvh) | 30 Hz | `[0, 146)` |
+| `01_Idle` | [CMU 140_06](https://mocap.cs.cmu.edu/search.php?subjectnumber=140)，腰侧手势叠加 [Bandai Namco 单手源](https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/blob/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_bye_feminine_001.bvh) 的抬落腕节奏 | 120 Hz / 30 Hz | CMU `[528, 1548)` 每四帧取一帧，另有环缝上下文；输出 255 帧 |
+| `02_EasterEgg_Cheer` | [`dataset-1_bye_feminine_001.bvh`](https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/blob/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_bye_feminine_001.bvh) | 30 Hz | `[0, 81)` 与 `[205, 286)`，原速叠接 15 帧；输出 146 帧 |
 | `03_EasterEgg_Bow` | [`dataset-1_bow_feminine_001.bvh`](https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/blob/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_bow_feminine_001.bvh) | 30 Hz | `[0, 204)` |
 | `04_Walk` | [`dataset-1_walk_feminine_001.bvh`](https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/blob/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_walk_feminine_001.bvh) | 30 Hz | `[48, 168)` |
 | `05_Walk_Stop` | [`jl_motionMatching_hd.txt`](https://github.com/JLPM22/MotionMatching/blob/35fc8ee9a0fd97f12de458ea81eaef7c8219d87a/com.jlpm.motionmatching/Samples~/Examples/Animations/BVH/jl_motionMatching_hd.txt) | 60 Hz | `[6615, 6765)` |
@@ -86,7 +88,8 @@ V8 延续上文 V7 的 Alice Chan (Uniform ver.) 衍生角色，角色网格及�
 源文件 SHA-256（对应上表固定版本）：
 
 - `jl_motionMatching_hd.txt`：`f590b2082a49016dfaea3c4fd2d2058016d25488b9762dc7a371b751fcf36d2e`
-- `dataset-1_byebye_happy_001.bvh`：`c5d674446b9473cc54ed5c764c6fcb2689d191726079132eb504ec1826b228cc`
+- CMU `140_06.bvh`（[固定 BVH 镜像](https://github.com/una-dinosauria/cmu-mocap/blob/09a07f54f3bbb58797325f009282d0b2048a2871/data/140/140_06.bvh)）：`a4035318459ac8313c822fa8b6fbfc9fb873308a052ea410a67b26c679b16407`
+- `dataset-1_bye_feminine_001.bvh`：`893483a1a0911d12db91e2820c53d27957360de60d76fc1993903263e7952012`
 - `dataset-1_bow_feminine_001.bvh`：`0f701a2df34d251d03a5f1310d90a8c5394745021ecc708d4f90cb3cc76f957f`
 - `dataset-1_walk_feminine_001.bvh`：`6bec50f7b5f541cd54e9691e571d5505133a50623abfef9ba3ba3ee788a33eb3`
 - `dataset-1_run_feminine_001.bvh`：`27c9e6b67e7da608613917dc7c44776634fbfc47673851df70a4b0a674d85ce0`

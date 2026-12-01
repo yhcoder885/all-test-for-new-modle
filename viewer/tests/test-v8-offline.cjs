@@ -6,7 +6,7 @@ const { createHash }=require('node:crypto');
 const { join }=require('node:path');
 const dest=process.env.SUZU_QA, url=process.env.SUZU_VIEW_URL, source=process.env.SUZU_ASSET;
 const clipPlan=[
- ['dance',20],['idle',4],['cheer',146/30],['bow',204/30],['walk',4],['walk-stop',2.5],
+ ['dance',20],['idle',8.5],['cheer',146/30],['bow',204/30],['walk',4],['walk-stop',2.5],
  ['walk-to-run',2],['run',72/30],['run-to-walk',2],['run-stop',2.5],
 ];
 const traveling=new Set(['walk','walk-stop','walk-to-run','run','run-to-walk','run-stop']);
