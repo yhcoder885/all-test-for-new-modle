@@ -1,0 +1,953 @@
+{
+  "standard_glb_sha256": "ed21e932bc54ef7e275df3ea59d913d133f10d0430aad32f6fadf70b023813ca",
+  "native_blend_sha256": "f3805d1fd7c4ed46255a0da37e745f6d875947eae7cfe967c6411a004c177efb",
+  "true_blender_cold_verified_clip_ids": [
+    "Dance_20s",
+    "01_Idle",
+    "02_EasterEgg_Cheer",
+    "03_EasterEgg_Bow",
+    "04_Walk",
+    "05_Walk_Stop",
+    "06_Walk_to_Run",
+    "07_Run",
+    "08_Run_to_Walk",
+    "09_Run_Stop"
+  ],
+  "true_scene_sampled_camera_pixels_exact_min_fraction": 0.9993166473765432,
+  "native_cold_verified_frames_including_each_right": 1542,
+  "new_action_mesh_collision_check_samples_including_right": 941,
+  "old_dance_retained_without_edit": true,
+  "cold_native_pass": true,
+  "portable_threejs_real_switch_results": {
+    "engine": "180",
+    "single_actor": true,
+    "joints": 186,
+    "morphed_meshes": 477,
+    "numerical_values_per_real_pose": 107402,
+    "cuts": [
+      {
+        "name": "Suzu V8 | Dance_20s",
+        "sample1": 405,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "name": "Suzu V8 | 01_Idle",
+        "sample1": 47,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "name": "Suzu V8 | 02_EasterEgg_Cheer",
+        "sample1": 55,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "name": "Suzu V8 | 03_EasterEgg_Bow",
+        "sample1": 69,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "name": "Suzu V8 | 04_Walk",
+        "sample1": 61,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "name": "Suzu V8 | 05_Walk_Stop",
+        "sample1": 35,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "name": "Suzu V8 | 06_Walk_to_Run",
+        "sample1": 36,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "name": "Suzu V8 | 07_Run",
+        "sample1": 32,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "name": "Suzu V8 | 08_Run_to_Walk",
+        "sample1": 35,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "name": "Suzu V8 | 09_Run_Stop",
+        "sample1": 39,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "name": "Suzu V8 | 09_Run_Stop",
+        "sample1": 39,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "name": "Suzu V8 | 08_Run_to_Walk",
+        "sample1": 35,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "name": "Suzu V8 | 07_Run",
+        "sample1": 32,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "name": "Suzu V8 | 06_Walk_to_Run",
+        "sample1": 36,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "name": "Suzu V8 | 05_Walk_Stop",
+        "sample1": 35,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "name": "Suzu V8 | 04_Walk",
+        "sample1": 61,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "name": "Suzu V8 | 03_EasterEgg_Bow",
+        "sample1": 69,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "name": "Suzu V8 | 02_EasterEgg_Cheer",
+        "sample1": 55,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "name": "Suzu V8 | 01_Idle",
+        "sample1": 47,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "name": "Suzu V8 | Dance_20s",
+        "sample1": 405,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      }
+    ],
+    "normal_crossfades": [
+      {
+        "from": "Suzu V8 | Dance_20s",
+        "to": "Suzu V8 | 01_Idle",
+        "midpoint_weights": [
+          0.49999967217445374,
+          0.5000002980232239
+        ],
+        "end_weights": [
+          0,
+          1
+        ],
+        "settled_destination_t": 0.23333333333333334,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "from": "Suzu V8 | 01_Idle",
+        "to": "Suzu V8 | 02_EasterEgg_Cheer",
+        "midpoint_weights": [
+          0.4999999701976776,
+          0.5000000596046448
+        ],
+        "end_weights": [
+          0,
+          1
+        ],
+        "settled_destination_t": 0.23333333333333334,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "from": "Suzu V8 | 02_EasterEgg_Cheer",
+        "to": "Suzu V8 | 03_EasterEgg_Bow",
+        "midpoint_weights": [
+          0.49999988079071045,
+          0.5000001192092896
+        ],
+        "end_weights": [
+          0,
+          1
+        ],
+        "settled_destination_t": 0.23333333333333334,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "from": "Suzu V8 | 03_EasterEgg_Bow",
+        "to": "Suzu V8 | 04_Walk",
+        "midpoint_weights": [
+          0.5000000596046448,
+          0.4999999701976776
+        ],
+        "end_weights": [
+          0,
+          1
+        ],
+        "settled_destination_t": 0.23333333333333334,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "from": "Suzu V8 | 04_Walk",
+        "to": "Suzu V8 | 05_Walk_Stop",
+        "midpoint_weights": [
+          0.5000001192092896,
+          0.49999988079071045
+        ],
+        "end_weights": [
+          0,
+          1
+        ],
+        "settled_destination_t": 0.23333333333333334,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "from": "Suzu V8 | 05_Walk_Stop",
+        "to": "Suzu V8 | 06_Walk_to_Run",
+        "midpoint_weights": [
+          0.5000000596046448,
+          0.49999991059303284
+        ],
+        "end_weights": [
+          0,
+          1
+        ],
+        "settled_destination_t": 0.23333333333333334,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "from": "Suzu V8 | 06_Walk_to_Run",
+        "to": "Suzu V8 | 07_Run",
+        "midpoint_weights": [
+          0.49999991059303284,
+          0.5000000596046448
+        ],
+        "end_weights": [
+          0,
+          1
+        ],
+        "settled_destination_t": 0.23333333333333334,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "from": "Suzu V8 | 07_Run",
+        "to": "Suzu V8 | 08_Run_to_Walk",
+        "midpoint_weights": [
+          0.4999999701976776,
+          0.5000000596046448
+        ],
+        "end_weights": [
+          0,
+          1
+        ],
+        "settled_destination_t": 0.23333333333333334,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "from": "Suzu V8 | 08_Run_to_Walk",
+        "to": "Suzu V8 | 09_Run_Stop",
+        "midpoint_weights": [
+          0.5000000596046448,
+          0.49999991059303284
+        ],
+        "end_weights": [
+          0,
+          1
+        ],
+        "settled_destination_t": 0.23333333333333334,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      },
+      {
+        "from": "Suzu V8 | 09_Run_Stop",
+        "to": "Suzu V8 | Dance_20s",
+        "midpoint_weights": [
+          0.5000000596046448,
+          0.4999999701976776
+        ],
+        "end_weights": [
+          0,
+          1
+        ],
+        "settled_destination_t": 0.23333333333333334,
+        "max_abs_bone_world_matrix": 0,
+        "max_abs_morph_weight": 0
+      }
+    ],
+    "all_switches_match_independent_fresh_clip_pose": true,
+    "model_sha256": "ed21e932bc54ef7e275df3ea59d913d133f10d0430aad32f6fadf70b023813ca",
+    "clips": [
+      {
+        "name": "Suzu V8 | Dance_20s",
+        "id": "Dance_20s",
+        "sample1": 405,
+        "rightEndpoint1": 601,
+        "t": 13.466666666666667
+      },
+      {
+        "name": "Suzu V8 | 01_Idle",
+        "id": "01_Idle",
+        "sample1": 47,
+        "rightEndpoint1": 121,
+        "t": 1.5333333333333334
+      },
+      {
+        "name": "Suzu V8 | 02_EasterEgg_Cheer",
+        "id": "02_EasterEgg_Cheer",
+        "sample1": 55,
+        "rightEndpoint1": 147,
+        "t": 1.8
+      },
+      {
+        "name": "Suzu V8 | 03_EasterEgg_Bow",
+        "id": "03_EasterEgg_Bow",
+        "sample1": 69,
+        "rightEndpoint1": 205,
+        "t": 2.2666666666666666
+      },
+      {
+        "name": "Suzu V8 | 04_Walk",
+        "id": "04_Walk",
+        "sample1": 61,
+        "rightEndpoint1": 121,
+        "t": 2
+      },
+      {
+        "name": "Suzu V8 | 05_Walk_Stop",
+        "id": "05_Walk_Stop",
+        "sample1": 35,
+        "rightEndpoint1": 76,
+        "t": 1.1333333333333333
+      },
+      {
+        "name": "Suzu V8 | 06_Walk_to_Run",
+        "id": "06_Walk_to_Run",
+        "sample1": 36,
+        "rightEndpoint1": 61,
+        "t": 1.1666666666666667
+      },
+      {
+        "name": "Suzu V8 | 07_Run",
+        "id": "07_Run",
+        "sample1": 32,
+        "rightEndpoint1": 73,
+        "t": 1.0333333333333334
+      },
+      {
+        "name": "Suzu V8 | 08_Run_to_Walk",
+        "id": "08_Run_to_Walk",
+        "sample1": 35,
+        "rightEndpoint1": 61,
+        "t": 1.1333333333333333
+      },
+      {
+        "name": "Suzu V8 | 09_Run_Stop",
+        "id": "09_Run_Stop",
+        "sample1": 39,
+        "rightEndpoint1": 76,
+        "t": 1.2666666666666666
+      }
+    ]
+  },
+  "portable_webgl_same_camera_actual_rgb_checks": {
+    "combined_sha256": "ed21e932bc54ef7e275df3ea59d913d133f10d0430aad32f6fadf70b023813ca",
+    "one_actor_twenty_actual_1080p_frames": true,
+    "all_leaf_reports": {
+      "Dance_20s": {
+        "actual_sample_f1": 405,
+        "original_source_glb_sha256": "3477a96e320e7d8426de3c3bc5c1202ab03a2aaed3a278c5a4c20922718c45cc",
+        "target_source_glb_sha256": "ed21e932bc54ef7e275df3ea59d913d133f10d0430aad32f6fadf70b023813ca",
+        "original_scene_sha256": "ff3501b348062936224e2418d81641de489cf89f7fdd14a728c8cb06a2048156",
+        "camera_code_unchanged": true,
+        "views": {
+          "front": {
+            "pixels": 2073600,
+            "exact_rgb_pixels": 2073600,
+            "any_rgb_changed_pixels": 0,
+            "max_channel_diff": 0,
+            "mean_absolute_per_channel": 0.0,
+            "avg_abs_on_changed_pixels_only": 0.0,
+            "channel_rms": 0.0,
+            "psnr_db": null,
+            "pixels_with_max_channel_delta_gt_4": 0,
+            "gt_16": 0,
+            "gt_32": 0,
+            "all_changes_bbox_xyxy": null,
+            "new_and_reference_sha256": [
+              "2dfb9f4d547713e4b34af466ae520c027f87dcd992fb01c4e3695df54abee6b3",
+              "2dfb9f4d547713e4b34af466ae520c027f87dcd992fb01c4e3695df54abee6b3"
+            ]
+          },
+          "multi": {
+            "pixels": 2073600,
+            "exact_rgb_pixels": 2073600,
+            "any_rgb_changed_pixels": 0,
+            "max_channel_diff": 0,
+            "mean_absolute_per_channel": 0.0,
+            "avg_abs_on_changed_pixels_only": 0.0,
+            "channel_rms": 0.0,
+            "psnr_db": null,
+            "pixels_with_max_channel_delta_gt_4": 0,
+            "gt_16": 0,
+            "gt_32": 0,
+            "all_changes_bbox_xyxy": null,
+            "new_and_reference_sha256": [
+              "d905a70868b4b43aef83385b1da463af44e8dc0ee7289eced4bbdcd311c55f94",
+              "d905a70868b4b43aef83385b1da463af44e8dc0ee7289eced4bbdcd311c55f94"
+            ]
+          }
+        },
+        "visible_witness_max_component_m": 0.0,
+        "face_max_abs": 0,
+        "caption": "恢复渲染校验"
+      },
+      "01_Idle": {
+        "actual_sample_f1": 47,
+        "original_source_glb_sha256": "3e2cbd9bee24a3e26ae1e690bdbf23c9985477058eadb242eb80b648d8a10ebb",
+        "target_source_glb_sha256": "ed21e932bc54ef7e275df3ea59d913d133f10d0430aad32f6fadf70b023813ca",
+        "original_scene_sha256": "ff3501b348062936224e2418d81641de489cf89f7fdd14a728c8cb06a2048156",
+        "camera_code_unchanged": true,
+        "views": {
+          "front": {
+            "pixels": 2073600,
+            "exact_rgb_pixels": 2072702,
+            "any_rgb_changed_pixels": 898,
+            "max_channel_diff": 25,
+            "mean_absolute_per_channel": 0.00038821373456790123,
+            "avg_abs_on_changed_pixels_only": 0.8964365256124721,
+            "channel_rms": 0.03283530270334765,
+            "psnr_db": 77.80398312202529,
+            "pixels_with_max_channel_delta_gt_4": 18,
+            "gt_16": 2,
+            "gt_32": 0,
+            "all_changes_bbox_xyxy": [
+              723,
+              524,
+              1055,
+              1022
+            ],
+            "new_and_reference_sha256": [
+              "261c94d5b54e8fdddfb65db5f27051815bb88735f3e99c6a7b47b033a8014caf",
+              "42602c392da21e99dbfb2d0582f9ee000a5b5ce5d2336bb61b4b602722397f0b"
+            ]
+          },
+          "multi": {
+            "pixels": 2073600,
+            "exact_rgb_pixels": 2072649,
+            "any_rgb_changed_pixels": 951,
+            "max_channel_diff": 30,
+            "mean_absolute_per_channel": 0.00040235982510288063,
+            "avg_abs_on_changed_pixels_only": 0.8773221170697512,
+            "channel_rms": 0.047036330433440965,
+            "psnr_db": 74.68213495559621,
+            "pixels_with_max_channel_delta_gt_4": 26,
+            "gt_16": 5,
+            "gt_32": 0,
+            "all_changes_bbox_xyxy": [
+              391,
+              248,
+              1527,
+              1002
+            ],
+            "new_and_reference_sha256": [
+              "2dfb0fbf274137369cd992056600157424e19dcd8699f7a81a4edbba96e6501e",
+              "449ab152c2ba1c0b0fd74024a2941b66101ebe08e652da0c9473a84a7b2b7413"
+            ]
+          }
+        },
+        "visible_witness_max_component_m": 0.0,
+        "face_max_abs": 0.0,
+        "caption": "待机"
+      },
+      "02_EasterEgg_Cheer": {
+        "actual_sample_f1": 55,
+        "original_source_glb_sha256": "33e2ae4b18d04ca74d5bbcc17b68ffefda65de7cf6364b52b85ee5ae56b804be",
+        "target_source_glb_sha256": "ed21e932bc54ef7e275df3ea59d913d133f10d0430aad32f6fadf70b023813ca",
+        "original_scene_sha256": "ff3501b348062936224e2418d81641de489cf89f7fdd14a728c8cb06a2048156",
+        "camera_code_unchanged": true,
+        "views": {
+          "front": {
+            "pixels": 2073600,
+            "exact_rgb_pixels": 2072563,
+            "any_rgb_changed_pixels": 1037,
+            "max_channel_diff": 29,
+            "mean_absolute_per_channel": 0.0005042759773662552,
+            "avg_abs_on_changed_pixels_only": 1.0083574413371905,
+            "channel_rms": 0.05209876393183676,
+            "psnr_db": 73.79425521714184,
+            "pixels_with_max_channel_delta_gt_4": 33,
+            "gt_16": 7,
+            "gt_32": 0,
+            "all_changes_bbox_xyxy": [
+              750,
+              602,
+              1054,
+              1030
+            ],
+            "new_and_reference_sha256": [
+              "c59453d5e387de6a4360a1e4aa5511b7be1d568c11336920673acd8005c37560",
+              "019754fd7d335d451be0a5b19cf9875874fb0b0f6ea3fb7c4d4cb0bf6aa0dd52"
+            ]
+          },
+          "multi": {
+            "pixels": 2073600,
+            "exact_rgb_pixels": 2072319,
+            "any_rgb_changed_pixels": 1281,
+            "max_channel_diff": 37,
+            "mean_absolute_per_channel": 0.0005264596193415638,
+            "avg_abs_on_changed_pixels_only": 0.8521988030184752,
+            "channel_rms": 0.05704738840947257,
+            "psnr_db": 73.0060882585957,
+            "pixels_with_max_channel_delta_gt_4": 22,
+            "gt_16": 8,
+            "gt_32": 1,
+            "all_changes_bbox_xyxy": [
+              405,
+              181,
+              1502,
+              1002
+            ],
+            "new_and_reference_sha256": [
+              "9bba095c114ff69a9d5e0275c1f67ba1f18e4881394c177d627ac89cfb914e85",
+              "d307fb62ea6f4a88680b732f3cced8b2fed0ab3ca6492b2c078a4ec4c222792b"
+            ]
+          }
+        },
+        "visible_witness_max_component_m": 0.0,
+        "face_max_abs": 0,
+        "caption": "挥手彩蛋"
+      },
+      "03_EasterEgg_Bow": {
+        "actual_sample_f1": 69,
+        "original_source_glb_sha256": "0c0f814320aec332dfa8ae4643164343ed00c5d12403d3b370760bbf45dcac8e",
+        "target_source_glb_sha256": "ed21e932bc54ef7e275df3ea59d913d133f10d0430aad32f6fadf70b023813ca",
+        "original_scene_sha256": "ff3501b348062936224e2418d81641de489cf89f7fdd14a728c8cb06a2048156",
+        "camera_code_unchanged": true,
+        "views": {
+          "front": {
+            "pixels": 2073600,
+            "exact_rgb_pixels": 2072416,
+            "any_rgb_changed_pixels": 1184,
+            "max_channel_diff": 30,
+            "mean_absolute_per_channel": 0.0005558770576131688,
+            "avg_abs_on_changed_pixels_only": 0.973536036036036,
+            "channel_rms": 0.062203514308113626,
+            "psnr_db": 72.25450517482847,
+            "pixels_with_max_channel_delta_gt_4": 35,
+            "gt_16": 12,
+            "gt_32": 0,
+            "all_changes_bbox_xyxy": [
+              751,
+              343,
+              1125,
+              1024
+            ],
+            "new_and_reference_sha256": [
+              "5343650e6dfb70b9dfb881ff5b94744707297d2952641b36131376d308fb653e",
+              "527386e640ca873b62f45a51e8ef0c8e99c16e8fe6141283dfcaac42549047d5"
+            ]
+          },
+          "multi": {
+            "pixels": 2073600,
+            "exact_rgb_pixels": 2072183,
+            "any_rgb_changed_pixels": 1417,
+            "max_channel_diff": 36,
+            "mean_absolute_per_channel": 0.0005090985082304527,
+            "avg_abs_on_changed_pixels_only": 0.7450011761938368,
+            "channel_rms": 0.046229696533271095,
+            "psnr_db": 74.83238275672835,
+            "pixels_with_max_channel_delta_gt_4": 22,
+            "gt_16": 4,
+            "gt_32": 2,
+            "all_changes_bbox_xyxy": [
+              402,
+              148,
+              1521,
+              1003
+            ],
+            "new_and_reference_sha256": [
+              "04dd6431abee1fc73835adc95190ec80c652582cbd93f385405f3ca68537e39a",
+              "3f361f9cb652b72d083b8ebafd3584edf0f1224017271066b3b25c0d8e4238df"
+            ]
+          }
+        },
+        "visible_witness_max_component_m": 2.26977105999282e-07,
+        "face_max_abs": 0.0,
+        "caption": "鞠躬"
+      },
+      "04_Walk": {
+        "actual_sample_f1": 61,
+        "original_source_glb_sha256": "e15f0377398258f2dfc7f4b0a97ff0d14a7cd2e473ae5fb1981b483a679dbd63",
+        "target_source_glb_sha256": "ed21e932bc54ef7e275df3ea59d913d133f10d0430aad32f6fadf70b023813ca",
+        "original_scene_sha256": "ff3501b348062936224e2418d81641de489cf89f7fdd14a728c8cb06a2048156",
+        "camera_code_unchanged": true,
+        "views": {
+          "front": {
+            "pixels": 2073600,
+            "exact_rgb_pixels": 2073472,
+            "any_rgb_changed_pixels": 128,
+            "max_channel_diff": 11,
+            "mean_absolute_per_channel": 0.00011397247942386831,
+            "avg_abs_on_changed_pixels_only": 1.8463541666666667,
+            "channel_rms": 0.026079447852362016,
+            "psnr_db": 79.80483576104801,
+            "pixels_with_max_channel_delta_gt_4": 17,
+            "gt_16": 0,
+            "gt_32": 0,
+            "all_changes_bbox_xyxy": [
+              845,
+              221,
+              1062,
+              687
+            ],
+            "new_and_reference_sha256": [
+              "bf9ea2af123fb8abdf6a689cbd9a17e8a1b3154944234a0562fa1b1be2b48573",
+              "647649ee38a8ee6c82ae3a5d725458c6b4836147929a26432ece5dc8a2d16f1d"
+            ]
+          },
+          "multi": {
+            "pixels": 2073600,
+            "exact_rgb_pixels": 2073395,
+            "any_rgb_changed_pixels": 205,
+            "max_channel_diff": 17,
+            "mean_absolute_per_channel": 0.00011461548353909466,
+            "avg_abs_on_changed_pixels_only": 1.159349593495935,
+            "channel_rms": 0.020713389552301984,
+            "psnr_db": 81.8057801499703,
+            "pixels_with_max_channel_delta_gt_4": 13,
+            "gt_16": 1,
+            "gt_32": 0,
+            "all_changes_bbox_xyxy": [
+              447,
+              106,
+              1471,
+              836
+            ],
+            "new_and_reference_sha256": [
+              "7055a51420afea72b8c6864117ea3b56445e07100c21319b4fe3a33af4338b5a",
+              "770843e14b6c83f415a897830ab3dd3546cd1d3d8857fcd8f1b7e03f0376a411"
+            ]
+          }
+        },
+        "visible_witness_max_component_m": 0.0,
+        "face_max_abs": 0.0,
+        "caption": "走路"
+      },
+      "05_Walk_Stop": {
+        "actual_sample_f1": 35,
+        "original_source_glb_sha256": "53024bcdda0a792d53976430a2417df4d7fbafea05e21f9d70ef93da23c88e0a",
+        "target_source_glb_sha256": "ed21e932bc54ef7e275df3ea59d913d133f10d0430aad32f6fadf70b023813ca",
+        "original_scene_sha256": "ff3501b348062936224e2418d81641de489cf89f7fdd14a728c8cb06a2048156",
+        "camera_code_unchanged": true,
+        "views": {
+          "front": {
+            "pixels": 2073600,
+            "exact_rgb_pixels": 2073423,
+            "any_rgb_changed_pixels": 177,
+            "max_channel_diff": 29,
+            "mean_absolute_per_channel": 0.00012168852880658437,
+            "avg_abs_on_changed_pixels_only": 1.4256120527306968,
+            "channel_rms": 0.03572847495444005,
+            "psnr_db": 77.07051402798685,
+            "pixels_with_max_channel_delta_gt_4": 16,
+            "gt_16": 5,
+            "gt_32": 0,
+            "all_changes_bbox_xyxy": [
+              850,
+              519,
+              1075,
+              679
+            ],
+            "new_and_reference_sha256": [
+              "edd73bb54e576bfa9dc7b9a3fa87c2ad2f734a5d2c1c4ac430de1928c81f2553",
+              "9cac89d72d0b6c652f98b9e0a04a37599b882df82a31c3d6559870cb9d575c6d"
+            ]
+          },
+          "multi": {
+            "pixels": 2073600,
+            "exact_rgb_pixels": 2073403,
+            "any_rgb_changed_pixels": 197,
+            "max_channel_diff": 17,
+            "mean_absolute_per_channel": 9.612911522633745e-05,
+            "avg_abs_on_changed_pixels_only": 1.011844331641286,
+            "channel_rms": 0.0213440490102349,
+            "psnr_db": 81.54526741937529,
+            "pixels_with_max_channel_delta_gt_4": 8,
+            "gt_16": 2,
+            "gt_32": 0,
+            "all_changes_bbox_xyxy": [
+              445,
+              246,
+              1470,
+              833
+            ],
+            "new_and_reference_sha256": [
+              "7842371341ede1e555dfc5964dffa9c0c1dd0d81be8cd531a053a430541dcb0c",
+              "e306c6eede0e3231287a5079b01e5bce54669ba998a4c705e95b3805e1ca7914"
+            ]
+          }
+        },
+        "visible_witness_max_component_m": 0.0,
+        "face_max_abs": 0.0,
+        "caption": "走路停止"
+      },
+      "06_Walk_to_Run": {
+        "actual_sample_f1": 36,
+        "original_source_glb_sha256": "c42cf664a9aa1db464bfd2bb3b8ca986d1812e5d71cff1c78858ae6dffee6f87",
+        "target_source_glb_sha256": "ed21e932bc54ef7e275df3ea59d913d133f10d0430aad32f6fadf70b023813ca",
+        "original_scene_sha256": "ff3501b348062936224e2418d81641de489cf89f7fdd14a728c8cb06a2048156",
+        "camera_code_unchanged": true,
+        "views": {
+          "front": {
+            "pixels": 2073600,
+            "exact_rgb_pixels": 2073427,
+            "any_rgb_changed_pixels": 173,
+            "max_channel_diff": 34,
+            "mean_absolute_per_channel": 0.00029835390946502055,
+            "avg_abs_on_changed_pixels_only": 3.576107899807322,
+            "channel_rms": 0.070835601531322,
+            "psnr_db": 71.12577188355309,
+            "pixels_with_max_channel_delta_gt_4": 40,
+            "gt_16": 14,
+            "gt_32": 1,
+            "all_changes_bbox_xyxy": [
+              833,
+              521,
+              1073,
+              668
+            ],
+            "new_and_reference_sha256": [
+              "cc2a8ab8af9e95dde20f2a2ccae8b50d9ae541a79187c090354886963b28bf5d",
+              "8665d2e3dc61699dcf58356d00850f08024069160ec2cb705522e13709b88002"
+            ]
+          },
+          "multi": {
+            "pixels": 2073600,
+            "exact_rgb_pixels": 2073375,
+            "any_rgb_changed_pixels": 225,
+            "max_channel_diff": 14,
+            "mean_absolute_per_channel": 0.0001274755658436214,
+            "avg_abs_on_changed_pixels_only": 1.1748148148148148,
+            "channel_rms": 0.021824419481432447,
+            "psnr_db": 81.35194959834443,
+            "pixels_with_max_channel_delta_gt_4": 16,
+            "gt_16": 0,
+            "gt_32": 0,
+            "all_changes_bbox_xyxy": [
+              443,
+              242,
+              1475,
+              830
+            ],
+            "new_and_reference_sha256": [
+              "f257b3470d91eb85dfe17fd546391aa1af41debd917981030af6db915b662739",
+              "34a10edaa9a75f19102e36e62092c426d24bd83bbd4d9d0e804a06990c81f109"
+            ]
+          }
+        },
+        "visible_witness_max_component_m": 0.0,
+        "face_max_abs": 0.0,
+        "caption": "走路转跑步"
+      },
+      "07_Run": {
+        "actual_sample_f1": 32,
+        "original_source_glb_sha256": "be12a2a99a93076debd2ec6fc2336de7033dce40bf080ce04167f4411c4e22d0",
+        "target_source_glb_sha256": "ed21e932bc54ef7e275df3ea59d913d133f10d0430aad32f6fadf70b023813ca",
+        "original_scene_sha256": "ff3501b348062936224e2418d81641de489cf89f7fdd14a728c8cb06a2048156",
+        "camera_code_unchanged": true,
+        "views": {
+          "front": {
+            "pixels": 2073600,
+            "exact_rgb_pixels": 2073437,
+            "any_rgb_changed_pixels": 163,
+            "max_channel_diff": 30,
+            "mean_absolute_per_channel": 0.00016685956790123458,
+            "avg_abs_on_changed_pixels_only": 2.1226993865030677,
+            "channel_rms": 0.04312643465129792,
+            "psnr_db": 75.43593249596677,
+            "pixels_with_max_channel_delta_gt_4": 30,
+            "gt_16": 6,
+            "gt_32": 0,
+            "all_changes_bbox_xyxy": [
+              852,
+              504,
+              1083,
+              665
+            ],
+            "new_and_reference_sha256": [
+              "4566c837a21aba585a9a62b4aa331f086860b076e8ee476ff649a5b8bdbbbdb7",
+              "5354dfd255f2bfa884f6963a8ad4c84c3203445572a38a6f66df104b318b5bc1"
+            ]
+          },
+          "multi": {
+            "pixels": 2073600,
+            "exact_rgb_pixels": 2073380,
+            "any_rgb_changed_pixels": 220,
+            "max_channel_diff": 26,
+            "mean_absolute_per_channel": 0.00013310185185185186,
+            "avg_abs_on_changed_pixels_only": 1.2545454545454546,
+            "channel_rms": 0.02974514540815585,
+            "psnr_db": 78.66248168267249,
+            "pixels_with_max_channel_delta_gt_4": 15,
+            "gt_16": 3,
+            "gt_32": 0,
+            "all_changes_bbox_xyxy": [
+              452,
+              135,
+              1467,
+              821
+            ],
+            "new_and_reference_sha256": [
+              "eefb7582af4c66d819db9c74ca7388a4511a0e092cc405170d8dff1a3d987413",
+              "5d71df140a7b6edb3f95d3f18d082fd8309d54ef3bbd4e561a2e63e1f867e8bf"
+            ]
+          }
+        },
+        "visible_witness_max_component_m": 0.0,
+        "face_max_abs": 0.0,
+        "caption": "跑步"
+      },
+      "08_Run_to_Walk": {
+        "actual_sample_f1": 35,
+        "original_source_glb_sha256": "8d47c6bd950b61b38452a57df0008a5815b36b960f7d4fe366dd81acc73b286e",
+        "target_source_glb_sha256": "ed21e932bc54ef7e275df3ea59d913d133f10d0430aad32f6fadf70b023813ca",
+        "original_scene_sha256": "ff3501b348062936224e2418d81641de489cf89f7fdd14a728c8cb06a2048156",
+        "camera_code_unchanged": true,
+        "views": {
+          "front": {
+            "pixels": 2073600,
+            "exact_rgb_pixels": 2073449,
+            "any_rgb_changed_pixels": 151,
+            "max_channel_diff": 29,
+            "mean_absolute_per_channel": 0.0001305298353909465,
+            "avg_abs_on_changed_pixels_only": 1.7924944812362031,
+            "channel_rms": 0.03605765342137184,
+            "psnr_db": 76.9908544073795,
+            "pixels_with_max_channel_delta_gt_4": 20,
+            "gt_16": 4,
+            "gt_32": 0,
+            "all_changes_bbox_xyxy": [
+              815,
+              523,
+              1052,
+              669
+            ],
+            "new_and_reference_sha256": [
+              "fe969b0343e876beeac4be4a304bb89f83924324d7a7042e6163574739afb2f3",
+              "2f94f90a846f6c63e0dd4c5e0b2f038a61907b3fa8f0c54b12266a40845dfad8"
+            ]
+          },
+          "multi": {
+            "pixels": 2073600,
+            "exact_rgb_pixels": 2073319,
+            "any_rgb_changed_pixels": 281,
+            "max_channel_diff": 24,
+            "mean_absolute_per_channel": 0.00013695987654320987,
+            "avg_abs_on_changed_pixels_only": 1.01067615658363,
+            "channel_rms": 0.02729322777098745,
+            "psnr_db": 79.40970561771803,
+            "pixels_with_max_channel_delta_gt_4": 16,
+            "gt_16": 3,
+            "gt_32": 0,
+            "all_changes_bbox_xyxy": [
+              436,
+              249,
+              1482,
+              833
+            ],
+            "new_and_reference_sha256": [
+              "149c6906d7b7bf8b941751367d0459ae05f6c73a11605026c73301f982d52218",
+              "52dd531efa518dd3cd79c639ceab34351f0e8be7c2511c39d4d47e6b6c61ef12"
+            ]
+          }
+        },
+        "visible_witness_max_component_m": 0.0,
+        "face_max_abs": 0.0,
+        "caption": "跑步转走路"
+      },
+      "09_Run_Stop": {
+        "actual_sample_f1": 39,
+        "original_source_glb_sha256": "b7b267963d4875300e401184600869629b5bda6d679da8e5f3c70aa1e65bd112",
+        "target_source_glb_sha256": "ed21e932bc54ef7e275df3ea59d913d133f10d0430aad32f6fadf70b023813ca",
+        "original_scene_sha256": "ff3501b348062936224e2418d81641de489cf89f7fdd14a728c8cb06a2048156",
+        "camera_code_unchanged": true,
+        "views": {
+          "front": {
+            "pixels": 2073600,
+            "exact_rgb_pixels": 2073463,
+            "any_rgb_changed_pixels": 137,
+            "max_channel_diff": 30,
+            "mean_absolute_per_channel": 0.0001305298353909465,
+            "avg_abs_on_changed_pixels_only": 1.975669099756691,
+            "channel_rms": 0.04066306821366086,
+            "psnr_db": 75.94680070798596,
+            "pixels_with_max_channel_delta_gt_4": 18,
+            "gt_16": 5,
+            "gt_32": 0,
+            "all_changes_bbox_xyxy": [
+              844,
+              257,
+              1076,
+              677
+            ],
+            "new_and_reference_sha256": [
+              "d5da9c5f6ce8ea4901d041a3bd4d7010063798882c4b3a33d665584b6039939b",
+              "8113c9b99b26f8e1cff07fb6bfdbea2af1783342a5f7bc799f28c2c7e75d9f56"
+            ]
+          },
+          "multi": {
+            "pixels": 2073600,
+            "exact_rgb_pixels": 2073369,
+            "any_rgb_changed_pixels": 231,
+            "max_channel_diff": 27,
+            "mean_absolute_per_channel": 0.00014547968106995885,
+            "avg_abs_on_changed_pixels_only": 1.305916305916306,
+            "channel_rms": 0.03186130522254369,
+            "psnr_db": 78.06553234802878,
+            "pixels_with_max_channel_delta_gt_4": 20,
+            "gt_16": 3,
+            "gt_32": 0,
+            "all_changes_bbox_xyxy": [
+              424,
+              121,
+              1470,
+              835
+            ],
+            "new_and_reference_sha256": [
+              "90eadf69154633d99bc52f02422370cf5d8107b194e18ef2202a414599b3eb1b",
+              "07c5ac1b39735b673e0a56da8b7604bc61542397432496aeb30f46d403c7be82"
+            ]
+          }
+        },
+        "visible_witness_max_component_m": 0.0,
+        "face_max_abs": 0.0,
+        "caption": "跑步急停"
+      }
+    },
+    "remarks": "Direct PNG comparison using the same scene code and world-motion contract. Minor raster edge quantization is reported numerically. Source body/face, material, and cloth evidence are independent from this small actual-pose optical selection."
+  }
+}

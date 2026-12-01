@@ -1,0 +1,1342 @@
+{
+  "schema": "suzu-v8-gate2-real-reel-independent-v1",
+  "status": "Gate 2 submission candidate; reviewer sign-off pending",
+  "visual": {
+    "actual_capture": "Real 1.5× spatial raster at 2880×1620, downsampled to 1920×1080. Four synchronized physical cameras. Meter-grid and smooth camera tracking for locomotion.",
+    "true_frame_clock": "466/15",
+    "frame_count": 932,
+    "fps": 30,
+    "hero_sheet_sha256": "aaa6092161b0b7e1e46dcbb0f01e6aefb03a17f76caf63da489105159025beb1",
+    "full_master_sha256": "1272825e531ff197450a60134c7ebe28c10a2e2c7ce3ceecbba719a03f868715",
+    "reel_yuv_proof_sha256": "51f7606ec1a690f1367b86c63cf1cbc14ce780739050fee947a558240e7b3648",
+    "repo_transport": {
+      "frame_count": 932,
+      "fps": 30,
+      "same_order_and_clock": true,
+      "canonical_master_sha256": "1272825e531ff197450a60134c7ebe28c10a2e2c7ce3ceecbba719a03f868715",
+      "repo_transport_sha256": "76480e6c611ffcd4aca15047f30b046fa523c7a3908767595b2fd088f7777363",
+      "repo_transport_bytes": 9709026,
+      "copied_exactly": false,
+      "transport_crf": 19,
+      "ssim_min": 0.995639,
+      "ssim_mean": 0.9979413068669527
+    }
+  },
+  "ten_action_single_character": {
+    "original_dance_keep": true,
+    "presented_game_action_count": 9,
+    "original_dance_action_count": 1,
+    "minimum_cold_verified_blender": "4.3.2",
+    "assets": {
+      "suzu_v8_gate2.blend": {
+        "sha256": "f3805d1fd7c4ed46255a0da37e745f6d875947eae7cfe967c6411a004c177efb",
+        "bytes": 33586682,
+        "exact_non_lfs_gzip_parts": 5
+      },
+      "suzu_v8_gate2.glb": {
+        "sha256": "ed21e932bc54ef7e275df3ea59d913d133f10d0430aad32f6fadf70b023813ca",
+        "bytes": 354125808,
+        "exact_non_lfs_gzip_parts": 34
+      }
+    },
+    "asset_exact_parts_manifest_sha256": "e8bd0c0713794cc4aa1afe10f778e823d3a7ac61623c7a1cde8c0229927b5b2f",
+    "native_and_glb_runtime_receipt": {
+      "file": "gate2_runtime_readback.json",
+      "sha256": "249a464cf10343cfb94e664ab3b4c9acc79432c9a44e8e0d5a51f4558d5e7ca1",
+      "bytes": 32660
+    }
+  },
+  "actions": [
+    {
+      "name": "01_Idle",
+      "source": {
+        "clip_file": "jl_motionMatching_hd.txt",
+        "sha256": "f590b2082a49016dfaea3c4fd2d2058016d25488b9762dc7a371b751fcf36d2e",
+        "pinned": "https://github.com/JLPM22/MotionMatching/blob/35fc8ee9a0fd97f12de458ea81eaef7c8219d87a/com.jlpm.motionmatching/Samples~/Examples/Animations/BVH/jl_motionMatching_hd.txt",
+        "license": "https://github.com/JLPM22/MotionMatching/blob/35fc8ee9a0fd97f12de458ea81eaef7c8219d87a/LICENSE",
+        "usage": "Official project MIT sample package; no separate motion grant in pinned repo found",
+        "fps": 60,
+        "frame0_half_open": [
+          105,
+          345
+        ],
+        "distinct_unshown_right_source_frame0": 345
+      },
+      "actual_view": {
+        "id": "01_Idle",
+        "source_window_frame0_half_open": [
+          105,
+          345
+        ],
+        "source_sha256": "f590b2082a49016dfaea3c4fd2d2058016d25488b9762dc7a371b751fcf36d2e",
+        "n": 120,
+        "actual_distinct_poses": 120,
+        "input_movie_sha256": "7ab1286a5d976cf93f04eff297a3532d2ac6f7b7473ca6b8b34f1d7f8402705c",
+        "optical_glb_sha256": "3e2cbd9bee24a3e26ae1e690bdbf23c9985477058eadb242eb80b648d8a10ebb",
+        "actual_unique_movie_planes": 120,
+        "hero_frame1": 47,
+        "hero_exact_optical_sha256": "42602c392da21e99dbfb2d0582f9ee000a5b5ce5d2336bb61b4b602722397f0b"
+      },
+      "measured_cloth": {
+        "max_absolute_warp_weft_relative_to_authored_rest_pct": {
+          "Step 2A crisp sixteen knife pleats": [
+            1.1999818891293978,
+            1.7232115599269626
+          ],
+          "Step 2A softly scalloped ivory underskirt": [
+            0.020088720593514076,
+            1.1496239722100343
+          ]
+        },
+        "worst_material_pct": 1.7232115599269626,
+        "true_collision_counts": {
+          "play_and_endpoint_poses": 121,
+          "actual_wearer_vs_five_layers": 0,
+          "actual_main_to_ivory": 0
+        },
+        "independent_cloth_receipt": {
+          "file": "R34_rebuilt_01_2c19_all121_exact_layers.json",
+          "sha256": "d818599f347bb95bdafc6e204c6cd35047a18e321e56d550b8d67d18f630f1a2",
+          "bytes": 34042
+        }
+      },
+      "actual_source_OneEuro": {
+        "method": "Causal 1€ SO(3) cutoff 1.4 Hz, beta .85, derivative cutoff 1Hz, running before sample 30Hz.",
+        "measured_30Hz_after_true_sample_selection": {
+          "maximum_raw_angular_speed_witness": {
+            "bone": "Head",
+            "source_transition_lower_index0": 311,
+            "time_in_clip_s": 3.45
+          },
+          "maximum_filtered_given_raw_p90_witness_bone": "Head",
+          "clock_hz": 30,
+          "low_speed_threshold_from_raw_rad_s": 0.8,
+          "low_window_joint_time_count": 1053,
+          "raw_low_angular_jerk_vector_rms_rad_s3": 24.52607369155052,
+          "filtered_low_angular_jerk_vector_rms_rad_s3": 4.606616869291336,
+          "measured_reduction_fraction": 0.8121747114019982,
+          "peak_raw_and_filtered_in_same_raw_p90_windows_rad_s": [
+            0.23243460107569272,
+            0.07655047576798421
+          ],
+          "retained_global_peak_fraction": 0.3293419973347919
+        }
+      },
+      "actual_shape_key_pose_correction": {
+        "Corrective_Knee_L": {
+          "max_value_in_playable_window": 0.0,
+          "actual_first_peak_F1": 1,
+          "count_playable_weights_over_point01": 0,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Knee_R": {
+          "max_value_in_playable_window": 0.0,
+          "actual_first_peak_F1": 1,
+          "count_playable_weights_over_point01": 0,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Ankle_L": {
+          "max_value_in_playable_window": 0.0,
+          "actual_first_peak_F1": 1,
+          "count_playable_weights_over_point01": 0,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Ankle_R": {
+          "max_value_in_playable_window": 0.0,
+          "actual_first_peak_F1": 1,
+          "count_playable_weights_over_point01": 0,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Elbow_L": {
+          "max_value_in_playable_window": 0.0,
+          "actual_first_peak_F1": 1,
+          "count_playable_weights_over_point01": 0,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Elbow_R": {
+          "max_value_in_playable_window": 0.0,
+          "actual_first_peak_F1": 1,
+          "count_playable_weights_over_point01": 0,
+          "actual_right_witness_weight": 0.0
+        }
+      },
+      "active_face_targets_at_threshold": 1,
+      "ground_contact": {
+        "min_true_outsole_over_floor_mm": 0.8983500301837921,
+        "penetration_at_two_mm_threshold_frame_count": 0,
+        "actual_native_horizontal_hip_path_m": 0.0006852911930402118,
+        "actual_first_last_quarter_speed_m_s": [
+          -6.956623008028667e-05,
+          0.0020998518076578614
+        ],
+        "true_source_contact_by_clearance_mm": {
+          "1.15": {
+            "source_intervals": 2,
+            "max_persistent_same_outsole_point_mm": 0.6932683989193679
+          },
+          "2.75": {
+            "source_intervals": 2,
+            "max_persistent_same_outsole_point_mm": 0.7232293138114088
+          }
+        }
+      },
+      "independent_ground_receipt": {
+        "file": "R34_rebuilt_01_2c19_all121_exact_native.json",
+        "sha256": "721fe6fc060876c0acff3e1819eca76e4d6690e648b40df7f22149223bfb96ba",
+        "bytes": 110798
+      }
+    },
+    {
+      "name": "02_EasterEgg_Cheer",
+      "source": {
+        "clip_file": "dataset-1_byebye_happy_001.bvh",
+        "sha256": "c5d674446b9473cc54ed5c764c6fcb2689d191726079132eb504ec1826b228cc",
+        "pinned": "https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/blob/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_byebye_happy_001.bvh",
+        "license": "https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/blob/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/LICENSE",
+        "usage": "CC BY-NC 4.0 motion-data license; credit creator and adaptation changes; noncommercial only.",
+        "fps": 30,
+        "frame0_half_open": [
+          0,
+          146
+        ],
+        "distinct_unshown_right_source_frame0": 146
+      },
+      "actual_view": {
+        "id": "02_EasterEgg_Cheer",
+        "source_window_frame0_half_open": [
+          0,
+          146
+        ],
+        "source_sha256": "c5d674446b9473cc54ed5c764c6fcb2689d191726079132eb504ec1826b228cc",
+        "n": 146,
+        "actual_distinct_poses": 146,
+        "input_movie_sha256": "553fa28c06931346674b77e788ba2cb64ddacbc07abffc4313e5904f0b3aa126",
+        "optical_glb_sha256": "33e2ae4b18d04ca74d5bbcc17b68ffefda65de7cf6364b52b85ee5ae56b804be",
+        "actual_unique_movie_planes": 146,
+        "hero_frame1": 22,
+        "hero_exact_optical_sha256": "9b51a2204b4f31738889ca8171942625bf11ce6c0205bba74a1971b8b3d84bc6"
+      },
+      "measured_cloth": {
+        "max_absolute_warp_weft_relative_to_authored_rest_pct": {
+          "Step 2A crisp sixteen knife pleats": [
+            0.0029473688738290704,
+            0.3686902622098365
+          ],
+          "Step 2A softly scalloped ivory underskirt": [
+            0.02177130369541702,
+            1.1498269986518483
+          ]
+        },
+        "worst_material_pct": 1.1498269986518483,
+        "true_collision_counts": {
+          "play_and_endpoint_poses": 147,
+          "actual_wearer_vs_five_layers": 0,
+          "actual_main_to_ivory": 0
+        },
+        "independent_cloth_receipt": {
+          "file": "R34_rebuilt_02_12both_f5a5_all147_exact_layers.json",
+          "sha256": "2771b4c36eae12fa072faad0916ba515ccde4dda67813753ab482623aac9026e",
+          "bytes": 40743
+        }
+      },
+      "actual_source_OneEuro": {
+        "method": "Causal 1€ SO(3) cutoff 1.4 Hz, beta .85, derivative cutoff 1Hz, running before sample 30Hz. Uses the actual production blend: spherical .48 filtered / .52 raw world orientation before post-IK calibration.",
+        "measured_30Hz_after_true_sample_selection": {
+          "maximum_raw_angular_speed_witness": {
+            "bone": "RightForeArm",
+            "source_transition_lower_index0": 33,
+            "time_in_clip_s": 1.1166666666666667
+          },
+          "maximum_filtered_given_raw_p90_witness_bone": "RightForeArm",
+          "clock_hz": 30,
+          "low_speed_threshold_from_raw_rad_s": 0.8,
+          "low_window_joint_time_count": 608,
+          "raw_low_angular_jerk_vector_rms_rad_s3": 182.8480089961522,
+          "filtered_low_angular_jerk_vector_rms_rad_s3": 110.5323826944176,
+          "measured_reduction_fraction": 0.3954958366719562,
+          "peak_raw_and_filtered_in_same_raw_p90_windows_rad_s": [
+            16.281927018131718,
+            15.97767215306347
+          ],
+          "retained_global_peak_fraction": 0.9813133381122869
+        }
+      },
+      "actual_shape_key_pose_correction": {
+        "Corrective_Knee_L": {
+          "max_value_in_playable_window": 0.9617149829864502,
+          "actual_first_peak_F1": 90,
+          "count_playable_weights_over_point01": 72,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Knee_R": {
+          "max_value_in_playable_window": 0.974678635597229,
+          "actual_first_peak_F1": 90,
+          "count_playable_weights_over_point01": 72,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Ankle_L": {
+          "max_value_in_playable_window": 0.0,
+          "actual_first_peak_F1": 1,
+          "count_playable_weights_over_point01": 0,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Ankle_R": {
+          "max_value_in_playable_window": 0.16799940168857574,
+          "actual_first_peak_F1": 91,
+          "count_playable_weights_over_point01": 61,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Elbow_L": {
+          "max_value_in_playable_window": 1.0,
+          "actual_first_peak_F1": 15,
+          "count_playable_weights_over_point01": 26,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Elbow_R": {
+          "max_value_in_playable_window": 1.0,
+          "actual_first_peak_F1": 15,
+          "count_playable_weights_over_point01": 25,
+          "actual_right_witness_weight": 0.0
+        }
+      },
+      "active_face_targets_at_threshold": 10,
+      "ground_contact": {
+        "min_true_outsole_over_floor_mm": 0.9498149156570435,
+        "penetration_at_two_mm_threshold_frame_count": 0,
+        "actual_native_horizontal_hip_path_m": 0.0454816124535838,
+        "actual_first_last_quarter_speed_m_s": [
+          -0.0743832067410182,
+          0.013442592792887413
+        ],
+        "true_source_contact_by_clearance_mm": {
+          "1.15": {
+            "source_intervals": 2,
+            "max_persistent_same_outsole_point_mm": 0.5838610755150702
+          },
+          "2.75": {
+            "source_intervals": 2,
+            "max_persistent_same_outsole_point_mm": 2.0792494957318564
+          }
+        }
+      },
+      "independent_ground_receipt": {
+        "file": "R34_rebuilt_02_12both_f5a5_all147_exact_native.json",
+        "sha256": "ca3782570f8667e0a07313e36acd10859834d04cd5529020fd9f0454a88222a7",
+        "bytes": 131548
+      }
+    },
+    {
+      "name": "03_EasterEgg_Bow",
+      "source": {
+        "clip_file": "dataset-1_bow_feminine_001.bvh",
+        "sha256": "0f701a2df34d251d03a5f1310d90a8c5394745021ecc708d4f90cb3cc76f957f",
+        "pinned": "https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/blob/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_bow_feminine_001.bvh",
+        "license": "https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/blob/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/LICENSE",
+        "usage": "CC BY-NC 4.0 motion-data license; credit creator and adaptation changes; noncommercial only.",
+        "fps": 30,
+        "frame0_half_open": [
+          0,
+          204
+        ],
+        "distinct_unshown_right_source_frame0": 204
+      },
+      "actual_view": {
+        "id": "03_EasterEgg_Bow",
+        "source_window_frame0_half_open": [
+          0,
+          204
+        ],
+        "source_sha256": "0f701a2df34d251d03a5f1310d90a8c5394745021ecc708d4f90cb3cc76f957f",
+        "n": 204,
+        "actual_distinct_poses": 204,
+        "input_movie_sha256": "75f01105c455c1409ae0e8ce132bf2be6aad30f539aa25341289d67b330886d1",
+        "optical_glb_sha256": "0c0f814320aec332dfa8ae4643164343ed00c5d12403d3b370760bbf45dcac8e",
+        "actual_unique_movie_planes": 204,
+        "hero_frame1": 69,
+        "hero_exact_optical_sha256": "527386e640ca873b62f45a51e8ef0c8e99c16e8fe6141283dfcaac42549047d5"
+      },
+      "measured_cloth": {
+        "max_absolute_warp_weft_relative_to_authored_rest_pct": {
+          "Step 2A crisp sixteen knife pleats": [
+            0.049821223132440196,
+            1.0576308627338937
+          ],
+          "Step 2A softly scalloped ivory underskirt": [
+            0.9482714710053131,
+            0.9731494191906886
+          ]
+        },
+        "worst_material_pct": 1.0576308627338937,
+        "true_collision_counts": {
+          "play_and_endpoint_poses": 205,
+          "actual_wearer_vs_five_layers": 0,
+          "actual_main_to_ivory": 0
+        },
+        "independent_cloth_receipt": {
+          "file": "R34_rebuilt_03G_true_per_phase_tri.json",
+          "sha256": "54aed78028cb80fac847146a24f37b5cf3b445aa7855e883c62750c272755b04",
+          "bytes": 54323
+        }
+      },
+      "actual_source_OneEuro": {
+        "method": "Bow recovery native-rate own 1€ forward/backward rotational tangent blend (published implementation has cutoff1.15Hz, beta1.15, derivative3.2Hz). Direct source independently re-parsed, with Bow worker actual cache; not generalized source IO.",
+        "measured_30Hz_after_true_sample_selection": {
+          "maximum_raw_angular_speed_witness": {
+            "bone": "LowerArm_R",
+            "source_transition_lower_index0": 10,
+            "time_in_clip_s": 0.35
+          },
+          "maximum_filtered_given_raw_p90_witness_bone": "LowerArm_R",
+          "clock_hz": 30,
+          "low_speed_threshold_from_raw_rad_s": 0.8,
+          "low_window_joint_time_count": 1715,
+          "raw_low_angular_jerk_vector_rms_rad_s3": 127.22204519047348,
+          "filtered_low_angular_jerk_vector_rms_rad_s3": 20.901868900786294,
+          "measured_reduction_fraction": 0.8357056053493515,
+          "peak_raw_and_filtered_in_same_raw_p90_windows_rad_s": [
+            3.005249054852386,
+            2.973774400440961
+          ],
+          "retained_global_peak_fraction": 0.9895267733765344
+        }
+      },
+      "actual_shape_key_pose_correction": {
+        "Corrective_Knee_L": {
+          "max_value_in_playable_window": 0.3100001811981201,
+          "actual_first_peak_F1": 193,
+          "count_playable_weights_over_point01": 181,
+          "actual_right_witness_weight": 0.2861003577709198
+        },
+        "Corrective_Knee_R": {
+          "max_value_in_playable_window": 0.08114537596702576,
+          "actual_first_peak_F1": 193,
+          "count_playable_weights_over_point01": 204,
+          "actual_right_witness_weight": 0.07383610308170319
+        },
+        "Corrective_Ankle_L": {
+          "max_value_in_playable_window": 0.0,
+          "actual_first_peak_F1": 1,
+          "count_playable_weights_over_point01": 0,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Ankle_R": {
+          "max_value_in_playable_window": 0.0,
+          "actual_first_peak_F1": 1,
+          "count_playable_weights_over_point01": 0,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Elbow_L": {
+          "max_value_in_playable_window": 0.14347027242183685,
+          "actual_first_peak_F1": 132,
+          "count_playable_weights_over_point01": 112,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Elbow_R": {
+          "max_value_in_playable_window": 1.0,
+          "actual_first_peak_F1": 14,
+          "count_playable_weights_over_point01": 182,
+          "actual_right_witness_weight": 0.0
+        }
+      },
+      "active_face_targets_at_threshold": 6,
+      "ground_contact": {
+        "native_exact_sha256": "54fc99f46035a22f5ea9d2c3402efe40109575ddcd6915752c815db7a69b712f",
+        "actual_native_samples_including_independent_right": 205,
+        "source_raw_support_frames_0based_left_and_right_inclusive": [
+          0,
+          203
+        ],
+        "actual_source_backed_same_outsole_vertices_drift_by_cutoff_mm": {
+          "1.15": {
+            "L": 1.8963992496271194,
+            "R": 0.5765671784555818
+          },
+          "2.75": {
+            "L": 2.0840766680833327,
+            "R": 0.5841229061599439
+          }
+        },
+        "true_min_outsole_mm_in_presented_window": -0.0001825392246246338,
+        "true_max_outsole_mm_including_right_only": 0.00019371509552001953,
+        "actual_dual_shoe_contact_frames": 0,
+        "actual_below_stage_2mm_frame_count": 0,
+        "full_audit": {
+          "name": "R34_rebuilt_03G_exact_205_foot_plant.json",
+          "sha256": "8eb3b65216f996ae19f1945e53e54287c1aad00da69a0fcda2005432837cb16f"
+        }
+      },
+      "independent_ground_receipt": {
+        "file": "R34_rebuilt_03G_exact_205_foot_plant_summary.json",
+        "sha256": "3e2f8313ea42b545f861fef1c46e7f9d01d63e8cd5ff5af8be8e7972b9f08336",
+        "bytes": 861
+      }
+    },
+    {
+      "name": "04_Walk",
+      "source": {
+        "clip_file": "dataset-1_walk_feminine_001.bvh",
+        "sha256": "6bec50f7b5f541cd54e9691e571d5505133a50623abfef9ba3ba3ee788a33eb3",
+        "pinned": "https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/blob/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_walk_feminine_001.bvh",
+        "license": "https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/blob/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/LICENSE",
+        "usage": "CC BY-NC 4.0 motion-data license; credit creator and adaptation changes; noncommercial only.",
+        "fps": 30,
+        "frame0_half_open": [
+          48,
+          168
+        ],
+        "distinct_unshown_right_source_frame0": 168
+      },
+      "actual_view": {
+        "id": "04_Walk",
+        "source_window_frame0_half_open": [
+          48,
+          168
+        ],
+        "source_sha256": "6bec50f7b5f541cd54e9691e571d5505133a50623abfef9ba3ba3ee788a33eb3",
+        "n": 120,
+        "actual_distinct_poses": 120,
+        "input_movie_sha256": "609970f986fb9a419dc2b0a520b0756beb873be8c971ed4cbf571ca8a4a69258",
+        "optical_glb_sha256": "e15f0377398258f2dfc7f4b0a97ff0d14a7cd2e473ae5fb1981b483a679dbd63",
+        "actual_unique_movie_planes": 120,
+        "hero_frame1": 87,
+        "hero_exact_optical_sha256": "b732aea2bafe7d8e800ed99e0f064cde8534c39178f06bb6f8eefbfb626e56e3"
+      },
+      "measured_cloth": {
+        "max_absolute_warp_weft_relative_to_authored_rest_pct": {
+          "Step 2A crisp sixteen knife pleats": [
+            0.002381475545609746,
+            0.0038030729463622848
+          ],
+          "Step 2A softly scalloped ivory underskirt": [
+            0.020737319108754537,
+            1.5774693707076182
+          ]
+        },
+        "worst_material_pct": 1.5774693707076182,
+        "true_collision_counts": {
+          "play_and_endpoint_poses": 121,
+          "actual_wearer_vs_five_layers": 0,
+          "actual_main_to_ivory": 0
+        },
+        "independent_cloth_receipt": {
+          "file": "R34_rebuilt_04_4836_true_per_phase_tri.json",
+          "sha256": "fb5f77b3cff2a4df7690afab3dd85870c9775274a60ccacbae236df70b08c667",
+          "bytes": 33527
+        }
+      },
+      "actual_source_OneEuro": {
+        "method": "Causal 1€ SO(3) cutoff 1.4 Hz, beta .85, derivative cutoff 1Hz, running before sample 30Hz. Uses the actual production blend: spherical .48 filtered / .52 raw world orientation before post-IK calibration.",
+        "measured_30Hz_after_true_sample_selection": {
+          "maximum_raw_angular_speed_witness": {
+            "bone": "LeftForeArm",
+            "source_transition_lower_index0": 151,
+            "time_in_clip_s": 3.45
+          },
+          "maximum_filtered_given_raw_p90_witness_bone": "LeftForeArm",
+          "clock_hz": 30,
+          "low_speed_threshold_from_raw_rad_s": 0.8,
+          "low_window_joint_time_count": 670,
+          "raw_low_angular_jerk_vector_rms_rad_s3": 246.8710143251133,
+          "filtered_low_angular_jerk_vector_rms_rad_s3": 151.67654639800293,
+          "measured_reduction_fraction": 0.38560407015521614,
+          "peak_raw_and_filtered_in_same_raw_p90_windows_rad_s": [
+            3.346271687606181,
+            2.9288235909498828
+          ],
+          "retained_global_peak_fraction": 0.8752497897279441
+        }
+      },
+      "actual_shape_key_pose_correction": {
+        "Corrective_Knee_L": {
+          "max_value_in_playable_window": 0.7818086743354797,
+          "actual_first_peak_F1": 71,
+          "count_playable_weights_over_point01": 51,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Knee_R": {
+          "max_value_in_playable_window": 0.7061906456947327,
+          "actual_first_peak_F1": 49,
+          "count_playable_weights_over_point01": 51,
+          "actual_right_witness_weight": 0.10750226676464081
+        },
+        "Corrective_Ankle_L": {
+          "max_value_in_playable_window": 0.01953250728547573,
+          "actual_first_peak_F1": 106,
+          "count_playable_weights_over_point01": 2,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Ankle_R": {
+          "max_value_in_playable_window": 0.028977181762456894,
+          "actual_first_peak_F1": 86,
+          "count_playable_weights_over_point01": 6,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Elbow_L": {
+          "max_value_in_playable_window": 0.26592355966567993,
+          "actual_first_peak_F1": 96,
+          "count_playable_weights_over_point01": 64,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Elbow_R": {
+          "max_value_in_playable_window": 0.006971925962716341,
+          "actual_first_peak_F1": 102,
+          "count_playable_weights_over_point01": 0,
+          "actual_right_witness_weight": 0.0
+        }
+      },
+      "active_face_targets_at_threshold": 2,
+      "ground_contact": {
+        "min_true_outsole_over_floor_mm": 0.9498968720436096,
+        "penetration_at_two_mm_threshold_frame_count": 0,
+        "actual_native_horizontal_hip_path_m": null,
+        "actual_first_last_quarter_speed_m_s": null,
+        "true_source_contact_by_clearance_mm": {
+          "1.15": {
+            "source_intervals": 7,
+            "max_persistent_same_outsole_point_mm": 3.2685350788761682
+          },
+          "2.75": {
+            "source_intervals": 7,
+            "max_persistent_same_outsole_point_mm": 3.899323542110833
+          }
+        }
+      },
+      "independent_ground_receipt": {
+        "file": "R34_rebuilt_04_4836_all121_eval_native.json",
+        "sha256": "5688d2354709a1da0faa84aaec70b1913198170cd7fcf368f7998d19f2469849",
+        "bytes": 63216
+      }
+    },
+    {
+      "name": "05_Walk_Stop",
+      "source": {
+        "clip_file": "jl_motionMatching_hd.txt",
+        "sha256": "f590b2082a49016dfaea3c4fd2d2058016d25488b9762dc7a371b751fcf36d2e",
+        "pinned": "https://github.com/JLPM22/MotionMatching/blob/35fc8ee9a0fd97f12de458ea81eaef7c8219d87a/com.jlpm.motionmatching/Samples~/Examples/Animations/BVH/jl_motionMatching_hd.txt",
+        "license": "https://github.com/JLPM22/MotionMatching/blob/35fc8ee9a0fd97f12de458ea81eaef7c8219d87a/LICENSE",
+        "usage": "Official project MIT sample package; no separate motion grant in pinned repo found",
+        "fps": 60,
+        "frame0_half_open": [
+          6615,
+          6765
+        ],
+        "distinct_unshown_right_source_frame0": 6765
+      },
+      "actual_view": {
+        "id": "05_Walk_Stop",
+        "source_window_frame0_half_open": [
+          6615,
+          6765
+        ],
+        "source_sha256": "f590b2082a49016dfaea3c4fd2d2058016d25488b9762dc7a371b751fcf36d2e",
+        "n": 75,
+        "actual_distinct_poses": 75,
+        "input_movie_sha256": "a3d5397adb1e44421c1365aa892188f5d784c1d2cc9748e19e137163824c9eef",
+        "optical_glb_sha256": "53024bcdda0a792d53976430a2417df4d7fbafea05e21f9d70ef93da23c88e0a",
+        "actual_unique_movie_planes": 75,
+        "hero_frame1": 47,
+        "hero_exact_optical_sha256": "7d4d38687125e2a83cc269a414ea4f55fef4765e19ebfb243de493f516848f67"
+      },
+      "measured_cloth": {
+        "max_absolute_warp_weft_relative_to_authored_rest_pct": {
+          "Step 2A crisp sixteen knife pleats": [
+            0.0031564576321363447,
+            0.562797766064449
+          ],
+          "Step 2A softly scalloped ivory underskirt": [
+            0.018941215169077097,
+            1.8907439705408757
+          ]
+        },
+        "worst_material_pct": 1.8907439705408757,
+        "true_collision_counts": {
+          "play_and_endpoint_poses": 76,
+          "actual_wearer_vs_five_layers": 0,
+          "actual_main_to_ivory": 0
+        },
+        "independent_cloth_receipt": {
+          "file": "R34_rebuilt_05_G_813f_all76_exact_layers.json",
+          "sha256": "df492718cf77cd0e3be9626d31d4f2658b7128912967ca2f8a8df2b8303a78e0",
+          "bytes": 23103
+        }
+      },
+      "actual_source_OneEuro": {
+        "method": "Causal 1€ SO(3) cutoff 1.4 Hz, beta .85, derivative cutoff 1Hz, running before sample 30Hz.",
+        "measured_30Hz_after_true_sample_selection": {
+          "maximum_raw_angular_speed_witness": {
+            "bone": "LeftForeArm",
+            "source_transition_lower_index0": 6693,
+            "time_in_clip_s": 1.3166666666666667
+          },
+          "maximum_filtered_given_raw_p90_witness_bone": "LeftForeArm",
+          "clock_hz": 30,
+          "low_speed_threshold_from_raw_rad_s": 0.8,
+          "low_window_joint_time_count": 444,
+          "raw_low_angular_jerk_vector_rms_rad_s3": 204.37989322930957,
+          "filtered_low_angular_jerk_vector_rms_rad_s3": 50.9169713330306,
+          "measured_reduction_fraction": 0.7508709368200769,
+          "peak_raw_and_filtered_in_same_raw_p90_windows_rad_s": [
+            3.4179875981668166,
+            2.8194604566753743
+          ],
+          "retained_global_peak_fraction": 0.8248890248131816
+        }
+      },
+      "actual_shape_key_pose_correction": {
+        "Corrective_Knee_L": {
+          "max_value_in_playable_window": 0.7434104681015015,
+          "actual_first_peak_F1": 46,
+          "count_playable_weights_over_point01": 25,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Knee_R": {
+          "max_value_in_playable_window": 0.6930420994758606,
+          "actual_first_peak_F1": 28,
+          "count_playable_weights_over_point01": 11,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Ankle_L": {
+          "max_value_in_playable_window": 0.07300034910440445,
+          "actual_first_peak_F1": 12,
+          "count_playable_weights_over_point01": 6,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Ankle_R": {
+          "max_value_in_playable_window": 0.1182761937379837,
+          "actual_first_peak_F1": 29,
+          "count_playable_weights_over_point01": 2,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Elbow_L": {
+          "max_value_in_playable_window": 0.08659695833921432,
+          "actual_first_peak_F1": 37,
+          "count_playable_weights_over_point01": 13,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Elbow_R": {
+          "max_value_in_playable_window": 0.045732900500297546,
+          "actual_first_peak_F1": 54,
+          "count_playable_weights_over_point01": 12,
+          "actual_right_witness_weight": 0.0
+        }
+      },
+      "active_face_targets_at_threshold": 6,
+      "ground_contact": {
+        "min_true_outsole_over_floor_mm": 0.8999034762382507,
+        "penetration_at_two_mm_threshold_frame_count": 0,
+        "actual_native_horizontal_hip_path_m": 2.0356925291517194,
+        "actual_first_last_quarter_speed_m_s": [
+          1.3434484088802225,
+          0.05792632794032471
+        ],
+        "true_source_contact_by_clearance_mm": {
+          "1.15": {
+            "source_intervals": 5,
+            "max_persistent_same_outsole_point_mm": 0.35872732824566506
+          },
+          "2.75": {
+            "source_intervals": 5,
+            "max_persistent_same_outsole_point_mm": 0.7459826582969923
+          }
+        }
+      },
+      "independent_ground_receipt": {
+        "file": "R34_rebuilt_05_G_813f_all76_exact_native.json",
+        "sha256": "6749980433b3d8673f95f290149bdf96554b8705e2eb4bee8cb3590d10734cae",
+        "bytes": 44450
+      }
+    },
+    {
+      "name": "06_Walk_to_Run",
+      "source": {
+        "clip_file": "jl_motionMatching_hd.txt",
+        "sha256": "f590b2082a49016dfaea3c4fd2d2058016d25488b9762dc7a371b751fcf36d2e",
+        "pinned": "https://github.com/JLPM22/MotionMatching/blob/35fc8ee9a0fd97f12de458ea81eaef7c8219d87a/com.jlpm.motionmatching/Samples~/Examples/Animations/BVH/jl_motionMatching_hd.txt",
+        "license": "https://github.com/JLPM22/MotionMatching/blob/35fc8ee9a0fd97f12de458ea81eaef7c8219d87a/LICENSE",
+        "usage": "Official project MIT sample package; no separate motion grant in pinned repo found",
+        "fps": 60,
+        "frame0_half_open": [
+          2940,
+          3060
+        ],
+        "distinct_unshown_right_source_frame0": 3060
+      },
+      "actual_view": {
+        "id": "06_Walk_to_Run",
+        "source_window_frame0_half_open": [
+          2940,
+          3060
+        ],
+        "source_sha256": "f590b2082a49016dfaea3c4fd2d2058016d25488b9762dc7a371b751fcf36d2e",
+        "n": 60,
+        "actual_distinct_poses": 60,
+        "input_movie_sha256": "588797e1bc11c26163a1e2e713167d7768dcc779aa19e3bc8e9740c8727c7604",
+        "optical_glb_sha256": "c42cf664a9aa1db464bfd2bb3b8ca986d1812e5d71cff1c78858ae6dffee6f87",
+        "actual_unique_movie_planes": 60,
+        "hero_frame1": 45,
+        "hero_exact_optical_sha256": "2b22071569f1591e212a1278dace8a5562a55891f87d88b7ca9c42bd3c446257"
+      },
+      "measured_cloth": {
+        "max_absolute_warp_weft_relative_to_authored_rest_pct": {
+          "Step 2A crisp sixteen knife pleats": [
+            0.002427015268535726,
+            1.013486404332209
+          ],
+          "Step 2A softly scalloped ivory underskirt": [
+            1.5590734844791898,
+            1.149335975466137
+          ]
+        },
+        "worst_material_pct": 1.5590734844791898,
+        "true_collision_counts": {
+          "play_and_endpoint_poses": 61,
+          "actual_wearer_vs_five_layers": 0,
+          "actual_main_to_ivory": 0
+        },
+        "independent_cloth_receipt": {
+          "file": "R34_rebuilt_06_617e_all61_exact_layers.json",
+          "sha256": "cd979ef2cd62cc76c32e475b7335becf59a68a746ef3d22ca2391b75a68eebb3",
+          "bytes": 18375
+        }
+      },
+      "actual_source_OneEuro": {
+        "method": "Causal 1€ SO(3) cutoff 1.4 Hz, beta .85, derivative cutoff 1Hz, running before sample 30Hz.",
+        "measured_30Hz_after_true_sample_selection": {
+          "maximum_raw_angular_speed_witness": {
+            "bone": "LeftForeArm",
+            "source_transition_lower_index0": 3056,
+            "time_in_clip_s": 1.95
+          },
+          "maximum_filtered_given_raw_p90_witness_bone": "RightForeArm",
+          "clock_hz": 30,
+          "low_speed_threshold_from_raw_rad_s": 0.8,
+          "low_window_joint_time_count": 158,
+          "raw_low_angular_jerk_vector_rms_rad_s3": 224.89185789449752,
+          "filtered_low_angular_jerk_vector_rms_rad_s3": 67.71610974758147,
+          "measured_reduction_fraction": 0.6988947915608896,
+          "peak_raw_and_filtered_in_same_raw_p90_windows_rad_s": [
+            7.6309889344109525,
+            4.637485562028991
+          ],
+          "retained_global_peak_fraction": 0.6077175058028
+        }
+      },
+      "actual_shape_key_pose_correction": {
+        "Corrective_Knee_L": {
+          "max_value_in_playable_window": 0.8136812448501587,
+          "actual_first_peak_F1": 60,
+          "count_playable_weights_over_point01": 32,
+          "actual_right_witness_weight": 0.8511402010917664
+        },
+        "Corrective_Knee_R": {
+          "max_value_in_playable_window": 0.6021619439125061,
+          "actual_first_peak_F1": 27,
+          "count_playable_weights_over_point01": 35,
+          "actual_right_witness_weight": 0.11385781317949295
+        },
+        "Corrective_Ankle_L": {
+          "max_value_in_playable_window": 0.07605308294296265,
+          "actual_first_peak_F1": 35,
+          "count_playable_weights_over_point01": 11,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Ankle_R": {
+          "max_value_in_playable_window": 0.03443087264895439,
+          "actual_first_peak_F1": 24,
+          "count_playable_weights_over_point01": 3,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Elbow_L": {
+          "max_value_in_playable_window": 1.0,
+          "actual_first_peak_F1": 32,
+          "count_playable_weights_over_point01": 58,
+          "actual_right_witness_weight": 1.0
+        },
+        "Corrective_Elbow_R": {
+          "max_value_in_playable_window": 1.0,
+          "actual_first_peak_F1": 46,
+          "count_playable_weights_over_point01": 47,
+          "actual_right_witness_weight": 0.16138114035129547
+        }
+      },
+      "active_face_targets_at_threshold": 6,
+      "ground_contact": {
+        "min_true_outsole_over_floor_mm": 0.8998624980449677,
+        "penetration_at_two_mm_threshold_frame_count": 0,
+        "actual_native_horizontal_hip_path_m": 3.9741327835655,
+        "actual_first_last_quarter_speed_m_s": [
+          1.2340470946261004,
+          2.3292172171121703
+        ],
+        "true_source_contact_by_clearance_mm": {
+          "1.15": {
+            "source_intervals": 5,
+            "max_persistent_same_outsole_point_mm": 0.17545132172141292
+          },
+          "2.75": {
+            "source_intervals": 5,
+            "max_persistent_same_outsole_point_mm": 3.5351941780981897
+          }
+        }
+      },
+      "independent_ground_receipt": {
+        "file": "R34_rebuilt_06_617e_all61_exact_native.json",
+        "sha256": "d0e40f1f7d48425e722ce5fb5450bea4dde646a4b2fdcedc4cbb1755a3f71233",
+        "bytes": 19076
+      }
+    },
+    {
+      "name": "07_Run",
+      "source": {
+        "clip_file": "dataset-1_run_feminine_001.bvh",
+        "sha256": "27c9e6b67e7da608613917dc7c44776634fbfc47673851df70a4b0a674d85ce0",
+        "pinned": "https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/blob/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_run_feminine_001.bvh",
+        "license": "https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/blob/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/LICENSE",
+        "usage": "CC BY-NC 4.0 motion-data license; credit creator and adaptation changes; noncommercial only.",
+        "fps": 30,
+        "frame0_half_open": [
+          21,
+          93
+        ],
+        "distinct_unshown_right_source_frame0": 93
+      },
+      "actual_view": {
+        "id": "07_Run",
+        "source_window_frame0_half_open": [
+          21,
+          93
+        ],
+        "source_sha256": "27c9e6b67e7da608613917dc7c44776634fbfc47673851df70a4b0a674d85ce0",
+        "n": 72,
+        "actual_distinct_poses": 72,
+        "input_movie_sha256": "473d670cfb7f5cb396bba0fe39e08e6690d3e5ff29245d87d89f6a3d290de81e",
+        "optical_glb_sha256": "be12a2a99a93076debd2ec6fc2336de7033dce40bf080ce04167f4411c4e22d0",
+        "actual_unique_movie_planes": 72,
+        "hero_frame1": 13,
+        "hero_exact_optical_sha256": "13a49495cd36127da7d5fc9c832a70527dc07589a6d23f1b2a3b601072161e21"
+      },
+      "measured_cloth": {
+        "max_absolute_warp_weft_relative_to_authored_rest_pct": {
+          "Step 2A crisp sixteen knife pleats": [
+            1.7701322071177916,
+            1.8276301276367368
+          ],
+          "Step 2A softly scalloped ivory underskirt": [
+            2.414481343454633,
+            1.6201093115658538
+          ]
+        },
+        "worst_material_pct": 2.414481343454633,
+        "true_collision_counts": {
+          "play_and_endpoint_poses": 73,
+          "actual_wearer_vs_five_layers": 0,
+          "actual_main_to_ivory": 0
+        },
+        "independent_cloth_receipt": {
+          "file": "R34_rebuilt_07_c5bf_all73_exact_layers.json",
+          "sha256": "2cffaaef70c310efa51b64a1791c4edd1efcea4b86793998b9376455f141a866",
+          "bytes": 21639
+        }
+      },
+      "actual_source_OneEuro": {
+        "method": "Causal 1€ SO(3) cutoff 1.4 Hz, beta .85, derivative cutoff 1Hz, running before sample 30Hz.",
+        "measured_30Hz_after_true_sample_selection": {
+          "maximum_raw_angular_speed_witness": {
+            "bone": "LeftForeArm",
+            "source_transition_lower_index0": 58,
+            "time_in_clip_s": 1.25
+          },
+          "maximum_filtered_given_raw_p90_witness_bone": "LeftForeArm",
+          "clock_hz": 30,
+          "low_speed_threshold_from_raw_rad_s": 0.8,
+          "low_window_joint_time_count": 53,
+          "raw_low_angular_jerk_vector_rms_rad_s3": 478.7083383485323,
+          "filtered_low_angular_jerk_vector_rms_rad_s3": 114.8663846704855,
+          "measured_reduction_fraction": 0.760049333866303,
+          "peak_raw_and_filtered_in_same_raw_p90_windows_rad_s": [
+            8.886308709117891,
+            8.463999614210767
+          ],
+          "retained_global_peak_fraction": 0.9524764321462511
+        }
+      },
+      "actual_shape_key_pose_correction": {
+        "Corrective_Knee_L": {
+          "max_value_in_playable_window": 0.963682234287262,
+          "actual_first_peak_F1": 18,
+          "count_playable_weights_over_point01": 47,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Knee_R": {
+          "max_value_in_playable_window": 0.9616292715072632,
+          "actual_first_peak_F1": 5,
+          "count_playable_weights_over_point01": 49,
+          "actual_right_witness_weight": 0.24969163537025452
+        },
+        "Corrective_Ankle_L": {
+          "max_value_in_playable_window": 0.873991072177887,
+          "actual_first_peak_F1": 29,
+          "count_playable_weights_over_point01": 56,
+          "actual_right_witness_weight": 0.0716763511300087
+        },
+        "Corrective_Ankle_R": {
+          "max_value_in_playable_window": 0.7482619881629944,
+          "actual_first_peak_F1": 56,
+          "count_playable_weights_over_point01": 71,
+          "actual_right_witness_weight": 0.3588005602359772
+        },
+        "Corrective_Elbow_L": {
+          "max_value_in_playable_window": 1.0,
+          "actual_first_peak_F1": 3,
+          "count_playable_weights_over_point01": 72,
+          "actual_right_witness_weight": 0.9536687135696411
+        },
+        "Corrective_Elbow_R": {
+          "max_value_in_playable_window": 0.9297981858253479,
+          "actual_first_peak_F1": 46,
+          "count_playable_weights_over_point01": 72,
+          "actual_right_witness_weight": 0.4935460686683655
+        }
+      },
+      "active_face_targets_at_threshold": 6,
+      "ground_contact": {
+        "min_true_outsole_over_floor_mm": 0.899873673915863,
+        "penetration_at_two_mm_threshold_frame_count": 0,
+        "actual_native_horizontal_hip_path_m": 4.660224142283126,
+        "actual_first_last_quarter_speed_m_s": [
+          1.7965999921632243,
+          2.029057687783672
+        ],
+        "true_source_contact_by_clearance_mm": {
+          "1.15": {
+            "source_intervals": 6,
+            "max_persistent_same_outsole_point_mm": 0.24893138132749912
+          },
+          "2.75": {
+            "source_intervals": 6,
+            "max_persistent_same_outsole_point_mm": 0.7482655078487823
+          }
+        }
+      },
+      "independent_ground_receipt": {
+        "file": "R34_rebuilt_07_c5bf_all73_exact_native.json",
+        "sha256": "41f0c458f0fcd22121df1d2cd6f88a477245cc94d291f3d4d2c73bcec4d3f72a",
+        "bytes": 24093
+      }
+    },
+    {
+      "name": "08_Run_to_Walk",
+      "source": {
+        "clip_file": "jl_motionMatching_hd.txt",
+        "sha256": "f590b2082a49016dfaea3c4fd2d2058016d25488b9762dc7a371b751fcf36d2e",
+        "pinned": "https://github.com/JLPM22/MotionMatching/blob/35fc8ee9a0fd97f12de458ea81eaef7c8219d87a/com.jlpm.motionmatching/Samples~/Examples/Animations/BVH/jl_motionMatching_hd.txt",
+        "license": "https://github.com/JLPM22/MotionMatching/blob/35fc8ee9a0fd97f12de458ea81eaef7c8219d87a/LICENSE",
+        "usage": "Official project MIT sample package; no separate motion grant in pinned repo found",
+        "fps": 60,
+        "frame0_half_open": [
+          7246,
+          7366
+        ],
+        "distinct_unshown_right_source_frame0": 7366
+      },
+      "actual_view": {
+        "id": "08_Run_to_Walk",
+        "source_window_frame0_half_open": [
+          7246,
+          7366
+        ],
+        "source_sha256": "f590b2082a49016dfaea3c4fd2d2058016d25488b9762dc7a371b751fcf36d2e",
+        "n": 60,
+        "actual_distinct_poses": 60,
+        "input_movie_sha256": "d0f90d9a5972554200d851593d3bfb4d787a31471d16b2dab7f93a55a8a47e72",
+        "optical_glb_sha256": "8d47c6bd950b61b38452a57df0008a5815b36b960f7d4fe366dd81acc73b286e",
+        "actual_unique_movie_planes": 60,
+        "hero_frame1": 35,
+        "hero_exact_optical_sha256": "2f94f90a846f6c63e0dd4c5e0b2f038a61907b3fa8f0c54b12266a40845dfad8"
+      },
+      "measured_cloth": {
+        "max_absolute_warp_weft_relative_to_authored_rest_pct": {
+          "Step 2A crisp sixteen knife pleats": [
+            1.2548114360797502,
+            0.8839585912778336
+          ],
+          "Step 2A softly scalloped ivory underskirt": [
+            1.924451747028788,
+            2.105514531450625
+          ]
+        },
+        "worst_material_pct": 2.105514531450625,
+        "true_collision_counts": {
+          "play_and_endpoint_poses": 61,
+          "actual_wearer_vs_five_layers": 0,
+          "actual_main_to_ivory": 0
+        },
+        "independent_cloth_receipt": {
+          "file": "R34_rebuilt_08_D2_5a4c_all61_exact_layers.json",
+          "sha256": "b0ea6bcd8381a4d5b26f38d94b4a90ada7af10448a61e9df17a4b330c355df81",
+          "bytes": 18740
+        }
+      },
+      "actual_source_OneEuro": {
+        "method": "Causal 1€ SO(3) cutoff 1.4 Hz, beta .85, derivative cutoff 1Hz, running before sample 30Hz.",
+        "measured_30Hz_after_true_sample_selection": {
+          "maximum_raw_angular_speed_witness": {
+            "bone": "LeftForeArm",
+            "source_transition_lower_index0": 7334,
+            "time_in_clip_s": 1.4833333333333334
+          },
+          "maximum_filtered_given_raw_p90_witness_bone": "RightForeArm",
+          "clock_hz": 30,
+          "low_speed_threshold_from_raw_rad_s": 0.8,
+          "low_window_joint_time_count": 126,
+          "raw_low_angular_jerk_vector_rms_rad_s3": 321.64895470618507,
+          "filtered_low_angular_jerk_vector_rms_rad_s3": 86.35939580575982,
+          "measured_reduction_fraction": 0.731510410519922,
+          "peak_raw_and_filtered_in_same_raw_p90_windows_rad_s": [
+            8.07691377663653,
+            6.897220811149005
+          ],
+          "retained_global_peak_fraction": 0.8539426075217079
+        }
+      },
+      "actual_shape_key_pose_correction": {
+        "Corrective_Knee_L": {
+          "max_value_in_playable_window": 0.8987177610397339,
+          "actual_first_peak_F1": 47,
+          "count_playable_weights_over_point01": 35,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Knee_R": {
+          "max_value_in_playable_window": 0.6347424983978271,
+          "actual_first_peak_F1": 14,
+          "count_playable_weights_over_point01": 37,
+          "actual_right_witness_weight": 0.5137515068054199
+        },
+        "Corrective_Ankle_L": {
+          "max_value_in_playable_window": 0.0211188904941082,
+          "actual_first_peak_F1": 21,
+          "count_playable_weights_over_point01": 2,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Ankle_R": {
+          "max_value_in_playable_window": 0.10606906563043594,
+          "actual_first_peak_F1": 2,
+          "count_playable_weights_over_point01": 6,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Elbow_L": {
+          "max_value_in_playable_window": 1.0,
+          "actual_first_peak_F1": 17,
+          "count_playable_weights_over_point01": 60,
+          "actual_right_witness_weight": 0.8849805593490601
+        },
+        "Corrective_Elbow_R": {
+          "max_value_in_playable_window": 1.0,
+          "actual_first_peak_F1": 31,
+          "count_playable_weights_over_point01": 59,
+          "actual_right_witness_weight": 0.23711571097373962
+        }
+      },
+      "active_face_targets_at_threshold": 6,
+      "ground_contact": {
+        "min_true_outsole_over_floor_mm": 0.8999370038509369,
+        "penetration_at_two_mm_threshold_frame_count": 0,
+        "actual_native_horizontal_hip_path_m": 4.272917868696789,
+        "actual_first_last_quarter_speed_m_s": [
+          2.2990524637407495,
+          1.5213193074134246
+        ],
+        "true_source_contact_by_clearance_mm": {
+          "1.15": {
+            "source_intervals": 6,
+            "max_persistent_same_outsole_point_mm": 0.20041793139865652
+          },
+          "2.75": {
+            "source_intervals": 6,
+            "max_persistent_same_outsole_point_mm": 0.6465716995841103
+          }
+        }
+      },
+      "independent_ground_receipt": {
+        "file": "R34_rebuilt_08_D2_5a4c_all61_exact_native.json",
+        "sha256": "2986d25bef22371d430b86c1ad30c9ccc59a914f0783d27b78ac589e35630d39",
+        "bytes": 19492
+      }
+    },
+    {
+      "name": "09_Run_Stop",
+      "source": {
+        "clip_file": "jl_motionMatching_hd.txt",
+        "sha256": "f590b2082a49016dfaea3c4fd2d2058016d25488b9762dc7a371b751fcf36d2e",
+        "pinned": "https://github.com/JLPM22/MotionMatching/blob/35fc8ee9a0fd97f12de458ea81eaef7c8219d87a/com.jlpm.motionmatching/Samples~/Examples/Animations/BVH/jl_motionMatching_hd.txt",
+        "license": "https://github.com/JLPM22/MotionMatching/blob/35fc8ee9a0fd97f12de458ea81eaef7c8219d87a/LICENSE",
+        "usage": "Official project MIT sample package; no separate motion grant in pinned repo found",
+        "fps": 60,
+        "frame0_half_open": [
+          4290,
+          4440
+        ],
+        "distinct_unshown_right_source_frame0": 4440
+      },
+      "actual_view": {
+        "id": "09_Run_Stop",
+        "source_window_frame0_half_open": [
+          4290,
+          4440
+        ],
+        "source_sha256": "f590b2082a49016dfaea3c4fd2d2058016d25488b9762dc7a371b751fcf36d2e",
+        "n": 75,
+        "actual_distinct_poses": 75,
+        "input_movie_sha256": "1e406cd9f702e18d1fa215e5c47b0f81f927e353037209ce5087720b5dd8cfd8",
+        "optical_glb_sha256": "b7b267963d4875300e401184600869629b5bda6d679da8e5f3c70aa1e65bd112",
+        "actual_unique_movie_planes": 75,
+        "hero_frame1": 35,
+        "hero_exact_optical_sha256": "006b5f423c5a0ffc1a2f046bc113194921922a4e04a1ebf5ed60c20c40fb39d4"
+      },
+      "measured_cloth": {
+        "max_absolute_warp_weft_relative_to_authored_rest_pct": {
+          "Step 2A crisp sixteen knife pleats": [
+            1.5672600727505426,
+            1.308096468758957
+          ],
+          "Step 2A softly scalloped ivory underskirt": [
+            1.6264851660375057,
+            1.3722246165229768
+          ]
+        },
+        "worst_material_pct": 1.6264851660375057,
+        "true_collision_counts": {
+          "play_and_endpoint_poses": 76,
+          "actual_wearer_vs_five_layers": 0,
+          "actual_main_to_ivory": 0
+        },
+        "independent_cloth_receipt": {
+          "file": "R34_rebuilt_09_E1_0910_all76_exact_layers.json",
+          "sha256": "13cec308003f3f383757dcd9e1d3c9fbe0440b32484bbd6d42d4c19b22af1d25",
+          "bytes": 22482
+        }
+      },
+      "actual_source_OneEuro": {
+        "method": "Causal 1€ SO(3) cutoff 1.4 Hz, beta .85, derivative cutoff 1Hz, running before sample 30Hz.",
+        "measured_30Hz_after_true_sample_selection": {
+          "maximum_raw_angular_speed_witness": {
+            "bone": "LeftForeArm",
+            "source_transition_lower_index0": 4380,
+            "time_in_clip_s": 1.5166666666666666
+          },
+          "maximum_filtered_given_raw_p90_witness_bone": "LeftForeArm",
+          "clock_hz": 30,
+          "low_speed_threshold_from_raw_rad_s": 0.8,
+          "low_window_joint_time_count": 262,
+          "raw_low_angular_jerk_vector_rms_rad_s3": 283.4730455434599,
+          "filtered_low_angular_jerk_vector_rms_rad_s3": 63.76251285190083,
+          "measured_reduction_fraction": 0.7750667520093184,
+          "peak_raw_and_filtered_in_same_raw_p90_windows_rad_s": [
+            11.524550122852148,
+            11.941888757066131
+          ],
+          "retained_global_peak_fraction": 1.0362130087305046
+        }
+      },
+      "actual_shape_key_pose_correction": {
+        "Corrective_Knee_L": {
+          "max_value_in_playable_window": 0.9688011407852173,
+          "actual_first_peak_F1": 34,
+          "count_playable_weights_over_point01": 34,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Knee_R": {
+          "max_value_in_playable_window": 0.84907466173172,
+          "actual_first_peak_F1": 23,
+          "count_playable_weights_over_point01": 33,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Ankle_L": {
+          "max_value_in_playable_window": 0.02819501794874668,
+          "actual_first_peak_F1": 7,
+          "count_playable_weights_over_point01": 2,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Ankle_R": {
+          "max_value_in_playable_window": 0.0,
+          "actual_first_peak_F1": 1,
+          "count_playable_weights_over_point01": 0,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Elbow_L": {
+          "max_value_in_playable_window": 1.0,
+          "actual_first_peak_F1": 1,
+          "count_playable_weights_over_point01": 46,
+          "actual_right_witness_weight": 0.0
+        },
+        "Corrective_Elbow_R": {
+          "max_value_in_playable_window": 1.0,
+          "actual_first_peak_F1": 1,
+          "count_playable_weights_over_point01": 46,
+          "actual_right_witness_weight": 0.0
+        }
+      },
+      "active_face_targets_at_threshold": 6,
+      "ground_contact": {
+        "min_true_outsole_over_floor_mm": 0.8999332785606384,
+        "penetration_at_two_mm_threshold_frame_count": 0,
+        "actual_native_horizontal_hip_path_m": 3.3643257296649476,
+        "actual_first_last_quarter_speed_m_s": [
+          2.8884708044585254,
+          0.026943725239249053
+        ],
+        "true_source_contact_by_clearance_mm": {
+          "1.15": {
+            "source_intervals": 6,
+            "max_persistent_same_outsole_point_mm": 3.131126876218109
+          },
+          "2.75": {
+            "source_intervals": 6,
+            "max_persistent_same_outsole_point_mm": 4.375540580869849
+          }
+        }
+      },
+      "independent_ground_receipt": {
+        "file": "R34_rebuilt_09_E1_0910_all76_exact_native.json",
+        "sha256": "5c790eba5a7ec19fda55343961caa53fa8159d661f887158779907fa2ddbd744",
+        "bytes": 41401
+      }
+    }
+  ],
+  "real_world_secondary_inertia": {
+    "06_07_source_stage_force_on_off_receipt": {
+      "file": "R345_rebuilt_world_force_causal.json",
+      "sha256": "01eaf66ed256778f7e0f67d555f08e54e5f2649694645184d74ef9f2e27fcb62",
+      "bytes": 5906
+    },
+    "06_07_protocol": "Same locked source/world skin drivers; force toggle identifies physical solver response, not final visual divergence from a no-force rig.",
+    "09_final_same_pose_force_toggle_receipt": {
+      "file": "E1_same_policy_world_forces_ab.json",
+      "sha256": "e7c62dfdfcf9d9b58741bfef7f72f9613bf73e8b00309bab14e093c02ce466f7",
+      "bytes": 16012
+    },
+    "09_measured_signed_hem_mm": {
+      "10": -80.42913739109207,
+      "40": 74.27113501105576,
+      "61": 13.013777482871964,
+      "76": -2.8754271393625506
+    },
+    "09_only_world_force_changed": [
+      "frames",
+      "hips",
+      "world_root",
+      "world_root_velocity",
+      "world_root_accel",
+      "mesh_names",
+      "source_actor_sha256",
+      "source_sha256"
+    ]
+  },
+  "measurement_scope": [
+    "One Euro figures are source track stage metrics, not final target joint angular jerk. They are computed with the raw <0.8 rad/s mask and independent right endpoints omitted.",
+    "Ground contact reports measured persistent same real sole vertices, not mathematically zero drift or the whole residual actor translation.",
+    "The reel shows recorded actions at native playback duration and cuts only between actions. Runtime blending, if requested, is a separate game-controller step.",
+    "Relevant garment/contact surface scopes and real optics were qualified, not a claim of universally zero raw triangles: Bow has a few hidden rear or neck hair contacts.",
+    "Bandai four motions are credited noncommercial CC BY-NC 4.0, JLPM samples are pinned and attributed. No upstream motion file is included."
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "format": "stdlib gzip directly split at exact byte boundaries",
+  "part_max_bytes": 8000000,
+  "assets": {
+    "suzu_v8_gate2.blend": {
+      "size": 33586682,
+      "sha256": "f3805d1fd7c4ed46255a0da37e745f6d875947eae7cfe967c6411a004c177efb",
+      "gzip": {
+        "size": 33402378,
+        "sha256": "b2367b58a535f13634e71a7d668d9d60285018e0c7e3ddce45b61e9038754ca5"
+      },
+      "parts": [
+        {
+          "file": "suzu_v8_gate2.blend.gz.part001",
+          "size": 8000000,
+          "sha256": "ca5306b9cbb04685fd4eee3c1b117d96a1260fc4002092640eb356953072c4b4"
+        },
+        {
+          "file": "suzu_v8_gate2.blend.gz.part002",
+          "size": 8000000,
+          "sha256": "413a0bdf8dcd562647ede44faf94f20cd67906deca3413364d8ebe71e8e8dbe5"
+        },
+        {
+          "file": "suzu_v8_gate2.blend.gz.part003",
+          "size": 8000000,
+          "sha256": "b35e52a87e5e5f468807b9e213b36cc6d5a1155360631669cc2a31b446a70bc8"
+        },
+        {
+          "file": "suzu_v8_gate2.blend.gz.part004",
+          "size": 8000000,
+          "sha256": "1382be65ed3415e7d3e84179f85f2bd4a6eb36cf3b607be68c0b891e180ce333"
+        },
+        {
+          "file": "suzu_v8_gate2.blend.gz.part005",
+          "size": 1402378,
+          "sha256": "c9624c47bc0e6831628bd6ff2968bf4267d77d3616fe489c894ef063ea64e206"
+        }
+      ]
+    },
+    "suzu_v8_gate2.glb": {
+      "size": 354125808,
+      "sha256": "ed21e932bc54ef7e275df3ea59d913d133f10d0430aad32f6fadf70b023813ca",
+      "gzip": {
+        "size": 266171799,
+        "sha256": "196d1d4cbf2b3f5bc5e254dcd21ee241fc13ea46af22a883d45538d5c52bfd6d"
+      },
+      "parts": [
+        {
+          "file": "suzu_v8_gate2.glb.gz.part001",
+          "size": 8000000,
+          "sha256": "034d30ad3417a141b73ca6b3b7978e84dceceb10aa3793b1767f1e5d39a7ba24"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part002",
+          "size": 8000000,
+          "sha256": "24b72ec38bc7cf97a7f7d857d6a5ed749ee77e6a3a0e9069c32c9f2d5a1be342"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part003",
+          "size": 8000000,
+          "sha256": "30beac800fecec8f87ef2c23b09739e5c9104701c81a44103846712d2647c227"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part004",
+          "size": 8000000,
+          "sha256": "1e64dad6047da94c753f995c98152ff009bb165f0cef0a21734a6a684d9072c1"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part005",
+          "size": 8000000,
+          "sha256": "f4b7dbf8a3fa997ea7b0ff79b7f6a82bc7e09729f8a8ee0c3408c8965a5e8968"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part006",
+          "size": 8000000,
+          "sha256": "35be5880947524082470fa1474da043e5e83f9e6ebfdea4907f6a8437949a66e"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part007",
+          "size": 8000000,
+          "sha256": "fc33e4eedc7bb76ea4e66aa8774821e892780def785c1f183536169cb720dac6"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part008",
+          "size": 8000000,
+          "sha256": "30ff8f0761e71d2dd341a8a799ca28c4bfad9a26f352beffef844b39579ec975"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part009",
+          "size": 8000000,
+          "sha256": "20e8fbb7ac59ded42dec1dbaced241e82c23f6c6d8aff956cdf656b2a2becdaa"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part010",
+          "size": 8000000,
+          "sha256": "cb1de7af5c56c30d086313f187e07aa924a20717f9ada4ee5029b55b8dfc42e5"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part011",
+          "size": 8000000,
+          "sha256": "6e04e60c022b8dd8bfe86ca241c78911ed5585186acb2e8dbb16d3b9a3c7fbef"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part012",
+          "size": 8000000,
+          "sha256": "b3668563a037a09dd7bfaa49811bc51a499e28f3fe6da0b786cfaf977151c686"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part013",
+          "size": 8000000,
+          "sha256": "4c891b31b2a394d46be04fa865638fb4302601d966d017e877fc78473ea330ce"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part014",
+          "size": 8000000,
+          "sha256": "9499e5dd4796e41c7052e57bea93e397c93a1e65a4cbc061fcdf970ba2eab1d7"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part015",
+          "size": 8000000,
+          "sha256": "7001e1742a03587d517a7b5120431769a9e371e8814b9b34801b93589bc938ec"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part016",
+          "size": 8000000,
+          "sha256": "79604929a91d164574b2624a542535daf4dcf9424fb1e05967c6e9849b2e8aca"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part017",
+          "size": 8000000,
+          "sha256": "e2f5d36f872e6d9ef109774bf34bf04a798ad8b39ffaddc46c373bcb942caa26"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part018",
+          "size": 8000000,
+          "sha256": "f04bc5ef53452b0656c32a8eb47ee33e36e3eb07c3047f707520cfa182686d18"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part019",
+          "size": 8000000,
+          "sha256": "c6c7224ea0d0a474a97bfd082a3bd2ce54767af9959aac9a486ff1db5d18b464"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part020",
+          "size": 8000000,
+          "sha256": "a23a46c74d3e4ea0cf2266eb2c60a30da8e9fe7bc44bdfeddedb4a743959ea78"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part021",
+          "size": 8000000,
+          "sha256": "338d329b87daef2cfa0aab28451b0a53cb2138e2ba6c1853e3047df1a384bb47"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part022",
+          "size": 8000000,
+          "sha256": "8ccf89ea49621a0860367c22c11a4490209b7a17f918a5df565c9885a0e6d2ec"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part023",
+          "size": 8000000,
+          "sha256": "6b911e48a624af5ea351af6023b47e69886c01c552cd13fff9816f25950535de"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part024",
+          "size": 8000000,
+          "sha256": "b2f51153ad46aeb8e7ed9233175f3777cd85e01a087985952ac13a633f437ff1"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part025",
+          "size": 8000000,
+          "sha256": "94c7f8fd60111bdaefff1fa12557b18edc41c22a84056d0856a3f6216360b333"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part026",
+          "size": 8000000,
+          "sha256": "b12958ab0dca67d30cf01eb91c3b71bea006883bd4064fe0affb1b359ef1230f"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part027",
+          "size": 8000000,
+          "sha256": "d34e2e7d8b8ff3328c9ab6648776fc59371f8e597ab1d52b4ec7ac3564dce9b7"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part028",
+          "size": 8000000,
+          "sha256": "2787920c26cb13620e0c923e15cbe1f6459112e8e1d0b722b14a2520255220f4"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part029",
+          "size": 8000000,
+          "sha256": "e9713ae57b3c5c0302743d8e425f6ce686d00f7bc6aa001312513b6f234f078e"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part030",
+          "size": 8000000,
+          "sha256": "59149243be2c67d5028bb5197229d8f32c785e4c014c9475d8e3aca90f96e385"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part031",
+          "size": 8000000,
+          "sha256": "64e249175775252541c58fd977d74bfb872d1cdfaf12b81f6b6e891dbb08e1f5"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part032",
+          "size": 8000000,
+          "sha256": "3e4574a96ae1626dabc906cfa426ff8e1cfce6ae3bfdb29314c83bffe2f01f30"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part033",
+          "size": 8000000,
+          "sha256": "331a5c42c07864b15f25bdc81a594ec8c7c094a92eff7f781cb3d0a7044f3074"
+        },
+        {
+          "file": "suzu_v8_gate2.glb.gz.part034",
+          "size": 2171799,
+          "sha256": "9f5d1c974ae7ffeb6e86eeab56495c949275bad2edc236345d71358215207c2e"
+        }
+      ]
+    }
+  }
+}

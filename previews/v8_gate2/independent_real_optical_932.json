@@ -1,0 +1,186 @@
+{
+  "scope": "This checks actual media clocks, all decoded planes and nine direct optical board tiles; physics, legal rights, artwork and game-controller transitions are separate QA.",
+  "source_index_exact_sha256": "e450f5c8601e3e8549f3776b50247d956ca6ccfbaecee31d3d69bcde5b47a262",
+  "exact_master_sha256": "1272825e531ff197450a60134c7ebe28c10a2e2c7ce3ceecbba719a03f868715",
+  "exact_contact_sheet_sha256": "aaa6092161b0b7e1e46dcbb0f01e6aefb03a17f76caf63da489105159025beb1",
+  "all_accurate_planes_content_sha256": "c731851ce7cc8069e8be6855962d36f752a6ba82582b051862d56f77b7e5afb2",
+  "actual_decoded_frames": 932,
+  "actual_duration_s_rational": "466/15",
+  "all_frames_pixel_identical_after_stream_copy": true,
+  "all_30hz_pts_no_tail_padding_or_poseloop_right_witness": true,
+  "nine_actual_chronological_frame_ranges_zero_based": {
+    "01_Idle": [
+      0,
+      120
+    ],
+    "02_EasterEgg_Cheer": [
+      120,
+      266
+    ],
+    "03_EasterEgg_Bow": [
+      266,
+      470
+    ],
+    "04_Walk": [
+      470,
+      590
+    ],
+    "05_Walk_Stop": [
+      590,
+      665
+    ],
+    "06_Walk_to_Run": [
+      665,
+      725
+    ],
+    "07_Run": [
+      725,
+      797
+    ],
+    "08_Run_to_Walk": [
+      797,
+      857
+    ],
+    "09_Run_Stop": [
+      857,
+      932
+    ]
+  },
+  "verified_clips_in_order": [
+    {
+      "id": "01_Idle",
+      "source_window_frame0_half_open": [
+        105,
+        345
+      ],
+      "source_sha256": "f590b2082a49016dfaea3c4fd2d2058016d25488b9762dc7a371b751fcf36d2e",
+      "n": 120,
+      "actual_distinct_poses": 120,
+      "input_movie_sha256": "7ab1286a5d976cf93f04eff297a3532d2ac6f7b7473ca6b8b34f1d7f8402705c",
+      "optical_glb_sha256": "3e2cbd9bee24a3e26ae1e690bdbf23c9985477058eadb242eb80b648d8a10ebb",
+      "actual_unique_movie_planes": 120,
+      "hero_frame1": 47,
+      "hero_exact_optical_sha256": "42602c392da21e99dbfb2d0582f9ee000a5b5ce5d2336bb61b4b602722397f0b"
+    },
+    {
+      "id": "02_EasterEgg_Cheer",
+      "source_window_frame0_half_open": [
+        0,
+        146
+      ],
+      "source_sha256": "c5d674446b9473cc54ed5c764c6fcb2689d191726079132eb504ec1826b228cc",
+      "n": 146,
+      "actual_distinct_poses": 146,
+      "input_movie_sha256": "553fa28c06931346674b77e788ba2cb64ddacbc07abffc4313e5904f0b3aa126",
+      "optical_glb_sha256": "33e2ae4b18d04ca74d5bbcc17b68ffefda65de7cf6364b52b85ee5ae56b804be",
+      "actual_unique_movie_planes": 146,
+      "hero_frame1": 22,
+      "hero_exact_optical_sha256": "9b51a2204b4f31738889ca8171942625bf11ce6c0205bba74a1971b8b3d84bc6"
+    },
+    {
+      "id": "03_EasterEgg_Bow",
+      "source_window_frame0_half_open": [
+        0,
+        204
+      ],
+      "source_sha256": "0f701a2df34d251d03a5f1310d90a8c5394745021ecc708d4f90cb3cc76f957f",
+      "n": 204,
+      "actual_distinct_poses": 204,
+      "input_movie_sha256": "75f01105c455c1409ae0e8ce132bf2be6aad30f539aa25341289d67b330886d1",
+      "optical_glb_sha256": "0c0f814320aec332dfa8ae4643164343ed00c5d12403d3b370760bbf45dcac8e",
+      "actual_unique_movie_planes": 204,
+      "hero_frame1": 69,
+      "hero_exact_optical_sha256": "527386e640ca873b62f45a51e8ef0c8e99c16e8fe6141283dfcaac42549047d5"
+    },
+    {
+      "id": "04_Walk",
+      "source_window_frame0_half_open": [
+        48,
+        168
+      ],
+      "source_sha256": "6bec50f7b5f541cd54e9691e571d5505133a50623abfef9ba3ba3ee788a33eb3",
+      "n": 120,
+      "actual_distinct_poses": 120,
+      "input_movie_sha256": "609970f986fb9a419dc2b0a520b0756beb873be8c971ed4cbf571ca8a4a69258",
+      "optical_glb_sha256": "e15f0377398258f2dfc7f4b0a97ff0d14a7cd2e473ae5fb1981b483a679dbd63",
+      "actual_unique_movie_planes": 120,
+      "hero_frame1": 87,
+      "hero_exact_optical_sha256": "b732aea2bafe7d8e800ed99e0f064cde8534c39178f06bb6f8eefbfb626e56e3"
+    },
+    {
+      "id": "05_Walk_Stop",
+      "source_window_frame0_half_open": [
+        6615,
+        6765
+      ],
+      "source_sha256": "f590b2082a49016dfaea3c4fd2d2058016d25488b9762dc7a371b751fcf36d2e",
+      "n": 75,
+      "actual_distinct_poses": 75,
+      "input_movie_sha256": "a3d5397adb1e44421c1365aa892188f5d784c1d2cc9748e19e137163824c9eef",
+      "optical_glb_sha256": "53024bcdda0a792d53976430a2417df4d7fbafea05e21f9d70ef93da23c88e0a",
+      "actual_unique_movie_planes": 75,
+      "hero_frame1": 47,
+      "hero_exact_optical_sha256": "7d4d38687125e2a83cc269a414ea4f55fef4765e19ebfb243de493f516848f67"
+    },
+    {
+      "id": "06_Walk_to_Run",
+      "source_window_frame0_half_open": [
+        2940,
+        3060
+      ],
+      "source_sha256": "f590b2082a49016dfaea3c4fd2d2058016d25488b9762dc7a371b751fcf36d2e",
+      "n": 60,
+      "actual_distinct_poses": 60,
+      "input_movie_sha256": "588797e1bc11c26163a1e2e713167d7768dcc779aa19e3bc8e9740c8727c7604",
+      "optical_glb_sha256": "c42cf664a9aa1db464bfd2bb3b8ca986d1812e5d71cff1c78858ae6dffee6f87",
+      "actual_unique_movie_planes": 60,
+      "hero_frame1": 45,
+      "hero_exact_optical_sha256": "2b22071569f1591e212a1278dace8a5562a55891f87d88b7ca9c42bd3c446257"
+    },
+    {
+      "id": "07_Run",
+      "source_window_frame0_half_open": [
+        21,
+        93
+      ],
+      "source_sha256": "27c9e6b67e7da608613917dc7c44776634fbfc47673851df70a4b0a674d85ce0",
+      "n": 72,
+      "actual_distinct_poses": 72,
+      "input_movie_sha256": "473d670cfb7f5cb396bba0fe39e08e6690d3e5ff29245d87d89f6a3d290de81e",
+      "optical_glb_sha256": "be12a2a99a93076debd2ec6fc2336de7033dce40bf080ce04167f4411c4e22d0",
+      "actual_unique_movie_planes": 72,
+      "hero_frame1": 13,
+      "hero_exact_optical_sha256": "13a49495cd36127da7d5fc9c832a70527dc07589a6d23f1b2a3b601072161e21"
+    },
+    {
+      "id": "08_Run_to_Walk",
+      "source_window_frame0_half_open": [
+        7246,
+        7366
+      ],
+      "source_sha256": "f590b2082a49016dfaea3c4fd2d2058016d25488b9762dc7a371b751fcf36d2e",
+      "n": 60,
+      "actual_distinct_poses": 60,
+      "input_movie_sha256": "d0f90d9a5972554200d851593d3bfb4d787a31471d16b2dab7f93a55a8a47e72",
+      "optical_glb_sha256": "8d47c6bd950b61b38452a57df0008a5815b36b960f7d4fe366dd81acc73b286e",
+      "actual_unique_movie_planes": 60,
+      "hero_frame1": 35,
+      "hero_exact_optical_sha256": "2f94f90a846f6c63e0dd4c5e0b2f038a61907b3fa8f0c54b12266a40845dfad8"
+    },
+    {
+      "id": "09_Run_Stop",
+      "source_window_frame0_half_open": [
+        4290,
+        4440
+      ],
+      "source_sha256": "f590b2082a49016dfaea3c4fd2d2058016d25488b9762dc7a371b751fcf36d2e",
+      "n": 75,
+      "actual_distinct_poses": 75,
+      "input_movie_sha256": "1e406cd9f702e18d1fa215e5c47b0f81f927e353037209ce5087720b5dd8cfd8",
+      "optical_glb_sha256": "b7b267963d4875300e401184600869629b5bda6d679da8e5f3c70aa1e65bd112",
+      "actual_unique_movie_planes": 75,
+      "hero_frame1": 35,
+      "hero_exact_optical_sha256": "006b5f423c5a0ffc1a2f046bc113194921922a4e04a1ebf5ed60c20c40fb39d4"
+    }
+  ]
+}

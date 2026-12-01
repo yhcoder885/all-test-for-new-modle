@@ -1,0 +1,12 @@
+{
+  "frame_count": 932,
+  "fps": 30,
+  "same_order_and_clock": true,
+  "canonical_master_sha256": "1272825e531ff197450a60134c7ebe28c10a2e2c7ce3ceecbba719a03f868715",
+  "repo_transport_sha256": "76480e6c611ffcd4aca15047f30b046fa523c7a3908767595b2fd088f7777363",
+  "repo_transport_bytes": 9709026,
+  "copied_exactly": false,
+  "transport_crf": 19,
+  "ssim_min": 0.995639,
+  "ssim_mean": 0.9979413068669527
+}
