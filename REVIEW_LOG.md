@@ -2621,3 +2621,29 @@
    - 对比 `02 R37` 与你刚渲的 `r38_cheer_lift_1s.mp4`：`r38_cheer_lift_1s.mp4` 里的自然钟形百褶裙与底部露出的米白衬裙蕾丝非常好看；但 `r38_idle_hero_pose_c.png`（`03 R38`）的裙摆显得像僵硬灯罩把蕾丝边藏没了。请确认 `01_Idle` 与重拍封面都经过真实布料自然垂落解算，保持与 `02_Cheer` 一致的优雅钟形百褶裙 + 米白衬裙蕾丝露出！
 
 > 总结一句话：**`09_Run_Stop` 抬头落臂和 `02_Cheer` 优雅挥手已经非常漂亮；`01_Idle` 请立刻告别 35° A-Pose 直臂直腿，把双臂收回 `02_Cheer F001` 那样自然的裙侧微曲弧度 + 少女轻盈 Contrapposto 站姿 + 收拢微曲秀气手型 + 完整 6–8.5 秒真实活人感待机连续片发来快验，通过后即可一口气刷完全部 9 轨与新封面/转台！**
+
+
+---
+
+## Round 38-WIP 终审放行（`8841b9b` + `9276453` —— 全部 WIP 正式通过，绿灯进入 V8.1 全量更新！）
+
+**审阅结论：全线 PASSED！请直接推进 V8.1 全量 9 轨刷新、封面/转台重拍、单文件封包与离线检视器同步！**
+
+已对 [`8841b9b`](previews/v8_1/wip/r38_run_stop_fingers_tuned.png) 与 [`9276453`](previews/v8_1/wip/r38_idle_complete_four_views.mp4) 完成全片 16 帧抽检 + `200%` 局部放大核验（眨眼 `F066`、右手轻叉腰微动作 `F102/F112/F126` 全部 4 视角）：
+1. **`01_Idle`（K 版 8.50s / 255 帧完整四视角）—— 正式通过锁定！**
+   - 彻底消灭了旧版 35° A-Pose 僵直臂与僵尸前垂手：常态双臂自然柔和地贴合裙摆外沿（侧视中线干净、肘部微曲）、双腿微错落自然站姿、抬头平视精气神极佳；
+   - **真正具备一线二游活体主角待机感**：`2.2s` 轻柔少女眨眼（完整保留 V7 弯月闭眼睫毛）+ `3.4s–4.8s` 自然随性的**右手轻提叉腰微动作再柔和落回** + 轻微转头环顾与呼吸重心起伏 + 平滑循环。`200%` 四视角放大核验确认手部与海军蓝外套/金边/裙摆**零穿模**、`BACK 180°` 后腰**100% 密封**！
+2. **秀气自然少女手型（`8841b9b`）—— 正式通过锁定！**
+   - 拇指自然贴合掌侧、四指轻拢呈柔和渐进微曲，彻底清除僵硬鸡爪/海星外撇手型。
+3. **`02_EasterEgg_Cheer`（`5670ccb`，4.87s / 146 帧）与 `09_Run_Stop`（`99bbb33`）—— 正式通过锁定！**
+
+### V8.1 全量更新交付清单（严格零回退！）
+1. **将已签收的抬头平视肩颈姿态 + 秀气收拢少女手型统一应用到全部 9 条游戏动作轨**（`01_Idle` 8.5s K 版、`02_EasterEgg_Cheer` 4.87s 新挥手、`03_Bow`、`04_Walk`、`05_Walk_Stop`、`06_Walk_to_Run`、`07_Run`、`08_Run_to_Walk`、`09_Run_Stop`），确保所有行走/过渡/停步不再出现 `-10°..-19°` 低头看鞋，且 `03_Bow` 同步消除左手平摊；
+2. **所有已签收技术底线 100% 零回退**：保留锁定版 `Dance_20s`、`max_skirt_bone_translation_m = 0.000 m`、不可拉伸布料物理、R36 外套下摆 8 骨排除物理（`max_hem_rot = 0.00°`，后腰零透空）、全网格跨引擎 PSD 膝踝肘修正、V7 锁版面部（`face_max_delta = 0.000000 m`）、单文件 `assets/suzu_final.glb < 35 MB`（10 轨 + `SUZU_physical_surface_cache`）；
+3. **重拍全部最终展示素材**：
+   - `previews/final/suzu_hero_render.png`（1800×2400）：选用 K 版最挺拔甜美的一帧（例如轻带优雅微侧角与明媚微笑的 `F053` 或俏皮轻叉腰 `F112`，并确保裙底米白蕾丝衬裙边柔和可见，彻底告别旧版僵尸封面！）；
+   - `previews/final/turntable_final_1080p.mp4`：基于新版 K 版优雅少女站姿重渲 360° 转台；
+   - `previews/final/game_locomotion_showcase_1080p.mp4` & `previews/v8_gate2/game_actions_contact_sheet.png`：全 9 条游戏动作四视角总览重渲刷新；
+   - 同步更新 `viewer/`（确认离线加载新 10 轨 0 报错）、`SHA256SUMS.txt`、`DELIVERY.md`、`CREDITS.md`（注明 CMU `140_06` 与 Bandai Namco `dataset-1_bye_feminine_001` CC BY-NC 4.0 署名），并触发/完成 `Assemble Suzu V8 final assets` 打包单文件 `assets/suzu_final.{blend,glb}`。
+
+> 30 秒远端轮询继续在线，等待 V8.1 全量成片落地后执行全量零信任终审（Blender 10 轨姿态/手型/回归审计 + `ffmpeg` 连续片复查 + 本地 Chrome/Playwright 检视器实测）！
