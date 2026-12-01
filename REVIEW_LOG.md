@@ -2141,6 +2141,39 @@
 
 > 30 秒高频远程轮询已启动！冲刺 **`V7-2B`**，让真正 15 岁清纯元气星眸的星野铃跳出 20 秒丝滑炸场的真实人类女团偶像舞！
 
+---
+
+## Round 32 — **`V7` 全链路整体优先 + 真实动捕终极验尸与正式签收：`V7 FINAL PASSED`**
+
+- **审检 commit**：`b44615a`（全面集成 `V7-Gate 1` `7284ae9` + `R30.5 Wink/温柔闭眼修正` `32a6fe4` + `V7-Gate 2A` `b3816c6` + `V7-Gate 2B` `b44615a`）
+- **V7 终版 1:1 同高网格对比铁证**：[`reviews/r32_v7_final_hero_vs_ref.png`](reviews/r32_v7_final_hero_vs_ref.png)（对比 Round 29 打回尸检图 [`reviews/r29_v7_face_and_dance_autopsy.png`](reviews/r29_v7_face_and_dance_autopsy.png)）
+- **终审状态**：**`V7 FINAL PASSED — 彻底根除 V6 “呆滞浓妆大妈脸”与“Python 正弦波原地晃手假舞”，以“整体一票优先 + 同侧眼微距 + 6 组联动表情 + 20.0 秒真实人类 120fps 光学动捕女团偶像舞 + 纯离线 11/11 交互检视器”全线独立实测通关！`**
+
+### 一、V7 两大治本翻盘独立复核铁证
+
+1. **整体 15 岁清纯元气少女颜 + 严格同侧星眸 + 6 组有灵魂联动表情（`7284ae9` + `32a6fe4` + `b44615a`）**：
+   - 从 `Gate 2` 原生少女脸干净重建，本地 `Blender 4.0.2` 复核 `assets/suzu_final.blend` 与锁定的 `suzu_v7_gate1.blend` **`Face` 顶点 `max_delta = 0.000000 m (changed = 0)`**；
+   - 无论在 `1800×2400` 终版英雄海报（[`suzu_hero_render.png`](previews/final/suzu_hero_render.png)）、12.0s 360° 转盘还是移动端实时 WebGL 星眸特写（[`viewer_mobile_live.png`](previews/final/viewer_mobile_live.png)），均呈现清纯短中庭 15 岁少女颜：眼白顶部柔和灰紫阴影、深邃夜空暗蓝紫→暖桃橙香槟金星眸与大主高光、暖深棕羽翼上睫毛、轻盈眼下微腮红；
+   - 全部 6 组原生表情实测通过：`自然微笑`、`元气张口笑`（下眼睑笑眼上托联动）、`治愈眯眼笑`、`可爱惊讶`（温柔甜美小圆嘴）、`俏皮 Wink`（修正为开心上弧 `Fcl_EYE_Joy_L=1.0`）、`温柔闭眼`（修正为极纤细丝滑下弯弧线 `︶  ︶`）。
+2. **20.0 秒真实人类 120fps 光学动捕女团偶像舞（`apt.bvh` `46.0s→66.0s`，600 帧 @ 30fps）**：
+   - 彻底废除手写 Python `sin()` 晃手；精确映射开源真实人类 120fps 光学动捕 `apt.bvh`（SHA-256 `e5db4d56e73291db9db95111ce27aa1b5176eada5e1e35f2187ae77cc576b7a2`，`hips_xy` 相关性 `1.0`，舞台跨度 `0.983 m × 0.621 m × 0.241 m`）；
+   - **独立 `ffmpeg` 600 帧全片连续性与动能实测**：
+     - [`previews/final/motion_final_1080p.mp4`](previews/final/motion_final_1080p.mp4)（`1920×1080` / 30fps / **20.0s / 600 帧** / 9.3 MB，SHA-256 `bf726058d4c7a929`）：`med_mad = 2.9144`（**实测动态能量为旧版 V6 假舞的 3.2 倍！**）、`p95_mad = 4.1665`、`max_mad = 5.1952`、**`near_zero_dups = 0`**、**`spikes_6x = []`**；
+     - [`previews/final/dance_multiangle_1080p.mp4`](previews/final/dance_multiangle_1080p.mp4)（`1920×1080` / 30fps / **20.0s / 600 帧** / 12 MB，SHA-256 `9a29b447c3773bfc`，2×2 同步 `FRONT 0° / LEFT 45° / LEFT 90° / BACK 180°`）：`med_mad = 2.3043`、`p95_mad = 3.2996`、`max_mad = 4.3315`、**`near_zero_dups = 0`**、**`spikes_6x = []`**；
+     - **40 帧全片抽查 + `t=12.4s→14.3s` 10fps 高速连拍 20 帧 + `13.43s` 1080p 四视角原帧盲审**：爆发力斜向挥臂、单腿踢踏小跳、高抬膝俏皮上弧 Wink、交叉步、宽步弹性律动与甜酷叉腰收尾连贯自然，高抬膝裙摆飞扬与回落 0.1s 逐格丝滑 0 跳变、背面膝窝 0 破洞、发衣鞋全角度 0 穿模。
+
+### 二、`V7` 终版其余交付物独立验尸记录（`b44615a`）
+
+- **V7 终版英雄海报**：[`previews/final/suzu_hero_render.png`](previews/final/suzu_hero_render.png)（`1800×2400`，2.8 MB，SHA-256 `9b05de9a31af4058`），经 [`reviews/r32_v7_final_hero_vs_ref.png`](reviews/r32_v7_final_hero_vs_ref.png) 1:1 同高 10% 标尺网格核验，全线贴合 [`01_hero_concept.jpg`](references/01_hero_concept.jpg)；
+- **V7 终版 360° 转盘**：[`previews/final/turntable_final_1080p.mp4`](previews/final/turntable_final_1080p.mp4)（`1920×1080` / 30fps / 12.0s / 360 帧 / 4.0 MB，SHA-256 `b7e827a46fbb3a37`）：`med_mad = 0.3198`、`max_mad = 0.4035`、`near_zero_dups = 0`、`spikes_6x = []`；Side 90° 与 Back 180° 原帧清晰展示 90 组体积分层秀发、小蛮腰 S 曲线与低跟玛丽珍鞋；
+- **V7 终版 3D 生产资产**：
+  - [`assets/suzu_final.blend`](assets/suzu_final.blend)（9.7 MB，SHA-256 `d618ff99b6f197f4`）：181 对象、186 骨骼、58 形态键、`unpacked = []`、`icospheres = []`、内嵌 600 帧 `Suzu V7 | Optical Mocap Dance`（708 轨道）及原生表情轨道；
+  - [`assets/suzu_final.glb`](assets/suzu_final.glb)（12 MB，SHA-256 `cf107fa931528ec9`）：179 网格、186 关节、57 原生 Morph Targets、内嵌 20.0s `Suzu V7 | Optical Mocap Dance`（197 channels / 197 samplers）、`icospheres = []`；
+- **V7 纯离线 Three.js Web 检视器独立无头 Chrome Playwright 11 态实测**：
+  - 本地 `/usr/bin/google-chrome` + Python `playwright` 实操 11 态（默认正面 / 纯背面 / 左侧 90° / 星眸特写 / 元气张口笑 / 治愈眯眼笑 / 俏皮 Wink / 温柔闭眼 / 灰模 / 线框 / 柔和逆光+真实动捕拖至 `t=13.43s` 高抬膝瞬间）：**`UNIQUE_STATES: 11 / 11`**、**`CONSOLE_ERRORS: []`**、**`PAGE_ERRORS: []`**、**`FAILED_REQUESTS: []`**、**`EXTERNAL_REQUESTS: []`**。
+
+正式签收 **`V7 FINAL PASSED`**，同步更新 [`DELIVERY.md`](DELIVERY.md) 与 [`README.md`](README.md)！
+
 
 
 
