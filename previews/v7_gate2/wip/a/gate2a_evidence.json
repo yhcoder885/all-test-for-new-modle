@@ -1,0 +1,227 @@
+{
+  "included_source_motion_file": false,
+  "included_actor_action_or_3d_asset": false,
+  "contained_media_files": 2,
+  "route": "Gate2A visual review only; do not produce Gate2B full video before signoff",
+  "approved_gate1_commit": "32a6fe4",
+  "approved_gate1_blob_sha256": "b95865a87073b8c906684306c2733df47d37585374824c9caddca89ad0f9b68b",
+  "motion_retarget_candidate_sha256": "8c334ce74cdd14cd9fb733323c8a28d7274934f6c3f781c8f08d97c81aaff553",
+  "selected_exact_source_sha256": "e5db4d56e73291db9db95111ce27aa1b5176eada5e1e35f2187ae77cc576b7a2",
+  "public_source_note": "This receipt verifies the exact supplied BVH byte sequence, sample times and retarget. It is not a license or a verification of capture equipment.",
+  "source_motion_window": {
+    "source_bvh_declared_fps": 120,
+    "source_frame_time_reported": 0.00833333,
+    "playback_images_frame1_inclusive": [
+      1,
+      600
+    ],
+    "source_indices_0_based_half_open": [
+      5520,
+      7920
+    ],
+    "last_actual_playback_source_index0": 7916,
+    "decimation_stride": 4,
+    "end_20s_independent_audit_pose": 7920,
+    "actual_playback_length_s": 20.0,
+    "sample_rate_fps": 30
+  },
+  "blender_native_source_import_mechanical_numeric_discrepancy_m": 5.029189363708472e-07,
+  "retarget": {
+    "source_joint_count": 23,
+    "actual_target_main_joint_count": 22,
+    "native_joint_map": {
+      "Hips": "J_Bip_C_Hips",
+      "Spine": "J_Bip_C_Spine",
+      "Spine1": "J_Bip_C_Chest",
+      "Spine2": "J_Bip_C_UpperChest",
+      "Spine3": "J_Bip_C_UpperChest",
+      "Neck": "J_Bip_C_Neck",
+      "Head": "J_Bip_C_Head",
+      "LeftShoulder": "J_Bip_L_Shoulder",
+      "LeftArm": "J_Bip_L_UpperArm",
+      "LeftForeArm": "J_Bip_L_LowerArm",
+      "LeftHand": "J_Bip_L_Hand",
+      "LeftUpLeg": "J_Bip_L_UpperLeg",
+      "LeftLeg": "J_Bip_L_LowerLeg",
+      "LeftFoot": "J_Bip_L_Foot",
+      "LeftToeBase": "J_Bip_L_ToeBase",
+      "RightShoulder": "J_Bip_R_Shoulder",
+      "RightArm": "J_Bip_R_UpperArm",
+      "RightForeArm": "J_Bip_R_LowerArm",
+      "RightHand": "J_Bip_R_Hand",
+      "RightUpLeg": "J_Bip_R_UpperLeg",
+      "RightLeg": "J_Bip_R_LowerLeg",
+      "RightFoot": "J_Bip_R_Foot",
+      "RightToeBase": "J_Bip_R_ToeBase"
+    },
+    "spine_fold_note": "Spine2 & Spine3 cumulative orientation steer the signed single UpperChest; 23 inputs, 22 actor outputs.",
+    "axis_mapping": [
+      [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ]
+    ],
+    "single_anthropometry_scale": 1.0045093822032147,
+    "real_rotation_channels_no_synthetic_body_cycles": true
+  },
+  "readback": {
+    "candidate_sha256": "8c334ce74cdd14cd9fb733323c8a28d7274934f6c3f781c8f08d97c81aaff553",
+    "stored_action_fcurves_confirmed_exact_600": 708,
+    "separate_20_second_end_pose_reproduced_error_m": 1.326487854351963e-07,
+    "main_joint_world_head_max_error_to_expected_retarget_m": 3.956418842410875e-07,
+    "actual_collar_shoulders_arms_wrists_torso_foot_rotations_raw_source_matrix_max_abs_error": 9.218283710810127e-07,
+    "scaled_body_hips_xy_trajectory_correlation_to_source": [
+      0.9999999999999989,
+      1.0
+    ],
+    "native_actor_hips_measured_span_xyz_m": [
+      0.982874870300293,
+      0.6207282245159149,
+      0.2410811185836792
+    ],
+    "native_joint_count": 186,
+    "native_face_vertices_and_shape_keys": [
+      4167,
+      58
+    ],
+    "original_gate1_duration_unchanged": true,
+    "not_full_motion_video_render": true
+  },
+  "signed_gate1_face_bone_and_archive_cross_read": {
+    "base_sha256": "b95865a87073b8c906684306c2733df47d37585374824c9caddca89ad0f9b68b",
+    "candidate_sha256": "8c334ce74cdd14cd9fb733323c8a28d7274934f6c3f781c8f08d97c81aaff553",
+    "all_scene_object_persistent_instances": 181,
+    "no_original_BVH_objects_in_candidate": true,
+    "face_geometry_and_all_58_native_face_shape_keys_content_sha256": "43779d8e5be5eca67fdffa11139b1e54fb61a233a3f497f67419bfb2f99a6d07",
+    "all_gate1_face_shape_keys_materials_and_basis_byte_equal": true,
+    "same_186_joint_rest_pose_parent_axes": true,
+    "old_actions_payload_equal": {
+      "ArmatureAction": "2097d2f8f95264cf5e0f77694f0ea8872b083dbe83848ba2098c5a2bc6840cac",
+      "Face (merged).bakedAction": "2ae9313833fc34c4abe7951701df92ada15d2cd749f343b661e78278318635d8"
+    }
+  },
+  "board_receipt": {
+    "schema": "two audited optical review boards only",
+    "candidate_sha256": "8c334ce74cdd14cd9fb733323c8a28d7274934f6c3f781c8f08d97c81aaff553",
+    "sampled_source_frame_index0": [
+      5520,
+      5648,
+      5772,
+      5900,
+      6024,
+      6152,
+      6276,
+      6404,
+      6532,
+      6656,
+      6784,
+      6908,
+      7036,
+      7164,
+      7288,
+      7416,
+      7540,
+      7668,
+      7792,
+      7920
+    ],
+    "left45_left90_same_source_pose": true,
+    "stress_pose_frame1": [
+      127,
+      404
+    ],
+    "review_end_frame1_outside_retained_playback": 601,
+    "origin_timing": "600 frames /30fps [46.0,66.0)",
+    "board_hashes": {
+      "mocap_retarget_20frames.jpg": "25750f08790c3e6c46be9c085fad71dbfefbe350557503e329819e01f5b17fb2",
+      "mocap_4view_stress.jpg": "41cd102fb233ff29406d2bac4252d63ecd9620164f3ee87e136c06c34c879e6e"
+    }
+  },
+  "physically_evaluated_600_actual_mesh_frames": true,
+  "true_shoe_soles_min_mm": 0.6998,
+  "true_shoe_ground_above_10mm_frames": 39,
+  "known_source_air_frames": 27,
+  "strict_mesh_pair_samples": {
+    "hair_jacket": {
+      "affected_frames": 0,
+      "strongest_measured_samples": [],
+      "high_risk_submissions_f127_f404_pairs": [
+        0,
+        0
+      ]
+    },
+    "skirt_thigh": {
+      "affected_frames": 0,
+      "strongest_measured_samples": [],
+      "high_risk_submissions_f127_f404_pairs": [
+        0,
+        0
+      ]
+    },
+    "opposite_shoe": {
+      "affected_frames": 0,
+      "strongest_measured_samples": [],
+      "high_risk_submissions_f127_f404_pairs": [
+        0,
+        0
+      ]
+    },
+    "body_sock_left": {
+      "affected_frames": 0,
+      "strongest_measured_samples": [],
+      "high_risk_submissions_f127_f404_pairs": [
+        0,
+        0
+      ]
+    },
+    "body_sock_right": {
+      "affected_frames": 0,
+      "strongest_measured_samples": [],
+      "high_risk_submissions_f127_f404_pairs": [
+        0,
+        0
+      ]
+    }
+  },
+  "limited_sole_anchor_separation_events": [
+    {
+      "trigger_frame1": 498,
+      "opposite_shoe_pairs_at_entry": 1627,
+      "moved_side": "R",
+      "magnitude_mm": 36.10000000000001,
+      "adjusted_entire_plant_frame1": [
+        492,
+        531
+      ]
+    },
+    {
+      "trigger_frame1": 300,
+      "opposite_shoe_pairs_at_entry": 472,
+      "moved_side": "R",
+      "magnitude_mm": 13.350000000000001,
+      "adjusted_entire_plant_frame1": null
+    },
+    {
+      "trigger_frame1": 316,
+      "opposite_shoe_pairs_at_entry": 179,
+      "moved_side": "R",
+      "magnitude_mm": 7.5062500000000005,
+      "adjusted_entire_plant_frame1": [
+        302,
+        336
+      ]
+    }
+  ],
+  "measurements_not_gate_approval": true
+}
