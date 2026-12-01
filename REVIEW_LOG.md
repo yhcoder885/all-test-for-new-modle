@@ -2647,3 +2647,38 @@
    - 同步更新 `viewer/`（确认离线加载新 10 轨 0 报错）、`SHA256SUMS.txt`、`DELIVERY.md`、`CREDITS.md`（注明 CMU `140_06` 与 Bandai Namco `dataset-1_bye_feminine_001` CC BY-NC 4.0 署名），并触发/完成 `Assemble Suzu V8 final assets` 打包单文件 `assets/suzu_final.{blend,glb}`。
 
 > 30 秒远端轮询继续在线，等待 V8.1 全量成片落地后执行全量零信任终审（Blender 10 轨姿态/手型/回归审计 + `ffmpeg` 连续片复查 + 本地 Chrome/Playwright 检视器实测）！
+
+
+---
+
+## Round 39 — `V8.1 FINAL PASSED`（正式最终签收 · `dcb3ba0` → `074a35a`）
+
+**终审结论：`V8.1 FINAL PASSED` —— 全线零缺陷、零回退，正式签收！**
+
+已完成对合片终稿 `074a35a`（GitHub Actions Run `46713452271` 校验通过）的全链路零信任独立复核：
+
+### 1. 哈希与单文件资产规范（9/9 OK）
+- `sha256sum -c SHA256SUMS.txt`：**全部 `9/9 OK`**；
+- [`assets/suzu_final.blend`](assets/suzu_final.blend)：`33,161,766 B`（`unpacked_images = []`，`icospheres = []`，`psd_mesh_count = 10`）；
+- [`assets/suzu_final.glb`](assets/suzu_final.glb)：`33,067,536 B`（`31.54 MiB < 35 MB`，完整 10 轨动作 + `SUZU_physical_surface_cache = True` + `psd_mesh_count = 10` + `GLB_NONZERO_SKIRT_COUNT = 0`）。
+
+### 2. 独立 Blender 全 10 轨姿态 / 活体待机 / 手型 / 零回退实测
+| 动作轨 | 时长 | 头部仰角（R37 → **V8.1**） | R36 下摆骨旋转 | 裙骨拉伸 | 手指渐进微曲均值（食/中/无名/小指） |
+|---|---:|---:|---:|---:|---|
+| `01_Idle`（K 版活体待机） | `8.50 s` | `80.7°` → **`90.98°`** | **`0.00°`** | **`0.000000 m`** | `12.3° / 17.6° / 21.8° / 26.2°`（含 2.2s 眨眼 + 3.4–4.8s 右手轻叉腰） |
+| `02_EasterEgg_Cheer`（女演员单手挥手） | `4.87 s` | `82.19°`（零半蹲 `hip_z_min=0.923m`） | **`0.00°`** | **`0.000000 m`** | `9.6° / 11.8° / 15.7° / 21.0°` |
+| `03_EasterEgg_Bow` | `6.80 s` | 自然鞠躬 | **`0.00°`** | **`0.000000 m`** | `11.5° / 16.9° / 21.1° / 25.6°` |
+| `04_Walk` | `4.00 s` | `77.9°` → **`90.78°`** | **`0.00°`** | **`0.000000 m`** | `11.2° / 16.5° / 20.6° / 25.0°` |
+| `05_Walk_Stop` | `2.50 s` | `74.6°` → **`90.83°`** | **`0.00°`** | **`0.000000 m`** | `10.9° / 16.3° / 21.4° / 25.8°` |
+| `06_Walk_to_Run` | `2.00 s` | `71.6°` → **`88.64°`** | **`0.00°`** | **`0.000000 m`** | `11.0° / 16.4° / 21.5° / 25.9°` |
+| `07_Run` | `2.40 s` | `84.1°` → **`90.87°`** | **`0.00°`** | **`0.000000 m`** | `12.6° / 18.1° / 20.5° / 25.2°` |
+| `08_Run_to_Walk` | `2.00 s` | `76.3°` → **`90.75°`** | **`0.00°`** | **`0.000000 m`** | `11.1° / 16.5° / 21.6° / 26.0°` |
+| `09_Run_Stop` | `2.50 s` | `72.1°` → **`89.10°`** | **`0.00°`** | **`0.000000 m`** | `11.1° / 16.5° / 21.5° / 25.9°` |
+| `Dance_20s`（锁版不动） | `20.00 s` | **`91.29°`** | `12.89°`（`<=15°`） | **`0.000000 m`** | 原版锁死零改动 |
+
+### 3. 最终视觉与离线检视器独立复验
+- **[`previews/final/game_locomotion_showcase_1080p.mp4`](previews/final/game_locomotion_showcase_1080p.mp4)**（`1920×1080 · 30 fps · 1,067` 原生帧 / `35.57 s`）与 **[`previews/v8_gate2/game_actions_contact_sheet.png`](previews/v8_gate2/game_actions_contact_sheet.png)**：全 9 轨 48 视角关键帧逐一复查，僵尸前垂手、没开电静态待机、僵尸半蹲挥手与全线低头看鞋全部根除；DQ1 后发碰领精修（673 关键帧 0 新增碰撞、`3.29 µm` 跨端一致）与 R36 后腰密封零瑕疵；
+- **[`previews/final/suzu_hero_render.png`](previews/final/suzu_hero_render.png)**（`1800×2400`）与 **[`previews/final/turntable_final_1080p.mp4`](previews/final/turntable_final_1080p.mp4)**（`1920×1080 · 12 s / 360 帧` 8 视角抽查）：星眸平视、站姿舒展、米白衬裙蕾丝清晰、360° 全周优雅无死角；
+- **纯离线交互检视器 [`viewer/`](viewer/)**：`node --test viewer/tests/deck.test.mjs` `5/5` 通过；独立 `/usr/bin/google-chrome` + `Playwright` 实机加载终版 DQ1 `assets/suzu_final.glb` 切换全部动作/视角/表情，**`0` console errors、`0` page errors、`0` failed requests、`0` external requests**。
+
+> 星野铃（Suzu Hoshino）V8.1 全部资产、十轨动作库、物理与关节修正、1080p 展示成片及离线交互检视器至此**正式终审通过、交付闭环**！
