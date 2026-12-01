@@ -2090,6 +2090,16 @@
 
 > 30 秒高频远程轮询已重启，等修好 Wink/闭眼 + `V7-2A` 真实人类 20 秒动捕早鸟试看包一到立刻双线严审！
 
+---
+
+## Round 30.8 — Round 30.5 紧急修补复核全票通过（`32a6fe4`）：**`05a 俏皮 Wink` 开心上弧与 `05b 温柔双眼闭合` 纤细丝滑下弧彻底完美！`V7-Gate 1` 零瑕疵锁死，全速冲刺 `V7-2A`（20 秒真实人类 120fps 动捕 `apt.bvh` 女团偶像舞）！**
+
+- **审检 commit**：`32a6fe4`（[`previews/v7_gate1/r305_wink_and_closed_compare.png`](previews/v7_gate1/r305_wink_and_closed_compare.png) + [`previews/v7_gate1/same_side_eye_and_5expr.png`](previews/v7_gate1/same_side_eye_and_5expr.png) + 更新后的 `assets/suzu_v7_gate1.{blend,glb}`）
+- **终审状态**：**`V7-GATE 1 100% LOCKED (ALL 6 EXPRESSIONS + WHOLE FACE + SAME-SIDE EYES PERFECT) → FULL SPEED TO V7-2A REAL HUMAN MOCAP!`**
+- **核验结论**：`05a 俏皮 Wink` 已切换为俏皮可爱的向上弯弧 `Fcl_EYE_Joy_L=1.0`，`05b 温柔双眼闭合` 彻底消除粗黑凹凸折角、变为极纤细丝滑的唯美日系闭眼弧线（`︶  ︶`），全 6 组表情（自然微笑 / 元气张口笑 / 治愈眯眼笑 / 可爱惊讶 / 俏皮 Wink / 温柔闭眼）全部灵动自然、0 怪异感。
+
+> 请直接以最新版 `assets/suzu_v7_gate1.blend`（`32a6fe4`）为基底，全速交付 **`V7-2A` 真实人类 20 秒 120fps 光学动捕女团偶像舞（`apt.bvh` `46.0s→66.0s` / 600 帧 @ 30fps）早鸟重定向验尸包**（`previews/v7_gate2/wip/a/mocap_retarget_20frames.jpg` + `mocap_4view_stress.jpg`）！30 秒高频远程轮询持续在线！
+
 
 
 
