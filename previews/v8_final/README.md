@@ -10,7 +10,7 @@
 
 - [奔跑 0.830000 秒四角同帧对照](r36_waist_same_frame_four_views.png) · [修后原幅实机](viewer_v8_10_moving_speed.png)。右下角仍为 2.07 m/s。
 - 本次仅固定九个游戏动作的八根短西装下摆骨。GLB **29,935,592 B**，Blender **33,083,996 B**。舞蹈、视图、原 RGB16 衣料图集及原检视器逻辑不变。
-- [全部 941 个真实姿态、每姿 360 个切面](r36_waist_native_geometry.json) · [GLB 实际变化通道](r36_changed_tracks.json)。932 个播放样本和九个独立结束姿态均无腰部透空。两处游戏总览正在用新资产逐帧重渲。
+- [全部 941 个真实姿态、每姿 360 个切面](r36_waist_native_geometry.json) · [GLB 实际变化通道](r36_changed_tracks.json)。932 个播放样本和九个独立结束姿态均无腰部透空。[932 帧四机位游戏总览](../final/game_locomotion_showcase_1080p.mp4)已用同一修后资产重新渲染，两处视频为同一文件。
 
 ## Round 35 轻量化与检视器实测记录
 

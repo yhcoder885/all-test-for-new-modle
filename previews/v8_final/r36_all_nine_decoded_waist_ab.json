@@ -1,0 +1,138 @@
+{
+  "old_exact_reel_sha256": "76480e6c611ffcd4aca15047f30b046fa523c7a3908767595b2fd088f7777363",
+  "new_exact_reel_sha256": "f29764375dc935f6990e073d1e878e06994cc13276ac2f1e2d5324dcf75c478d",
+  "called_revision_model_sha256": "83512800e6c5fda08cdf04775307e79e404c25cb81b48274b27d191aee115ecf",
+  "qualification": "All 11 displayed poses are exact actual decoded reviewed/staged MP4 frames. This is art evidence, not all-phase geometric clearance.",
+  "grid_before_after": true,
+  "sampled": [
+    {
+      "action": "01_Idle",
+      "index0": 112,
+      "local_frame1": 113,
+      "bone_of_old_peak": "J_Sec_Hair1_07",
+      "old_bind_relative_peak_deg": 0.40188107780871046,
+      "exact_full_rgb8_sha256": [
+        "09366abc848d32fb7bfbb4c5fd8a4b69d1607785e9eb0e4e2743fe1071b89b86",
+        "01e95200ed679fb581ef53a0a47310eff44bdba408c16056d123e88f9f4050c5"
+      ],
+      "outer_studio_margin_RGB_mean_abs_8bit": 0.0
+    },
+    {
+      "action": "02_EasterEgg_Cheer",
+      "index0": 155,
+      "local_frame1": 36,
+      "bone_of_old_peak": "J_Sec_Hair2_06",
+      "old_bind_relative_peak_deg": 68.94111448262852,
+      "exact_full_rgb8_sha256": [
+        "c7ea437a6148f19df36a99c78a68ae595a5f70183e4e4cb783bf8dbff3c0d355",
+        "92d4d27d8b67b2e9bbc973cf11a93a12c3c0c3a00a4fa87b0cd6eac0810ff321"
+      ],
+      "outer_studio_margin_RGB_mean_abs_8bit": 0.0
+    },
+    {
+      "action": "03_EasterEgg_Bow",
+      "index0": 268,
+      "local_frame1": 3,
+      "bone_of_old_peak": "J_Sec_Hair2_08",
+      "old_bind_relative_peak_deg": 23.02669058940154,
+      "exact_full_rgb8_sha256": [
+        "e4b93e3bfa2f3985b2dbb756d39faf7fe723d80b9fb0da6a3b15297bd6d24b8e",
+        "030dadb5444be8ea514928867f51d7d0911ccb9b912701b4a9b813d12d421965"
+      ],
+      "outer_studio_margin_RGB_mean_abs_8bit": 0.0
+    },
+    {
+      "action": "04_Walk",
+      "index0": 474,
+      "local_frame1": 5,
+      "bone_of_old_peak": "J_Sec_Hair2_07",
+      "old_bind_relative_peak_deg": 79.29436005361065,
+      "exact_full_rgb8_sha256": [
+        "b02e745e4f3a867da738d6bc782d3544de9907faf5bbae3fd898c29e9dce8e0c",
+        "3d8837872bf6159e55181f692d4735eda14faacf7e201345f28b9514355b4c6a"
+      ],
+      "outer_studio_margin_RGB_mean_abs_8bit": 0.0
+    },
+    {
+      "action": "05_Walk_Stop",
+      "index0": 595,
+      "local_frame1": 6,
+      "bone_of_old_peak": "J_Sec_Hair1_07",
+      "old_bind_relative_peak_deg": 98.24400519388836,
+      "exact_full_rgb8_sha256": [
+        "bb3cf431ac75362faee69ac1853ad857b87017ffbf70ae7d75f4c3518ba4df20",
+        "c54f329df2aa099642b4bc70cce232b90b32dbb8c2aace605a2fbe6b8a97c2b8"
+      ],
+      "outer_studio_margin_RGB_mean_abs_8bit": 0.0
+    },
+    {
+      "action": "06_Walk_to_Run",
+      "index0": 713,
+      "local_frame1": 49,
+      "bone_of_old_peak": "J_Sec_Hair1_07",
+      "old_bind_relative_peak_deg": 111.96879146152288,
+      "exact_full_rgb8_sha256": [
+        "ccd7849a537d6cbf8e16c095c128de29ce411cd0bba1c238ea8da6615c8058d1",
+        "914e76cc350373d8d7b53d7b751bc1733fdeca08fbbaa86f636bf4e2026b4548"
+      ],
+      "outer_studio_margin_RGB_mean_abs_8bit": 0.0
+    },
+    {
+      "action": "07_Run",
+      "index0": 796,
+      "local_frame1": 72,
+      "bone_of_old_peak": "J_Sec_Hair2_07",
+      "old_bind_relative_peak_deg": 128.78219397491114,
+      "exact_full_rgb8_sha256": [
+        "f8c5d6abd6363bb3c03acced352826d1530dcc75fce7466e6ad567e37281508b",
+        "0959338faf7cb83ba36fd0e10d07586df8cdf82b233adfdcc8561d92d0651c4b"
+      ],
+      "outer_studio_margin_RGB_mean_abs_8bit": 0.0
+    },
+    {
+      "action": "08_Run_to_Walk",
+      "index0": 831,
+      "local_frame1": 35,
+      "bone_of_old_peak": "J_Sec_Hair1_07",
+      "old_bind_relative_peak_deg": 118.17088070665741,
+      "exact_full_rgb8_sha256": [
+        "66d8aafb760add69e4cc2ecbef4d5ce28cb37394b8e8b9eb3dbc663d1466d5d7",
+        "34e8d8e56b7882bb82b9b19b59d631be23d23bad4c7e016b2198a6a33b4ce2f9"
+      ],
+      "outer_studio_margin_RGB_mean_abs_8bit": 0.0
+    },
+    {
+      "action": "09_Run_Stop",
+      "index0": 878,
+      "local_frame1": 22,
+      "bone_of_old_peak": "J_Sec_Hair1_07",
+      "old_bind_relative_peak_deg": 126.24280634612688,
+      "exact_full_rgb8_sha256": [
+        "fc3616b1f90ae515be3253e8402ccc0252b0902a4ac9e4d93b1c3c8ee1870cf6",
+        "76d365654e1b4da7631a03951daa8e017e7cba86d908cc5eed8684b0610a855a"
+      ],
+      "outer_studio_margin_RGB_mean_abs_8bit": 0.0
+    },
+    {
+      "action": "07_Run explicit reviewer clock",
+      "index0": 749,
+      "local_frame1": 25,
+      "exact_full_rgb8_sha256": [
+        "acbad734e1dd12273287f98527f0377d9cd5077319917ba20c53866ec344a02c",
+        "a1255261eec7209bbe331c97fd6baacbb4c39ed913d82616c86fb0b08991009f"
+      ],
+      "outer_studio_margin_RGB_mean_abs_8bit": 0.0
+    },
+    {
+      "action": "07_Run explicit reviewer clock",
+      "index0": 750,
+      "local_frame1": 26,
+      "exact_full_rgb8_sha256": [
+        "a1bcb4094c38068f77a9a60122e77d780ded2d05c08681030cf5cd17fd30fe66",
+        "ec5cd587d3b6f973d463f5bca79f1d3a0c16b9d6620cad1adefc7504ac910106"
+      ],
+      "outer_studio_margin_RGB_mean_abs_8bit": 0.0
+    }
+  ],
+  "board_sha256": "acf864bd94313d4c37c188abeb6c519c545943d5dc4c1c81aa0540dbf4ac9172"
+}

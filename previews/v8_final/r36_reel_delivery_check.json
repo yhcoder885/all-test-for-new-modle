@@ -1,0 +1,23 @@
+{
+  "r36_source_glb_sha256": "83512800e6c5fda08cdf04775307e79e404c25cb81b48274b27d191aee115ecf",
+  "media_sha256": "f29764375dc935f6990e073d1e878e06994cc13276ac2f1e2d5324dcf75c478d",
+  "media_bytes": 10393416,
+  "safe_decoded_frames": 932,
+  "unique_decoded_yuv_frame_hashes": 932,
+  "width": 1920,
+  "height": 1080,
+  "frame_rate": "30/1",
+  "duration_seconds": 31.066666666666666,
+  "first_pts": 0,
+  "last_pts": 931000,
+  "pts_time_base": "1/30000",
+  "repo_paths": [
+    "previews/final/game_locomotion_showcase_1080p.mp4",
+    "previews/v8_gate2/game_locomotion_showcase_1080p.mp4"
+  ],
+  "spots": [
+    "07_Run F25 at 0.800 sec (local zero based 24, overall ordinal 750)",
+    "07_Run F26 at 0.833 sec (local zero based 25, overall ordinal 751)"
+  ],
+  "note": "This verifies decoded media bytes, exact seek cadence, and delivery file paths. Raw render receipts separately bind all 932 physical scene render frames to the source asset."
+}

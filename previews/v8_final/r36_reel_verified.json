@@ -1,0 +1,208 @@
+{
+  "render_capture_fingerprint_sha256": "242b25297e500d735c38cf2fc8ee02f4adbaf4d63a292865b7e1f50b62c4e004",
+  "exact_approved_cut_clock_ranges0_half_open": {
+    "01_Idle": [
+      0,
+      120
+    ],
+    "02_EasterEgg_Cheer": [
+      120,
+      266
+    ],
+    "03_EasterEgg_Bow": [
+      266,
+      470
+    ],
+    "04_Walk": [
+      470,
+      590
+    ],
+    "05_Walk_Stop": [
+      590,
+      665
+    ],
+    "06_Walk_to_Run": [
+      665,
+      725
+    ],
+    "07_Run": [
+      725,
+      797
+    ],
+    "08_Run_to_Walk": [
+      797,
+      857
+    ],
+    "09_Run_Stop": [
+      857,
+      932
+    ]
+  },
+  "used_real_exact_asset": {
+    "glb_sha256": "83512800e6c5fda08cdf04775307e79e404c25cb81b48274b27d191aee115ecf",
+    "glb_bytes": 29935592,
+    "approved_stage_sha256": "ff3501b348062936224e2418d81641de489cf89f7fdd14a728c8cb06a2048156",
+    "adapted_stage_sha256": "ec6c63f371e4b381835fad489b003761e758d2a78d787cb99231dce4e238dff4",
+    "cloth_loader_sha256": "f634be1742bde224e826bfd58f85c074b056a07d8902b00ae7d0fca0a1bfc398",
+    "raw_native_atlas_decoder_sha256": "89eb54823e8bfaf330190b2644b4f421b5fa18300854fca7d48da4b1e22e5c55",
+    "camera_stage_contract_sha256": "913830b4e2c1df5eba25bd06344c8f4608ff4c3b0a786e6dce4dfc091a4aecce"
+  },
+  "transport": "stream-copied encoded live segments; exactly identical decoded YUV",
+  "archive_optical_master_sha256": "f29764375dc935f6990e073d1e878e06994cc13276ac2f1e2d5324dcf75c478d",
+  "all_source_encoded_yuv_frames_in_same_exact_order_as_master": true,
+  "source_capture_full_reel_count": 932,
+  "timeline_and_metadata": {
+    "codec": "High h264 yuv420p",
+    "color": "BT.709 primaries, matrix, transfer; limited",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": 30,
+    "exact_runtime_seconds_rational": "466/15",
+    "count": 932,
+    "first_pts_s": "0",
+    "last_pts_s": "931/30",
+    "declared_timebase": "1/30000",
+    "boxes": [
+      "ftyp",
+      "moov",
+      "free",
+      "mdat"
+    ],
+    "audio_tracks": 0,
+    "all_encoded_packet_DTS_continuous_in_order_without_altering_PTS": true,
+    "DTS_packet_preroll_ticks_at_30000hz": 2000
+  },
+  "unchanged_stage_four_true_cameras_first": {
+    "front": {
+      "yaw_cw": 0,
+      "blender_xyz": [
+        -0.015,
+        5.110700962517326,
+        1.340364149016076
+      ],
+      "glTF_xyz": [
+        -0.015,
+        1.340364149016076,
+        -5.110700962517326
+      ],
+      "projection": [
+        0.5184331797235023,
+        0,
+        0,
+        0,
+        0,
+        0.9216589861751152,
+        0,
+        0,
+        0,
+        0,
+        -0.05002501250625313,
+        0,
+        0,
+        0,
+        -1.0010005002501252,
+        1
+      ]
+    },
+    "left45": {
+      "yaw_cw": 45,
+      "blender_xyz": [
+        -3.6818443158016074,
+        3.5918443158016076,
+        1.340364149016076
+      ],
+      "glTF_xyz": [
+        -3.6818443158016074,
+        1.340364149016076,
+        -3.5918443158016076
+      ],
+      "projection": [
+        0.5184331797235023,
+        0,
+        0,
+        0,
+        0,
+        0.9216589861751152,
+        0,
+        0,
+        0,
+        0,
+        -0.05002501250625313,
+        0,
+        0,
+        0,
+        -1.0010005002501252,
+        1
+      ]
+    },
+    "left90": {
+      "yaw_cw": 90,
+      "blender_xyz": [
+        -5.200700962517326,
+        -0.07499999999999968,
+        1.340364149016076
+      ],
+      "glTF_xyz": [
+        -5.200700962517326,
+        1.340364149016076,
+        0.07499999999999968
+      ],
+      "projection": [
+        0.5184331797235023,
+        0,
+        0,
+        0,
+        0,
+        0.9216589861751152,
+        0,
+        0,
+        0,
+        0,
+        -0.05002501250625313,
+        0,
+        0,
+        0,
+        -1.0010005002501252,
+        1
+      ]
+    },
+    "back": {
+      "yaw_cw": 180,
+      "blender_xyz": [
+        -0.015000000000000634,
+        -5.260700962517326,
+        1.340364149016076
+      ],
+      "glTF_xyz": [
+        -0.015000000000000634,
+        1.340364149016076,
+        5.260700962517326
+      ],
+      "projection": [
+        0.5184331797235023,
+        0,
+        0,
+        0,
+        0,
+        0.9216589861751152,
+        0,
+        0,
+        0,
+        0,
+        -0.05002501250625313,
+        0,
+        0,
+        0,
+        -1.0010005002501252,
+        1
+      ]
+    }
+  },
+  "decoded_yuv_unique": 932,
+  "decoded_yuv_ordered_sha256": "301b334d3b2ffc4c58e9082d9c27db6a09041a82b7e7f3c5166d7d9346286b5f",
+  "final_bytes": 10393416,
+  "final_mp4_sha256": "f29764375dc935f6990e073d1e878e06994cc13276ac2f1e2d5324dcf75c478d",
+  "uncropped_framing_and_grid_logic_same": true
+}
