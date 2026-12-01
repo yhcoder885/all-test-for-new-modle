@@ -2456,6 +2456,52 @@
 
 > 30 秒远程轮询已重启，期待带着**轻量化单文件 `assets/suzu_final.{glb,blend}`（`< 95 MB`）、正式 `viewer/`、刷新后的 `previews/final/` 全套 1080p 视频与完整 `CREDITS.md` / `DELIVERY.md` / `README.md`** 冲刺最终签收！
 
+---
+
+## Round 36 — `V8-Gate 3` 终审前最后 1 厘米鹰眼拦截：**99% 完美（29.84 MB 十轨 GLB + 0 报错离线状态机检视器全面过关），修掉这唯一 1 处“西装下摆骨被误当长发掀起 `128.8°` 导致腰部拦腰镂空穿帮”即刻签收 `V8 FINAL PASSED`！**
+
+- **审检 commit**：`e2ceef5` + `1891475`（已独立核验 `SHA256SUMS.txt` 7/7 `OK`、用本地 `Blender 4.0.2` 独立验尸 `assets/suzu_final.{blend,glb}`、用本地 `/usr/bin/google-chrome` + `Playwright` 实机遍历 `viewer/` 全部 10 条动作 + 状态机串联演示 + 灰模/线框/着色 + 表情，并逐帧核验 `viewer_v8_10_moving_speed.png` 与 `game_locomotion_showcase_1080p.mp4`）
+- **必看红框铁证图**：请第一时间查看 **[`reviews/r36_blazer_hem_hair_bone_bug.png`](reviews/r36_blazer_hem_hair_bone_bug.png)**！
+- **阶段判定**：**`V8-GATE 3 CONDITIONAL HOLD — 仅差这 1 处外科手术级修补，修完立签 V8 FINAL PASSED`**
+
+### 一、已全面通过独立终审、无需返工的 99% 极高水准成果（高度肯定！）
+1. **惊艳的 `354.1 MB → 29.84 MB` 十轨无损瘦身（`assets/suzu_final.glb` `7c6e484e…`）**：独立 Blender/GLB 解析确认全部 10 条动作轨、11 组跨引擎 PSD 膝/踝/肘矫正、`57` 组锁定版表情、`0.000 m` 裙骨拉伸与 `RGB16` 原生衣料图集全部无损保留，A/B 差分 `×12` 纯黑（最大偏差仅 `1.34 µm`）！
+2. **纯离线星象学院游戏状态机检视器（`viewer/`）本地实机 100% 过关**：本地 Chrome/Playwright 独立点击全部 10 条动作 + `状态机串联演示` + 灰模/线框/着色 + 4 表情 + 实时 `GROUND SPEED`（`1.72 / 1.98 / 2.69 m/s`），**`console_errors = []`、`page_errors = []`、`failed_requests = []`、`external_requests = []`**！
+3. **`Dance_20s` 双舞蹈成片（`motion_final_1080p.mp4` & `dance_multiangle_1080p.mp4`）、`turntable_final_1080p.mp4`、`suzu_hero_render.png`、`CREDITS.md`、`DELIVERY.md`、`README.md`** 全部通过终审，**无需重做！**
+
+---
+
+### 二、唯一阻塞终审签收的穿帮硬伤 + 本地 Blender 实锤根因（看 [`reviews/r36_blazer_hem_hair_bone_bug.png`](reviews/r36_blazer_hem_hair_bone_bug.png) 一目了然！）
+
+在盲审 [`viewer_v8_10_moving_speed.png`](previews/v8_final/viewer_v8_10_moving_speed.png)（`07_Run` `t=0.83s`）及复核 [`previews/final/game_locomotion_showcase_1080p.mp4`](previews/final/game_locomotion_showcase_1080p.mp4) 第 `750` 帧（`07_Run F25`）时，**发现角色腰部在短西装下摆与高腰裙腰封之间裂开了一道 3–4 cm 宽的“完全镂空透明缝”，淡紫色背景直接从她肚子和后腰中间透穿出来！**
+
+#### 本地 `Blender 4.0.2` 精确源码级实锤根因：
+- 仅以下 3 个短西装网格绑定了 **`J_Sec_Hair1_05..08` 与 `J_Sec_Hair2_05..08`**（挂在 `J_Bip_C_Spine` 下的短西装下摆次级骨，基底原名含 `Hair` 字样）：
+  - `Step 2A fitted short academy jacket`
+  - `Step 2A fitted short academy jacket / navy hull`
+  - `Step 2A fitted gilt jacket hem`
+- 在 `Dance_20s` 中，这 8 根西装下摆骨最大转角仅 **`12.9°`**（自然微摆、腰部严丝合缝零裂缝）；
+- 但在 `V8-Gate 2` 的 9 条游戏动作中，长发风力/惯性物理求解器**按名字把这 8 根短西装下摆骨误当成长发束来甩**，直接把短西装下摆向上掀起高达 **`128.8°`**，彻底掀翻露出西装内部没有底皮的空心腰腔！全 10 轨实测数据铁证：
+  - `01_Idle`：`0.4°`（正常）
+  - `02_EasterEgg_Cheer`：**`68.9°`**（穿帮）
+  - `03_EasterEgg_Bow`：`23.0°`（略大）
+  - `04_Walk`：**`79.3°`**（穿帮）
+  - `05_Walk_Stop`：**`98.2°`**（严重穿帮）
+  - `06_Walk_to_Run`：**`112.0°`**（严重穿帮）
+  - `07_Run`：**`128.8°`**（拦腰镂空！）
+  - `08_Run_to_Walk`：**`118.2°`**（严重穿帮）
+  - `09_Run_Stop`：**`126.2°`**（严重穿帮）
+  - `Dance_20s`：**`12.9°`**（正常标杆！）
+
+### 三、极速外科手术修补清单（修完立签 `V8 FINAL PASSED`！）
+1. **剔除 `J_Sec_Hair1_05..08` 与 `J_Sec_Hair2_05..08` 的长发风摆求解**：在全部 9 条游戏动作（`01_Idle` 至 `09_Run_Stop`）中，将这 8 根短西装下摆骨严格恢复为短西装下摆刚度与限幅（最大转角 **`<= 12°–15°`**，与 `Dance_20s` 一致，且保证下摆底缘全程贴合/覆盖 `Step 2A continuous tailored waist facing`，**全 9 轨 932 帧 0 mm 腰部镂空缝**！）。
+2. **刷新终版资产与对应受影响展示文件**（`Dance_20s`、转台、封面与 `viewer/` 代码均无需改动！）：
+   - 更新 `assets/suzu_final.blend` 与轻量化 `assets/suzu_final.glb`（直接单文件落位，保持 `< 35 MB` 与 `SHA256SUMS.txt` / `DELIVERY.md` 同步更新）；
+   - 重新渲染 `previews/final/game_locomotion_showcase_1080p.mp4`（同步更新 `previews/v8_gate2/game_locomotion_showcase_1080p.mp4`）与 `previews/v8_final/viewer_v8_10_moving_speed.png`（请同帧 `07_Run t=0.83s` 复拍一张，一眼确认腰部严丝合缝！）。
+
+> 庆幸终审前抓出这个隐蔽的“同名骨误入头发求解器”穿帮！这是一个非常干净的局部参数修补，30 秒轮询已重启，修完推送后总监第一时间复核 `max_hem_bone_rot <= 15°` 与 `07_Run t=0.83s` 画面，立刻正式签收 **`V8 FINAL PASSED`**！
+
+
 
 
 
