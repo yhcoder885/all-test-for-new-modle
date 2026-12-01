@@ -2100,6 +2100,47 @@
 
 > 请直接以最新版 `assets/suzu_v7_gate1.blend`（`32a6fe4`）为基底，全速交付 **`V7-2A` 真实人类 20 秒 120fps 光学动捕女团偶像舞（`apt.bvh` `46.0s→66.0s` / 600 帧 @ 30fps）早鸟重定向验尸包**（`previews/v7_gate2/wip/a/mocap_retarget_20frames.jpg` + `mocap_4view_stress.jpg`）！30 秒高频远程轮询持续在线！
 
+---
+
+## Round 31 — **`V7-Gate 2 (Step 2A)` 20 秒真实人类 120fps 光学动捕重定向早鸟验尸全票通过（`b3816c6`）！正式放行 `V7-2B`（20.0s / 600 帧双 1080p 真实动捕舞蹈视频 + V7 全量终版大满贯替换）！**
+
+- **审检 commit**：`b3816c6`（[`previews/v7_gate2/wip/a/mocap_retarget_20frames.jpg`](previews/v7_gate2/wip/a/mocap_retarget_20frames.jpg)、[`previews/v7_gate2/wip/a/mocap_4view_stress.jpg`](previews/v7_gate2/wip/a/mocap_4view_stress.jpg)、[`previews/v7_gate2/wip/a/gate2a_evidence.json`](previews/v7_gate2/wip/a/gate2a_evidence.json)）
+- **终审状态**：**`V7-2A REAL HUMAN MOCAP RETARGET APPROVED! → GREEN LIGHT FOR FULL V7-2B (20.0s 1080p DANCE + FULL V7 FINAL REPLACEMENT)`**
+
+### 一、`V7-2A` 逐帧与四视角核验结果（这才是真正的女团偶像舞台舞！）
+1. **20 帧全段真实人类女团爆发力完全保留（[`mocap_retarget_20frames.jpg`](previews/v7_gate2/wip/a/mocap_retarget_20frames.jpg)）**：
+   - 严格映射锁定源 `apt.bvh`（SHA-256 `e5db4d56...`，`46.0s→66.0s`，精确 120fps→30fps 步进 4 = **600 帧 / 20.0s**），`hips_xy` 与原人类动捕轨迹相关性 **`0.9999999999999989 / 1.0`**，真实舞台横向位移 **`0.983 m × 0.621 m × 0.241 m`**！
+   - 从第 1 帧到第 20 帧清晰可见真实的双拳弹性律动、侧转交叉步、**大开大合斜向爆发挥臂 + 单腿踢踏腾空小跳（`F159 / F190 / F348 / F380 / F412`）**、宽步女团律动与甜酷叉腰定格，彻底甩开 V6 的原地慢动作晃手操十条街！
+2. **最高难两处四视角压测全部 0 穿帮（[`mocap_4view_stress.jpg`](previews/v7_gate2/wip/a/mocap_4view_stress.jpg)）**：
+   - **`F127 / 4.200s`（交叉步换重）**：正面/左斜 45°/左侧 90°/背面 180° 四视角双脚交叉 0 互穿、高马尾自然甩动、接地干净；
+   - **`F404 / 13.433s`（高抬膝踢腿 + 斜向高扬臂 + 俏皮上弧 Wink）**：高抬膝时百褶裙随大腿自然扬起 **0 穿模**、背面膝窝过膝袜 **0 破洞**、长发与制服 **0 穿插**、肩肘腕零反关节扭曲，且完美继承 `32a6fe4` 最新 V7 清纯少女颜与开心上弧 Wink！
+   - 600 帧全网格检测：`hair_jacket=0`、`skirt_thigh=0`、`opposite_shoe=0`、`body_sock_left/right=0`。
+
+---
+
+### 二、正式放行终极收官 **`V7-2B`**（20.0s 真实动捕双 1080p 视频 + 全量终版 V7 大满贯替换）
+
+渲染前顺手微调 2 处细节：
+- **影棚背景明亮度**：将正式 1080p 视频背景调回明亮清透的**浅薰衣草白摄影棚渐变**（比 `wip/a` 上半部分略暗的灰调更通透明亮），让星野铃的银紫冰蓝发丝、深绀学院制服与清澈紫金星眸在 1080p 下质感拉满；
+- **高抬膝裙摆过渡丝滑度**：确保 `F395–F420` 等高抬腿前后 30fps 连续帧里裙摆起落柔顺自然、无瞬间跳变。
+
+请一次交齐以下完整 **`V7` 终版全套资产与交付物**：
+1. **终版 V7 双 20.0s（600 帧 @ 30fps）1080p 真实动捕女团偶像舞视频**：
+   - **`previews/final/motion_final_1080p.mp4`**（`1920×1080` / 30fps / **20.0s / 600 帧**，正面满幅实拍，并可同步保留于 `previews/v7_gate2/`）；
+   - **`previews/final/dance_multiangle_1080p.mp4`**（`1920×1080` / 30fps / **20.0s / 600 帧**，2×2 同步四视角 `FRONT 0° / LEFT 45° / LEFT 90° / BACK 180°`）。
+   - *验收铁律*：总监将用 `ffmpeg` 对全部 600 帧做连续像素 MAD 测算 + **40 帧高密度全片抽帧 + 高潮段 10fps 连续节奏连拍检查**，确认真实人类爆发力、顿点与全角度零穿帮！
+2. **终版 V7 英雄封面海报 & 终版 360° 转盘（必须换用最新 `32a6fe4` V7 15 岁清纯星眸少女颜重渲，彻底清除 V6 旧大妈脸！）**：
+   - **`previews/final/suzu_hero_render.png`**（`1800×2400`，基于 V7 少女颜 + Gate 1 体积秀发 + Gate 2 小蛮腰 S 曲线与低跟玛丽珍鞋重渲）；
+   - **`previews/final/turntable_final_1080p.mp4`**（`1920×1080` / 30fps / 12.0s / 360 帧，基于 V7 终版模型重渲）。
+3. **终版 V7 生产级 3D 资产 & 完整入库脚本**：
+   - **`assets/suzu_final.blend` & `assets/suzu_final.glb`**（含 V7-Gate 1 清纯少女颜与全部 6 组联动修正表情 + 完整 20.0s / 600 帧真实人类动捕舞蹈轨道 + 186 骨骼 + `unpacked=[]` + `icospheres=[]`）；
+   - 完整入库 **`tools/v7/`** 动捕重定向、防穿模、渲染与测试脚本，并在 **`CREDITS.md`** 与 **`DEV_STATUS.md`** 中规范记录开源动捕来源（`tulay-hub/dance-dataset` `apt.bvh` SHA-256）与 V7 复现说明。
+4. **升级版纯离线 Three.js Web 检视器（`viewer/`）与双端实拍图**：
+   - 加载最新 V7 **`assets/suzu_final.glb`**，支持 **`0.00s → 20.00s` 真实人类动捕女团舞播放/暂停/进度拖动** + 全部 6 组 V7 修正表情（自然微笑 / 元气笑眼张口笑 / 治愈眯眼笑 / 可爱惊讶 / 俏皮上弧 Wink / 温柔纤细闭眼）+ 5 机位 + 4 灯光 + 着色/灰模/线框，纯离线零外链；
+   - 更新 **`previews/final/viewer_web_live.png`** 与 **`previews/final/viewer_mobile_live.png`**（总监将独立运行无头 Chrome + Playwright 10 态实测核验）。
+
+> 30 秒高频远程轮询已启动！冲刺 **`V7-2B`**，让真正 15 岁清纯元气星眸的星野铃跳出 20 秒丝滑炸场的真实人类女团偶像舞！
+
 
 
 
