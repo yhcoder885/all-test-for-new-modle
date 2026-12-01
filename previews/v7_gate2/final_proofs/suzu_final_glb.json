@@ -1,0 +1,120 @@
+{
+  "native_source_sha256": "8f0c53a68204bd4dccf6ebaa56065a9ba9bb51d5a6a4c41fc4a3a010a84b19e3",
+  "actual_GLB_sha256": "cf107fa931528ec9c8c0a867d1ce469926bbea13ef59b3cc7cd8393643e3981e",
+  "asset_size": 12305088,
+  "portable_active_single_clip": "Suzu V7 | Optical Mocap Dance",
+  "preexisting_archive_clips_not_exported": true,
+  "render_frames_native0_inclusive": [
+    0,
+    599
+  ],
+  "actual_clip_time_domain_s": [
+    0.0,
+    20.0
+  ],
+  "right_endpoint": {
+    "source_index0": 7920,
+    "not_last_frame_copy": true
+  },
+  "motion_capture_actual_pelvis_translation_spans_GLB_xyz_by_m": [
+    0.982874870300293,
+    0.2410811185836792,
+    0.6207282543182373
+  ],
+  "measured_node_rotation_range_degrees": {
+    "J_Bip_L_UpperArm": 83.65554809570312,
+    "J_Bip_R_UpperArm": 88.86488342285156,
+    "J_Bip_L_Foot": 38.10197448730469,
+    "J_Bip_R_Foot": 36.43161392211914,
+    "J_Bip_C_Head": 28.378469467163086,
+    "J_Sec_R_SkirtFront_end_01": 8.791037559509277,
+    "J_Sec_Hair6_13": 10.99565315246582
+  },
+  "native_skeleton_joints": 186,
+  "total_anim_channels": 197,
+  "portable_face_target_names": [
+    "Fcl_ALL_Neutral",
+    "Fcl_ALL_Angry",
+    "Fcl_ALL_Fun",
+    "Fcl_ALL_Joy",
+    "Fcl_ALL_Sorrow",
+    "Fcl_ALL_Surprised",
+    "Fcl_BRW_Angry",
+    "Fcl_BRW_Fun",
+    "Fcl_BRW_Joy",
+    "Fcl_BRW_Sorrow",
+    "Fcl_BRW_Surprised",
+    "Fcl_EYE_Natural",
+    "Fcl_EYE_Angry",
+    "Fcl_EYE_Close",
+    "Fcl_EYE_Close_R",
+    "Fcl_EYE_Close_L",
+    "Fcl_EYE_Fun",
+    "Fcl_EYE_Joy",
+    "Fcl_EYE_Joy_R",
+    "Fcl_EYE_Joy_L",
+    "Fcl_EYE_Sorrow",
+    "Fcl_EYE_Surprised",
+    "Fcl_EYE_Spread",
+    "Fcl_EYE_Iris_Hide",
+    "Fcl_EYE_Highlight_Hide",
+    "Fcl_MTH_Close",
+    "Fcl_MTH_Up",
+    "Fcl_MTH_Down",
+    "Fcl_MTH_Angry",
+    "Fcl_MTH_Small",
+    "Fcl_MTH_Large",
+    "Fcl_MTH_Neutral",
+    "Fcl_MTH_Fun",
+    "Fcl_MTH_Joy",
+    "Fcl_MTH_Sorrow",
+    "Fcl_MTH_Surprised",
+    "Fcl_MTH_SkinFung",
+    "Fcl_MTH_SkinFung_R",
+    "Fcl_MTH_SkinFung_L",
+    "Fcl_MTH_A",
+    "Fcl_MTH_I",
+    "Fcl_MTH_U",
+    "Fcl_MTH_E",
+    "Fcl_MTH_O",
+    "Fcl_HA_Hide",
+    "Fcl_HA_Fung1",
+    "Fcl_HA_Fung1_Low",
+    "Fcl_HA_Fung1_Up",
+    "Fcl_HA_Fung2",
+    "Fcl_HA_Fung2_Low",
+    "Fcl_HA_Fung2_Up",
+    "Fcl_HA_Fung3",
+    "Fcl_HA_Fung3_Up",
+    "Fcl_HA_Fung3_Low",
+    "Fcl_HA_Short",
+    "Fcl_HA_Short_Up",
+    "Fcl_HA_Short_Low"
+  ],
+  "protected_body_corrective_target_names": [
+    "V7 hidden high-flex sock interior L",
+    "V7 hidden high-flex sock interior R"
+  ],
+  "known_locked_cues_actual_portable_weights": {
+    "energized smile": {
+      "frame1": 53,
+      "key_name": "Fcl_EYE_Joy",
+      "actual_weight": 0.30000001192092896
+    },
+    "right-eye preserved left wink": {
+      "frame1": 405,
+      "key_name": "Fcl_EYE_Joy_L",
+      "actual_weight": 1.0
+    },
+    "bilateral blink": {
+      "frame1": 58,
+      "key_name": "Fcl_EYE_Close",
+      "actual_weight": 1.0
+    }
+  },
+  "portable_sampler_lattice_original_offsets": {
+    "1": 1
+  },
+  "offline_GLB_pack_images_count": 10,
+  "zero_external_buffer_or_image_uris": true
+}

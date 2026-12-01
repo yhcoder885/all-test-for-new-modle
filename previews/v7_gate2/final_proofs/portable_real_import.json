@@ -1,0 +1,75 @@
+{
+  "actual_glb_sha256": "cf107fa931528ec9c8c0a867d1ce469926bbea13ef59b3cc7cd8393643e3981e",
+  "input_blend_sha256": "8f0c53a68204bd4dccf6ebaa56065a9ba9bb51d5a6a4c41fc4a3a010a84b19e3",
+  "actual_imported_blender_action_ranges": {
+    "Suzu V7 | Optical Mocap Dance_Armature": [
+      0.0,
+      600.0
+    ],
+    "Suzu V7 | Optical Mocap Dance_Body (merged).baked": [
+      0.0,
+      600.0
+    ],
+    "Suzu V7 | Optical Mocap Dance_Face (merged).baked": [
+      0.0,
+      600.0
+    ]
+  },
+  "sampled_native_pose_frames_1_based": [
+    1,
+    43,
+    53,
+    58,
+    67,
+    91,
+    114,
+    127,
+    159,
+    265,
+    300,
+    380,
+    404,
+    405,
+    421,
+    483,
+    498,
+    511,
+    600,
+    601
+  ],
+  "equivalent_actual_gltf_import_frames": [
+    0,
+    42,
+    52,
+    57,
+    66,
+    90,
+    113,
+    126,
+    158,
+    264,
+    299,
+    379,
+    403,
+    404,
+    420,
+    482,
+    497,
+    510,
+    599,
+    600
+  ],
+  "all_sampled_bone_count": 22,
+  "spatial_max_absolute_delta_m": 5.97390257481314e-07,
+  "spatial_max_at_sample": {
+    "native_frame": 43,
+    "bone": "J_Sec_Hair6_13"
+  },
+  "six_face_and_two_hidden_body_keys_max_abs_diff": 0.0,
+  "actual_visible_pose_key_samples": {
+    "true_wink_f405": 1.0,
+    "true_natural_blink_f58": 1.0,
+    "smile_lift_f53": 0.30000001192092896
+  },
+  "import_complete_clip_seconds": 20.0
+}

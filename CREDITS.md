@@ -51,3 +51,10 @@
 ## V6 终版
 
 V6 继续使用上文 AliceChan 许可。改作增加独立体积发束、星夜至熔金虹膜和眼区处理、制服与玛丽珍鞋侧廓重做，以及原创 15 秒《星光圆舞曲》骨骼动作。V6 衍生模型及改作纹理依 CC BY-SA 4.0；Three.js 依仓库所附 MIT 许可。两支舞蹈验收视频只有动作画面，无第三方音轨。
+
+## V7 模型、动捕预览与音频
+
+- V7 雕琢及贴图基于上文 Alice Chan (Uniform ver.)。V7 重新制作星眸和面部表情，修正闭眼睫线，沿用项目的体积发束、制服及鞋袜。角色模型与改作贴图继续标注 CC BY-SA 4.0。独立动作来源不受角色底模许可替代。
+- 动作输入取自 [tulay-hub/dance-dataset 固定文件](https://github.com/tulay-hub/dance-dataset/blob/f0ee78c67826a282722d93e90a7684065be559ba/raw_bvh/original_bvh/apt.bvh)。原文件 SHA-256：`e5db4d56e73291db9db95111ce27aa1b5176eada5e1e35f2187ae77cc576b7a2`。项目核实的是 BVH 的原始字节、约 120 Hz 的帧间隔及 46.0–66.0 秒采样区间，不据此判定设备或表演者。
+- 上游 [README](https://github.com/tulay-hub/dance-dataset/blob/f0ee78c67826a282722d93e90a7684065be559ba/README.md) 提醒公开前核对舞蹈数据的许可、表演者与第三方限制；仓库的[通用软件许可](https://github.com/tulay-hub/dance-dataset/blob/f0ee78c67826a282722d93e90a7684065be559ba/LICENSE)不在此扩张为原始动作数据授权。套件不转存原 BVH，也不包含歌曲或音频。
+- V7 离线检视器继续随包提供 Three.js 与其 MIT 许可。角色底模和舞蹈数据的来源分列。

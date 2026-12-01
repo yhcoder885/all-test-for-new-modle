@@ -1,0 +1,19 @@
+{
+  "tested_capture_frames": 600,
+  "all_presented_frames_tested": true,
+  "largest_visible_action_joint_errors_m": {
+    "C_Hips": 1.0578437893640666e-06,
+    "C_Head": 1.1385532923067123e-06,
+    "L_Hand": 2.091301173238452e-06,
+    "R_Hand": 2.2140300520760416e-06,
+    "L_Foot": 1.7920741123392611e-06,
+    "R_Foot": 1.9161083897234805e-06,
+    "L_ToeBase": 2.379733920256852e-06,
+    "R_ToeBase": 2.058802486929484e-06
+  },
+  "largest_face_morph_difference": 1.1019773717868553e-05,
+  "uncompromised_known_non_skirt_native_tracks": true,
+  "native_witness_sha256": "b4c90c946108bd5552371d8413b962e489c8e543d02c6c8f275e966e318a63fd",
+  "portable_glb_sha256": "cf107fa931528ec9c8c0a867d1ce469926bbea13ef59b3cc7cd8393643e3981e",
+  "capture_manifest_sha256": "c6af34ee2fd922fec86c61d367b8c015290585796b8c9909825d4dbce343a86e"
+}

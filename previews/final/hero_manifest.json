@@ -1,0 +1,101 @@
+{
+  "final": true,
+  "mode": "hero",
+  "renderer": "CYCLES",
+  "blender": "4.3.2",
+  "source_name": "suzu_final.blend",
+  "source_sha256": "8f0c53a68204bd4dccf6ebaa56065a9ba9bb51d5a6a4c41fc4a3a010a84b19e3",
+  "source_action_before_nonpersistent_still_pose": "Suzu V7 | Optical Mocap Dance",
+  "verified_v7_face_fingerprint": {
+    "iris_and_eye_packed_sha256": {
+      "V7_night_iris_RGBA_2K.png": "597141b651adeac0367e0376bbaa08dcd47cb1bccbca06c98881340c8834a4a1",
+      "V7_sclera_top_lid_shadow.png": "b69085e2ee4e743ff9e9701cbe57490aa270fa4e4e32970ce1a8aa05a29a5085",
+      "V7_warm_upper_lash.png": "58172cbf08f2a2d9a92e207a48581e276f31486e7c2caa51a92607bfe7ec40d6",
+      "V7_high_blush_and_rose_lips.png": "7007004290a6fe0af4e126da079bdfa74cf71eeb6f02a388b0f6ce0cd4c7b0fd"
+    },
+    "face_all_native_keys_sha256": "517530e977af3131e70837f8b245a962bd3cb2e13d6de4067710925f997f254c",
+    "native_face_shape_count": 58,
+    "face_vertices": 4167,
+    "character_bones": 186
+  },
+  "approved_pose_basis_sha256": "b95865a87073b8c906684306c2733df47d37585374824c9caddca89ad0f9b68b",
+  "pose_face_recipe": {
+    "Fcl_BRW_Fun": 0.125,
+    "Fcl_EYE_Joy": 0.07500000298023224,
+    "Fcl_MTH_Up": 0.4729999899864197,
+    "Fcl_MTH_Fun": 0.17000000178813934
+  },
+  "camera_target_m": [
+    0.0,
+    -0.00800000037997961,
+    0.8492934703826904
+  ],
+  "vertical_fov_m": 1.8930715380236507,
+  "source_bounds_world": [
+    [
+      -0.30725133419036865,
+      0.3072514533996582
+    ],
+    [
+      -0.22030112147331238,
+      0.1705915629863739
+    ],
+    [
+      -0.031300000846385956,
+      1.681886911392212
+    ]
+  ],
+  "studio_paper_projected_tints_srgb": [
+    "#EAE3F4",
+    "#F8F4FC",
+    "#FBF9FD",
+    "#EFE8F8"
+  ],
+  "ground_z_m": -0.031619999557733536,
+  "width": 1800,
+  "height": 2400,
+  "samples": 28,
+  "use_denoise": false,
+  "frame_count_goal": 1,
+  "frame_data": {
+    "0": {
+      "yaw_deg": -8.5,
+      "pitch_deg": 4.7,
+      "projected_model_box_px": [
+        485.8,
+        148.34,
+        1308.37,
+        2331.15
+      ],
+      "camera_world": [
+        [
+          -0.9890158772468567,
+          0.012111270800232887,
+          -0.14731241762638092,
+          -0.8203422427177429
+        ],
+        [
+          -0.14780943095684052,
+          -0.08103826642036438,
+          0.985690176486969,
+          5.4810380935668945
+        ],
+        [
+          1.884657940820489e-08,
+          0.9966374039649963,
+          0.08193828910589218,
+          1.305586576461792
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "filename": "suzu_hero_render.png",
+      "sha256": "9b05de9a31af40585afa52e6a22277337fcb45377c76b8840f86fb67d8047e45",
+      "render_s": 239.584
+    }
+  }
+}

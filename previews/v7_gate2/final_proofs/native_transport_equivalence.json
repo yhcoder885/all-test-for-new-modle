@@ -1,0 +1,13 @@
+{
+  "render_input_sha256": "8f0c53a68204bd4dccf6ebaa56065a9ba9bb51d5a6a4c41fc4a3a010a84b19e3",
+  "render_input_byte_count": 14093314,
+  "published_filename": "assets/suzu_final.blend",
+  "published_sha256": "d618ff99b6f197f45cef87ae6bf5a87f793cc1d7f288dfbe1d9cb64b7885a444",
+  "published_bytes": 10112681,
+  "strict_uncompressed_byte_cmp_cross_checked": true,
+  "native_uncompressed_sha256": "c00a120c0bd79dfb48b4ae812e87a5eaec8566a92c47abd7316c6b862f2cc10d",
+  "native_uncompressed_bytes": 71004736,
+  "format": "standard Blender-readable Zstandard level 19 (windowLog <= 26)",
+  "cold_read_186_joints_recipe_verified": true,
+  "contains_identical_materials_poses_mesh_native_bytes": true
+}

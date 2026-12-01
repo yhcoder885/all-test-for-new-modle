@@ -1,0 +1,30 @@
+{
+  "canonical_candidate_sha256": "da07099179aa4eafe55af78717583ebf17ba6625a8d50f03ac4fc9a467d6fb85",
+  "source_approved_h_sha256": "8c334ce74cdd14cd9fb733323c8a28d7274934f6c3f781c8f08d97c81aaff553",
+  "changed_native_skirt_bone_count": 12,
+  "only_curves_changed": "existing skirt location & rotations; no key time, original torso/arm/legs/face changes",
+  "only_sample_span_1_based": [
+    394,
+    420
+  ],
+  "max_hem_tip_center_change_mm": 9.500088046761691,
+  "RMS_third_difference_mm_at_native_30Hz": {
+    "H": 22.96201373440425,
+    "B": 18.940028817923107
+  },
+  "uniform_duration_rule": "keep 600 image frames and original separately pinned endpoint",
+  "individual_cloth_nodes": [
+    "J_Sec_L_SkirtBack_01",
+    "J_Sec_L_SkirtBack_end_01",
+    "J_Sec_L_SkirtFront_01",
+    "J_Sec_L_SkirtFront_end_01",
+    "J_Sec_L_SkirtSide_01",
+    "J_Sec_L_SkirtSide_end_01",
+    "J_Sec_R_SkirtBack_01",
+    "J_Sec_R_SkirtBack_end_01",
+    "J_Sec_R_SkirtFront_01",
+    "J_Sec_R_SkirtFront_end_01",
+    "J_Sec_R_SkirtSide_01",
+    "J_Sec_R_SkirtSide_end_01"
+  ]
+}

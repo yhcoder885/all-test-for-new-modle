@@ -1,0 +1,9 @@
+{
+  "single_rebuild_command_exit": 0,
+  "used_actual_hash_verified_BVH_and_signed_gate1_blend": true,
+  "all_600_actual_scope_and_contact_rows_bit_identical": true,
+  "canonical_and_clean_GLB_byte_equal": true,
+  "rebuilt_GLTF_sha256": "cf107fa931528ec9c8c0a867d1ce469926bbea13ef59b3cc7cd8393643e3981e",
+  "rebuilt_native_transport_compressed_sha256": "f28e7cdfc8aedff8a9b5c18783e3e69824c2856722c4135f058bcc7473e9c77a",
+  "rebuilt_native_compressed_container_may_differ": true
+}

@@ -1,0 +1,58 @@
+{
+  "schema": "suzu_v7_gate2b_chromium_actual_1x_playout",
+  "browser": "158.0.8127.88",
+  "native_count": 600,
+  "source_cached_before_playout": true,
+  "outputs": {
+    "motion_final_1080p.mp4": {
+      "sha256": "bf726058d4c7a9295063494fcd3fa5b8456370673e07e456db6e8d1db0532173",
+      "wall_seconds_since_playing": 19.995299999999812,
+      "intrinsic_pixels": [
+        1920,
+        1080
+      ],
+      "playback_rate": 1,
+      "media_duration": 20,
+      "ended": true,
+      "displayed_distinct_ids": 600,
+      "first": 0,
+      "last": 599,
+      "actual_video_frames_to_player": 600,
+      "display_decoder_dropped": 1,
+      "waiting_report": [
+        {
+          "at": 0,
+          "seconds": 0.001400000000372529
+        }
+      ],
+      "presentation_missed_ids": []
+    },
+    "dance_multiangle_1080p.mp4": {
+      "sha256": "9a29b447c3773bfc0585850364421789713334e9a07e0312ec826c7d1676eba1",
+      "wall_seconds_since_playing": 19.986700000000187,
+      "intrinsic_pixels": [
+        1920,
+        1080
+      ],
+      "playback_rate": 1,
+      "media_duration": 20,
+      "ended": true,
+      "displayed_distinct_ids": 597,
+      "first": 0,
+      "last": 599,
+      "actual_video_frames_to_player": 600,
+      "display_decoder_dropped": 0,
+      "waiting_report": [
+        {
+          "at": 0,
+          "seconds": 0.001599999999627471
+        }
+      ],
+      "presentation_missed_ids": [
+        210,
+        211,
+        212
+      ]
+    }
+  }
+}

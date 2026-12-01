@@ -1,0 +1,7 @@
+{
+  "GLB_binary_equal_on_independent_clean_bind_and_export": true,
+  "GLB_SHA256": "cf107fa931528ec9c8c0a867d1ce469926bbea13ef59b3cc7cd8393643e3981e",
+  "canonical_native_model_semantic_sha256": "7245edbf1ccbf730007da56bc7b79d25e80e8cde3e836736ee2e502c5837c1d8",
+  "independently_rebuilt_native_model_semantic_sha256": "7245edbf1ccbf730007da56bc7b79d25e80e8cde3e836736ee2e502c5837c1d8",
+  "native_Blend_raw_path_specific_container_annotation_not_locked": true
+}

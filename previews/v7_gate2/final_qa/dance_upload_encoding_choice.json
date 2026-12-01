@@ -1,0 +1,90 @@
+{
+  "limit_bytes_exclusive": 12520000,
+  "playback_dimensions": [
+    1920,
+    1080
+  ],
+  "playback_rate": 30,
+  "playback_frames": 600,
+  "raw_source_capture_sha256": "c6af34ee2fd922fec86c61d367b8c015290585796b8c9909825d4dbce343a86e",
+  "canonical_GLB_sha256": "cf107fa931528ec9c8c0a867d1ce469926bbea13ef59b3cc7cd8393643e3981e",
+  "no_resize_or_reencode_of_an_MP4": true,
+  "streams": {
+    "front": {
+      "preferred_bytes": 9733196,
+      "preferred_sha256": "bf726058d4c7a9295063494fcd3fa5b8456370673e07e456db6e8d1db0532173",
+      "direct_selected": "exact original preferred MP4; no re-encode",
+      "same_source_decoded_pps_ssim_vs_preferred": {
+        "Y": 1.0,
+        "U": 1.0,
+        "V": 1.0,
+        "all": 1.0
+      },
+      "file": "motion_final_1080p.mp4",
+      "bytes": 9733196,
+      "sha256": "bf726058d4c7a9295063494fcd3fa5b8456370673e07e456db6e8d1db0532173",
+      "top_level_atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "duration_seconds": 20.0,
+      "continuous_exact_pts_at_fps": 30,
+      "number_of_presented_images": 600,
+      "codec_name": "h264",
+      "codec_type": "video",
+      "profile": "High",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "30/1",
+      "r_frame_rate": "30/1",
+      "color_space": "bt709",
+      "color_range": "tv",
+      "color_primaries": "bt709",
+      "color_transfer": "bt709",
+      "time_base": "1/30000",
+      "start_pts": 0,
+      "duration_ts": 600000
+    },
+    "multi": {
+      "preferred_bytes": 14266420,
+      "preferred_sha256": "ca23ad5bc0a977410183c7b2331c07d2851367c651e064ad00ca6bf4740d880e",
+      "direct_selected": "same native source direct two-pass bitrate-limited copy",
+      "same_source_decoded_pps_ssim_vs_preferred": {
+        "Y": 0.996914,
+        "U": 0.997591,
+        "V": 0.998438,
+        "all": 0.997281
+      },
+      "file": "dance_multiangle_1080p.mp4",
+      "bytes": 11593744,
+      "sha256": "9a29b447c3773bfc0585850364421789713334e9a07e0312ec826c7d1676eba1",
+      "top_level_atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "duration_seconds": 20.0,
+      "continuous_exact_pts_at_fps": 30,
+      "number_of_presented_images": 600,
+      "codec_name": "h264",
+      "codec_type": "video",
+      "profile": "High",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "30/1",
+      "r_frame_rate": "30/1",
+      "color_space": "bt709",
+      "color_range": "tv",
+      "color_primaries": "bt709",
+      "color_transfer": "bt709",
+      "time_base": "1/30000",
+      "start_pts": 0,
+      "duration_ts": 600000
+    }
+  }
+}

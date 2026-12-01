@@ -75,7 +75,7 @@ try {
  synchronize(viewer.getState());
  $('#loading').hidden = true;
  $('.ready').dataset.state = 'ready';
- $('#status').textContent = 'V6 终版已加载';
+ $('#status').textContent = 'V7 终版已加载';
  if (new URLSearchParams(location.search).has('check')) {
   window.suzuViewer = viewer;
  }

@@ -1,0 +1,351 @@
+{
+  "scope": "Suzu V7 Gate 2B optical dance QA",
+  "canonical_GLB_sha256": "cf107fa931528ec9c8c0a867d1ce469926bbea13ef59b3cc7cd8393643e3981e",
+  "source_playback_chronology": "source 5520..7916 stride4, total 20 s, endpoint 7920 not a video image",
+  "origin": {
+    "capture_manifest_sha256": "c6af34ee2fd922fec86c61d367b8c015290585796b8c9909825d4dbce343a86e",
+    "play_frames": 600,
+    "raw_png_fully_rehashed": 1200,
+    "body_hip_spans_blender_xyz_m": [
+      0.982874855639781,
+      0.6207282217623028,
+      0.24108083574404426
+    ],
+    "face_F58_actual": {
+      "Fcl_EYE_Close": 0.9999998145631338,
+      "Fcl_EYE_Close_L": 0,
+      "Fcl_EYE_Close_R": 0,
+      "Fcl_EYE_Joy": 3.4769409740263855e-08,
+      "Fcl_EYE_Joy_L": 0,
+      "Fcl_EYE_Joy_R": 0,
+      "Fcl_BRW_Fun": 0.13999998622469134,
+      "Fcl_BRW_Joy": 3.337863292432726e-08,
+      "Fcl_MTH_Up": 0.4300000065035186,
+      "Fcl_MTH_Fun": 0.17999998953605104,
+      "Fcl_MTH_Joy": 7.324755765635865e-08
+    },
+    "face_F405_actual": {
+      "Fcl_EYE_Close": 0,
+      "Fcl_EYE_Close_L": 0,
+      "Fcl_EYE_Close_R": 0,
+      "Fcl_EYE_Joy": 5.5468074754768376e-08,
+      "Fcl_EYE_Joy_L": 0.9999992604258358,
+      "Fcl_EYE_Joy_R": 0,
+      "Fcl_BRW_Fun": 9.244678918555866e-08,
+      "Fcl_BRW_Joy": 0.23999981713778257,
+      "Fcl_MTH_Up": 0.4999999800314578,
+      "Fcl_MTH_Fun": 0.4399997979307899,
+      "Fcl_MTH_Joy": 0
+    },
+    "view_order_statement": "same native front raster downsampled 2:1, other views genuine independent native 960x540 viewport rays"
+  },
+  "deliveries": {
+    "front": {
+      "file": "motion_final_1080p.mp4",
+      "bytes": 9733196,
+      "sha256": "bf726058d4c7a9295063494fcd3fa5b8456370673e07e456db6e8d1db0532173",
+      "top_level_atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "duration_seconds": 20.0,
+      "continuous_exact_pts_at_fps": 30,
+      "number_of_presented_images": 600,
+      "codec_name": "h264",
+      "codec_type": "video",
+      "profile": "High",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "30/1",
+      "r_frame_rate": "30/1",
+      "color_space": "bt709",
+      "color_range": "tv",
+      "color_primaries": "bt709",
+      "color_transfer": "bt709",
+      "time_base": "1/30000",
+      "start_pts": 0,
+      "duration_ts": 600000
+    },
+    "multi": {
+      "file": "dance_multiangle_1080p.mp4",
+      "bytes": 11593744,
+      "sha256": "9a29b447c3773bfc0585850364421789713334e9a07e0312ec826c7d1676eba1",
+      "top_level_atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "duration_seconds": 20.0,
+      "continuous_exact_pts_at_fps": 30,
+      "number_of_presented_images": 600,
+      "codec_name": "h264",
+      "codec_type": "video",
+      "profile": "High",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "30/1",
+      "r_frame_rate": "30/1",
+      "color_space": "bt709",
+      "color_range": "tv",
+      "color_primaries": "bt709",
+      "color_transfer": "bt709",
+      "time_base": "1/30000",
+      "start_pts": 0,
+      "duration_ts": 600000
+    }
+  },
+  "pixel_QA": {
+    "strict_decoded_frames_per_video": 600,
+    "adjacent_pairs": 599,
+    "luminance_code_max": 255,
+    "mad_full_timeline_i_minus_1_to_i": {
+      "front": {
+        "min": 0.7133531057098765,
+        "p05": 1.1465586902006173,
+        "p50": 2.721169463734568,
+        "p95": 3.816160686728395,
+        "max": 4.6751909722222225
+      },
+      "multi": {
+        "min": 0.641496913580247,
+        "p05": 1.0759522087191358,
+        "p50": 2.350658275462963,
+        "p95": 3.16418147183642,
+        "max": 3.9882566550925924
+      },
+      "front_0": {
+        "min": 0.6304841820987654,
+        "p05": 1.0746705246913582,
+        "p50": 2.6605497685185187,
+        "p95": 3.750182677469136,
+        "max": 4.62421875
+      },
+      "left_45": {
+        "min": 0.6524710648148148,
+        "p05": 1.0878555169753086,
+        "p50": 2.329158950617284,
+        "p95": 3.2282561728395063,
+        "max": 4.081956018518518
+      },
+      "left_90": {
+        "min": 0.45428047839506175,
+        "p05": 0.7506377314814815,
+        "p50": 1.7720659722222223,
+        "p95": 2.985564236111111,
+        "max": 4.017127700617284
+      },
+      "back_180": {
+        "min": 0.6899633487654321,
+        "p05": 1.1822841435185185,
+        "p50": 2.4788445216049384,
+        "p95": 3.671678047839506,
+        "max": 4.687719907407407
+      }
+    },
+    "mad_all_30fps_transitions_within_F395_F420": {
+      "front": {
+        "min": 1.9707354359567901,
+        "p05": 2.214039448302469,
+        "p50": 3.2396431327160493,
+        "p95": 3.832398533950617,
+        "max": 3.938627989969136
+      },
+      "multi": {
+        "min": 1.6181901041666666,
+        "p05": 1.7647192322530865,
+        "p50": 2.651339699074074,
+        "p95": 3.1270681905864195,
+        "max": 3.1910223765432097
+      },
+      "front_0": {
+        "min": 1.8746219135802469,
+        "p05": 2.134265046296296,
+        "p50": 3.174448302469136,
+        "p95": 3.765466820987654,
+        "max": 3.8705420524691356
+      },
+      "left_45": {
+        "min": 1.3610050154320987,
+        "p05": 1.4647168209876544,
+        "p50": 2.5768769290123457,
+        "p95": 2.950647762345679,
+        "max": 2.972469135802469
+      },
+      "left_90": {
+        "min": 1.3748225308641975,
+        "p05": 1.5080081018518519,
+        "p50": 2.2579378858024692,
+        "p95": 2.9859861111111106,
+        "max": 3.0322511574074076
+      },
+      "back_180": {
+        "min": 1.7620524691358024,
+        "p05": 1.9255046296296296,
+        "p50": 2.7312577160493827,
+        "p95": 3.285434027777778,
+        "max": 3.4726157407407405
+      }
+    },
+    "grid_front_same_time_luma_MAD": {
+      "min": 0.22044367283950617,
+      "p05": 0.2684816743827161,
+      "p50": 0.30407793209876544,
+      "p95": 0.3334195601851852,
+      "max": 0.34713541666666664
+    },
+    "grid_front_untimed_previous_luma_MAD_negative_control": {
+      "min": 0.7625,
+      "p05": 1.186342399691358,
+      "p50": 2.770954861111111,
+      "p95": 3.8517743055555558,
+      "max": 4.726577932098765
+    },
+    "min_silhouette_margin_front_px": 44,
+    "min_silhouette_margin_by_grid_quadrant_px": {
+      "front_0": 22,
+      "left_45": 17,
+      "left_90": 17,
+      "back_180": 16
+    }
+  },
+  "portrait_F58_and_F405_face_weights_are_runtime_values": true,
+  "source_motion_bvh_not_copied": true,
+  "decoded_40_stills": {
+    "samples": [
+      1,
+      16,
+      32,
+      47,
+      62,
+      78,
+      93,
+      109,
+      124,
+      139,
+      155,
+      170,
+      185,
+      201,
+      216,
+      231,
+      247,
+      262,
+      277,
+      293,
+      308,
+      324,
+      339,
+      354,
+      370,
+      385,
+      400,
+      416,
+      431,
+      446,
+      462,
+      477,
+      492,
+      508,
+      523,
+      539,
+      554,
+      569,
+      585,
+      600
+    ],
+    "file": "dance_40_frames.jpg",
+    "sha256": "6ed6d3968d6e997dab0a9871c785e589844a5128277aec2bc5391086804b82c1",
+    "size_px": [
+      2216,
+      2352
+    ]
+  },
+  "decoded_all_26_knee_window": {
+    "all_native_playback_frames": [
+      395,
+      396,
+      397,
+      398,
+      399,
+      400,
+      401,
+      402,
+      403,
+      404,
+      405,
+      406,
+      407,
+      408,
+      409,
+      410,
+      411,
+      412,
+      413,
+      414,
+      415,
+      416,
+      417,
+      418,
+      419,
+      420
+    ],
+    "file": "dance_F395_F420_continuous.jpg",
+    "sha256": "e1a54086dd25339781fe6ee09769d2f3c238c1ea7b9f2c72fe51c6a927954160"
+  },
+  "decoded_climax_10fps": {
+    "source_presentation_frames_1_based": [
+      382,
+      385,
+      388,
+      391,
+      394,
+      397,
+      400,
+      403,
+      406,
+      409,
+      412,
+      415,
+      418,
+      421,
+      424,
+      427,
+      430,
+      433
+    ],
+    "source_sample_step": 3,
+    "play_rate_is_same_timeline": true,
+    "file": "dance_highlight_10fps.mp4",
+    "bytes": 806606,
+    "sha256": "c1ca48e86531c3321ba190eb0cabf65efdb0b71257c753b0ef9c213288270b10",
+    "top_level_atoms": [
+      "ftyp",
+      "moov",
+      "free",
+      "mdat"
+    ],
+    "duration_seconds": 1.8,
+    "continuous_exact_pts_at_fps": 10,
+    "number_of_presented_images": 18,
+    "codec_name": "h264",
+    "codec_type": "video",
+    "profile": "High",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "avg_frame_rate": "10/1",
+    "r_frame_rate": "10/1",
+    "color_space": "bt709",
+    "color_range": "tv",
+    "color_primaries": "bt709",
+    "color_transfer": "bt709",
+    "time_base": "1/30000",
+    "start_pts": 0,
+    "duration_ts": 54000
+  }
+}

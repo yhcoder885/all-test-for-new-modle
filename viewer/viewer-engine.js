@@ -3,27 +3,26 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 
 const DEFAULT_MODEL_URL = '../assets/suzu_final.glb';
-export const STARLIGHT_CLIP = 'Suzu V6 | Starlight Step';
-export const STARLIGHT_SECONDS = 15.0;
+export const STARLIGHT_CLIP = 'Suzu V7 | Optical Mocap Dance';
+export const STARLIGHT_SECONDS = 20.0;
 const FACE_TRACK = 'Fcl_';
 const CAMERA_FRAME = Object.freeze({
-  full: { focus: .493, height: 1.075, width: .70, angle: 180, elevation: .023 },
-  back: { focus: .493, height: 1.075, width: .70, angle: 0, elevation: .023 },
-  side: { focus: .493, height: 1.075, width: .67, angle: 270, elevation: 0 },
+  full: { focus: .493, height: 1.16, width: 1.20, angle: 180, elevation: .023 },
+  back: { focus: .493, height: 1.16, width: 1.20, angle: 0, elevation: .023 },
+  side: { focus: .493, height: 1.16, width: 1.10, angle: 270, elevation: 0 },
   half: { focus: .765, height: .568, width: .49, angle: 188, elevation: .019 },
   face: { focus: .869, height: .216, width: .190, angle: 180, elevation: .004 },
 });
 
-// Gate 3 signed native morph presets. "closed" drives only EYE_Close, not
-// a squint mixture, iris hiding, alpha changes, or a baked face image.
+// Round 30.5 checked native full-face recipes.
 const FACE_PRESET = Object.freeze({
-  neutral: {},
-  smile: { MTH_Fun: .20, MTH_Up: .35 },
-  laugh: { MTH_Joy: 1.0 },
-  joy: { EYE_Joy: 1.0 },
-  wink: { EYE_Close_L: 1.0, MTH_Fun: .20, MTH_Up: .35 },
-  closed: { EYE_Close: 1.0 },
-  surprise: { ALL_Surprised: 1.0 },
+  neutral: Object.freeze({}),
+  smile: Object.freeze({"MTH_Up": 0.473, "MTH_Fun": 0.17, "BRW_Fun": 0.125, "EYE_Joy": 0.075}),
+  laugh: Object.freeze({"MTH_Joy": 0.79, "MTH_A": 0.07, "MTH_Up": 0.38, "EYE_Joy": 0.3, "BRW_Joy": 0.36, "MTH_SkinFung": 0.095}),
+  joy: Object.freeze({"EYE_Joy": 1.0, "MTH_Up": 0.58, "MTH_Fun": 0.395, "BRW_Joy": 0.19, "MTH_SkinFung": 0.092}),
+  wink: Object.freeze({"EYE_Joy_L": 1.0, "BRW_Joy": 0.24, "MTH_Up": 0.5, "MTH_Fun": 0.44}),
+  closed: Object.freeze({"EYE_Close": 1.0, "BRW_Fun": 0.14, "MTH_Up": 0.43, "MTH_Fun": 0.18}),
+  surprise: Object.freeze({"MTH_O": 0.46, "MTH_U": 0.29, "BRW_Surprised": 0.415, "MTH_Small": 0.66, "EYE_Joy": 0.042}),
 });
 
 const LIGHT_RIG = Object.freeze({
@@ -235,11 +234,11 @@ export async function createViewer(canvas, {
   const morphs = readMorphPrimitives(model);
   const rawClip = gltf.animations.find((clip) => clip.name === STARLIGHT_CLIP);
   const nativeMorphCount = Object.keys(morphs[0]?.indices ?? {}).length;
-  if (!rawClip || gltf.animations.length !== 1 || Math.abs(rawClip.duration - STARLIGHT_SECONDS) > .00002 ||
+  if (!rawClip || Math.abs(rawClip.duration - STARLIGHT_SECONDS) > .00002 ||
       bones.size !== 186 || nativeMorphCount !== 57) {
     orbit.dispose();
     renderer.dispose();
-    throw new Error('需要正式 V6 终版 GLB（15.0 秒星光舞蹈、186 骨和 57 原生表情目标）。');
+    throw new Error('需要 V7 GLB（20.0 秒动捕、186 骨和 57 个原生表情目标）。');
   }
   for (const {indices} of morphs) {
     for (const keys of Object.values(FACE_PRESET)) {
@@ -253,7 +252,7 @@ export async function createViewer(canvas, {
   action.setLoop(THREE.LoopOnce, 1);
   action.clampWhenFinished = true;
   action.play();
-  // This GLB already has the t=15.000 terminal pose. Never add 1/30s.
+  // This GLB already has the t=20.000 terminal pose. Never add 1/30s.
   const duration = STARLIGHT_SECONDS;
   const state = {
     ready: true, view: 'full', mode: 'shaded', light: 'front', clipName: STARLIGHT_CLIP,
@@ -298,7 +297,7 @@ export async function createViewer(canvas, {
     restoreAuthoredMorphs();
     action.time = Math.min(time, rawClip.duration);
     mixer.update(0);
-    if (eyeAnchors && state.view === 'face' && followsPreset) applyFrame('face', false);
+    if (eyeAnchors && ['face','half'].includes(state.view) && followsPreset) applyFrame(state.view, false);
   }
 
   sample(0);
@@ -307,6 +306,24 @@ export async function createViewer(canvas, {
   const size = bounds.getSize(new THREE.Vector3());
   const center = bounds.getCenter(new THREE.Vector3());
   const modelHeight = size.y;
+  const hips = model.getObjectByName('J_Bip_C_Hips');
+  const hipsStart = new THREE.Vector3();
+  const hipsAtTime = new THREE.Vector3();
+  const stageMin = new THREE.Vector3(Infinity, Infinity, Infinity);
+  const stageMax = new THREE.Vector3(-Infinity, -Infinity, -Infinity);
+  if (hips) {
+    hips.getWorldPosition(hipsStart);
+    for (let i = 0; i <= 80; i++) {
+      sample(duration * (i / 80));
+      hips.getWorldPosition(hipsAtTime);
+      stageMin.min(hipsAtTime);
+      stageMax.max(hipsAtTime);
+    }
+    sample(0);
+    model.updateMatrixWorld(true);
+  }
+  const stageCenter = hips ? stageMin.clone().add(stageMax).multiplyScalar(.5).sub(hipsStart).add(center) : center;
+
   // glTF Y-up: the character's Blender +Y front is toward GLB -Z.
   // Use the actual opening anatomical hip rail to align the two opposite
   // camera views and true left 90°. These axes stay fixed during the dance.
@@ -315,8 +332,8 @@ export async function createViewer(canvas, {
   const privateFrontAxis = new THREE.Vector3(openingRail.z, 0, -openingRail.x).normalize();
   const openingAngle = Math.atan2(privateFrontAxis.x, privateFrontAxis.z) - Math.PI;
 
-  // Frame actual V6 iris geometry, not an estimated world-X=0 rectangle.
-  // The actor can move laterally or turn completely during the 15 s clip.
+  // Frame actual V7 iris geometry, not an estimated world-X=0 rectangle.
+  // The actor can move laterally or turn completely during the 20 s clip.
   const head = model.getObjectByName('J_Bip_C_Head');
   const irisPoints = [];
   const scratch = new THREE.Vector3();
@@ -328,7 +345,7 @@ export async function createViewer(canvas, {
       irisPoints.push(head.worldToLocal(scratch.clone().applyMatrix4(object.matrixWorld)));
     }
   }
-  if (!irisPoints.length) throw new Error('V6 虹膜几何未随模型导入。');
+  if (!irisPoints.length) throw new Error('V7 虹膜几何未随模型导入。');
   const centerLocal = new THREE.Box3().setFromPoints(irisPoints).getCenter(new THREE.Vector3());
   const irisLeft = new THREE.Box3().setFromPoints(irisPoints.filter(p => p.x < centerLocal.x)).getCenter(new THREE.Vector3());
   const irisRight = new THREE.Box3().setFromPoints(irisPoints.filter(p => p.x >= centerLocal.x)).getCenter(new THREE.Vector3());
@@ -413,8 +430,14 @@ export async function createViewer(canvas, {
     const distance = Math.max(h, w / camera.aspect) / (2 * Math.tan(fov / 2)) + size.z * .18;
     const angle = THREE.MathUtils.degToRad(preset.angle) + openingAngle;
     const y = bounds.min.y + preset.focus * modelHeight;
-    const x = center.x * .42;
-    const targetZ = center.z * .18;
+    if (hips && view === 'half') {
+      hips.getWorldPosition(hipsAtTime);
+      hipsAtTime.sub(hipsStart);
+    } else {
+      hipsAtTime.set(0, 0, 0);
+    }
+    const x = (view === 'half' ? center.x : stageCenter.x) + hipsAtTime.x;
+    const targetZ = (view === 'half' ? center.z : stageCenter.z) + hipsAtTime.z;
     if (view === 'face' && eyeAnchors) {
       model.updateMatrixWorld(true);
       orbit.target.copy(eyeAnchors.head.localToWorld(eyeAnchors.center.clone()));

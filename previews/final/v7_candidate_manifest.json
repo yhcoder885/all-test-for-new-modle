@@ -1,0 +1,47 @@
+{
+  "stage": "V7 2B candidate for independent review",
+  "approved_2A_commit": "b3816c63314f8547b8371df65d9e43f171cc6035",
+  "review_greenlight": "e0d23b11407152b69ece4d80dd7c77caf42a6a88",
+  "original_BVH_not_in_release": true,
+  "artifacts": {
+    "assets/suzu_final.blend": {
+      "sha256": "d618ff99b6f197f45cef87ae6bf5a87f793cc1d7f288dfbe1d9cb64b7885a444",
+      "bytes": 10112681
+    },
+    "assets/suzu_final.glb": {
+      "sha256": "cf107fa931528ec9c8c0a867d1ce469926bbea13ef59b3cc7cd8393643e3981e",
+      "bytes": 12305088
+    },
+    "previews/final/suzu_hero_render.png": {
+      "sha256": "9b05de9a31af40585afa52e6a22277337fcb45377c76b8840f86fb67d8047e45",
+      "bytes": 2857102
+    },
+    "previews/final/turntable_final_1080p.mp4": {
+      "sha256": "b7e827a46fbb3a3767ebd8376626a2250b7f89b4bb7b13e5a21a3219d168cb37",
+      "bytes": 4165464
+    },
+    "previews/final/motion_final_1080p.mp4": {
+      "sha256": "bf726058d4c7a9295063494fcd3fa5b8456370673e07e456db6e8d1db0532173",
+      "bytes": 9733196
+    },
+    "previews/final/dance_multiangle_1080p.mp4": {
+      "sha256": "9a29b447c3773bfc0585850364421789713334e9a07e0312ec826c7d1676eba1",
+      "bytes": 11593744
+    },
+    "previews/final/viewer_web_live.png": {
+      "sha256": "616c6a70b0a505514153be2b1280a9e92fd15eeab40043a7279ece01976a816c",
+      "bytes": 446335
+    },
+    "previews/final/viewer_mobile_live.png": {
+      "sha256": "990e726426efb37b54125e28a6fbfb9c57a7624151301c86ce1f830299207ab5",
+      "bytes": 559889
+    }
+  },
+  "checks": {
+    "viewer": "previews/final/viewer_live_qa.json",
+    "dance": "previews/v7_gate2/final_qa/dance_delivery_qa.json",
+    "upload_encoding_note": "previews/v7_gate2/final_qa/dance_upload_encoding_choice.json",
+    "source_match": "previews/v7_gate2/final_qa/dance_native_track_match.json",
+    "upper_skin_and_geometry": "previews/v7_gate2/final_proofs/suzu_final_full600_physics.json"
+  }
+}
