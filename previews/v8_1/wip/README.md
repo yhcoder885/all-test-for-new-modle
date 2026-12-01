@@ -1,7 +1,7 @@
 # 星野铃 V8.1 快审 · Round 38
 
-- [完整挥手，四视角](r38_cheer_full_four_view.mp4)：按原速播放 4.8667 秒、146 帧。单侧抬手、挥动、收回方案；裙边同动作重算，不再沿用旧半蹲的布料。源动作：Bandai Namco Research Inc. 的 `dataset-1_bye_feminine_001`，CC BY-NC 4.0，经重定向。旧 [1 秒抬手过桥片](r38_cheer_lift_1s.mp4) 留档，审当前动作看完整片。
-- [待机姿态 C：原设／旧封面／新版同屏](r38_idle_hero_pose_c.png)与[四视角开头 1.6 秒](r38_idle_four_view_opening.mp4)。F110 原生实拍及连续 48 个实际渲染时刻。使用 CMU Graphics Lab Motion Capture Database 的 140_06 事件。完整 8.5 秒含转头、回看及换重心，继续在此更新。
-- [跑停姿态完整动态对照](r38_run_stop_before_after.mp4)：2.5 秒、75 帧，镜头和相位一致，左旧右新，脚步节奏没变。[2.400 秒侧/正同帧图](r38_run_stop_before_after.png)。
+- [最新手型同帧近景](r38_run_stop_fingers_tuned.png)：同一跑停末帧、同样的手腕和皮肤，只改手指。左旧右新，使用掌面与斜角观察拇指、四指轮廓。其余脚步和衣料不变。
+- [完整挥手，四视角](r38_cheer_full_four_view.mp4)：4.8667 秒，146 实帧，来自 Bandai Namco Research Inc. 的 `dataset-1_bye_feminine_001`（CC BY-NC 4.0），经角色重定向，裙边按新动作求解。此片已按 38-WIP 原样锁定。
+- [跑停姿态动态对照](r38_run_stop_before_after.mp4)：2.5 秒、75 实帧，同镜头和相位，左旧右新。其抬头和落臂方向已获认可；手部以首项近景为新稿。
 
-以上为观看反馈准备，正式资产未替换。
+旧待机 C 站姿已撤回，不作为完整待机提交。下一版提交完整四视角动片，而非只交定格或片头。
