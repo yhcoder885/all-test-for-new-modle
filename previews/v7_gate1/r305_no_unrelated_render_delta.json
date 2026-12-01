@@ -1,0 +1,50 @@
+{
+  "eye_right_neutral": {
+    "decoded_RGBA_exactly_equal_to_approved_I": true,
+    "actual_shape": [
+      512,
+      512,
+      4
+    ]
+  },
+  "eye_left_neutral": {
+    "decoded_RGBA_exactly_equal_to_approved_I": true,
+    "actual_shape": [
+      512,
+      512,
+      4
+    ]
+  },
+  "portrait_smile": {
+    "decoded_RGBA_exactly_equal_to_approved_I": true,
+    "actual_shape": [
+      450,
+      420,
+      4
+    ]
+  },
+  "portrait_laugh": {
+    "decoded_RGBA_exactly_equal_to_approved_I": true,
+    "actual_shape": [
+      450,
+      420,
+      4
+    ]
+  },
+  "portrait_joy": {
+    "decoded_RGBA_exactly_equal_to_approved_I": true,
+    "actual_shape": [
+      450,
+      420,
+      4
+    ]
+  },
+  "portrait_surprise": {
+    "decoded_RGBA_exactly_equal_to_approved_I": true,
+    "actual_shape": [
+      450,
+      420,
+      4
+    ]
+  }
+}

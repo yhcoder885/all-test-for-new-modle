@@ -37,17 +37,16 @@
       "Fcl_EYE_Joy": 0.042
     },
     "wink": {
-      "Fcl_EYE_Close_L": 1.0,
-      "Fcl_MTH_Up": 0.43,
-      "Fcl_MTH_Fun": 0.39,
-      "Fcl_BRW_Fun": 0.16,
-      "Fcl_MTH_SkinFung": 0.062
+      "Fcl_EYE_Joy_L": 1.0,
+      "Fcl_BRW_Joy": 0.24,
+      "Fcl_MTH_Up": 0.5,
+      "Fcl_MTH_Fun": 0.44
     },
     "closed": {
       "Fcl_EYE_Close": 1.0,
+      "Fcl_BRW_Fun": 0.14,
       "Fcl_MTH_Up": 0.43,
-      "Fcl_MTH_Fun": 0.18,
-      "Fcl_BRW_Fun": 0.055
+      "Fcl_MTH_Fun": 0.18
     }
   }
 }

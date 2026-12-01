@@ -1,0 +1,17 @@
+{
+  "schema": "v7_gate1_no_offscope_asset_edit_portable",
+  "exact_v6_gate2_glb_sha256": "1a03c6010d6f4fff243c5826d10882ed55b15b96afdeb669e0e10a288a37a927",
+  "candidate_glb_sha256": "302dea044d380b4585bd09d437b1b6dc9f315ee02f706a1b0236482358102e7b",
+  "candidate_bytes": 10988704,
+  "material_and_render_mesh_primitive_changes_outside_face": [],
+  "protected_mesh_count": 177,
+  "all_resource_uris_internal_no_external": true,
+  "native_shape_targets": 57,
+  "native_texture_count": 10,
+  "original_channel_tracks": {
+    "Suzu V5 native 11.4s performance": 559
+  },
+  "original_clip_payloads_intact": true,
+  "original_node_transforms_intact": true,
+  "original_skin_bind_and_all_186_joints_intact": true
+}

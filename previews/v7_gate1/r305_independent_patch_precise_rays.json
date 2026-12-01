@@ -1,0 +1,5752 @@
+{
+  "blend_sha256": "b95865a87073b8c906684306c2733df47d37585374824c9caddca89ad0f9b68b",
+  "keys_native_names": [
+    "Basis",
+    "Fcl_ALL_Neutral",
+    "Fcl_ALL_Angry",
+    "Fcl_ALL_Fun",
+    "Fcl_ALL_Joy",
+    "Fcl_ALL_Sorrow",
+    "Fcl_ALL_Surprised",
+    "Fcl_BRW_Angry",
+    "Fcl_BRW_Fun",
+    "Fcl_BRW_Joy",
+    "Fcl_BRW_Sorrow",
+    "Fcl_BRW_Surprised",
+    "Fcl_EYE_Natural",
+    "Fcl_EYE_Angry",
+    "Fcl_EYE_Close",
+    "Fcl_EYE_Close_R",
+    "Fcl_EYE_Close_L",
+    "Fcl_EYE_Fun",
+    "Fcl_EYE_Joy",
+    "Fcl_EYE_Joy_R",
+    "Fcl_EYE_Joy_L",
+    "Fcl_EYE_Sorrow",
+    "Fcl_EYE_Surprised",
+    "Fcl_EYE_Spread",
+    "Fcl_EYE_Iris_Hide",
+    "Fcl_EYE_Highlight_Hide",
+    "Fcl_MTH_Close",
+    "Fcl_MTH_Up",
+    "Fcl_MTH_Down",
+    "Fcl_MTH_Angry",
+    "Fcl_MTH_Small",
+    "Fcl_MTH_Large",
+    "Fcl_MTH_Neutral",
+    "Fcl_MTH_Fun",
+    "Fcl_MTH_Joy",
+    "Fcl_MTH_Sorrow",
+    "Fcl_MTH_Surprised",
+    "Fcl_MTH_SkinFung",
+    "Fcl_MTH_SkinFung_R",
+    "Fcl_MTH_SkinFung_L",
+    "Fcl_MTH_A",
+    "Fcl_MTH_I",
+    "Fcl_MTH_U",
+    "Fcl_MTH_E",
+    "Fcl_MTH_O",
+    "Fcl_HA_Hide",
+    "Fcl_HA_Fung1",
+    "Fcl_HA_Fung1_Low",
+    "Fcl_HA_Fung1_Up",
+    "Fcl_HA_Fung2",
+    "Fcl_HA_Fung2_Low",
+    "Fcl_HA_Fung2_Up",
+    "Fcl_HA_Fung3",
+    "Fcl_HA_Fung3_Up",
+    "Fcl_HA_Fung3_Low",
+    "Fcl_HA_Short",
+    "Fcl_HA_Short_Up",
+    "Fcl_HA_Short_Low"
+  ],
+  "native_active_action_name": "Face (merged).bakedAction",
+  "face_key_positions_digest": {
+    "Basis": "7fdce1c27b3088e354865ea6d1b307226fd318a5ad1b221211592b56cca51ec2",
+    "Fcl_ALL_Neutral": "1efe396b434a686e64b39f45759af1fb773b371206cf1d2062ca89764da10c1b",
+    "Fcl_ALL_Angry": "40959ec6b6139b1b986659d2f68fb37b781870125bad9b84b5db4c48da55807a",
+    "Fcl_ALL_Fun": "529f4d223e00e31c185ff069e168eb42c49a7e4546df12f13d96496ea7cb9760",
+    "Fcl_ALL_Joy": "af88f334c39300b55f28baf2feb38abb594a9f0a629446e721bed201b1059e1e",
+    "Fcl_ALL_Sorrow": "f031cd3702960d5984c2f70e83ea4a3db504c18fdf1da0c7101f5d44e8a221ba",
+    "Fcl_ALL_Surprised": "dc6c8200df5cb7aae639d1d754faae21941db6336a1d605f90bc81efe18ed467",
+    "Fcl_BRW_Angry": "363654fbcd95c47cb459b84387521fc600e1c938570fe7898d3d583d11f2a700",
+    "Fcl_BRW_Fun": "a6dd08895dff651530c87b1c54f38e4c34f7798ce0d2eb36f5c30c1d9f82bebc",
+    "Fcl_BRW_Joy": "3173fb6a9b3015d2bf75532184cf79c4358aeeb35d8fa789079ff084ebc15378",
+    "Fcl_BRW_Sorrow": "9765f87f4cdee0a66e202a2e39fd4e6ea76545f0bc7f33807b45ca319243dc83",
+    "Fcl_BRW_Surprised": "b2a1ef8a2d2d013169baf60481dd1261dce1c6b681bcf493523fdb753165c243",
+    "Fcl_EYE_Natural": "7fdce1c27b3088e354865ea6d1b307226fd318a5ad1b221211592b56cca51ec2",
+    "Fcl_EYE_Angry": "c6f35cecd9202328ace860e7a6e171c14d6e5952db52919a7057d5facf5addd9",
+    "Fcl_EYE_Close": "bcbc9eafef1358102bddba5beafab48bf0d17c6eb5bbc91426f3090391f15161",
+    "Fcl_EYE_Close_R": "419472d7e574fab7036989068885819ac8f3877c66e09315fc158aca60f4d19a",
+    "Fcl_EYE_Close_L": "937e7946c8fe09aa5ddccec410f4213e4ecdee43da93526724d115c758137eb5",
+    "Fcl_EYE_Fun": "0b083f2c0d33a67be79b55a7d8dbb4ad76c68b8e628d30bd76e2ade3f2faa834",
+    "Fcl_EYE_Joy": "b7c0809027a434ba38ba8c2e90f2465181c277bb2591e789f4de8c62af8639d6",
+    "Fcl_EYE_Joy_R": "007634a2f46b7db16a61ba79164cad6d019f579d4a33fcc81940cc14d2a7e010",
+    "Fcl_EYE_Joy_L": "9490e13193d350ba68ed64319db1a6df6e1002f7473c2713dc900898c10a7a48",
+    "Fcl_EYE_Sorrow": "49103f26627ae7b7ac5f4d84bc5bdac18687f96590ac989176406435174648ce",
+    "Fcl_EYE_Surprised": "1bf96a57b17b353ac259fd75bdd60e0ebd976641749e2ce1b7c5f9c8c886a313",
+    "Fcl_EYE_Spread": "599abbf86af65dff98f93d3d9f3b7de32d7e60cbf4031297aca32f1f3816f9ce",
+    "Fcl_EYE_Iris_Hide": "a9559d4fb0ea2691d5ec07fa0a5f6b05debfb92e3731e348e4aac7fdc843f592",
+    "Fcl_EYE_Highlight_Hide": "372e7df8b0c0e340e0be1ba0c0bc0ab1e6c029a330fc693c3b8094b41b00e5fe",
+    "Fcl_MTH_Close": "151daeb342ded080eaff0e9ca43d8b2df26a7d87641c43d344e46cf0da54c220",
+    "Fcl_MTH_Up": "fe9127ffea7341b2f3f8f7839d391b22df0935a887f81518c85bb9f780aa01f9",
+    "Fcl_MTH_Down": "931bd59aebeecd2b54ceb744679517467180c3d91e775ee9a5c1aaa73f404099",
+    "Fcl_MTH_Angry": "f3e7b2f339a1e38a6599e6562b3c7481f4d508256b3935146387b6297b158e8a",
+    "Fcl_MTH_Small": "0fba8c1a981ef512e7221a6399d1d528f87e0b057e5b3c5d3988392bfbc5e424",
+    "Fcl_MTH_Large": "7b27b7ab93518093718984680d68310ceb2d0854bef8783b5d86fe49c804cb51",
+    "Fcl_MTH_Neutral": "1efe396b434a686e64b39f45759af1fb773b371206cf1d2062ca89764da10c1b",
+    "Fcl_MTH_Fun": "6168a49ece76ef8ea2227722c0ae43ee10f9becaaf7f009e40c1a7a77246809c",
+    "Fcl_MTH_Joy": "dfefa012ce32a95f7dbf8de9ee102be2a2c4d1bcd1662df3c46bb3c3ebaa9be6",
+    "Fcl_MTH_Sorrow": "8949bcdf320e04aaec5fa936d0f068895c6adda237f87d91063d61740c29cc21",
+    "Fcl_MTH_Surprised": "9e70871bbbe66ae4860d85e90f9e18166d3f207c402fd67093df740aa5d19c01",
+    "Fcl_MTH_SkinFung": "ca5969076f4be87ea042938b0c2cb2d7d620810a2ef80ad2d2537e295d7a10f2",
+    "Fcl_MTH_SkinFung_R": "347baf694ea1f1230694fea57923082a28e0116e8fb97222cc59c714cac42551",
+    "Fcl_MTH_SkinFung_L": "643a9c3b0b3b8c636f7eb13341ddf21af54bbc19fc20486877f75bad4ec2c5fa",
+    "Fcl_MTH_A": "80c4da6c01c4cc4d3c0999ef3eacfdefb2346b99e2808bcd74d493dc8eb5e25c",
+    "Fcl_MTH_I": "4bfa1283873e422a2ad03f2d4c4e245f497d66051324026f46b378eb588487b8",
+    "Fcl_MTH_U": "9b641398be1fe501bffb6fb14efa55794b6cb9d1b05f1c24965d945537ce21b5",
+    "Fcl_MTH_E": "11222874c62499b4d54627008d09532a244acae2c2e0c18c237034c18b7884a3",
+    "Fcl_MTH_O": "2c4fd5ec922c0159d94ca1a023461d1463f0ed4512a395e1876d48b6e17eadc5",
+    "Fcl_HA_Hide": "0cde2c085d2fcd3723af2fd832c130cf7d9b3844c8771844889b1a6737390294",
+    "Fcl_HA_Fung1": "5f71642b76219ed4176260ab82ef2a4ef334fcfa007821849286f3e6eeb68b4d",
+    "Fcl_HA_Fung1_Low": "5b9bfe51dd21f9496bf84046aff661d929413ae056eaeb13772053cd36a9d92e",
+    "Fcl_HA_Fung1_Up": "c901dd4c3e67f884497ba07940e1fc8dc34eb789b8556257b9f788ab94d9cf8a",
+    "Fcl_HA_Fung2": "26b6f41504273c9e2aef0243c1a1b425790c0b63fbb81abd8028f3a680ee3016",
+    "Fcl_HA_Fung2_Low": "d67f39abc300a00848c4d99ea16163ac083b180f58801d2ab9d7bd72fe969ecb",
+    "Fcl_HA_Fung2_Up": "64b0995b5b07d126566b131a2cda5340c59bdde4f35e8a010ffcbd58ac88a07b",
+    "Fcl_HA_Fung3": "c56f35c2c8d3cf03c3c4172b59ca174ebc395924400337a428805fb0552c4855",
+    "Fcl_HA_Fung3_Up": "6d1b4a3588522b3f7a40429b7201330963e1933d41bb6cd30188d2d058c3fbe0",
+    "Fcl_HA_Fung3_Low": "069bf18c27b96929666a4e9c2732fa450d591c59c38b21f802862d45774affdf",
+    "Fcl_HA_Short": "4f9d3c7fe7bc5cb2c6a16eca0e351e84d7c9eb33f6c33b5280657687756809c4",
+    "Fcl_HA_Short_Up": "ab8144d39fe09ee11c52cf827e7aad05a6811bd37e29da0b0675965daca16173",
+    "Fcl_HA_Short_Low": "9553a97b43e58151d78690b9072998634dccf7b8930de0eae58fad7ed5a62a45"
+  },
+  "face_shape_meta": {
+    "Basis": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_ALL_Neutral": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_ALL_Angry": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_ALL_Fun": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_ALL_Joy": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_ALL_Sorrow": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_ALL_Surprised": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_BRW_Angry": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_BRW_Fun": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_BRW_Joy": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_BRW_Sorrow": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_BRW_Surprised": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_EYE_Natural": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_EYE_Angry": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_EYE_Close": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_EYE_Close_R": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_EYE_Close_L": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_EYE_Fun": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_EYE_Joy": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_EYE_Joy_R": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_EYE_Joy_L": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_EYE_Sorrow": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_EYE_Surprised": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_EYE_Spread": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_EYE_Iris_Hide": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_EYE_Highlight_Hide": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_MTH_Close": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_MTH_Up": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_MTH_Down": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_MTH_Angry": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_MTH_Small": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_MTH_Large": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_MTH_Neutral": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_MTH_Fun": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_MTH_Joy": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_MTH_Sorrow": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_MTH_Surprised": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_MTH_SkinFung": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_MTH_SkinFung_R": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_MTH_SkinFung_L": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_MTH_A": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_MTH_I": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_MTH_U": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_MTH_E": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_MTH_O": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_HA_Hide": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_HA_Fung1": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_HA_Fung1_Low": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_HA_Fung1_Up": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_HA_Fung2": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_HA_Fung2_Low": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_HA_Fung2_Up": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_HA_Fung3": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_HA_Fung3_Up": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_HA_Fung3_Low": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_HA_Short": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_HA_Short_Up": [
+      "Basis",
+      0.0,
+      1.0
+    ],
+    "Fcl_HA_Short_Low": [
+      "Basis",
+      0.0,
+      1.0
+    ]
+  },
+  "objects": {
+    "Armature": {
+      "type": "ARMATURE",
+      "state": "f28eea22103afdb417b4c6c8dbd8b56c898a652aa5ae86a4372bf7f8a30c5432",
+      "bones": "6c4e548447852795e586e8f2ae8b8f1e85148d36be1cc0d4114857daa909b734",
+      "pose_at_frame1": "a13a18d3c3b8af41987aeac02c83a3dcfcb4bd759904c4a7cad9da6fc582eef9",
+      "active_actions_and_nla": "d6ed02918fb6f8825ae61135d3e42b1bf3b4aa6c8d6258bcdc08570c38dc0972"
+    },
+    "Body": {
+      "type": "MESH",
+      "state": "049d430c670bb4c84fd91c3d373110c2ace37ba61b71d0619dd9b1b6d90e3658",
+      "raw_mesh": "ea061d4962c481e9dc931d1ed7810e016c6512757759d2152fb1f3d7774a4c43",
+      "shape_keys": null,
+      "mesh_counts": [
+        4007,
+        6612
+      ],
+      "material_use": "6a5c20bc909773ca3f09e66e2dbe19804bd48b661e8b5115a854f1546c0e706c"
+    },
+    "Face": {
+      "type": "MESH",
+      "state": "c5dab891e4af6bd41cb523635fc5e1efeddde4c71ac8a9d072a4fdbaca355005",
+      "raw_mesh": "95a349cca00e48873250482a4b815740f157136fd5a8242c51793bf9b9c96b7e",
+      "shape_keys": "5c351fb2a0c4307c71d019a5c46dec2e8279c49e250bb8ba7729f4596dbdaa43",
+      "mesh_counts": [
+        4167,
+        7206
+      ],
+      "material_use": "73f4126ae46b2b386cd4ba7a17ca9fe028597c12fee4c5224511e6f51d5bc331"
+    },
+    "Step 2A antique gilt front seam 0": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "3d2bccb03a58fcbb5fbd605d87e08af1edacab66c7dfb4a8ddb8d70cbffd3e3f",
+      "shape_keys": null,
+      "mesh_counts": [
+        72,
+        64
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A antique gilt front seam 94": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "16b09379037c2f788004225730febaa40e5b5162167f43922b878a9cc53f9bf4",
+      "shape_keys": null,
+      "mesh_counts": [
+        72,
+        64
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A brass Oxford shank button 1.104": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "03be3d5feb8f88355dd580d8b99920641bd2c31ffe57996d805119e50658c11b",
+      "shape_keys": null,
+      "mesh_counts": [
+        200,
+        192
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A brass Oxford shank button 1.126": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "5e3c7bd2a585910e30aa7f995a26c58a451ed6b0e1b09ea10b6c2fd62e992e75",
+      "shape_keys": null,
+      "mesh_counts": [
+        200,
+        192
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A brass Oxford shank button 1.15": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "42a5b9a2f092aa1939000b0ff9acd464fb96fcc02e19b28b9921cb3540b14a58",
+      "shape_keys": null,
+      "mesh_counts": [
+        200,
+        192
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A brass Oxford shank button 1.173": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "ba5651c46668000ea98e9f19474da51bee25f3bad75bfbe4ec71070941292d00",
+      "shape_keys": null,
+      "mesh_counts": [
+        200,
+        192
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A brass Oxford shank button 1.195": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "f3ce97a464394e76dcd15a38e5bb51496a3b80b1f8f67f84df304ad37f06844c",
+      "shape_keys": null,
+      "mesh_counts": [
+        200,
+        192
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A brass Oxford shank button 1.216": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "7e5509035e648145fa6f44c8a13a88f9074b0063bc79021ba575807d25feb875",
+      "shape_keys": null,
+      "mesh_counts": [
+        200,
+        192
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A continuous tailored waist facing": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "7a7bfc3d24af9c65eae69932676e1819782898c73ca4ae701cedf3474f510d7c",
+      "shape_keys": null,
+      "mesh_counts": [
+        480,
+        384
+      ],
+      "material_use": "1835e65ae47d6e6b81638e477dd096e73bc2e07724f20e4dbd63bb6e500a7767"
+    },
+    "Step 2A crisp sixteen knife pleats": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "12c33c7bae56fe386735c0b2069d6aa490b3ce26a8459c09b357b0b0d89ef11c",
+      "shape_keys": null,
+      "mesh_counts": [
+        1344,
+        1152
+      ],
+      "material_use": "e4254913a543b921d6c724080b9f1b0e7258446fbd69aff832a9eebf9985a73a"
+    },
+    "Step 2A crisp sixteen knife pleats / navy hull": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "98d255bb210cb7e628b00d151cf302beb23ff4b75fc2da56d2416ff194469559",
+      "shape_keys": null,
+      "mesh_counts": [
+        1344,
+        1152
+      ],
+      "material_use": "d92f280f8871512dec0c68a7d18d6593a6073c79c71caa2c4890dfcfafc0ace3"
+    },
+    "Step 2A exposed neck, hands and legs warm hull": {
+      "type": "MESH",
+      "state": "049d430c670bb4c84fd91c3d373110c2ace37ba61b71d0619dd9b1b6d90e3658",
+      "raw_mesh": "d13291940acb78cbdcd8287d7d6a1d68b3282f1f9e1dc5d77d8905bd9432bfd6",
+      "shape_keys": null,
+      "mesh_counts": [
+        2046,
+        3010
+      ],
+      "material_use": "104313ca91e1bb91b6cd5e5d26418a31cef30ffb8c941216cecbe5e217e8f1d0"
+    },
+    "Step 2A fitted gilt jacket hem": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "b790803610626aaf5cf241110bcbef9bb92b0c9a2a9edf45c4495c87bbe45faa",
+      "shape_keys": null,
+      "mesh_counts": [
+        760,
+        752
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A fitted right gilt five-ray star": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "806012ddb493165d38aef29fb2eb351b9e53d5c67daac7c89e61fbaf5e117cff",
+      "shape_keys": null,
+      "mesh_counts": [
+        10,
+        1
+      ],
+      "material_use": "48d5b0c3fadb9cf68bf271603b832a0ce93f841bd42998a17bad3a56662beb6c"
+    },
+    "Step 2A fitted short academy jacket": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "cf9744440e90edae51dd856776ac5df22cf97d6f3a8dc1bf8c4b6b9d9087f600",
+      "shape_keys": null,
+      "mesh_counts": [
+        855,
+        752
+      ],
+      "material_use": "e4254913a543b921d6c724080b9f1b0e7258446fbd69aff832a9eebf9985a73a"
+    },
+    "Step 2A fitted short academy jacket / navy hull": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "3f478baccd72bd54dcab6a41da7ea1fae1f18b282e5cef93ce7ea3511234e0c9",
+      "shape_keys": null,
+      "mesh_counts": [
+        779,
+        676
+      ],
+      "material_use": "d92f280f8871512dec0c68a7d18d6593a6073c79c71caa2c4890dfcfafc0ace3"
+    },
+    "Step 2A folded high lapel -1": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "0e8544a081cde1cf0d1a9a9c0a69b6c8d60a1b3a1b97576c9688755df0ba02dd",
+      "shape_keys": null,
+      "mesh_counts": [
+        8,
+        7
+      ],
+      "material_use": "ec05171d0f09ba3052a5c66d27b9c1ca035d5a2843e7313a9b42c2ba00f95bb5"
+    },
+    "Step 2A folded high lapel 1": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "5a3b76fa06bb754eb49f763a9796e4825002a5b3cc6f432e50ae03fb0c5b2284",
+      "shape_keys": null,
+      "mesh_counts": [
+        8,
+        7
+      ],
+      "material_use": "ec05171d0f09ba3052a5c66d27b9c1ca035d5a2843e7313a9b42c2ba00f95bb5"
+    },
+    "Step 2A folded sapphire silk bow loop -1": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "2a4b3902e9f314f87d0062109b327219311cb9371d52fccc4d72d11297e4acfc",
+      "shape_keys": null,
+      "mesh_counts": [
+        486,
+        468
+      ],
+      "material_use": "3deeeeda728491269cbdf7272db1659a430e3b691de73b6d60bc3ce961c14992"
+    },
+    "Step 2A folded sapphire silk bow loop 1": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "8ddaec2a737c50ec132b3ffdfe1cb31ec19f2f8b104c8f576d0f5cee8b013b6c",
+      "shape_keys": null,
+      "mesh_counts": [
+        486,
+        468
+      ],
+      "material_use": "3deeeeda728491269cbdf7272db1659a430e3b691de73b6d60bc3ce961c14992"
+    },
+    "Step 2A front garter connects the stocking": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "a6f37c7ef2373d8aa2b55f6d11eb7e905f3ec511b1dcde5b3075825f8d1ccd88",
+      "shape_keys": null,
+      "mesh_counts": [
+        20,
+        9
+      ],
+      "material_use": "dde947bfdfab374b4fb4f022dc0ecbdb98579708be61752863b8bae9f523ddde"
+    },
+    "Step 2A gilt lapel piping -1": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "040e86467ce154ed790aa2b8e22f80bd2d1d632497e73c8fab4e545cae897277",
+      "shape_keys": null,
+      "mesh_counts": [
+        40,
+        32
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A gilt lapel piping 1": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "92a0559990cb4e18f22a9f6f31115d9dd896bad02851a9de2375634f74635c9e",
+      "shape_keys": null,
+      "mesh_counts": [
+        40,
+        32
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A gold neck ribbon border -1": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "ad50e7906a26950f3548805fe8365b8a31ee4b43386a2ca3679c656a4fc21c58",
+      "shape_keys": null,
+      "mesh_counts": [
+        24,
+        16
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A gold neck ribbon border 1": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "12880ab2748f55c10e309ff8bed6ef01d23c61aebfd026627f300b49ec6bcb58",
+      "shape_keys": null,
+      "mesh_counts": [
+        24,
+        16
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A hugged right garter belt": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "f62d1f96debd64107e11ab9e15f232702f75fd0ef44c848d1b98e17d3060c558",
+      "shape_keys": null,
+      "mesh_counts": [
+        176,
+        88
+      ],
+      "material_use": "3deeeeda728491269cbdf7272db1659a430e3b691de73b6d60bc3ce961c14992"
+    },
+    "Step 2A internal high waist belt": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "35d9f32a067809e467095fcc971628d5ae9561e7cd7c74a3e8974bdb54731b48",
+      "shape_keys": null,
+      "mesh_counts": [
+        192,
+        96
+      ],
+      "material_use": "f61601e7219a47c40e938e0de4bf4cbb879570498ddcd2a04b0b82a2096ae8bd"
+    },
+    "Step 2A inward tucked Oxford blouse": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "e2a905cb86e603981f909d2d1288ff7d6a0268f3c63ef6864415007b6141c953",
+      "shape_keys": null,
+      "mesh_counts": [
+        72,
+        56
+      ],
+      "material_use": "963aca95ff13db32408a295871b3c8a4b617775951b5a99963e41883d7bffc03"
+    },
+    "Step 2A narrow gold stocking band L": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "a39a4e250fc0410d24c8e3c4d73d17f02ab7f5c38e72f6e6d8de85205bf5d389",
+      "shape_keys": null,
+      "mesh_counts": [
+        648,
+        640
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A narrow gold stocking band R": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "0ac803052d8b00f46d2bdfeb6673aa78947b12dd89b6c1fccaf2570a5bb067e2",
+      "shape_keys": null,
+      "mesh_counts": [
+        648,
+        640
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A paired gold neck stars": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "5b14802f0c07a4e71e47007365ad48f94ebaf547d385a341d686cb19617a450e",
+      "shape_keys": null,
+      "mesh_counts": [
+        8,
+        1
+      ],
+      "material_use": "48d5b0c3fadb9cf68bf271603b832a0ce93f841bd42998a17bad3a56662beb6c"
+    },
+    "Step 2A paired gold neck stars.001": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "33ca6f64d86c64351de3a491a6e54a48789dba394abcb93c629756720e195205",
+      "shape_keys": null,
+      "mesh_counts": [
+        8,
+        1
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A second skin over-knee L": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "816198d52cc338c5df6b1c210add0dfb08f37e3a3b242aa0bb7edac1e85c091c",
+      "shape_keys": null,
+      "mesh_counts": [
+        2240,
+        2176
+      ],
+      "material_use": "f047c511131efbd02ce4daf70d57ed065c85597cb99034e9bec6424ff6f297c2"
+    },
+    "Step 2A second skin over-knee L / navy hull": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "e53ed3729e0eaceffc1627fdca5f8976fbf40343cc2f83061b9d858b6d1de885",
+      "shape_keys": null,
+      "mesh_counts": [
+        2240,
+        2176
+      ],
+      "material_use": "d92f280f8871512dec0c68a7d18d6593a6073c79c71caa2c4890dfcfafc0ace3"
+    },
+    "Step 2A second skin over-knee R": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "ee61059ca778932faa96f90b2b292b206861da60ff3cd1273b0290776c0b53b5",
+      "shape_keys": null,
+      "mesh_counts": [
+        2240,
+        2176
+      ],
+      "material_use": "f047c511131efbd02ce4daf70d57ed065c85597cb99034e9bec6424ff6f297c2"
+    },
+    "Step 2A second skin over-knee R / navy hull": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "e15be11341a2987afd089c07dedc53d9aa82b3dd671455e680efe3906553891f",
+      "shape_keys": null,
+      "mesh_counts": [
+        2240,
+        2176
+      ],
+      "material_use": "d92f280f8871512dec0c68a7d18d6593a6073c79c71caa2c4890dfcfafc0ace3"
+    },
+    "Step 2A slim continuous sleeve L": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "d4b9353d7fe56b517225751b48b6552c6be212fe46549e8a412e7a970a0358a1",
+      "shape_keys": null,
+      "mesh_counts": [
+        720,
+        660
+      ],
+      "material_use": "e4254913a543b921d6c724080b9f1b0e7258446fbd69aff832a9eebf9985a73a"
+    },
+    "Step 2A slim continuous sleeve L / navy hull": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "e950703939a60e98affa9307cf25fd17ca166a2eb844f94c515982296f3febbe",
+      "shape_keys": null,
+      "mesh_counts": [
+        720,
+        660
+      ],
+      "material_use": "d92f280f8871512dec0c68a7d18d6593a6073c79c71caa2c4890dfcfafc0ace3"
+    },
+    "Step 2A slim continuous sleeve R": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "83f82b8979df2f5704a94d3e195ebb48e920a3db7a5e2beb8946f05ffd3c2186",
+      "shape_keys": null,
+      "mesh_counts": [
+        720,
+        660
+      ],
+      "material_use": "e4254913a543b921d6c724080b9f1b0e7258446fbd69aff832a9eebf9985a73a"
+    },
+    "Step 2A slim continuous sleeve R / navy hull": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "4e8eef522c23a1f82b66e649ea09d43574ccde2a8e3bc7bbdbc21901a99c3a9b",
+      "shape_keys": null,
+      "mesh_counts": [
+        720,
+        660
+      ],
+      "material_use": "d92f280f8871512dec0c68a7d18d6593a6073c79c71caa2c4890dfcfafc0ace3"
+    },
+    "Step 2A softly scalloped ivory underskirt": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "1bd8c03e4b9e560a5eeeff4768ca04d4070f8358f30e024ec62da36517291cb3",
+      "shape_keys": null,
+      "mesh_counts": [
+        384,
+        192
+      ],
+      "material_use": "35c50751cd011664892757de88df02e06db48d630f0b0c8f69cff41ed153dd17"
+    },
+    "Step 2A solid gilt astronomical brooch orbit 0": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "f8cfc642e674456657e55583cd793f1e42efa72747fe945818b7681bfe86c07c",
+      "shape_keys": null,
+      "mesh_counts": [
+        520,
+        512
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A solid gilt astronomical brooch orbit 1": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "e324f9d76f872840f251166f279b7c7dcb2bd746a708f1465ee3edcb6010b92f",
+      "shape_keys": null,
+      "mesh_counts": [
+        520,
+        512
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A solid gilt astronomical brooch orbit 2": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "fab34386c51192915e0f87bc3192cf6f6b253d5b6da8d593ebe1a11f0f41d4a5",
+      "shape_keys": null,
+      "mesh_counts": [
+        520,
+        512
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A split-gold skirt rail 0.714": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "20458bd48b6f4db75fd5525ddfc505de6fb20235d00e60fc08fd449352ddb40c",
+      "shape_keys": null,
+      "mesh_counts": [
+        1544,
+        1536
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A split-gold skirt rail 0.729": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "2988fa0aca50ebd3794efebd8df304920506aee59afa2a54ee8e7f27d075885b",
+      "shape_keys": null,
+      "mesh_counts": [
+        1544,
+        1536
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A swallowtail neck ribbon -1": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "276dced4c682382896c99be597872a6d2961b304ae6256bc99bb6e3185476447",
+      "shape_keys": null,
+      "mesh_counts": [
+        5,
+        1
+      ],
+      "material_use": "dde947bfdfab374b4fb4f022dc0ecbdb98579708be61752863b8bae9f523ddde"
+    },
+    "Step 2A swallowtail neck ribbon 1": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "febbf7c2a10fa302d820857d1418fb6a151f588ad434f804c1482f55f3f68bf4",
+      "shape_keys": null,
+      "mesh_counts": [
+        5,
+        1
+      ],
+      "material_use": "dde947bfdfab374b4fb4f022dc0ecbdb98579708be61752863b8bae9f523ddde"
+    },
+    "Step 2A tapered double-gilt cuff L 0.938": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "533e77ac58b8d14d611bfccd744eefefd963212ebd9378e128e803205b5d841f",
+      "shape_keys": null,
+      "mesh_counts": [
+        392,
+        384
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A tapered double-gilt cuff L 0.976": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "9ea3c0cbb1a4b2cd39d93120ced7ad7652075527a405920ef05066790ec4a5c0",
+      "shape_keys": null,
+      "mesh_counts": [
+        392,
+        384
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A tapered double-gilt cuff R 0.938": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "e0c516572aec38633b0ce08163b0190a54a91a7fd5510fb76672299ee37e98d0",
+      "shape_keys": null,
+      "mesh_counts": [
+        392,
+        384
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A tapered double-gilt cuff R 0.976": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "b7ba026ba63f61f096993af9f5a92c961e48415bd09ebe6a7f4b04cfe458676a",
+      "shape_keys": null,
+      "mesh_counts": [
+        392,
+        384
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "Step 2A white raised neck stand": {
+      "type": "MESH",
+      "state": "73a1c942e8b3dd5071828057bc28425e1fc6bf7003e22652f036ebce9bcebcd4",
+      "raw_mesh": "6d950bc9bd014f4ca0cd5521088f36d0bd184c1d3b04a00ccd35271f69cdce76",
+      "shape_keys": null,
+      "mesh_counts": [
+        288,
+        216
+      ],
+      "material_use": "35c50751cd011664892757de88df02e06db48d630f0b0c8f69cff41ed153dd17"
+    },
+    "V5 closed shoulder gusset L": {
+      "type": "MESH",
+      "state": "3645e018d2f872bf2ecbbdeffc2c178e66cb01254b5b4e1d841ba85440955c4d",
+      "raw_mesh": "41aa339e171d6921cd6693765edec7d10206c4a62ce97f97b8a0971affce64f7",
+      "shape_keys": null,
+      "mesh_counts": [
+        336,
+        280
+      ],
+      "material_use": "611868e753687c5ecdb868fe0e90586b759208cfe377ce86b9fb97d16815e02d"
+    },
+    "V5 closed shoulder gusset R": {
+      "type": "MESH",
+      "state": "3645e018d2f872bf2ecbbdeffc2c178e66cb01254b5b4e1d841ba85440955c4d",
+      "raw_mesh": "c3654479518419c5ef414231490337ac02ec0cb58d9a189973c117b099a107ab",
+      "shape_keys": null,
+      "mesh_counts": [
+        336,
+        280
+      ],
+      "material_use": "611868e753687c5ecdb868fe0e90586b759208cfe377ce86b9fb97d16815e02d"
+    },
+    "V5 crescent fitted mount": {
+      "type": "MESH",
+      "state": "a4f7aaf0edcc0a94a010fdaff3480dd6eb3cd3bc4f6b7df7efda6ec1b671f5f3",
+      "raw_mesh": "c36e642e57d4c2c974de7e473693e24f7905a1f293ce285eb3a2450b606ba4b7",
+      "shape_keys": null,
+      "mesh_counts": [
+        430,
+        422
+      ],
+      "material_use": "1fd7c92b142ae1496b747535d6b68f089ce9d334864280480e285cd296d36d78"
+    },
+    "V5 crescent fitted mount / cold contour": {
+      "type": "MESH",
+      "state": "a4f7aaf0edcc0a94a010fdaff3480dd6eb3cd3bc4f6b7df7efda6ec1b671f5f3",
+      "raw_mesh": "c6f78abd023afb720e4fc2bd054166e7deabdca08e4c38b7208d1f88a9c4c417",
+      "shape_keys": null,
+      "mesh_counts": [
+        430,
+        422
+      ],
+      "material_use": "e3fe6c2b2fdeb31860cb48751ab5ae496ec9e0f3562683c0515df5c35aba8179"
+    },
+    "V5 faceted sapphire with solid gilt seat": {
+      "type": "MESH",
+      "state": "a9787ff1130940a66e2834c96f8eb23e51cbe1ae29d8bd2767f6f12261b7a632",
+      "raw_mesh": "5c60173d7ae7190ea66a530f1b077cfeded830ce61282fc7c50448d165e4e024",
+      "shape_keys": null,
+      "mesh_counts": [
+        25,
+        25
+      ],
+      "material_use": "41eaa76888ce2caad1472a2682a1d4eb1c460d3e9c1343bbcae4161205e9dc90"
+    },
+    "V5 ivory collar warm seam": {
+      "type": "MESH",
+      "state": "a86a342af6fa8c70c887455d416a3e6234cded3dede88204808a9e8ccf564a23",
+      "raw_mesh": "1480caab0674fd8457d7d4ab19517c26c4a27cbfec1fde6ff0e099ab5ecd7cce",
+      "shape_keys": null,
+      "mesh_counts": [
+        576,
+        576
+      ],
+      "material_use": "f6e1b57d648cf5b1c82f1313d14fad5598281143edf197dc4ab61047440eb6dc"
+    },
+    "V5 relief-beveled gilt crescent": {
+      "type": "MESH",
+      "state": "408730305384b3afc4ce54704bc21575435d6b193763a45c8cf95cd868672ecc",
+      "raw_mesh": "b881e5afef295f8b367f31f6407add074802a416eb28169f70b53490e0433d8a",
+      "shape_keys": null,
+      "mesh_counts": [
+        172,
+        88
+      ],
+      "material_use": "54593a441b2f7cca8931866c654350edcbddb53d05e06d4b05744379d22151bf"
+    },
+    "V5 satin bow centre folded knot": {
+      "type": "MESH",
+      "state": "a4f7aaf0edcc0a94a010fdaff3480dd6eb3cd3bc4f6b7df7efda6ec1b671f5f3",
+      "raw_mesh": "d404587903b1a79c4a532290b85698af8ec114eae25863d81078751ada62f9fd",
+      "shape_keys": null,
+      "mesh_counts": [
+        430,
+        422
+      ],
+      "material_use": "ca8ca04f2d56b55a08a55b91e27007d3bfd5de4d6d98b83eb0474b558ac435e7"
+    },
+    "V5 satin bow centre folded knot / cold contour": {
+      "type": "MESH",
+      "state": "a4f7aaf0edcc0a94a010fdaff3480dd6eb3cd3bc4f6b7df7efda6ec1b671f5f3",
+      "raw_mesh": "b41881415143c4b1e3b959aec70e924addabcaa2002779ff4f54e425ee87b463",
+      "shape_keys": null,
+      "mesh_counts": [
+        430,
+        422
+      ],
+      "material_use": "e3fe6c2b2fdeb31860cb48751ab5ae496ec9e0f3562683c0515df5c35aba8179"
+    },
+    "V5 satin bow loop -1": {
+      "type": "MESH",
+      "state": "a4f7aaf0edcc0a94a010fdaff3480dd6eb3cd3bc4f6b7df7efda6ec1b671f5f3",
+      "raw_mesh": "d6995b968a916208fd76af7bb7a3611bb9928b3de6a8471e0e3b9d96b9f54775",
+      "shape_keys": null,
+      "mesh_counts": [
+        560,
+        546
+      ],
+      "material_use": "ca8ca04f2d56b55a08a55b91e27007d3bfd5de4d6d98b83eb0474b558ac435e7"
+    },
+    "V5 satin bow loop 1": {
+      "type": "MESH",
+      "state": "a4f7aaf0edcc0a94a010fdaff3480dd6eb3cd3bc4f6b7df7efda6ec1b671f5f3",
+      "raw_mesh": "613eabd572ca139600822f93aecaff73ba92e497327e85b7d665a68a1a5df11d",
+      "shape_keys": null,
+      "mesh_counts": [
+        560,
+        546
+      ],
+      "material_use": "ca8ca04f2d56b55a08a55b91e27007d3bfd5de4d6d98b83eb0474b558ac435e7"
+    },
+    "V5 satin bow loop outline -1": {
+      "type": "MESH",
+      "state": "a4f7aaf0edcc0a94a010fdaff3480dd6eb3cd3bc4f6b7df7efda6ec1b671f5f3",
+      "raw_mesh": "f7181892c42b9c636ddf37477ca6fd33cbf6881680dd8f15cfce12730b11fa1c",
+      "shape_keys": null,
+      "mesh_counts": [
+        560,
+        546
+      ],
+      "material_use": "24b933ea4450542a347a25a49d16f022b5abae48180bd7638273fc73d1724186"
+    },
+    "V5 satin bow loop outline 1": {
+      "type": "MESH",
+      "state": "a4f7aaf0edcc0a94a010fdaff3480dd6eb3cd3bc4f6b7df7efda6ec1b671f5f3",
+      "raw_mesh": "618567ce68e233106d6e1a43c41900255c0443be8a7e0562a9c15e300ddc3ede",
+      "shape_keys": null,
+      "mesh_counts": [
+        560,
+        546
+      ],
+      "material_use": "24b933ea4450542a347a25a49d16f022b5abae48180bd7638273fc73d1724186"
+    },
+    "V5 silk bow ribbon A": {
+      "type": "MESH",
+      "state": "a4f7aaf0edcc0a94a010fdaff3480dd6eb3cd3bc4f6b7df7efda6ec1b671f5f3",
+      "raw_mesh": "bf94fa5803a54715b1b18c90f668a0c751519de18a1366e7f7d0547bb98992f2",
+      "shape_keys": null,
+      "mesh_counts": [
+        430,
+        422
+      ],
+      "material_use": "ca8ca04f2d56b55a08a55b91e27007d3bfd5de4d6d98b83eb0474b558ac435e7"
+    },
+    "V5 silk bow ribbon A / cold contour": {
+      "type": "MESH",
+      "state": "a4f7aaf0edcc0a94a010fdaff3480dd6eb3cd3bc4f6b7df7efda6ec1b671f5f3",
+      "raw_mesh": "12de794239d9d8eb52a4b966655f3b56fb6a37124a2e968731c62fb2b933ab1b",
+      "shape_keys": null,
+      "mesh_counts": [
+        430,
+        422
+      ],
+      "material_use": "e3fe6c2b2fdeb31860cb48751ab5ae496ec9e0f3562683c0515df5c35aba8179"
+    },
+    "V5 silk bow ribbon B": {
+      "type": "MESH",
+      "state": "a4f7aaf0edcc0a94a010fdaff3480dd6eb3cd3bc4f6b7df7efda6ec1b671f5f3",
+      "raw_mesh": "eeb0ee50783745e616305ec1b94f007e3efee55ef3d3c4a077f5bc43a26d1fbf",
+      "shape_keys": null,
+      "mesh_counts": [
+        430,
+        422
+      ],
+      "material_use": "ca8ca04f2d56b55a08a55b91e27007d3bfd5de4d6d98b83eb0474b558ac435e7"
+    },
+    "V5 silk bow ribbon B / cold contour": {
+      "type": "MESH",
+      "state": "a4f7aaf0edcc0a94a010fdaff3480dd6eb3cd3bc4f6b7df7efda6ec1b671f5f3",
+      "raw_mesh": "4a2661efc92b68e5caef1ec88d06e1c3cc880bf814e14465ea97f0aad5010c47",
+      "shape_keys": null,
+      "mesh_counts": [
+        430,
+        422
+      ],
+      "material_use": "e3fe6c2b2fdeb31860cb48751ab5ae496ec9e0f3562683c0515df5c35aba8179"
+    },
+    "V5 twin polished clip 0": {
+      "type": "MESH",
+      "state": "a9787ff1130940a66e2834c96f8eb23e51cbe1ae29d8bd2767f6f12261b7a632",
+      "raw_mesh": "9d90b6cfb3d47e279f23b278aaacd0912f0f44bdbacf607504f2f7cd71c29ba1",
+      "shape_keys": null,
+      "mesh_counts": [
+        8,
+        6
+      ],
+      "material_use": "677c8e2c5402ba88f4769fd75057730840849dafe1e23ba0c7ea60e88ead40c3"
+    },
+    "V5 twin polished clip 1": {
+      "type": "MESH",
+      "state": "a9787ff1130940a66e2834c96f8eb23e51cbe1ae29d8bd2767f6f12261b7a632",
+      "raw_mesh": "a9f6155c9b316ff3e4a4930de63c09bbe0b12acbdd44b2c0264e3a6563a1d4ab",
+      "shape_keys": null,
+      "mesh_counts": [
+        8,
+        6
+      ],
+      "material_use": "677c8e2c5402ba88f4769fd75057730840849dafe1e23ba0c7ea60e88ead40c3"
+    },
+    "V5 warm lower face silhouette": {
+      "type": "MESH",
+      "state": "a9787ff1130940a66e2834c96f8eb23e51cbe1ae29d8bd2767f6f12261b7a632",
+      "raw_mesh": "ec32d22b57c4cafb8e03d9c14a39e256ac166bb38ce192ce67b00e8c87cd4dac",
+      "shape_keys": null,
+      "mesh_counts": [
+        2068,
+        3826
+      ],
+      "material_use": "3661919048031012a12130634fbd22e7fcd9ef93a1f77dc305c5c9d6654f3684"
+    },
+    "V6 Crown | fitted directional scalp with ear coverage": {
+      "type": "MESH",
+      "state": "c908d638c6b79f32a4641e388c12e190e2a57bb7a84d7213acbfc02af9332307",
+      "raw_mesh": "e42d742e13a38ebf4ff0645b0ce29f78a187de3c12872f4beb58e1e2ea29cf7d",
+      "shape_keys": null,
+      "mesh_counts": [
+        3122,
+        3240
+      ],
+      "material_use": "338aa431095ab67a28ac5b0259ddc84407e08a75fce08826576d2ba407144adc"
+    },
+    "V6 Gate2 Mary Jane L | fixed gilt tongue": {
+      "type": "MESH",
+      "state": "d2e212e64e14d841836986719bc62894d161c46dedc6dfb6ee8ee6bfe5484b57",
+      "raw_mesh": "030df0a1485609396545944e319b6dc3b831d56e68862038e10a6c2e7f98ac97",
+      "shape_keys": null,
+      "mesh_counts": [
+        8,
+        6
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "V6 Gate2 Mary Jane L | open miniature gilt buckle": {
+      "type": "MESH",
+      "state": "d2e212e64e14d841836986719bc62894d161c46dedc6dfb6ee8ee6bfe5484b57",
+      "raw_mesh": "bf18a25c2e604a08a03ce68515e3afb8df58ea9d78ff816404fd734467468fda",
+      "shape_keys": null,
+      "mesh_counts": [
+        192,
+        192
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "V6 Gate2 Mary Jane L | raised instep strap": {
+      "type": "MESH",
+      "state": "58deabb44c113e6de5fa8cbfa19766842c60a952572ddc26fa9223b4bea904b8",
+      "raw_mesh": "835680925f35e003eaf099fa424d85cf78685ab8ae13232971df7efae676723a",
+      "shape_keys": null,
+      "mesh_counts": [
+        124,
+        122
+      ],
+      "material_use": "8eb8bfd9b74787735034a50172af094adde12c6637432e67935cf5acbbc92903"
+    },
+    "V6 Gate2 Mary Jane L | rounded open-throat patent vamp": {
+      "type": "MESH",
+      "state": "58deabb44c113e6de5fa8cbfa19766842c60a952572ddc26fa9223b4bea904b8",
+      "raw_mesh": "d11d0118da2789db21163a9e301c2ed5f3c00c07c40423477042525aa905eba7",
+      "shape_keys": null,
+      "mesh_counts": [
+        1344,
+        1344
+      ],
+      "material_use": "8eb8bfd9b74787735034a50172af094adde12c6637432e67935cf5acbbc92903"
+    },
+    "V6 Gate2 Mary Jane L | separate beveled 25mm low block heel": {
+      "type": "MESH",
+      "state": "58deabb44c113e6de5fa8cbfa19766842c60a952572ddc26fa9223b4bea904b8",
+      "raw_mesh": "ff427fd5306b2e9b9aaa0a48c05ebca03f2db09696fdf9b888c7db61cfa7e25c",
+      "shape_keys": null,
+      "mesh_counts": [
+        320,
+        258
+      ],
+      "material_use": "57eed95145bfcb2429ea5c066f10c9da300e144a545a498c6cddba2d41210d33"
+    },
+    "V6 Gate2 Mary Jane L | side saddle gold rivet": {
+      "type": "MESH",
+      "state": "d2e212e64e14d841836986719bc62894d161c46dedc6dfb6ee8ee6bfe5484b57",
+      "raw_mesh": "9b225282c273a4aadf183808ca52591cf882bb69e2cf7c86bb8809ef6d3704c6",
+      "shape_keys": null,
+      "mesh_counts": [
+        8,
+        6
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "V6 Gate2 Mary Jane L | welt with real arch bridge": {
+      "type": "MESH",
+      "state": "58deabb44c113e6de5fa8cbfa19766842c60a952572ddc26fa9223b4bea904b8",
+      "raw_mesh": "98b70a49452aa2f318fdd75a8a8409587857116a14e6ad7387e9b7198894c06d",
+      "shape_keys": null,
+      "mesh_counts": [
+        504,
+        422
+      ],
+      "material_use": "57eed95145bfcb2429ea5c066f10c9da300e144a545a498c6cddba2d41210d33"
+    },
+    "V6 Gate2 Mary Jane R | fixed gilt tongue": {
+      "type": "MESH",
+      "state": "d2e212e64e14d841836986719bc62894d161c46dedc6dfb6ee8ee6bfe5484b57",
+      "raw_mesh": "56001a87d62af57f2695a4aba95b4c24a2fe5a1e349f65e4e74e84a346030bef",
+      "shape_keys": null,
+      "mesh_counts": [
+        8,
+        6
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "V6 Gate2 Mary Jane R | open miniature gilt buckle": {
+      "type": "MESH",
+      "state": "d2e212e64e14d841836986719bc62894d161c46dedc6dfb6ee8ee6bfe5484b57",
+      "raw_mesh": "86bd0a16ffca2ba5f7575bbd419e6cc288b7bac0b03b8eaf21f64ba228515e45",
+      "shape_keys": null,
+      "mesh_counts": [
+        192,
+        192
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "V6 Gate2 Mary Jane R | raised instep strap": {
+      "type": "MESH",
+      "state": "58deabb44c113e6de5fa8cbfa19766842c60a952572ddc26fa9223b4bea904b8",
+      "raw_mesh": "5fb8bc2d865c964f65f6e4abbf3d142ef5e220f6e04ecee2e897b84541328b76",
+      "shape_keys": null,
+      "mesh_counts": [
+        124,
+        122
+      ],
+      "material_use": "8eb8bfd9b74787735034a50172af094adde12c6637432e67935cf5acbbc92903"
+    },
+    "V6 Gate2 Mary Jane R | rounded open-throat patent vamp": {
+      "type": "MESH",
+      "state": "58deabb44c113e6de5fa8cbfa19766842c60a952572ddc26fa9223b4bea904b8",
+      "raw_mesh": "c26dba71a889fa061ead1ebb3f38f4c29ed3dbe3625a0205dd6bf38ef6d8ba4b",
+      "shape_keys": null,
+      "mesh_counts": [
+        1344,
+        1344
+      ],
+      "material_use": "8eb8bfd9b74787735034a50172af094adde12c6637432e67935cf5acbbc92903"
+    },
+    "V6 Gate2 Mary Jane R | separate beveled 25mm low block heel": {
+      "type": "MESH",
+      "state": "58deabb44c113e6de5fa8cbfa19766842c60a952572ddc26fa9223b4bea904b8",
+      "raw_mesh": "6ff00730a144831c4582cef848333ff828b155af66e70fbfd06aaf39355eecad",
+      "shape_keys": null,
+      "mesh_counts": [
+        320,
+        258
+      ],
+      "material_use": "57eed95145bfcb2429ea5c066f10c9da300e144a545a498c6cddba2d41210d33"
+    },
+    "V6 Gate2 Mary Jane R | side saddle gold rivet": {
+      "type": "MESH",
+      "state": "d2e212e64e14d841836986719bc62894d161c46dedc6dfb6ee8ee6bfe5484b57",
+      "raw_mesh": "c24082e25e380318c28d82b27a1d4eec8982c835d39ab0155a0570246174033d",
+      "shape_keys": null,
+      "mesh_counts": [
+        8,
+        6
+      ],
+      "material_use": "fb6d12209f7c20918015cd0c5705c0ba3dc5785a4238b6ad4f5372ca7b49c2c7"
+    },
+    "V6 Gate2 Mary Jane R | welt with real arch bridge": {
+      "type": "MESH",
+      "state": "58deabb44c113e6de5fa8cbfa19766842c60a952572ddc26fa9223b4bea904b8",
+      "raw_mesh": "f90331a5e0af1a1cd9970cdd7616e744d464544cc5556362c8d50cea14a76e48",
+      "shape_keys": null,
+      "mesh_counts": [
+        504,
+        422
+      ],
+      "material_use": "57eed95145bfcb2429ea5c066f10c9da300e144a545a498c6cddba2d41210d33"
+    },
+    "V6 I | deep cool underwash 1": {
+      "type": "MESH",
+      "state": "8d9a5732c538fd18bb7080a9b0875af09b6c098ddf2a55bc6353db4248c56485",
+      "raw_mesh": "54dfc1c824e431b2df7a2a2423170fc7ca27f6b6fbd3080dcd74eb8dd27ab062",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "338aa431095ab67a28ac5b0259ddc84407e08a75fce08826576d2ba407144adc"
+    },
+    "V6 I | deep cool underwash 2": {
+      "type": "MESH",
+      "state": "ba37300f744c0dc60d1f179129742f012f07c5bc8f9688a665ea24ea03d2adf6",
+      "raw_mesh": "eae37a803a29ef06e9f5c9902625129ba6bb4c483d6b4a0b9a6377496a4c7064",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "338aa431095ab67a28ac5b0259ddc84407e08a75fce08826576d2ba407144adc"
+    },
+    "V6 I | deep cool underwash 3": {
+      "type": "MESH",
+      "state": "8645b2882b24f02671cfbf4e984e0be64ab7a286e594ce7376fa9f42ce1f0cf0",
+      "raw_mesh": "18788c90ac2129fe48fe988cd9ab272f256620e4f95367ea37c17d98fec60e1b",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "338aa431095ab67a28ac5b0259ddc84407e08a75fce08826576d2ba407144adc"
+    },
+    "V6 I | deep cool underwash 4": {
+      "type": "MESH",
+      "state": "ba37300f744c0dc60d1f179129742f012f07c5bc8f9688a665ea24ea03d2adf6",
+      "raw_mesh": "c2ffbc248379f8a5c00feb2751171ad7a1dc5f49dd322db096580cda0d06ef26",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "338aa431095ab67a28ac5b0259ddc84407e08a75fce08826576d2ba407144adc"
+    },
+    "V6 I | deep cool underwash 5": {
+      "type": "MESH",
+      "state": "8d9a5732c538fd18bb7080a9b0875af09b6c098ddf2a55bc6353db4248c56485",
+      "raw_mesh": "0706f481bdff44ddeccf5693d31882072a32897e915bd4b308c6a4c84d784cf0",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "338aa431095ab67a28ac5b0259ddc84407e08a75fce08826576d2ba407144adc"
+    },
+    "V6 II | close left pinna wisp 1": {
+      "type": "MESH",
+      "state": "7a0446bdd05504417c8307321af7d2e41177c4fc3d815f91338482e46359a7de",
+      "raw_mesh": "6deb34b4c088a8159c14261d03b7f020f22d7975939aa3f90b7bc7dfcae7a01f",
+      "shape_keys": null,
+      "mesh_counts": [
+        513,
+        513
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 II | close left pinna wisp 2": {
+      "type": "MESH",
+      "state": "86fbf1a0b82cf86976c193825bebdb1c108e149399680b1e69b01b3812c0bf1e",
+      "raw_mesh": "fd59f6dd9bb5d840c3b160b052582ee8f6a0d7dd3588bf4ad8611a5db66f0664",
+      "shape_keys": null,
+      "mesh_counts": [
+        513,
+        513
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 II | fringe petal 01": {
+      "type": "MESH",
+      "state": "66dea69426c09b3992672f09ffe796b6f338062e0308638c420fb5d59ec34d00",
+      "raw_mesh": "f5db9bf7dd52e230d34dc4317e0f28538ade0b5f5ce8c082c0a91ba593f5fb91",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 II | fringe petal 02": {
+      "type": "MESH",
+      "state": "71d0bd3daf8fe4979499eddf1b636ae31b76ca793d6f27ed1b770068e8699945",
+      "raw_mesh": "487cda661353f6098e76afad34c365a4f31a1580d4db039b94d9aa267319759b",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 II | fringe petal 03": {
+      "type": "MESH",
+      "state": "948c2d29d0b7dd01b67c3676dd770fe5c570592d2624f612a13832cfdec4d36c",
+      "raw_mesh": "e538a8d64a8eb498b5ade61d7667ea8d68ea0f18be5ee198e2418640b2656f99",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 II | fringe petal 04": {
+      "type": "MESH",
+      "state": "c01e33301553df2d675a042ddcc3f27652d12e9534101ab9f5a3cca5d1fac0c3",
+      "raw_mesh": "17e4ee77ca2486b31cd988ffd7bec673c8d345f795cb22242cb8cb6c19970671",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 II | fringe petal 05": {
+      "type": "MESH",
+      "state": "dd9aead8b68b3ad3f3df455639431905c5ce6a79ece98efed25d7c9bdbe4a6ab",
+      "raw_mesh": "be52272e5bd20b5d2f0ffbe128888e66a6ffb5d7f75563448d8cd2f7062b6737",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 II | fringe petal 06": {
+      "type": "MESH",
+      "state": "b5afa0a48f657ab4016e318309f9251db4bdb01977b9f6550e63d2847c0c821c",
+      "raw_mesh": "9dd23549e06c7962e509503ced98b036d2eb3eca341fc1b726ded6bef02d5a56",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 II | raised wave crest 1": {
+      "type": "MESH",
+      "state": "bb92a863aacb093f0fc6d2f7b300f0aa9501613a6e6315623f4aa790b614f73a",
+      "raw_mesh": "4a6928077db09caaaa076102b2e96665153a77c1264a4b97a70bb028443ed8c4",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 II | raised wave crest 2": {
+      "type": "MESH",
+      "state": "53227be659c42081e5ebf295a44050c156311e8ed636b2b22feba58d74d7e356",
+      "raw_mesh": "ead01ca2f1ee4b9f6a8ca3a6eaf42b9a614aad35d50ee1da43e2274597837a1b",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 II | raised wave crest 3": {
+      "type": "MESH",
+      "state": "43258fecfd47386da371dd72ff2c329f6405e7b71131556961d0d00513bf35e1",
+      "raw_mesh": "52a9b3b2f74f85ce03858abeb858e32ef65e32ba854071d2b30b0b4d74ca165a",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 II | sculpted temple cheek 1": {
+      "type": "MESH",
+      "state": "8d6233eec6790aa380224a6f703ac6f40544203453f86d5291ae5f7dd8ebc005",
+      "raw_mesh": "bf228b2af2e15dcd8c532507b640a7fa5829db854631217278a976945fa52e8b",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 II | sculpted temple cheek 2": {
+      "type": "MESH",
+      "state": "8d6233eec6790aa380224a6f703ac6f40544203453f86d5291ae5f7dd8ebc005",
+      "raw_mesh": "f49638ed4ba2d5fa609a650e93e5a697d611109d2b385363cd73ab6fbc803dc0",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 II | waterfall main 01": {
+      "type": "MESH",
+      "state": "c3ec26c72ec43df26172c0e6d6c8bb96e49d75dfeb1570929961afd22132dae6",
+      "raw_mesh": "3e0dc5a1929ace63f5873863dc4674ddc331c1752e0b23bb526c82982d9e0a83",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 II | waterfall main 02": {
+      "type": "MESH",
+      "state": "c4600fd202a89d904f064a84fe657f65ee3b1a4c37c3f7e9174a1db93db38afc",
+      "raw_mesh": "851323716b142ad9f49820b4b41bf643f2b651b111abd00949c6b3c8f3e8c10e",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 II | waterfall main 03": {
+      "type": "MESH",
+      "state": "3a8c4b4a8fa8a2974e7f84dbd729aa9c15186c0024ecd2dc925c67e90ce073a3",
+      "raw_mesh": "6e06e8215e10951dbfc4dcb6d9de0918940cc60a0f1d048d78a68a3912a397b4",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 II | waterfall main 04": {
+      "type": "MESH",
+      "state": "3492f32c4963a29bacb79e5ddb102960f98eac8b404a33b9fa1a4384589e9d3a",
+      "raw_mesh": "3383e90d0b93d41e028bac5e367b8f870aba93e0de31ac761ec74d3a2960aa47",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 II | waterfall main 05": {
+      "type": "MESH",
+      "state": "33bb89588e44a761a3548b0df12154bdae373e09c83bcded84412c7726529c83",
+      "raw_mesh": "ff2d94692527bc8074f8c0b9ddea743172b3da1728b951939d42eb059a1b117f",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 II | waterfall main 06": {
+      "type": "MESH",
+      "state": "99e87ffcad218ce5f46491ef280398974f619095b73efb351a9f4c178c332561",
+      "raw_mesh": "576bb72e71a95afa94e453ae771856a371bcdfe3d32d5d445dd14edfcd5571d9",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 II | waterfall main 07": {
+      "type": "MESH",
+      "state": "4849ea7b39e33108f63ff8cd337d68ef96cb05164e314bf6df8db02860c45c17",
+      "raw_mesh": "1e62e8fc64bc43da1d06ad2e3eee61d7b607cf3885ea4469c39ec10ecf80254c",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 II | waterfall main 08": {
+      "type": "MESH",
+      "state": "6c568410ca5fe1095f303cdf86933b2ec6ae3bd828b9459fe71a917c578e0d8a",
+      "raw_mesh": "a95f319c3be3af8432df14f9c507b56c59839363bcce2272e1dc5f1775d88cdc",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 II | waterfall main 09": {
+      "type": "MESH",
+      "state": "9f059ec01ad88ddd078b96e7f84e96de0e4016f700b5b6a0e2cd00380c710c7a",
+      "raw_mesh": "3b27fd155daf944dae40ae1034867ee6b1a311f3951135f1dae2577a141fb435",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 II | waterfall main 10": {
+      "type": "MESH",
+      "state": "e228ff5bb8680552e8329d2f4f2303ea700d8879dbff61b76ca087bb6c69a549",
+      "raw_mesh": "81e77445daff063bf03e83c29b2524b0020c41989e377a2bfc6c0fc0d2227b7c",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 II | waterfall main 11": {
+      "type": "MESH",
+      "state": "dd18b37fcb607a1a3b234fe837731fe2d641342a104d8fc8b92effc4f3dc4feb",
+      "raw_mesh": "39dd0cd08d22d52bbef96385c555d074f8a7be6873f76a7c1faa67fbda8f0570",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 III | free filigree 1": {
+      "type": "MESH",
+      "state": "ccb772464720d66cbc8b5dcc5c3cbfdabc2219b111efbad55275391a4e86fc21",
+      "raw_mesh": "1ff8b4b2ff1ede08b9dfc8617f0ded7f0663455e20363392a09dd3cbd2386ac3",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 III | free filigree 2": {
+      "type": "MESH",
+      "state": "b55b65b4681f277cc12fe96fe1a3157a746717e8c7ddfd1a5e914f410a06c528",
+      "raw_mesh": "43844aba4d32c2e18f8a3221d9981e979e070f11ed2e7af2354e85888a414c68",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 III | free filigree 3": {
+      "type": "MESH",
+      "state": "1a28ef1a188c60c1eb9d23ba8a663ab9917a7fb5a00eaaf5c610fbbd50bb8392",
+      "raw_mesh": "aa6b460fa276987d8ebfe8900e960a389e1e4881974da8b62f85cc8fcecd5909",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 III | free filigree 4": {
+      "type": "MESH",
+      "state": "d46fa6fccb24536892439517899e3ce20ec680d00ea42111513184e5817b2660",
+      "raw_mesh": "328bf3a6b312f13711cd27966ed99eed486ab698f1f90e37216ef8fdac086882",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 III | free filigree 5": {
+      "type": "MESH",
+      "state": "71148892deed295cb8b9d63ab1a85d1f0aebc6033e787453da197a66fb692d5f",
+      "raw_mesh": "bb6da9ab4f4ccad68d4714abb315dbadea38d298539c5103073cd79112e38f1f",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 III | free filigree 6": {
+      "type": "MESH",
+      "state": "7552d1be2dd6f3cdf20b7f108a9709c7be8d7501e7b67e81e63e5ed60d989046",
+      "raw_mesh": "97ccb2c75374bd35284696db7011d01822bd9d3d0003561a8ab28f98f55cd636",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 III | high pony overpass 01": {
+      "type": "MESH",
+      "state": "6541d36a7ad2891d5a84f74298cd692834a18ee7ba89c6e69ce850be4e77069d",
+      "raw_mesh": "de775b60098f872c0b6db44ba9055db52f11913764f431f0937f9083adb4ce1a",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 III | high pony overpass 02": {
+      "type": "MESH",
+      "state": "2f5d69209a7ff60825b72cce6029dc952bd1abfa71b56008d228256ca8777ae2",
+      "raw_mesh": "ffbcac9be94c94a1b115b790ee573f092aa238f397c6885974fbed80b783134d",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 III | high pony overpass 03": {
+      "type": "MESH",
+      "state": "bafb16913418525c5d27cf0887c9c03e50f43ff4b3b4c19e89264362407d8266",
+      "raw_mesh": "64b457c855f8705845e357d93aa264c2acc2b46205ec5d03e13a2586f4d4fb2e",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 III | high pony overpass 04": {
+      "type": "MESH",
+      "state": "703742c3ae00d8253493cd762677b2b365ee0b9eb0ad6c60a36f95a57640ffa7",
+      "raw_mesh": "a0afe2b99f8ed3f027c2255be5b2bd1b7d29f0a35445a583be7a08c669e402a0",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 III | high pony overpass 05": {
+      "type": "MESH",
+      "state": "d1aea7a4dd1ed09cb2569211f59898930a63963a9f92ed94352a5a74f9c15807",
+      "raw_mesh": "7e0dc3af4fb4ffa365ec9e806bfe6c1af525e339a967de060da7e4ace643b96b",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 III | high pony overpass 06": {
+      "type": "MESH",
+      "state": "e6c2398f95a0c80323a5ef8dff014ecfb4fe6c7d4859847256a9baa051e47c47",
+      "raw_mesh": "891d147041f2d179fe71d52028fc7761cfcdef8823f2cade039705a4b8c72031",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 III | high pony overpass 07": {
+      "type": "MESH",
+      "state": "49627008a5e43ff227b79354d90944a7d396df7d1d5a7773b318da2ccdabcb4d",
+      "raw_mesh": "be3b13c5d8ec404c3dd576b063fc6e8a54dfa6888bbbd0b2f77aa5c6b4ff65d9",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 III | high pony overpass 08": {
+      "type": "MESH",
+      "state": "8819838e707cf149ac4b3f4bcbba087c5935e9935ccdaa02e93216e50310f357",
+      "raw_mesh": "e5c88f8a1476bf5e53df6e1d340883e4d441577f3c0a45d1dbc2ecdc0f94eac9",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 III | rounded pinna bridge 1": {
+      "type": "MESH",
+      "state": "9a1cfe73840960cb6fdc60a1f4e7e83cf574bf7cdf9743def87ce332ad3609ee",
+      "raw_mesh": "ca550bfe29fa63bcf2085afebb67af39e69b8b5ab27919b50752f42d48df00b7",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 III | rounded pinna bridge 2": {
+      "type": "MESH",
+      "state": "9a1cfe73840960cb6fdc60a1f4e7e83cf574bf7cdf9743def87ce332ad3609ee",
+      "raw_mesh": "54a521d327418f0173476fdbda471f41691006507053a817fa482606f80c7034",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 III | signature crown curl": {
+      "type": "MESH",
+      "state": "48b98942fff86401fed4b0dd972d385c03837e0f0b591b6f8125239d0eff4000",
+      "raw_mesh": "15edf5879b09e0497f1c62ddc891410afa475e72d4b7aa49cba81fe8944dfd04",
+      "shape_keys": null,
+      "mesh_counts": [
+        721,
+        721
+      ],
+      "material_use": "515b6feb28f4581f5b058c8558aecd316e55ae959f7d2180a94d820b5121d42c"
+    },
+    "V6 Ink | Crown | fitted directional scalp with ear coverage": {
+      "type": "MESH",
+      "state": "c261daae0f6478fe2af214e63d54be59815082169048ac010a9585d50564706d",
+      "raw_mesh": "a949bf8a6abb0666efdc404e348b140c0bc9bc318872ff50176a3168e8be48be",
+      "shape_keys": null,
+      "mesh_counts": [
+        3122,
+        3240
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | II | close left pinna wisp 1": {
+      "type": "MESH",
+      "state": "4703a853a4e2557efe545c963aae3790643978bbc4140846bcf27a2536c65ced",
+      "raw_mesh": "3e816ecc2fe5137d2f46cb1c697e78ebd8b12393e597282d9e745b3da1790857",
+      "shape_keys": null,
+      "mesh_counts": [
+        513,
+        513
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | II | close left pinna wisp 2": {
+      "type": "MESH",
+      "state": "e410dc27c75a640b42d7fc02e7a73ac8d1bd516327350da87e2ee5eac2208af8",
+      "raw_mesh": "e22265156aed1420ca94600c6cd91133356005bdad8456c4807328ba136975d6",
+      "shape_keys": null,
+      "mesh_counts": [
+        513,
+        513
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | II | fringe petal 01": {
+      "type": "MESH",
+      "state": "7fd57244dec47bd563d551d81a29109cc240aa7ebea751612b8361632b6e34a8",
+      "raw_mesh": "83014e980848be90226545168a25a25d7da62f497bb0111a44c24389ca56187b",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | II | fringe petal 02": {
+      "type": "MESH",
+      "state": "7c809ad3906ff4977d55d0657e397c2f58e9ca9df1a564f479274a06feb1e6c4",
+      "raw_mesh": "0a466cbd7b9838b6eefd389264f1fdd6e4f2761ec226b1cd4f2f534a07d00963",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | II | fringe petal 03": {
+      "type": "MESH",
+      "state": "dbb8f287b47e9252372851c6d2120997faf36b03a4bbf08ac9c6f3b63fb26ffd",
+      "raw_mesh": "43b623c5e6b2120c33c7a825acc04ca33641db4bae23139120e03510283773f2",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | II | fringe petal 04": {
+      "type": "MESH",
+      "state": "4bcb0cc32e3e8d3e2c980dc46103c1daffbe43daf7e9428b4659e247935bf6f9",
+      "raw_mesh": "074214cd25bfcc00a1cb6e93af2bbc68b0ed39050965141ed4406e3e799fa6d1",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | II | fringe petal 05": {
+      "type": "MESH",
+      "state": "2c10ed850cd8b170a254c809eb29fa0b5ba3c7c1c174e67fb05f9dfaf8a8b034",
+      "raw_mesh": "eb845079a5f595cbbb4d0d1ebf3bb972c172f6811588202dbe1b1c5d03b79ac6",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | II | fringe petal 06": {
+      "type": "MESH",
+      "state": "9b701e6b3c90f89ef526e064e7fa347ac7ba8c94594c606b99cb8fb4855404d8",
+      "raw_mesh": "bf2c3c058405df0495f518ac8b0bc676d921e0bfb173b4248ae15c4ba44cd875",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | II | raised wave crest 1": {
+      "type": "MESH",
+      "state": "4bc0aede434a57d1a108ded25428047253cda341cb859ef2bf70dbeaf96df95b",
+      "raw_mesh": "4265a9163a64c81a8e3b8a72ede4abbe0f58f745da3ca2fc238b624615e37038",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | II | raised wave crest 2": {
+      "type": "MESH",
+      "state": "992e201b491fe4e94745b8cc3ed3221f61e7333c7034d2162fe7d228166ba878",
+      "raw_mesh": "8f9effaca2cd91ba5cb5922703da050e0cf2e230054431a4471f78a87126bfeb",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | II | raised wave crest 3": {
+      "type": "MESH",
+      "state": "a8d1a6538eabaed85419ea1c7acb8ef497903fe2dd34ddb13fe67fcc0fa51099",
+      "raw_mesh": "e1355586026d75a39e1b9173147b153fa75310e178d37c913805da2e9b742262",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | II | sculpted temple cheek 1": {
+      "type": "MESH",
+      "state": "859754aeb4e8955c65ca2c23437072990054e23a3d236f0a57d829d0dc36d5cc",
+      "raw_mesh": "6dc4fb677193f7c6fcba0f47fae2c1c1ade456886f2f77e2440365a6d86f7c4b",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | II | sculpted temple cheek 2": {
+      "type": "MESH",
+      "state": "b4445c0d6b46304c5836607b200edb48484a86b5d74eca061438b036b04fbd9e",
+      "raw_mesh": "6e13f061d9b61883c62f96f70a6adf6cbeac7464f7a025613079090888582f3f",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | II | waterfall main 01": {
+      "type": "MESH",
+      "state": "e8254f39c7a5f9eee3e79cd83118aeff662de9283638a8e16ab65a0ec799a856",
+      "raw_mesh": "d824a0dbdd5c569d5bffc7db18aac15a042338bd1f6cebe9a91c857286c97c87",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | II | waterfall main 02": {
+      "type": "MESH",
+      "state": "ddaa5bc0152c775734e6053d6f1f89d5ea5d6be242ca4b56df49e52e05440049",
+      "raw_mesh": "ccf67b3a31040a59e5418a23a4b24c176231ff97a8d657933cb6f38f71a6b895",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | II | waterfall main 03": {
+      "type": "MESH",
+      "state": "5efef9fe04cafef110fbf9e1fe70ed8ab085097d274ff1946ba8a0b5ef95c278",
+      "raw_mesh": "62c9c9a6b794bc72f89148d7ebd12b56e62cf5464c5ccad5ca3ac86ea64cad81",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | II | waterfall main 04": {
+      "type": "MESH",
+      "state": "7a43b0a576863fffc7c2cc8a51b79b28e032dad7b552d774cee84bf4db3c0a84",
+      "raw_mesh": "728c8a85d66dcc64ac956e7945d990010c3355e04fc6a0f827b3be5ab6e30ada",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | II | waterfall main 05": {
+      "type": "MESH",
+      "state": "8a08e6b07f1874cd20945b872783b388ea427d00cd7066d0a874b924b5e9bbfb",
+      "raw_mesh": "498c25d28cd1a4fa34a65b32328cd813c3aa64ce9d2a8c41e900c53c6387be32",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | II | waterfall main 06": {
+      "type": "MESH",
+      "state": "7c592b104d1fadb32557024143eccf78c9a4b857d59e3f31352b9918e1080dc7",
+      "raw_mesh": "330bac493e4708230f704a17d9307040de85e188cbd4600c10700b973887530b",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | II | waterfall main 07": {
+      "type": "MESH",
+      "state": "6b62be817a64bcb8ae2ce449b4109d98a69aee84e013307b2f4e5d96440e663d",
+      "raw_mesh": "11b375eef25a00ae9c2c536327ce8087a8061274c87cd7ed7c9f27a1b6279805",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | II | waterfall main 08": {
+      "type": "MESH",
+      "state": "56e39564d68a1a6cd76b1e3beac42ff8faff87ecdc16ae936b0172b25d2a0726",
+      "raw_mesh": "0b42f1694fa08f8eca5ad2ecccb6c2b4d0d3d4f6d470ae0c2cbf3738954baccf",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | II | waterfall main 09": {
+      "type": "MESH",
+      "state": "cb9085e323cdaa52df49ad5b7ea16c9c20044029d37324b4797551fb93904c1b",
+      "raw_mesh": "6b9a95337545f87416c78221671ec6c9cbd2ef21dceee704fb03ec0a41cf545a",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | II | waterfall main 10": {
+      "type": "MESH",
+      "state": "3e7b6479a81cc837284bc089c9b4ea166b15cee5ee3da38093f2346a90b30496",
+      "raw_mesh": "537e32de39191199361234c4c29c50cf0ac93997d3760db72fe91f0093834c28",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | II | waterfall main 11": {
+      "type": "MESH",
+      "state": "f038d68a0cd73543685e6b05652ef8d8d28af2b0149de4926104b1b47b1173f1",
+      "raw_mesh": "a01b4abfe288de68cb682344f40d72295acdc310abd0509fa29ae2b656dfce0c",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | III | free filigree 1": {
+      "type": "MESH",
+      "state": "c4b6d8b4d8dc598089fd8f07e6ffc3b25845618d6dc3e3967385259bec3e357d",
+      "raw_mesh": "b1a8d53b824998bc4c3300a6b69cbb7865e6c81c230da2b4abdf718eaa74551f",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | III | free filigree 2": {
+      "type": "MESH",
+      "state": "3400cc0f7a569cc4a1243028f2999f1d3bd8165329c51e58b86147b69f2003f0",
+      "raw_mesh": "6b50fb8782760606fb376949b29e291e7fd407c3f2ef33ccbe94df237dc3fc78",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | III | free filigree 3": {
+      "type": "MESH",
+      "state": "5ad689578a4c59a9b26cd0ee06e3f5f9b132d11b13dda4086fd7e22c2173c5d4",
+      "raw_mesh": "766784f726c40ed328bd47b2ed2da387a1992803ef2a69df1e23e26ed1c27d54",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | III | free filigree 4": {
+      "type": "MESH",
+      "state": "f0685ca83356d3e6d20aeb4ef317fc65199f5e39d16f9d50bf7d183b38d7ceed",
+      "raw_mesh": "bce5f877e8b22f5cc1fba152319aecdcbb866d4ddda804b4bad33e6d15025a18",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | III | free filigree 5": {
+      "type": "MESH",
+      "state": "9c0681792391d7638fce3a48f650b33bc28fa2f1c00c2980e68645a3a9e4a70e",
+      "raw_mesh": "baf281e871e98607fc33aa5ec205f93cda41b286a3a8bd628b8fe53f082da6d8",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | III | free filigree 6": {
+      "type": "MESH",
+      "state": "8d9ea1f94eda86ae331c50d14cbedd64840e2ad73f70d5c39772bc192f25aa15",
+      "raw_mesh": "d270867df50c59f335898f5255453855ac33cef2aa494118da31fcd6196d4e72",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | III | high pony overpass 01": {
+      "type": "MESH",
+      "state": "7a5e41d4af9a5a2e2d129cbc81815e34df216a15d6b61b2da93b57afa8085d4c",
+      "raw_mesh": "5b99bfd6adf7d0f068530464b48ebaf785a60cbb34bcb0c847a507ec1a609513",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | III | high pony overpass 02": {
+      "type": "MESH",
+      "state": "29be8ae4a3c007b68aaa5c7220053d1131ed21a28b0eed761ff3bfc4798da9ff",
+      "raw_mesh": "992f1b2d1717bc93f4e88074da6aaeab23c3ff553e44c8a7f844805c78e4dac8",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | III | high pony overpass 03": {
+      "type": "MESH",
+      "state": "0178c543c8e67fd588eba3ad585b7f517bc439c569de81c87a8e027acc5ffc95",
+      "raw_mesh": "494e42441e0564515aed14d2bcef75f7e628d5804f0c917b5b98a63c297f4d72",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | III | high pony overpass 04": {
+      "type": "MESH",
+      "state": "d5e1f90c146f5f50a10024065bfdbf925e8364bcf072d7281c3020e86a4a0d3d",
+      "raw_mesh": "5d66146923075449d65fef62e7f15b8fb058ddae4cdd7004cf5ed04399548d6a",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | III | high pony overpass 05": {
+      "type": "MESH",
+      "state": "010a05f974c155fafa5dc8ccd5a63c6bc3c6f50bd1296c8927c59b938ca31953",
+      "raw_mesh": "4437426ad5ab5d81e9e698c3bf405a07ad01d94d29ac9c69e0c43a92f3912641",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | III | high pony overpass 06": {
+      "type": "MESH",
+      "state": "c36e597ae50d349c84e7710fe82eed33c7f4d8ac2faf80a428684f63ff361bc8",
+      "raw_mesh": "4735a1b1a2460ee6e557698cf4d4307dbe7e70fe68b57a64dd72b128eb32fa5b",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | III | high pony overpass 07": {
+      "type": "MESH",
+      "state": "61783ce0889ae572489c1587f791b6f30bccd893f0c710996058257e280cec6e",
+      "raw_mesh": "23869d3b2443765425addfaee5f48e23708d49143d5fdfd6d223ed3a97526367",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | III | high pony overpass 08": {
+      "type": "MESH",
+      "state": "570dd3099234f9fddbe7398478544a05485797010e40c5d905e57fc7ca87d7e7",
+      "raw_mesh": "3e83a490229166ef7c91aadc11307c7c7d5e1d2b9ecc0b2571793e0915c3adb1",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | III | rounded pinna bridge 1": {
+      "type": "MESH",
+      "state": "5eab04422f82cb10715ad097a6ed68fdcbdd6f75bf19c49429b98759d9599725",
+      "raw_mesh": "6d18c0447f3ad82bf57b5a6ad501b302b9b5c16d322fa592f04249758369b464",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | III | rounded pinna bridge 2": {
+      "type": "MESH",
+      "state": "c37330ab7496b01fda90b4e08c7c21c7177f1b30d1dbc5bb6857c8609af1143c",
+      "raw_mesh": "b8af5925444c17a618f269624c45fb25907940039fcde84e13abcd910726408e",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 Ink | III | signature crown curl": {
+      "type": "MESH",
+      "state": "493f745b8b82b9ad060b3b778c9742d386e0593639c16586b1fd612155ad4020",
+      "raw_mesh": "066a9bb5d87dd1c2d4faa3cf46f2719a587bb65ec56e18f1b9513855bab5fe15",
+      "shape_keys": null,
+      "mesh_counts": [
+        721,
+        721
+      ],
+      "material_use": "23d6653a586e2154d29166d6e8146e2651eaa1a7974a486cf86e6512db27430f"
+    },
+    "V6 root | pony tied bundle": {
+      "type": "MESH",
+      "state": "e6e8e7a143cce6153b2dbe5272d84543a5e5dfe07744750d47826c9a01f64d89",
+      "raw_mesh": "23111178b2e18eb54ff9aee26448fd7b65d02b55db4207c33c3a4db6aec86757",
+      "shape_keys": null,
+      "mesh_counts": [
+        641,
+        641
+      ],
+      "material_use": "338aa431095ab67a28ac5b0259ddc84407e08a75fce08826576d2ba407144adc"
+    },
+    "secondary": {
+      "type": "EMPTY",
+      "state": "30512437816db686d68e4926fc75690ff9e30dbd364668beb2e6ccc0c7693269"
+    }
+  },
+  "action_payload_ledger": {
+    "ArmatureAction": "19a666a3e9fa6d90c48ebf09efc3867a30f86514cce61da130814b075cfc3fa8",
+    "Face (merged).bakedAction": "ee52948ab4d9cdab1265ccb0e3f76ee9ac4028e9e7cabaae221c970683e35dad"
+  },
+  "validated_changed_objects_only": {
+    "Face": [
+      "shape_keys"
+    ]
+  },
+  "validated_changed_key_names_only": [
+    "Fcl_EYE_Close",
+    "Fcl_EYE_Close_R",
+    "Fcl_EYE_Close_L"
+  ],
+  "morph_only_patch_sha256": "e4b22b0e90db13f344e15890e210c75e901cb922366611ae02f24c47ef52e06d",
+  "ray_cases": {
+    "neutral": {
+      "ray_pitch_m": 0.00024,
+      "transparent_layer_step_m": 1e-07,
+      "native_evaluated_values": {},
+      "array": {
+        "0": {
+          "sampled_rays": 175625,
+          "first_opaque_surfaces": {
+            "skin": 134034,
+            "FaceEyeline": 7838,
+            "EyeWhite": 10627,
+            "EyeIris": 21268,
+            "FaceEyelash": 1858
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 66881,
+              "FaceEyeline": 3912,
+              "EyeWhite": 5330,
+              "EyeIris": 10620,
+              "FaceEyelash": 929
+            },
+            "negative_x": {
+              "skin": 67153,
+              "FaceEyeline": 3926,
+              "EyeWhite": 5297,
+              "EyeIris": 10648,
+              "FaceEyelash": 929
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {
+            "EyeIris": 168
+          },
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                0.050575,
+                0.045529,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.050335,
+                0.045642,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.050095,
+                0.045754,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.049855,
+                0.045867,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.049615,
+                0.04598,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.049375,
+                0.046087,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.049135,
+                0.046192,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.047695,
+                0.046807,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.047455,
+                0.0469,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.047215,
+                0.046994,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.046975,
+                0.047087,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.046735,
+                0.047181,
+                1.4248
+              ],
+              1.0
+            ]
+          ]
+        }
+      },
+      "closed_side_real_eye_surfaces": 0,
+      "rays": 175625,
+      "front_first_opaque": {
+        "positive_x": {
+          "skin": 66881,
+          "FaceEyeline": 3912,
+          "EyeWhite": 5330,
+          "EyeIris": 10620,
+          "FaceEyelash": 929
+        },
+        "negative_x": {
+          "skin": 67153,
+          "FaceEyeline": 3926,
+          "EyeWhite": 5297,
+          "EyeIris": 10648,
+          "FaceEyelash": 929
+        }
+      }
+    },
+    "isolated_close_l": {
+      "ray_pitch_m": 0.00024,
+      "transparent_layer_step_m": 1e-07,
+      "native_evaluated_values": {
+        "Fcl_EYE_Close_L": 1.0
+      },
+      "array": {
+        "-55": {
+          "sampled_rays": 110433,
+          "first_opaque_surfaces": {
+            "skin": 103490,
+            "FaceEyeline": 1787,
+            "EyeWhite": 660,
+            "EyeIris": 2997,
+            "FaceEyelash": 421
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 13112,
+              "FaceEyeline": 918,
+              "EyeWhite": 660,
+              "EyeIris": 2997,
+              "FaceEyelash": 421
+            },
+            "negative_x": {
+              "skin": 90378,
+              "FaceEyeline": 869
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {
+            "EyeIris": 16
+          },
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                0.065458,
+                0.041595,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.065416,
+                0.041038,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.064861,
+                0.041134,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.064307,
+                0.041229,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.06528,
+                0.042013,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.065722,
+                0.04141,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.066121,
+                0.040838,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.065566,
+                0.040933,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.065012,
+                0.041028,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.064457,
+                0.041124,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.063902,
+                0.041219,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.065545,
+                0.041827,
+                1.42528
+              ],
+              1.0
+            ]
+          ]
+        },
+        "-35": {
+          "sampled_rays": 147244,
+          "first_opaque_surfaces": {
+            "skin": 131841,
+            "FaceEyeline": 3244,
+            "EyeWhite": 2725,
+            "EyeIris": 6570,
+            "FaceEyelash": 671
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 34392,
+              "FaceEyeline": 2252,
+              "EyeWhite": 2725,
+              "EyeIris": 6570,
+              "FaceEyelash": 671
+            },
+            "negative_x": {
+              "skin": 97449,
+              "FaceEyeline": 992
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {
+            "EyeIris": 55
+          },
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                0.057091,
+                0.042812,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.05669,
+                0.042966,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.056289,
+                0.043121,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.055888,
+                0.043276,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.054282,
+                0.043895,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.053881,
+                0.04405,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.053476,
+                0.044209,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.053065,
+                0.044378,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.052647,
+                0.044557,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.057924,
+                0.042459,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.057561,
+                0.04256,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.057166,
+                0.042705,
+                1.42504
+              ],
+              1.0
+            ]
+          ]
+        },
+        "-18": {
+          "sampled_rays": 166071,
+          "first_opaque_surfaces": {
+            "skin": 146757,
+            "FaceEyeline": 4221,
+            "EyeWhite": 4181,
+            "EyeIris": 8955,
+            "FaceEyelash": 855
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 52115,
+              "FaceEyeline": 3207,
+              "EyeWhite": 4181,
+              "EyeIris": 8955,
+              "FaceEyelash": 855
+            },
+            "negative_x": {
+              "skin": 94642,
+              "FaceEyeline": 1014
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {
+            "EyeIris": 80
+          },
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                0.053085,
+                0.044369,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.052794,
+                0.044489,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.052497,
+                0.044627,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.052199,
+                0.044767,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.051901,
+                0.044907,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.050115,
+                0.045745,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.049817,
+                0.045885,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.049519,
+                0.046024,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.049225,
+                0.046153,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.048931,
+                0.046281,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.048637,
+                0.046409,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.048343,
+                0.046538,
+                1.4248
+              ],
+              1.0
+            ]
+          ]
+        },
+        "0": {
+          "sampled_rays": 171691,
+          "first_opaque_surfaces": {
+            "skin": 149966,
+            "FaceEyeline": 4846,
+            "EyeWhite": 5330,
+            "EyeIris": 10620,
+            "FaceEyelash": 929
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 66881,
+              "FaceEyeline": 3912,
+              "EyeWhite": 5330,
+              "EyeIris": 10620,
+              "FaceEyelash": 929
+            },
+            "negative_x": {
+              "skin": 83085,
+              "FaceEyeline": 934
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {
+            "EyeIris": 91
+          },
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                0.050575,
+                0.045529,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.050335,
+                0.045642,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.050095,
+                0.045754,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.049855,
+                0.045867,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.049615,
+                0.04598,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.049375,
+                0.046087,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.049135,
+                0.046192,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.047695,
+                0.046807,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.047455,
+                0.0469,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.047215,
+                0.046994,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.046975,
+                0.047087,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.046735,
+                0.047181,
+                1.4248
+              ],
+              1.0
+            ]
+          ]
+        },
+        "18": {
+          "sampled_rays": 161294,
+          "first_opaque_surfaces": {
+            "skin": 138116,
+            "FaceEyeline": 4980,
+            "EyeWhite": 5961,
+            "EyeIris": 11236,
+            "FaceEyelash": 833
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 74575,
+              "FaceEyeline": 4228,
+              "EyeWhite": 5961,
+              "EyeIris": 11236,
+              "FaceEyelash": 833
+            },
+            "negative_x": {
+              "skin": 63541,
+              "FaceEyeline": 752
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {
+            "EyeIris": 104
+          },
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                0.048791,
+                0.046342,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.04857,
+                0.046439,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.048349,
+                0.046535,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.048128,
+                0.046632,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.047906,
+                0.046725,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.047682,
+                0.046812,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.047458,
+                0.046899,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.047234,
+                0.046987,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.045666,
+                0.047597,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.045442,
+                0.047685,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.045219,
+                0.047775,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.044998,
+                0.047871,
+                1.4248
+              ],
+              1.0
+            ]
+          ]
+        },
+        "35": {
+          "sampled_rays": 138252,
+          "first_opaque_surfaces": {
+            "skin": 116135,
+            "FaceEyeline": 4653,
+            "EyeWhite": 6025,
+            "EyeIris": 10806,
+            "FaceEyelash": 633
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 75421,
+              "FaceEyeline": 4173,
+              "EyeWhite": 6025,
+              "EyeIris": 10806,
+              "FaceEyelash": 633
+            },
+            "negative_x": {
+              "skin": 40714,
+              "FaceEyeline": 480
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {
+            "EyeIris": 99
+          },
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                0.047,
+                0.047078,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.04677,
+                0.047167,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.046539,
+                0.047257,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.046309,
+                0.047347,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.046079,
+                0.047436,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.045849,
+                0.047526,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.045619,
+                0.047616,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.045389,
+                0.047705,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.044038,
+                0.048287,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.043814,
+                0.048385,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.043587,
+                0.048479,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.04336,
+                0.048574,
+                1.4248
+              ],
+              1.0
+            ]
+          ]
+        },
+        "55": {
+          "sampled_rays": 98912,
+          "first_opaque_surfaces": {
+            "skin": 80327,
+            "FaceEyeline": 3724,
+            "EyeWhite": 5464,
+            "EyeIris": 9069,
+            "FaceEyelash": 328
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 68339,
+              "FaceEyeline": 3634,
+              "EyeWhite": 5464,
+              "EyeIris": 9069,
+              "FaceEyelash": 328
+            },
+            "negative_x": {
+              "skin": 11988,
+              "FaceEyeline": 90
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {
+            "EyeIris": 113
+          },
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                0.044742,
+                0.047982,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.044483,
+                0.048094,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.044225,
+                0.048206,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.043967,
+                0.048319,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.043707,
+                0.048429,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.043445,
+                0.048539,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.043182,
+                0.048648,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.04161,
+                0.049305,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.041347,
+                0.049414,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.041084,
+                0.049523,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.040821,
+                0.049632,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.040559,
+                0.049741,
+                1.4248
+              ],
+              1.0
+            ]
+          ]
+        }
+      },
+      "closed_side_real_eye_surfaces": 0,
+      "rays": 993897,
+      "front_first_opaque": {
+        "positive_x": {
+          "skin": 66881,
+          "FaceEyeline": 3912,
+          "EyeWhite": 5330,
+          "EyeIris": 10620,
+          "FaceEyelash": 929
+        },
+        "negative_x": {
+          "skin": 83085,
+          "FaceEyeline": 934
+        }
+      }
+    },
+    "isolated_close_r": {
+      "ray_pitch_m": 0.00024,
+      "transparent_layer_step_m": 1e-07,
+      "native_evaluated_values": {
+        "Fcl_EYE_Close_R": 1.0
+      },
+      "array": {
+        "-55": {
+          "sampled_rays": 98912,
+          "first_opaque_surfaces": {
+            "skin": 80332,
+            "FaceEyeline": 3723,
+            "EyeWhite": 5424,
+            "EyeIris": 9097,
+            "FaceEyelash": 336
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "negative_x": {
+              "skin": 68447,
+              "FaceEyeline": 3639,
+              "EyeWhite": 5424,
+              "EyeIris": 9097,
+              "FaceEyelash": 336
+            },
+            "positive_x": {
+              "skin": 11885,
+              "FaceEyeline": 84
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {
+            "EyeIris": 67
+          },
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                -0.039611,
+                0.050142,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.039866,
+                0.050027,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.040129,
+                0.049918,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.040392,
+                0.04981,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.040655,
+                0.049701,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.040918,
+                0.049592,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.041181,
+                0.049483,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.041444,
+                0.049374,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.041706,
+                0.049265,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.043017,
+                0.048717,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.043279,
+                0.048608,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.043541,
+                0.048498,
+                1.4248
+              ],
+              1.0
+            ]
+          ]
+        },
+        "-35": {
+          "sampled_rays": 138252,
+          "first_opaque_surfaces": {
+            "skin": 116136,
+            "FaceEyeline": 4648,
+            "EyeWhite": 6015,
+            "EyeIris": 10821,
+            "FaceEyelash": 632
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 40705,
+              "FaceEyeline": 481
+            },
+            "negative_x": {
+              "skin": 75431,
+              "FaceEyeline": 4167,
+              "EyeWhite": 6015,
+              "EyeIris": 10821,
+              "FaceEyelash": 632
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {
+            "EyeIris": 108
+          },
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                -0.042005,
+                0.04914,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.042232,
+                0.049045,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.042459,
+                0.04895,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.042685,
+                0.048856,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.042912,
+                0.048761,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.043139,
+                0.048666,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.043365,
+                0.048572,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.043592,
+                0.048477,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.043819,
+                0.048382,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.044044,
+                0.048285,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.045394,
+                0.047703,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.045624,
+                0.047613,
+                1.4248
+              ],
+              1.0
+            ]
+          ]
+        },
+        "-18": {
+          "sampled_rays": 161294,
+          "first_opaque_surfaces": {
+            "skin": 138147,
+            "FaceEyeline": 4976,
+            "EyeWhite": 5948,
+            "EyeIris": 11250,
+            "FaceEyelash": 834
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 63298,
+              "FaceEyeline": 750
+            },
+            "negative_x": {
+              "skin": 74849,
+              "FaceEyeline": 4226,
+              "EyeWhite": 5948,
+              "EyeIris": 11250,
+              "FaceEyelash": 834
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {
+            "EyeIris": 110
+          },
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                -0.043665,
+                0.048447,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.043887,
+                0.048353,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.044108,
+                0.048257,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.044329,
+                0.048161,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.044551,
+                0.048065,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.044772,
+                0.047969,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.044993,
+                0.047873,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.045214,
+                0.047777,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.045437,
+                0.047686,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.045661,
+                0.047599,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.047229,
+                0.046988,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.047453,
+                0.046901,
+                1.4248
+              ],
+              1.0
+            ]
+          ]
+        },
+        "0": {
+          "sampled_rays": 171691,
+          "first_opaque_surfaces": {
+            "skin": 149960,
+            "FaceEyeline": 4853,
+            "EyeWhite": 5300,
+            "EyeIris": 10649,
+            "FaceEyelash": 929
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 82810,
+              "FaceEyeline": 928
+            },
+            "negative_x": {
+              "skin": 67150,
+              "FaceEyeline": 3925,
+              "EyeWhite": 5300,
+              "EyeIris": 10649,
+              "FaceEyelash": 929
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {
+            "EyeIris": 74
+          },
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                -0.045676,
+                0.047593,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.045916,
+                0.0475,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.046156,
+                0.047406,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.046396,
+                0.047313,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.046636,
+                0.047219,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.046876,
+                0.047126,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.047116,
+                0.047032,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.047356,
+                0.046939,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.047596,
+                0.046845,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.049276,
+                0.04613,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.049516,
+                0.046025,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.049756,
+                0.045913,
+                1.4248
+              ],
+              1.0
+            ]
+          ]
+        },
+        "18": {
+          "sampled_rays": 166071,
+          "first_opaque_surfaces": {
+            "skin": 146724,
+            "FaceEyeline": 4217,
+            "EyeWhite": 4171,
+            "EyeIris": 8965,
+            "FaceEyelash": 865
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 94542,
+              "FaceEyeline": 1010
+            },
+            "negative_x": {
+              "skin": 52182,
+              "FaceEyeline": 3207,
+              "EyeWhite": 4171,
+              "EyeIris": 8965,
+              "FaceEyelash": 865
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {
+            "EyeIris": 95
+          },
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                -0.048168,
+                0.046614,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.048462,
+                0.046486,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.048756,
+                0.046357,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.04905,
+                0.046229,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.049344,
+                0.046101,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.04964,
+                0.045968,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.049937,
+                0.045828,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.050235,
+                0.045688,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.051724,
+                0.04499,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.052022,
+                0.04485,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.052319,
+                0.04471,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.052617,
+                0.04457,
+                1.4248
+              ],
+              1.0
+            ]
+          ]
+        },
+        "35": {
+          "sampled_rays": 147244,
+          "first_opaque_surfaces": {
+            "skin": 131828,
+            "FaceEyeline": 3237,
+            "EyeWhite": 2720,
+            "EyeIris": 6577,
+            "FaceEyelash": 674
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 97416,
+              "FaceEyeline": 992
+            },
+            "negative_x": {
+              "skin": 34412,
+              "FaceEyeline": 2245,
+              "EyeWhite": 2720,
+              "EyeIris": 6577,
+              "FaceEyelash": 674
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {
+            "EyeIris": 74
+          },
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                -0.052695,
+                0.044534,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.053111,
+                0.044359,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.053522,
+                0.044191,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.053925,
+                0.044032,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.054327,
+                0.043878,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.055932,
+                0.043259,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.056333,
+                0.043104,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.056735,
+                0.042949,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.057134,
+                0.042797,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.050607,
+                0.045424,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.051044,
+                0.045219,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.05148,
+                0.045014,
+                1.42504
+              ],
+              1.0
+            ]
+          ]
+        },
+        "55": {
+          "sampled_rays": 110433,
+          "first_opaque_surfaces": {
+            "skin": 103467,
+            "FaceEyeline": 1777,
+            "EyeWhite": 661,
+            "EyeIris": 2991,
+            "FaceEyelash": 437
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 90329,
+              "FaceEyeline": 865
+            },
+            "negative_x": {
+              "skin": 13138,
+              "FaceEyeline": 912,
+              "EyeWhite": 661,
+              "EyeIris": 2991,
+              "FaceEyelash": 437
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {
+            "EyeIris": 25
+          },
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                -0.064415,
+                0.04121,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.06497,
+                0.041115,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.065524,
+                0.04102,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.065371,
+                0.041713,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.064011,
+                0.041201,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.064565,
+                0.041105,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.06512,
+                0.04101,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.065675,
+                0.040914,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.066078,
+                0.040925,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.065636,
+                0.041528,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                -0.065193,
+                0.04213,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeIris",
+              [
+                -0.042072,
+                0.05539,
+                1.42528
+              ],
+              1.0
+            ]
+          ]
+        }
+      },
+      "closed_side_real_eye_surfaces": 0,
+      "rays": 993897,
+      "front_first_opaque": {
+        "positive_x": {
+          "skin": 82810,
+          "FaceEyeline": 928
+        },
+        "negative_x": {
+          "skin": 67150,
+          "FaceEyeline": 3925,
+          "EyeWhite": 5300,
+          "EyeIris": 10649,
+          "FaceEyelash": 929
+        }
+      }
+    },
+    "closed": {
+      "ray_pitch_m": 0.00024,
+      "transparent_layer_step_m": 1e-07,
+      "native_evaluated_values": {
+        "Fcl_EYE_Close": 1.0
+      },
+      "array": {
+        "-55": {
+          "sampled_rays": 102846,
+          "first_opaque_surfaces": {
+            "skin": 101968,
+            "FaceEyeline": 878
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "negative_x": {
+              "skin": 93004,
+              "FaceEyeline": 862
+            },
+            "positive_x": {
+              "skin": 8964,
+              "FaceEyeline": 16
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {},
+          "first_12_eye_surface_hits": []
+        },
+        "-35": {
+          "sampled_rays": 138814,
+          "first_opaque_surfaces": {
+            "skin": 137399,
+            "FaceEyeline": 1415
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 38136,
+              "FaceEyeline": 418
+            },
+            "negative_x": {
+              "skin": 99263,
+              "FaceEyeline": 997
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {},
+          "first_12_eye_surface_hits": []
+        },
+        "-18": {
+          "sampled_rays": 158765,
+          "first_opaque_surfaces": {
+            "skin": 157016,
+            "FaceEyeline": 1736
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 61698,
+              "FaceEyeline": 725
+            },
+            "negative_x": {
+              "skin": 95318,
+              "FaceEyeline": 1011
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {},
+          "first_12_eye_surface_hits": []
+        },
+        "0": {
+          "sampled_rays": 166633,
+          "first_opaque_surfaces": {
+            "skin": 164769,
+            "FaceEyeline": 1864
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 82245,
+              "FaceEyeline": 931
+            },
+            "negative_x": {
+              "skin": 82524,
+              "FaceEyeline": 933
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {},
+          "first_12_eye_surface_hits": []
+        },
+        "18": {
+          "sampled_rays": 158765,
+          "first_opaque_surfaces": {
+            "skin": 157001,
+            "FaceEyeline": 1744
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 95127,
+              "FaceEyeline": 1012
+            },
+            "negative_x": {
+              "skin": 61874,
+              "FaceEyeline": 732
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {},
+          "first_12_eye_surface_hits": []
+        },
+        "35": {
+          "sampled_rays": 138814,
+          "first_opaque_surfaces": {
+            "skin": 137399,
+            "FaceEyeline": 1415
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 99075,
+              "FaceEyeline": 992
+            },
+            "negative_x": {
+              "skin": 38324,
+              "FaceEyeline": 423
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {},
+          "first_12_eye_surface_hits": []
+        },
+        "55": {
+          "sampled_rays": 102846,
+          "first_opaque_surfaces": {
+            "skin": 101968,
+            "FaceEyeline": 878
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 92814,
+              "FaceEyeline": 861
+            },
+            "negative_x": {
+              "skin": 9154,
+              "FaceEyeline": 17
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {},
+          "first_12_eye_surface_hits": []
+        }
+      },
+      "closed_side_real_eye_surfaces": 0,
+      "rays": 967483,
+      "front_first_opaque": {
+        "positive_x": {
+          "skin": 82245,
+          "FaceEyeline": 931
+        },
+        "negative_x": {
+          "skin": 82524,
+          "FaceEyeline": 933
+        }
+      }
+    },
+    "closed_composed": {
+      "ray_pitch_m": 0.00024,
+      "transparent_layer_step_m": 1e-07,
+      "native_evaluated_values": {
+        "Fcl_BRW_Fun": 0.14000000059604645,
+        "Fcl_EYE_Close": 1.0,
+        "Fcl_MTH_Up": 0.4300000071525574,
+        "Fcl_MTH_Fun": 0.18000000715255737
+      },
+      "array": {
+        "-35": {
+          "sampled_rays": 138814,
+          "first_opaque_surfaces": {
+            "skin": 137399,
+            "FaceEyeline": 1415
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 38136,
+              "FaceEyeline": 418
+            },
+            "negative_x": {
+              "skin": 99263,
+              "FaceEyeline": 997
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {},
+          "first_12_eye_surface_hits": []
+        },
+        "0": {
+          "sampled_rays": 166633,
+          "first_opaque_surfaces": {
+            "skin": 164769,
+            "FaceEyeline": 1864
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 82245,
+              "FaceEyeline": 931
+            },
+            "negative_x": {
+              "skin": 82524,
+              "FaceEyeline": 933
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {},
+          "first_12_eye_surface_hits": []
+        },
+        "35": {
+          "sampled_rays": 138814,
+          "first_opaque_surfaces": {
+            "skin": 137399,
+            "FaceEyeline": 1415
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 99075,
+              "FaceEyeline": 992
+            },
+            "negative_x": {
+              "skin": 38324,
+              "FaceEyeline": 423
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {},
+          "first_12_eye_surface_hits": []
+        }
+      },
+      "closed_side_real_eye_surfaces": 0,
+      "rays": 444261,
+      "front_first_opaque": {
+        "positive_x": {
+          "skin": 82245,
+          "FaceEyeline": 931
+        },
+        "negative_x": {
+          "skin": 82524,
+          "FaceEyeline": 933
+        }
+      }
+    },
+    "wink": {
+      "ray_pitch_m": 0.00024,
+      "transparent_layer_step_m": 1e-07,
+      "native_evaluated_values": {
+        "Fcl_BRW_Joy": 0.23999999463558197,
+        "Fcl_EYE_Joy_L": 1.0,
+        "Fcl_MTH_Up": 0.5,
+        "Fcl_MTH_Fun": 0.4399999976158142
+      },
+      "array": {
+        "-55": {
+          "sampled_rays": 110152,
+          "first_opaque_surfaces": {
+            "skin": 101202,
+            "FaceEyeline": 3569,
+            "EyeWhite": 660,
+            "EyeIris": 3005,
+            "FaceEyelash": 638
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 13413,
+              "FaceEyeline": 918,
+              "EyeWhite": 660,
+              "EyeIris": 3005,
+              "FaceEyelash": 421
+            },
+            "negative_x": {
+              "skin": 87789,
+              "FaceEyeline": 2651,
+              "FaceEyelash": 217
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {
+            "EyeIris": 16
+          },
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                0.065458,
+                0.041595,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.065416,
+                0.041038,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.064861,
+                0.041134,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.064307,
+                0.041229,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.06528,
+                0.042013,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.065722,
+                0.04141,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.066121,
+                0.040838,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.065566,
+                0.040933,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.065012,
+                0.041028,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.064457,
+                0.041124,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.063902,
+                0.041219,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.065545,
+                0.041827,
+                1.42528
+              ],
+              1.0
+            ]
+          ]
+        },
+        "-35": {
+          "sampled_rays": 148087,
+          "first_opaque_surfaces": {
+            "skin": 130263,
+            "FaceEyeline": 5355,
+            "EyeWhite": 2736,
+            "EyeIris": 6576,
+            "FaceEyelash": 964
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 34589,
+              "FaceEyeline": 2252,
+              "EyeWhite": 2736,
+              "EyeIris": 6576,
+              "FaceEyelash": 671
+            },
+            "negative_x": {
+              "skin": 95674,
+              "FaceEyeline": 3103,
+              "FaceEyelash": 293
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {
+            "EyeIris": 55
+          },
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                0.057091,
+                0.042812,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.05669,
+                0.042966,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.056289,
+                0.043121,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.055888,
+                0.043276,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.054282,
+                0.043895,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.053881,
+                0.04405,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.053476,
+                0.044209,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.053065,
+                0.044378,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.052647,
+                0.044557,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.057924,
+                0.042459,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.057561,
+                0.04256,
+                1.42504
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.057166,
+                0.042705,
+                1.42504
+              ],
+              1.0
+            ]
+          ]
+        },
+        "-18": {
+          "sampled_rays": 167476,
+          "first_opaque_surfaces": {
+            "skin": 145644,
+            "FaceEyeline": 6398,
+            "EyeWhite": 4184,
+            "EyeIris": 8957,
+            "FaceEyelash": 1191
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 52220,
+              "FaceEyeline": 3207,
+              "EyeWhite": 4184,
+              "EyeIris": 8957,
+              "FaceEyelash": 855
+            },
+            "negative_x": {
+              "skin": 93424,
+              "FaceEyeline": 3191,
+              "FaceEyelash": 336
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {
+            "EyeIris": 80
+          },
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                0.053085,
+                0.044369,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.052794,
+                0.044489,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.052497,
+                0.044627,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.052199,
+                0.044767,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.051901,
+                0.044907,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.050115,
+                0.045745,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.049817,
+                0.045885,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.049519,
+                0.046024,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.049225,
+                0.046153,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.048931,
+                0.046281,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.048637,
+                0.046409,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.048343,
+                0.046538,
+                1.4248
+              ],
+              1.0
+            ]
+          ]
+        },
+        "0": {
+          "sampled_rays": 173658,
+          "first_opaque_surfaces": {
+            "skin": 149590,
+            "FaceEyeline": 6882,
+            "EyeWhite": 5322,
+            "EyeIris": 10616,
+            "FaceEyelash": 1248
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 66893,
+              "FaceEyeline": 3912,
+              "EyeWhite": 5322,
+              "EyeIris": 10616,
+              "FaceEyelash": 929
+            },
+            "negative_x": {
+              "skin": 82697,
+              "FaceEyeline": 2970,
+              "FaceEyelash": 319
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {
+            "EyeIris": 90
+          },
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                0.050575,
+                0.045529,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.050335,
+                0.045642,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.050095,
+                0.045754,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.049855,
+                0.045867,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.049615,
+                0.04598,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.049375,
+                0.046087,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.049135,
+                0.046192,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.047695,
+                0.046807,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.047455,
+                0.0469,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.047215,
+                0.046994,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.046975,
+                0.047087,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.046735,
+                0.047181,
+                1.4248
+              ],
+              1.0
+            ]
+          ]
+        },
+        "18": {
+          "sampled_rays": 163542,
+          "first_opaque_surfaces": {
+            "skin": 138288,
+            "FaceEyeline": 6616,
+            "EyeWhite": 5944,
+            "EyeIris": 11232,
+            "FaceEyelash": 1013
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 74474,
+              "FaceEyeline": 4228,
+              "EyeWhite": 5944,
+              "EyeIris": 11232,
+              "FaceEyelash": 833
+            },
+            "negative_x": {
+              "skin": 63814,
+              "FaceEyeline": 2388,
+              "FaceEyelash": 180
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {
+            "EyeIris": 104
+          },
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                0.048791,
+                0.046342,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.04857,
+                0.046439,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.048349,
+                0.046535,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.048128,
+                0.046632,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.047906,
+                0.046725,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.047682,
+                0.046812,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.047458,
+                0.046899,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.047234,
+                0.046987,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.045666,
+                0.047597,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.045442,
+                0.047685,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.045219,
+                0.047775,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.044998,
+                0.047871,
+                1.4248
+              ],
+              1.0
+            ]
+          ]
+        },
+        "35": {
+          "sampled_rays": 140781,
+          "first_opaque_surfaces": {
+            "skin": 117383,
+            "FaceEyeline": 5722,
+            "EyeWhite": 6000,
+            "EyeIris": 10800,
+            "FaceEyelash": 685
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 75235,
+              "FaceEyeline": 4173,
+              "EyeWhite": 6000,
+              "EyeIris": 10800,
+              "FaceEyelash": 633
+            },
+            "negative_x": {
+              "skin": 42148,
+              "FaceEyeline": 1549,
+              "FaceEyelash": 52
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {
+            "EyeIris": 97
+          },
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                0.047,
+                0.047078,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.04677,
+                0.047167,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.046539,
+                0.047257,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.046309,
+                0.047347,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.046079,
+                0.047436,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.045849,
+                0.047526,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.045619,
+                0.047616,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.045389,
+                0.047705,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.044038,
+                0.048287,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.043814,
+                0.048385,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.043587,
+                0.048479,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.04336,
+                0.048574,
+                1.4248
+              ],
+              1.0
+            ]
+          ]
+        },
+        "55": {
+          "sampled_rays": 102284,
+          "first_opaque_surfaces": {
+            "skin": 83391,
+            "FaceEyeline": 4064,
+            "EyeWhite": 5432,
+            "EyeIris": 9069,
+            "FaceEyelash": 328
+          },
+          "per_eye_side_first_opaque_surfaces": {
+            "positive_x": {
+              "skin": 68139,
+              "FaceEyeline": 3634,
+              "EyeWhite": 5432,
+              "EyeIris": 9069,
+              "FaceEyelash": 328
+            },
+            "negative_x": {
+              "skin": 15252,
+              "FaceEyeline": 430
+            }
+          },
+          "partial_alpha_eye_surface_before_opaque_lid_diagnostics": {
+            "EyeIris": 113
+          },
+          "first_12_eye_surface_hits": [
+            [
+              "EyeWhite",
+              [
+                0.044742,
+                0.047982,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.044483,
+                0.048094,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.044225,
+                0.048206,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.043967,
+                0.048319,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.043707,
+                0.048429,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.043445,
+                0.048539,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.043182,
+                0.048648,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.04161,
+                0.049305,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.041347,
+                0.049414,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.041084,
+                0.049523,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.040821,
+                0.049632,
+                1.4248
+              ],
+              1.0
+            ],
+            [
+              "EyeWhite",
+              [
+                0.040559,
+                0.049741,
+                1.4248
+              ],
+              1.0
+            ]
+          ]
+        }
+      },
+      "closed_side_real_eye_surfaces": 0,
+      "rays": 1005980,
+      "front_first_opaque": {
+        "positive_x": {
+          "skin": 66893,
+          "FaceEyeline": 3912,
+          "EyeWhite": 5322,
+          "EyeIris": 10616,
+          "FaceEyelash": 929
+        },
+        "negative_x": {
+          "skin": 82697,
+          "FaceEyeline": 2970,
+          "FaceEyelash": 319
+        }
+      }
+    }
+  }
+}

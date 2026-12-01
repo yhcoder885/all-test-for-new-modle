@@ -49,3 +49,17 @@ python tools/v7/make_audit_boards.py --reference references/03_face_expressions_
 - 闭合补在原生 Close / Joy 块的真实眼睑与眼球落位；全套原有 58（含 Basis）键不重排。压回嘴两侧穿出的原 V5 描边壳；不移动实际鼻、嘴、中庭、颊、下颌原始顶点。原 559 动作通道时间、数值和插值仅保存，不添加任何动作。
 - `pose_presets.json` 给真实的静态键值；元气张口笑的下睑真实抬升用原生 `Fcl_EYE_Joy=.30`。美术验收以正常视距为主，微距用于同侧细节。自然唇的原生抬角控制由 .43 增加到 .473；这是参数增加 10%，不是肉眼像素长度增加 10%。
 - 查看送审后的实际文件：`python tools/v7/verify_bundle.py .` 会检查包、镜头、拓扑与实际哈希，不会声称审片通过。
+
+## Round 30.5 · 闭眼与 Wink 的小修
+
+初次验收的资产、同源五表情看板与校验 JSON 固定在 `7284ae9157547a2bc23aa31d47ec8ce4211f5093`。上文的首次整包校验可在这个固定提交运行；当前闭眼补丁的独立核验位于 `previews/v7_gate1/` 下的 R30.5 报告和对照板。
+
+当前 `assets/suzu_v7_gate1.{blend,glb}` 保留前三次审过的整个模型，仅变更三项 Close 睫线原生形态。拍摄 Wink 用 `Fcl_EYE_Joy_L=1`；双眼闭合用精修闭眼键。这些是静态形态配方，不是舞蹈。应用补丁时从初次验收的精确 I Blender 资产或从它继承、尚未改动三项 Close 的制作副本开始；工具会比对 Basis 和三项原坐标。
+
+```bash
+blender -b locked-I.blend --python-exit-code 1 \
+  --python tools/v7/apply_r305_patch_to_held_copy.py -- \
+  --patch tools/v7/native_close_r305_coords_only.npz \
+  --sha e4b22b0e90db13f344e15890e210c75e901cb922366611ae02f24c47ef52e06d \
+  --out build/v7/suzu_v7_gate1_r305.blend
+```

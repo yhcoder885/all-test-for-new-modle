@@ -1,0 +1,80 @@
+{
+  "old_blend_sha256": "fd95fe07bfcb87792e102bd9543dcf82b85e8902dbf185a75306ec8ad5211385",
+  "new_blend_sha256": "b95865a87073b8c906684306c2733df47d37585374824c9caddca89ad0f9b68b",
+  "no_flip": "screen-right native camera, anatomical L",
+  "panels": {
+    "0": {
+      "heading": "05a · 原 Close_L 困倦弧",
+      "raw_portrait_sha256": "43fe1695549a1639121cc88e93298fddde2a0f117974ae6c5abd51747ba04b65",
+      "raw_eye_sha256": "6687ce5c2b7ba27e071b68c35653ce7fdfefd83af0e9a825ece3d4ed0acd2b01",
+      "measured_raw_line": {
+        "width_visible_px": 312,
+        "major_connected_dark_pixels": 8462,
+        "major_component_holds_whole_horizontal_span": true,
+        "normalized_center_dark_thickness_px_median": 36.0,
+        "center_y_vs_representative_inner_outer_y": [
+          333.0,
+          338.5,
+          295.5
+        ],
+        "curvature_center_minus_flanks_px": 16.0,
+        "requested_line_direction": false
+      }
+    },
+    "1": {
+      "heading": "05a · Joy_L=1 开心上弧",
+      "raw_portrait_sha256": "22de1581f5ad44e16850b5561f81043724c858096a03aa80bfbcecd203dd642f",
+      "raw_eye_sha256": "e76117e4f5653b21f8af92e3e4a2d4c881affb62dd537004b44b7b89ccf55f20",
+      "measured_raw_line": {
+        "width_visible_px": 343,
+        "major_connected_dark_pixels": 8932,
+        "major_component_holds_whole_horizontal_span": true,
+        "normalized_center_dark_thickness_px_median": 35.0,
+        "center_y_vs_representative_inner_outer_y": [
+          255.5,
+          262.5,
+          271.0
+        ],
+        "curvature_center_minus_flanks_px": -11.25,
+        "requested_line_direction": true
+      }
+    },
+    "2": {
+      "heading": "05b · 原厚睫毛与旧眉",
+      "raw_portrait_sha256": "96f2479005b5ddf74e9f0b682e6638c7e90f88dc05dad7d17d81819e7012609f",
+      "raw_eye_sha256": "217cfa4e8630ca63fc587cf27fdf9ee3c36e760d5d3a05de2fab96a283fbd6ec",
+      "measured_raw_line": {
+        "width_visible_px": 316,
+        "major_connected_dark_pixels": 8406,
+        "major_component_holds_whole_horizontal_span": true,
+        "normalized_center_dark_thickness_px_median": 36.0,
+        "center_y_vs_representative_inner_outer_y": [
+          333.5,
+          338.5,
+          295.5
+        ],
+        "curvature_center_minus_flanks_px": 16.5,
+        "requested_line_direction": false
+      }
+    },
+    "3": {
+      "heading": "05b · 新细柔下弧",
+      "raw_portrait_sha256": "8244d03f92f3513de5fe40cdc58932180768387ca563c51526d76b2dfaf83255",
+      "raw_eye_sha256": "f8d238edec4a0537e5f1077cac026792980ce339cc371d1775fbdc87263de7d3",
+      "measured_raw_line": {
+        "width_visible_px": 265,
+        "major_connected_dark_pixels": 2386,
+        "major_component_holds_whole_horizontal_span": true,
+        "normalized_center_dark_thickness_px_median": 12.0,
+        "center_y_vs_representative_inner_outer_y": [
+          344.0,
+          339.75,
+          335.0
+        ],
+        "curvature_center_minus_flanks_px": 6.625,
+        "requested_line_direction": false
+      }
+    }
+  },
+  "board_sha256": "1bf95c5e251db44d653b84c73c4e20ee8e3b79bcd09a164b9521b51cf950b69d"
+}

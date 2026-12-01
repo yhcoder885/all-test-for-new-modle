@@ -1,0 +1,156 @@
+{
+  "source_sha256": "b95865a87073b8c906684306c2733df47d37585374824c9caddca89ad0f9b68b",
+  "per_exact_failure_grid_pitch_m": 3.5e-05,
+  "true_41_by_41_grid_centered_exact_prior_witness": {
+    "A_near_inner_front": {
+      "original": {
+        "yaw": 0,
+        "prior_world_witness_m": [
+          0.02775000035762787,
+          0.06036999821662903,
+          1.4279999732971191
+        ],
+        "first_actual_eye_surface_count": 0,
+        "actual_first_hits": {
+          "skin": 1681
+        },
+        "examples": [],
+        "rays": 1681
+      },
+      "contralateral": {
+        "yaw": 0,
+        "prior_world_witness_m": [
+          -0.02775000035762787,
+          0.06036999821662903,
+          1.4279999732971191
+        ],
+        "first_actual_eye_surface_count": 0,
+        "actual_first_hits": {
+          "skin": 1681
+        },
+        "examples": [],
+        "rays": 1681
+      }
+    },
+    "B_far_outer_front": {
+      "original": {
+        "yaw": 0,
+        "prior_world_witness_m": [
+          -0.06263700127601624,
+          0.03507300093770027,
+          1.430799961090088
+        ],
+        "first_actual_eye_surface_count": 0,
+        "actual_first_hits": {
+          "skin": 1681
+        },
+        "examples": [],
+        "rays": 1681
+      },
+      "contralateral": {
+        "yaw": 0,
+        "prior_world_witness_m": [
+          0.06263700127601624,
+          0.03507300093770027,
+          1.430799961090088
+        ],
+        "first_actual_eye_surface_count": 0,
+        "actual_first_hits": {
+          "skin": 1681
+        },
+        "examples": [],
+        "rays": 1681
+      }
+    },
+    "D_inner_analytical": {
+      "original": {
+        "yaw": -35,
+        "prior_world_witness_m": [
+          0.03683700039982796,
+          0.04622599855065346,
+          1.4276800155639648
+        ],
+        "first_actual_eye_surface_count": 0,
+        "actual_first_hits": {
+          "skin": 1681
+        },
+        "examples": [],
+        "rays": 1681
+      },
+      "contralateral": {
+        "yaw": 35,
+        "prior_world_witness_m": [
+          -0.03683700039982796,
+          0.04622599855065346,
+          1.4276800155639648
+        ],
+        "first_actual_eye_surface_count": 0,
+        "actual_first_hits": {
+          "skin": 1681
+        },
+        "examples": [],
+        "rays": 1681
+      }
+    },
+    "D_joy_fine_front": {
+      "original": {
+        "yaw": 0,
+        "prior_world_witness_m": [
+          -0.025117186829447746,
+          0.05335988849401474,
+          1.4339640140533447
+        ],
+        "first_actual_eye_surface_count": 0,
+        "actual_first_hits": {
+          "skin": 1681
+        },
+        "examples": [],
+        "rays": 1681
+      },
+      "contralateral": {
+        "yaw": 0,
+        "prior_world_witness_m": [
+          0.025117186829447746,
+          0.05335988849401474,
+          1.4339640140533447
+        ],
+        "first_actual_eye_surface_count": 0,
+        "actual_first_hits": {
+          "skin": 1681
+        },
+        "examples": [],
+        "rays": 1681
+      }
+    },
+    "F_outer_analytical": {
+      "original": {
+        "yaw": 35,
+        "prior_world_witness_m": [
+          0.0535690002143383,
+          0.03603700175881386,
+          1.4300800561904907
+        ],
+        "first_actual_eye_surface_count": 0,
+        "actual_first_hits": {
+          "skin": 1681
+        },
+        "examples": [],
+        "rays": 1681
+      },
+      "contralateral": {
+        "yaw": -35,
+        "prior_world_witness_m": [
+          -0.0535690002143383,
+          0.03603700175881386,
+          1.4300800561904907
+        ],
+        "first_actual_eye_surface_count": 0,
+        "actual_first_hits": {
+          "skin": 1681
+        },
+        "examples": [],
+        "rays": 1681
+      }
+    }
+  }
+}
