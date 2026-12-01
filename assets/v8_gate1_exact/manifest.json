@@ -1,0 +1,71 @@
+{
+  "format": "stdlib gzip directly split at exact byte boundaries",
+  "part_max_bytes": 8000000,
+  "assets": {
+    "suzu_v8_gate1.blend": {
+      "size": 18427485,
+      "sha256": "844a9cbac84885b3ba8912a7017001432d9c735378c5818d64281d0c43955f40",
+      "gzip": {
+        "size": 18283802,
+        "sha256": "6f3aee0a5069a834191af9607a587f4f7b3d6b8690236d305ef85aba5a14c9e5"
+      },
+      "parts": [
+        {
+          "file": "suzu_v8_gate1.blend.gz.part001",
+          "size": 8000000,
+          "sha256": "841ab06499ef98660daa56f6fc90894569304be2a82abfba60b68ad0f690f9ce"
+        },
+        {
+          "file": "suzu_v8_gate1.blend.gz.part002",
+          "size": 8000000,
+          "sha256": "26efa8ed211cc7be225e31eaec7cbb21cea5c4d72c3d0056bd60c4edf30c85ea"
+        },
+        {
+          "file": "suzu_v8_gate1.blend.gz.part003",
+          "size": 2283802,
+          "sha256": "9c2c17c8fa3b852006d0fdbaf2caf9be416843dcd0c7e3ebaec5dbf121cb9777"
+        }
+      ]
+    },
+    "suzu_v8_gate1.glb": {
+      "size": 53800864,
+      "sha256": "3477a96e320e7d8426de3c3bc5c1202ab03a2aaed3a278c5a4c20922718c45cc",
+      "gzip": {
+        "size": 41451148,
+        "sha256": "8a615549a6f95463ff22005fca5fcd3f5ec26a279b30aaa16194192edb1d13c0"
+      },
+      "parts": [
+        {
+          "file": "suzu_v8_gate1.glb.gz.part001",
+          "size": 8000000,
+          "sha256": "85b085ec8d56837fb18d4c2a9549e24fa535cbb092a647e8d0c0a718ee09c1bb"
+        },
+        {
+          "file": "suzu_v8_gate1.glb.gz.part002",
+          "size": 8000000,
+          "sha256": "4fff3a4c9fd7ec2d68a3136cb1a9b6fdcb8d140bf5decabbfe7587235d5595e5"
+        },
+        {
+          "file": "suzu_v8_gate1.glb.gz.part003",
+          "size": 8000000,
+          "sha256": "dd840dcf168665f6fd4020559d13eede3fa9fb68877ede0ce5fda6af049b2670"
+        },
+        {
+          "file": "suzu_v8_gate1.glb.gz.part004",
+          "size": 8000000,
+          "sha256": "ff0f0458b3f580bdcd5ef168f6c66409b6e1b46d1047fecfcc0eba1b17fb8340"
+        },
+        {
+          "file": "suzu_v8_gate1.glb.gz.part005",
+          "size": 8000000,
+          "sha256": "8e6739adfbf5eeb40db9001c7c219ca9450ad31151e62a52d940220cc9627a6b"
+        },
+        {
+          "file": "suzu_v8_gate1.glb.gz.part006",
+          "size": 1451148,
+          "sha256": "ee01477d46caf5ce6ccf416f2431a545519606b4d2df9bf606b25482a4a50333"
+        }
+      ]
+    }
+  }
+}

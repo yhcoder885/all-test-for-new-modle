@@ -1,0 +1,33 @@
+{
+  "file": "dance_v8_multiangle_1080p.mp4",
+  "bytes": 11703734,
+  "sha256": "8d74630d526d996ddeb57b2c074ee0ee04184969a57413aed1c670c8cde73923",
+  "top_level_atoms": [
+    "ftyp",
+    "moov",
+    "free",
+    "mdat"
+  ],
+  "duration_seconds": 20.0,
+  "continuous_exact_pts_at_fps": 30,
+  "number_of_presented_images": 600,
+  "codec_name": "h264",
+  "codec_type": "video",
+  "profile": "High",
+  "width": 1920,
+  "height": 1080,
+  "pix_fmt": "yuv420p",
+  "avg_frame_rate": "30/1",
+  "r_frame_rate": "30/1",
+  "color_space": "bt709",
+  "color_range": "tv",
+  "color_primaries": "bt709",
+  "color_transfer": "bt709",
+  "time_base": "1/30000",
+  "start_pts": 0,
+  "duration_ts": 600000,
+  "original_master_file_sha256": "d43849f67411a8743c1b2f6c96359a5abc50296cbc6173a343f7e4479cfc56ab",
+  "ssim_all_vs_master": 0.998061,
+  "encoded_from_same_verified_600_original_spatial_sampled_rasters": true,
+  "recompression_from_master_mp4": false
+}

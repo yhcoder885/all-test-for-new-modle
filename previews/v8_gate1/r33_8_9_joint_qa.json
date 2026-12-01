@@ -1,0 +1,518 @@
+{
+  "review": "R33.8, R33.9 / V8 Gate1 independent joint+stocking evidence only",
+  "canonical_assets": {
+    "assets/suzu_v8_gate1.blend": "844a9cbac84885b3ba8912a7017001432d9c735378c5818d64281d0c43955f40",
+    "assets/suzu_v8_gate1.glb": "3477a96e320e7d8426de3c3bc5c1202ab03a2aaed3a278c5a4c20922718c45cc"
+  },
+  "blender_proof_frames": [
+    1,
+    601
+  ],
+  "actual_clip_count": 1,
+  "actual_glb_clip_seconds": 20,
+  "authoritative_shape_key_rule": "smoothstep(25deg,90deg,sampled_anatomical_flexion)",
+  "anatomical_angles_F404_and_F405": {
+    "404": {
+      "Corrective_Knee_L": {
+        "actual_flexion_deg": 15.224514494394334,
+        "local_basis_geodesic_deg": 15.226327273297862,
+        "actual_blend_weight": 0.0
+      },
+      "Corrective_Knee_R": {
+        "actual_flexion_deg": 70.64930834520683,
+        "local_basis_geodesic_deg": 70.64930477445583,
+        "actual_blend_weight": 0.7868879288704965
+      },
+      "Corrective_Ankle_L": {
+        "actual_flexion_deg": 5.494103935043581,
+        "local_basis_geodesic_deg": 10.134642374427736,
+        "actual_blend_weight": 0.0
+      },
+      "Corrective_Ankle_R": {
+        "actual_flexion_deg": 19.657957312254002,
+        "local_basis_geodesic_deg": 24.973162605709675,
+        "actual_blend_weight": 0.0
+      },
+      "Corrective_Elbow_L": {
+        "actual_flexion_deg": 102.86677720107835,
+        "local_basis_geodesic_deg": 104.31434413677572,
+        "actual_blend_weight": 1.0
+      },
+      "Corrective_Elbow_R": {
+        "actual_flexion_deg": 25.056436342541254,
+        "local_basis_geodesic_deg": 43.22401887934695,
+        "actual_blend_weight": 2.2602725233664397e-06
+      }
+    },
+    "405": {
+      "Corrective_Knee_L": {
+        "actual_flexion_deg": 17.688027424666842,
+        "local_basis_geodesic_deg": 17.688224563399356,
+        "actual_blend_weight": 0.0
+      },
+      "Corrective_Knee_R": {
+        "actual_flexion_deg": 71.08523877716422,
+        "local_basis_geodesic_deg": 71.08524159823189,
+        "actual_blend_weight": 0.7952458894537618
+      },
+      "Corrective_Ankle_L": {
+        "actual_flexion_deg": 7.032980384595221,
+        "local_basis_geodesic_deg": 9.240750758312426,
+        "actual_blend_weight": 0.0
+      },
+      "Corrective_Ankle_R": {
+        "actual_flexion_deg": 19.42876186768743,
+        "local_basis_geodesic_deg": 24.55140013200868,
+        "actual_blend_weight": 0.0
+      },
+      "Corrective_Elbow_L": {
+        "actual_flexion_deg": 104.44157505645276,
+        "local_basis_geodesic_deg": 105.7656978637009,
+        "actual_blend_weight": 1.0
+      },
+      "Corrective_Elbow_R": {
+        "actual_flexion_deg": 21.840839910091656,
+        "local_basis_geodesic_deg": 41.44493218547705,
+        "actual_blend_weight": 0.0
+      }
+    }
+  },
+  "normalized_source_preserved_weights": {
+    "Body": {
+      "Corrective_Knee_L": {
+        "curve_weight_float32_sha256": "f41fe30e471aa826cb9d02e6f63f6d550f9ffacd4f7782818c0a2fcd1f1e1949",
+        "actual_F404": 0.0,
+        "actual_F405": 0.0,
+        "true_peak": 1.0,
+        "native_601_keyframes": 601
+      },
+      "Corrective_Knee_R": {
+        "curve_weight_float32_sha256": "9845e4b63f192df25d918421b7391f1312fe09f4e5cb626ddd3c0e7dacc3f5cb",
+        "actual_F404": 0.7868879437446594,
+        "actual_F405": 0.795245885848999,
+        "true_peak": 1.0,
+        "native_601_keyframes": 601
+      },
+      "Corrective_Ankle_L": {
+        "curve_weight_float32_sha256": "5f442100fe239d6eab57f013641cb364b9cc058cb8565d3fcefb210ec2dd24fe",
+        "actual_F404": 0.0,
+        "actual_F405": 0.0,
+        "true_peak": 0.0,
+        "native_601_keyframes": 601
+      },
+      "Corrective_Ankle_R": {
+        "curve_weight_float32_sha256": "0f757b735ca500017cd2a2a05da3e3ca50156f240e52cdbae9e92c33032818b6",
+        "actual_F404": 0.0,
+        "actual_F405": 0.0,
+        "true_peak": 0.040945883840322495,
+        "native_601_keyframes": 601
+      },
+      "Corrective_Elbow_L": {
+        "curve_weight_float32_sha256": "2dc37938f087d6a4a2b006a8173fc7c936570f7bc9109e296f052da3b03718f4",
+        "actual_F404": 1.0,
+        "actual_F405": 1.0,
+        "true_peak": 1.0,
+        "native_601_keyframes": 601
+      },
+      "Corrective_Elbow_R": {
+        "curve_weight_float32_sha256": "384dad841b9a0f8b70b5d832408a6ec0e28a550253514a9dbc716b0993f73b58",
+        "actual_F404": 2.260272594867274e-06,
+        "actual_F405": 0.0,
+        "true_peak": 1.0,
+        "native_601_keyframes": 601
+      }
+    },
+    "Step 2A exposed neck, hands and legs warm hull": {
+      "Corrective_Knee_L": {
+        "curve_weight_float32_sha256": "f41fe30e471aa826cb9d02e6f63f6d550f9ffacd4f7782818c0a2fcd1f1e1949",
+        "actual_F404": 0.0,
+        "actual_F405": 0.0,
+        "true_peak": 1.0,
+        "native_601_keyframes": 601
+      },
+      "Corrective_Knee_R": {
+        "curve_weight_float32_sha256": "9845e4b63f192df25d918421b7391f1312fe09f4e5cb626ddd3c0e7dacc3f5cb",
+        "actual_F404": 0.7868879437446594,
+        "actual_F405": 0.795245885848999,
+        "true_peak": 1.0,
+        "native_601_keyframes": 601
+      },
+      "Corrective_Ankle_L": {
+        "curve_weight_float32_sha256": "5f442100fe239d6eab57f013641cb364b9cc058cb8565d3fcefb210ec2dd24fe",
+        "actual_F404": 0.0,
+        "actual_F405": 0.0,
+        "true_peak": 0.0,
+        "native_601_keyframes": 601
+      },
+      "Corrective_Ankle_R": {
+        "curve_weight_float32_sha256": "0f757b735ca500017cd2a2a05da3e3ca50156f240e52cdbae9e92c33032818b6",
+        "actual_F404": 0.0,
+        "actual_F405": 0.0,
+        "true_peak": 0.040945883840322495,
+        "native_601_keyframes": 601
+      },
+      "Corrective_Elbow_L": {
+        "curve_weight_float32_sha256": "2dc37938f087d6a4a2b006a8173fc7c936570f7bc9109e296f052da3b03718f4",
+        "actual_F404": 1.0,
+        "actual_F405": 1.0,
+        "true_peak": 1.0,
+        "native_601_keyframes": 601
+      },
+      "Corrective_Elbow_R": {
+        "curve_weight_float32_sha256": "384dad841b9a0f8b70b5d832408a6ec0e28a550253514a9dbc716b0993f73b58",
+        "actual_F404": 2.260272594867274e-06,
+        "actual_F405": 0.0,
+        "true_peak": 1.0,
+        "native_601_keyframes": 601
+      }
+    },
+    "Step 2A second skin over-knee L": {
+      "Corrective_Knee_L": {
+        "curve_weight_float32_sha256": "f41fe30e471aa826cb9d02e6f63f6d550f9ffacd4f7782818c0a2fcd1f1e1949",
+        "actual_F404": 0.0,
+        "actual_F405": 0.0,
+        "true_peak": 1.0,
+        "native_601_keyframes": 601
+      },
+      "Corrective_Ankle_L": {
+        "curve_weight_float32_sha256": "5f442100fe239d6eab57f013641cb364b9cc058cb8565d3fcefb210ec2dd24fe",
+        "actual_F404": 0.0,
+        "actual_F405": 0.0,
+        "true_peak": 0.0,
+        "native_601_keyframes": 601
+      }
+    },
+    "Step 2A second skin over-knee R": {
+      "Corrective_Knee_R": {
+        "curve_weight_float32_sha256": "9845e4b63f192df25d918421b7391f1312fe09f4e5cb626ddd3c0e7dacc3f5cb",
+        "actual_F404": 0.7868879437446594,
+        "actual_F405": 0.795245885848999,
+        "true_peak": 1.0,
+        "native_601_keyframes": 601
+      },
+      "Corrective_Ankle_R": {
+        "curve_weight_float32_sha256": "0f757b735ca500017cd2a2a05da3e3ca50156f240e52cdbae9e92c33032818b6",
+        "actual_F404": 0.0,
+        "actual_F405": 0.0,
+        "true_peak": 0.040945883840322495,
+        "native_601_keyframes": 601
+      }
+    },
+    "Step 2A second skin over-knee L / navy hull": {
+      "Corrective_Knee_L": {
+        "curve_weight_float32_sha256": "f41fe30e471aa826cb9d02e6f63f6d550f9ffacd4f7782818c0a2fcd1f1e1949",
+        "actual_F404": 0.0,
+        "actual_F405": 0.0,
+        "true_peak": 1.0,
+        "native_601_keyframes": 601
+      },
+      "Corrective_Ankle_L": {
+        "curve_weight_float32_sha256": "5f442100fe239d6eab57f013641cb364b9cc058cb8565d3fcefb210ec2dd24fe",
+        "actual_F404": 0.0,
+        "actual_F405": 0.0,
+        "true_peak": 0.0,
+        "native_601_keyframes": 601
+      }
+    },
+    "Step 2A second skin over-knee R / navy hull": {
+      "Corrective_Knee_R": {
+        "curve_weight_float32_sha256": "9845e4b63f192df25d918421b7391f1312fe09f4e5cb626ddd3c0e7dacc3f5cb",
+        "actual_F404": 0.7868879437446594,
+        "actual_F405": 0.795245885848999,
+        "true_peak": 1.0,
+        "native_601_keyframes": 601
+      },
+      "Corrective_Ankle_R": {
+        "curve_weight_float32_sha256": "0f757b735ca500017cd2a2a05da3e3ca50156f240e52cdbae9e92c33032818b6",
+        "actual_F404": 0.0,
+        "actual_F405": 0.0,
+        "true_peak": 0.040945883840322495,
+        "native_601_keyframes": 601
+      }
+    },
+    "Step 2A slim continuous sleeve L": {
+      "Corrective_Elbow_L": {
+        "curve_weight_float32_sha256": "2dc37938f087d6a4a2b006a8173fc7c936570f7bc9109e296f052da3b03718f4",
+        "actual_F404": 1.0,
+        "actual_F405": 1.0,
+        "true_peak": 1.0,
+        "native_601_keyframes": 601
+      }
+    },
+    "Step 2A slim continuous sleeve R": {
+      "Corrective_Elbow_R": {
+        "curve_weight_float32_sha256": "384dad841b9a0f8b70b5d832408a6ec0e28a550253514a9dbc716b0993f73b58",
+        "actual_F404": 2.260272594867274e-06,
+        "actual_F405": 0.0,
+        "true_peak": 1.0,
+        "native_601_keyframes": 601
+      }
+    },
+    "Step 2A slim continuous sleeve L / navy hull": {
+      "Corrective_Elbow_L": {
+        "curve_weight_float32_sha256": "2dc37938f087d6a4a2b006a8173fc7c936570f7bc9109e296f052da3b03718f4",
+        "actual_F404": 1.0,
+        "actual_F405": 1.0,
+        "true_peak": 1.0,
+        "native_601_keyframes": 601
+      }
+    },
+    "Step 2A slim continuous sleeve R / navy hull": {
+      "Corrective_Elbow_R": {
+        "curve_weight_float32_sha256": "384dad841b9a0f8b70b5d832408a6ec0e28a550253514a9dbc716b0993f73b58",
+        "actual_F404": 2.260272594867274e-06,
+        "actual_F405": 0.0,
+        "true_peak": 1.0,
+        "native_601_keyframes": 601
+      }
+    }
+  },
+  "unused_native_skin_regions_do_not_claim_active_morph_geometry": {
+    "Body": {
+      "Corrective_Elbow_L": {
+        "native_vertices_in_soft_geometric_region": 0,
+        "meaning": "the corresponding visible sleeve/sock has actual PSD offsets; no phantom skin is added"
+      },
+      "Corrective_Elbow_R": {
+        "native_vertices_in_soft_geometric_region": 0,
+        "meaning": "the corresponding visible sleeve/sock has actual PSD offsets; no phantom skin is added"
+      }
+    },
+    "Step 2A exposed neck, hands and legs warm hull": {
+      "Corrective_Ankle_L": {
+        "native_vertices_in_soft_geometric_region": 0,
+        "meaning": "the corresponding visible sleeve/sock has actual PSD offsets; no phantom skin is added"
+      },
+      "Corrective_Ankle_R": {
+        "native_vertices_in_soft_geometric_region": 0,
+        "meaning": "the corresponding visible sleeve/sock has actual PSD offsets; no phantom skin is added"
+      },
+      "Corrective_Elbow_L": {
+        "native_vertices_in_soft_geometric_region": 0,
+        "meaning": "the corresponding visible sleeve/sock has actual PSD offsets; no phantom skin is added"
+      },
+      "Corrective_Elbow_R": {
+        "native_vertices_in_soft_geometric_region": 0,
+        "meaning": "the corresponding visible sleeve/sock has actual PSD offsets; no phantom skin is added"
+      }
+    }
+  },
+  "actual_visible_sock_sections_f405_mm2": {
+    "right_knee": {
+      "LBS": 4744.923184248229,
+      "E_PSD": 5980.286116919694
+    },
+    "right_ankle": {
+      "LBS": 2286.8995719090044,
+      "E_PSD": 2295.157773348934
+    }
+  },
+  "actual_local_body_inset": {
+    "touched_objects": [
+      "Body"
+    ],
+    "strict_untouched_z_rest_m": {
+      "at_and_below": 0.096,
+      "at_and_above": 0.552
+    },
+    "vertices_per_side": {
+      "L": {
+        "changed_vertices": 326,
+        "axial_z_bounds_m": [
+          0.09654401242733002,
+          0.5511953234672546
+        ]
+      },
+      "R": {
+        "changed_vertices": 326,
+        "axial_z_bounds_m": [
+          0.09654401242733002,
+          0.5511953234672546
+        ]
+      }
+    },
+    "rest_skin_vertex_max_inset_mm": 5.900000000000002,
+    "material_alpha_and_visibility_untouched": true
+  },
+  "body_sock_intersecting_frames": {
+    "before": 14,
+    "E_final": 0,
+    "visited_frames": 601
+  },
+  "preexisting_lip_outline_contact_triangle_pairs_peak": {
+    "before": 76,
+    "after": 69
+  },
+  "max_stocking_to_actual_outline_offset_mm": 0.6914728578588591,
+  "max_sleeve_to_actual_outline_offset_mm": 0.8489019731542896,
+  "actual_GLB_psd_role_lanes": {
+    "Body": {
+      "max_weight_error_601": {
+        "Corrective_Knee_L": 2.8533772233885202e-08,
+        "Corrective_Knee_R": 2.9616517349673188e-08,
+        "Corrective_Ankle_L": 0.0,
+        "Corrective_Ankle_R": 1.3544101187812352e-09,
+        "Corrective_Elbow_L": 2.9593559380813872e-08,
+        "Corrective_Elbow_R": 2.9705020221371115e-08
+      },
+      "delta_metres": {
+        "Corrective_Knee_L": 0.008710729472305398,
+        "Corrective_Knee_R": 0.008809267483061838,
+        "Corrective_Ankle_L": 0.010263939650276005,
+        "Corrective_Ankle_R": 0.010404445281884573,
+        "Corrective_Elbow_L": 0.0,
+        "Corrective_Elbow_R": 0.0
+      },
+      "time_keys": 601
+    },
+    "Step 2A exposed neck, hands and legs warm hull": {
+      "max_weight_error_601": {
+        "Corrective_Knee_L": 2.8533772233885202e-08,
+        "Corrective_Knee_R": 2.9616517349673188e-08,
+        "Corrective_Ankle_L": 0.0,
+        "Corrective_Ankle_R": 1.3544101187812352e-09,
+        "Corrective_Elbow_L": 2.9593559380813872e-08,
+        "Corrective_Elbow_R": 2.9705020221371115e-08
+      },
+      "delta_metres": {
+        "Corrective_Knee_L": 0.006212645654705187,
+        "Corrective_Knee_R": 0.006278551767380222,
+        "Corrective_Ankle_L": 0.0,
+        "Corrective_Ankle_R": 0.0,
+        "Corrective_Elbow_L": 0.0,
+        "Corrective_Elbow_R": 0.0
+      },
+      "time_keys": 601
+    },
+    "Step 2A second skin over-knee L": {
+      "max_weight_error_601": {
+        "Corrective_Knee_L": 2.8533772233885202e-08,
+        "Corrective_Ankle_L": 0.0
+      },
+      "delta_metres": {
+        "Corrective_Knee_L": 0.027083647118848437,
+        "Corrective_Ankle_L": 0.01247619932638454
+      },
+      "time_keys": 601
+    },
+    "Step 2A second skin over-knee L / navy hull": {
+      "max_weight_error_601": {
+        "Corrective_Knee_L": 2.8533772233885202e-08,
+        "Corrective_Ankle_L": 0.0
+      },
+      "delta_metres": {
+        "Corrective_Knee_L": 0.02708365071400786,
+        "Corrective_Ankle_L": 0.01247619932638454
+      },
+      "time_keys": 601
+    },
+    "Step 2A second skin over-knee R": {
+      "max_weight_error_601": {
+        "Corrective_Knee_R": 2.9616517349673188e-08,
+        "Corrective_Ankle_R": 1.3544101187812352e-09
+      },
+      "delta_metres": {
+        "Corrective_Knee_R": 0.027368561243244133,
+        "Corrective_Ankle_R": 0.012646276974487945
+      },
+      "time_keys": 601
+    },
+    "Step 2A second skin over-knee R / navy hull": {
+      "max_weight_error_601": {
+        "Corrective_Knee_R": 2.9616517349673188e-08,
+        "Corrective_Ankle_R": 1.3544101187812352e-09
+      },
+      "delta_metres": {
+        "Corrective_Knee_R": 0.02736855764889577,
+        "Corrective_Ankle_R": 0.012646276974487945
+      },
+      "time_keys": 601
+    },
+    "Step 2A slim continuous sleeve L": {
+      "max_weight_error_601": {
+        "Corrective_Elbow_L": 2.9593559380813872e-08
+      },
+      "delta_metres": {
+        "Corrective_Elbow_L": 0.014998125404258383
+      },
+      "time_keys": 601
+    },
+    "Step 2A slim continuous sleeve L / navy hull": {
+      "max_weight_error_601": {
+        "Corrective_Elbow_L": 2.9593559380813872e-08
+      },
+      "delta_metres": {
+        "Corrective_Elbow_L": 0.014998125404258383
+      },
+      "time_keys": 601
+    },
+    "Step 2A slim continuous sleeve R": {
+      "max_weight_error_601": {
+        "Corrective_Elbow_R": 2.9705020221371115e-08
+      },
+      "delta_metres": {
+        "Corrective_Elbow_R": 0.014577185744265744
+      },
+      "time_keys": 601
+    },
+    "Step 2A slim continuous sleeve R / navy hull": {
+      "max_weight_error_601": {
+        "Corrective_Elbow_R": 2.9705020221371115e-08
+      },
+      "delta_metres": {
+        "Corrective_Elbow_R": 0.014577185744265744
+      },
+      "time_keys": 601
+    }
+  },
+  "actual_GLB_skin_sampled_poses": [
+    1,
+    173,
+    401,
+    402,
+    404,
+    405,
+    444,
+    550,
+    595,
+    599,
+    601
+  ],
+  "actual_GLB_vs_native_poses_max_error_mm": 0.0007459695826658201,
+  "R33_9_exact_grazing_diagnostic": {
+    "Blender_frame1": 402,
+    "review_short_frame0": 28,
+    "both_shader_material_ID_hidden_none": true,
+    "old_swiftshader_MSAA_samples": 4,
+    "working_actual_supersampled_webgl_MSAA_samples": 0,
+    "id_trace_exact_green_pixel_counts": {
+      "left45": {
+        "default_MSAA4": 12,
+        "MSAA0": 0
+      },
+      "left90": {
+        "default_MSAA4": 58,
+        "MSAA0": 0
+      }
+    },
+    "same_raw_green_pixels_geometry_no_actor_first": true,
+    "subpixel_parallel_rays_at_witness": 3710,
+    "exact_visible_stocking_vs_body_min_view_clearance_mm": {
+      "left45": 11.80410385131836,
+      "left90": 9.199142456054688
+    },
+    "spatial_raster_before_resolve": [
+      2880,
+      1620
+    ],
+    "final_screenshot_raster": [
+      1920,
+      1080
+    ],
+    "actual_previous_and_after_visual": {
+      "file": "r33_9_stocking_optics_2x.png",
+      "sha256": "45a4732386daa801862566785aff7250f6048b197d38a6162cee059fb3725940"
+    },
+    "actual_SSAA_receipt_sha256": "dd6b9ab992a53432d4ebb797b6c3aab75dbcaab47496b7256254c65877c82bde"
+  }
+}
