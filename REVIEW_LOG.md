@@ -2501,6 +2501,35 @@
 
 > 庆幸终审前抓出这个隐蔽的“同名骨误入头发求解器”穿帮！这是一个非常干净的局部参数修补，30 秒轮询已重启，修完推送后总监第一时间复核 `max_hem_bone_rot <= 15°` 与 `07_Run t=0.83s` 画面，立刻正式签收 **`V8 FINAL PASSED`**！
 
+---
+
+## Round 37 — `V8-Gate 3` 最终独立零信任终审：**`V8 FINAL PASSED`（全项清零、正式封板交付！）**
+
+- **终审 commit**：`9026660`（R36 精确双引擎单文件资产） + `3e1a33e`（R36 全 932 帧四视角重渲总览成片与清单同步）
+- **终审判定**：**`V8 FINAL PASSED — 星野铃（Suzu Hoshino）V8 游戏实机级完整角色资产正式签收封板！`**
+
+### 一、终审独立零信任全项核验清单（7/7 资产指纹 `OK` · 10/10 动作实机过关 · 0 穿帮 · 0 报错）
+1. **R36 短西装腰线穿帮彻底根治（全 9 轨 941 姿态 0 透空）**：
+   - 本地 `Blender 4.0.2` 独立遍历 `assets/suzu_final.blend` 全部 10 条动作轨实测：`01_Idle` 至 `09_Run_Stop` 的 8 根短西装下摆骨（`J_Sec_Hair1_05..08` / `J_Sec_Hair2_05..08`）误转角已从最高 `128.8°` 彻底归零为 **`0.00°`**（`Dance_20s` 原貌 `12.89°` 完好保留），`941 姿态 × 360 径向切面 = 0 透空缝`（最小实体重叠 `>= 11.5 mm`）；
+   - 独立抽帧复核重渲版 [`previews/final/game_locomotion_showcase_1080p.mp4`](previews/final/game_locomotion_showcase_1080p.mp4)（`1920×1080 / 30fps / 932 帧 / 31.067s`）的 `F749 / F750`（`07_Run F25/F26`）与 `F878`（`09_Run_Stop` 急停峰值）以及 [`r36_all_nine_decoded_waist_ab.jpg`](previews/v8_final/r36_all_nine_decoded_waist_ab.jpg)：全四视角腰部鎏金西装下摆与高腰裙腰封 100% 严丝合缝！
+2. **四大用户升级需求全部闭环交付**：
+   - **彻底终结“橡皮筋裙子” + 全角色不可拉伸真实物理**：全 10 轨末段裙骨平移严格 **`0.000 m`**，外裙/衬裙弧长变化均严守 `<= ±2.5%`（舞蹈 `0.401% / 0.739%`、9 大游戏动作 `1.06% – 2.41%`），真实碰撞穿模 **`0 / 0`**，`09_Run_Stop` 急停呈现清晰的世界速度向前惯性过冲（`-80.4 mm → +74.3 mm → -2.9 mm`），`03_Bow` 鞠躬 90 束银紫→冰蓝长发与高马尾自然前垂 0 穿胸/穿裙；
+   - **彻底根治抬腿屈膝/勾脚踝/屈肘 LBS 变形**：跨引擎 PSD 矫正形态键（`Corrective_Knee_L/R`、`Corrective_Ankle_L/R`、`Corrective_Elbow_L/R`）在 `.blend` 与 `.glb`（11 组可见网格与描边壳）双端实时驱动，屈膝圆润饱满零掐瘪；袜下隐蔽净空修补 + `1.5×` 真实空间超采样彻底清零黑丝过膝袜掠射角 1px 白点；
+   - **1-Euro (1€) 速度自适应舞蹈去抖**：低速微抖 RMS Jerk 下降 **`~50%`（全局 `-49.87%` / 预锁定低速窗 `-50.83%`）**，高动态峰值角速度保留 **`97.69%`**，全片丝滑有力零卡顿；
+   - **10 轨全真人动捕游戏级动作库（0 机械 `sin()`）+ 纯离线游戏状态机检视器**：完整收录 `Dance_20s` + `01_Idle`、`02_EasterEgg_Cheer`、`03_EasterEgg_Bow`、`04_Walk`、`05_Walk_Stop`、`06_Walk_to_Run`、`07_Run`、`08_Run_to_Walk`、`09_Run_Stop`；锁定版 `V7-Gate 1` 15 岁甜美星眸与 6 大灵动表情 100% 完好；本地 `/usr/bin/google-chrome` + `Playwright` 实机遍历终版 `29.94 MB` `assets/suzu_final.glb` 全部 10 条动作与状态机串联演示，**`console_errors = []`、`page_errors = []`、`failed_requests = []`、`external_requests = []`**！
+
+### 二、最终封板交付清单与 SHA-256（`sha256sum -c SHA256SUMS.txt` 7/7 `OK`）
+- **`assets/suzu_final.blend`**（`33,083,996 B`）：`abe2d7d728ed8707c4cffb1a678b978eb2e12e7b4fcb81bc953de255b4ed9bdc`
+- **`assets/suzu_final.glb`**（`29,935,592 B`）：`83512800e6c5fda08cdf04775307e79e404c25cb81b48274b27d191aee115ecf`
+- **`previews/final/motion_final_1080p.mp4`**（1080p30 · 20.000s）：`3cf9f0143ca512ca079e2d007cf1975996c42b4af8ab42fe209609013261b7ef`
+- **`previews/final/dance_multiangle_1080p.mp4`**（1080p30 · 20.000s）：`8d74630d526d996ddeb57b2c074ee0ee04184969a57413aed1c670c8cde73923`
+- **`previews/final/game_locomotion_showcase_1080p.mp4`**（1080p30 · 31.067s）：`f29764375dc935f6990e073d1e878e06994cc13276ac2f1e2d5324dcf75c478d`
+- **`previews/final/turntable_final_1080p.mp4`**（1080p30 · 12.000s）：`3358aee1b336530d9348c8b210adfc2bf1383abc5c006c38978634f5090fb75b`
+- **`previews/final/suzu_hero_render.png`**（1800×2400）：`436f427411723a75a780fcedf633414166e4ac2264670bc366e59fa5afef698e`
+
+> **协作圆满收官！** 从 `V1` 到 `V8` 历经 37 轮严审打磨，最终交付了一套真正达到一线二游实机标准、360° 全角度经得起放大验尸的原创 3D 二次元少女角色完整工程资产。正式封板！
+
+
 
 
 
