@@ -1,0 +1,28 @@
+{
+  "fixed_gate2_input_sha256": "6f78602ba1d463be2546ead9571f1172c0fbec68601a1812abc9d6b83e599182",
+  "reference_asset_sha256": "fd95fe07bfcb87792e102bd9543dcf82b85e8902dbf185a75306ec8ad5211385",
+  "second_build_sha256": "fde6d81e946bf0af774c7a3fa2aced7945c469d3213d77e08045e747d73c3189",
+  "binary_equal": false,
+  "all_written_material_geometry_pose_archived_action_comparisons_exact": true,
+  "matching_proof_domains": [
+    "all_geometry_material_binding_armature_native_action_digest_after",
+    "all_geometry_material_binding_armature_native_action_digest_before",
+    "allowed_local_native_lid_and_front_outline_repair",
+    "base_face_vertices",
+    "blender",
+    "iris_geometry",
+    "iris_island_anatomical_R_L_u_center",
+    "iris_upper_left_white_real_diameter_fraction",
+    "legacy_highlight_policy",
+    "native_geometry_scope_arrays",
+    "native_shape_key_names",
+    "repaint",
+    "round",
+    "sclera_uv_fit_u_v_1_to_real_Z_m",
+    "signed_gate2_sha256",
+    "skin_placement",
+    "unaffected_geometry_exact",
+    "whole_domain_after",
+    "whole_domain_before"
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "source_blend": "suzu_v6_gate2.blend",
+  "sha256": "6f78602ba1d463be2546ead9571f1172c0fbec68601a1812abc9d6b83e599182",
+  "samples": 56,
+  "frame": 1,
+  "engine": "CYCLES, Standard view",
+  "same fixed softboxes across views and revisions": true,
+  "captures": {
+    "neutral_face": {
+      "path": "neutral_face.png",
+      "sha256": "efe4ab3bea971ab0b9f18a1b4da2c5cbc8a2aeee1ac5decb4277a7d069c7fff2",
+      "optical_px": [
+        420,
+        450
+      ],
+      "vertical_world_span_m": 0.5026805996894836,
+      "center_m": [
+        0,
+        0,
+        1.48284516
+      ],
+      "look_from": [
+        0,
+        1,
+        0
+      ],
+      "expression": {}
+    },
+    "natural_face": {
+      "path": "natural_face.png",
+      "sha256": "360a826a7573d5979edaab22e79afc288af1db0f93cb71e63a2bf382eb68fe36",
+      "optical_px": [
+        420,
+        450
+      ],
+      "vertical_world_span_m": 0.5026805996894836,
+      "center_m": [
+        0,
+        0,
+        1.48284516
+      ],
+      "look_from": [
+        0,
+        1,
+        0
+      ],
+      "expression": {
+        "Fcl_MTH_Up": 0.473,
+        "Fcl_MTH_Fun": 0.17,
+        "Fcl_BRW_Fun": 0.125,
+        "Fcl_EYE_Joy": 0.075
+      }
+    },
+    "natural_half": {
+      "path": "natural_half.png",
+      "sha256": "3b38fd53cd8a23f3b88d6ed92c51f36db372829fd0b001bca15ec6f1dcd5d53d",
+      "optical_px": [
+        512,
+        680
+      ],
+      "vertical_world_span_m": 0.8259999752044678,
+      "center_m": [
+        0,
+        0,
+        1.298
+      ],
+      "look_from": [
+        0,
+        1,
+        0
+      ],
+      "expression": {
+        "Fcl_MTH_Up": 0.473,
+        "Fcl_MTH_Fun": 0.17,
+        "Fcl_BRW_Fun": 0.125,
+        "Fcl_EYE_Joy": 0.075
+      }
+    },
+    "natural_full": {
+      "path": "natural_full.png",
+      "sha256": "02ae3ac0dffa76572f6bc7a4acb4a1a2aed8cd066991887cf8aca87f88ea7464",
+      "optical_px": [
+        560,
+        808
+      ],
+      "vertical_world_span_m": 1.8300000429153442,
+      "center_m": [
+        0,
+        0,
+        0.85
+      ],
+      "look_from": [
+        0,
+        1,
+        0
+      ],
+      "expression": {
+        "Fcl_MTH_Up": 0.473,
+        "Fcl_MTH_Fun": 0.17,
+        "Fcl_BRW_Fun": 0.125,
+        "Fcl_EYE_Joy": 0.075
+      }
+    },
+    "eye_anatomical_L": {
+      "path": "eye_anatomical_L.png",
+      "sha256": "448f6f47d4e887573a2d0dc84ea5674c6487b665c92aaccdea5ff556f2d6dbd4",
+      "optical_px": [
+        512,
+        512
+      ],
+      "vertical_world_span_m": 0.14298470318317413,
+      "center_m": [
+        -0.043,
+        0,
+        1.444
+      ],
+      "look_from": [
+        0,
+        1,
+        0
+      ],
+      "expression": {
+        "Fcl_MTH_Up": 0.473,
+        "Fcl_MTH_Fun": 0.17,
+        "Fcl_BRW_Fun": 0.125,
+        "Fcl_EYE_Joy": 0.075
+      }
+    },
+    "eye_anatomical_R": {
+      "path": "eye_anatomical_R.png",
+      "sha256": "6db7c4c85793f1992f7744b7e2768456e63a884cfff2d069a94e5e5bdbc8068e",
+      "optical_px": [
+        512,
+        512
+      ],
+      "vertical_world_span_m": 0.14298470318317413,
+      "center_m": [
+        0.043,
+        0,
+        1.444
+      ],
+      "look_from": [
+        0,
+        1,
+        0
+      ],
+      "expression": {
+        "Fcl_MTH_Up": 0.473,
+        "Fcl_MTH_Fun": 0.17,
+        "Fcl_BRW_Fun": 0.125,
+        "Fcl_EYE_Joy": 0.075
+      }
+    }
+  }
+}

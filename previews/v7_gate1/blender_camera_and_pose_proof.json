@@ -1,0 +1,418 @@
+{
+  "source_blend": "suzu_v7_i.blend",
+  "sha256": "fd95fe07bfcb87792e102bd9543dcf82b85e8902dbf185a75306ec8ad5211385",
+  "samples": 56,
+  "frame": 1,
+  "engine": "CYCLES, Standard view",
+  "same fixed softboxes across views and revisions": true,
+  "captures": {
+    "closed_face": {
+      "path": "closed_face.png",
+      "sha256": "9dd2ac1c0dbfef44c347cc4c655c9d05ebd0efd7bb4823699586b537f0e7cb35",
+      "optical_px": [
+        420,
+        450
+      ],
+      "vertical_world_span_m": 0.5026805996894836,
+      "center_m": [
+        0,
+        0,
+        1.48284516
+      ],
+      "look_from": [
+        0,
+        1,
+        0
+      ],
+      "expression": {
+        "Fcl_EYE_Close": 1.0,
+        "Fcl_MTH_Up": 0.43,
+        "Fcl_MTH_Fun": 0.18,
+        "Fcl_BRW_Fun": 0.055
+      }
+    },
+    "closed_macro_L": {
+      "path": "closed_macro_L.png",
+      "sha256": "7b68a61fd3877aca48a64f56191c316f62c75023bdb201a4bc305a88a55ba865",
+      "optical_px": [
+        512,
+        512
+      ],
+      "vertical_world_span_m": 0.14298470318317413,
+      "center_m": [
+        -0.043,
+        0,
+        1.444
+      ],
+      "look_from": [
+        0,
+        1,
+        0
+      ],
+      "expression": {
+        "Fcl_EYE_Close": 1.0,
+        "Fcl_MTH_Up": 0.43,
+        "Fcl_MTH_Fun": 0.18,
+        "Fcl_BRW_Fun": 0.055
+      }
+    },
+    "closed_macro_R": {
+      "path": "closed_macro_R.png",
+      "sha256": "184f99c89beb855d53145da3f958b342f8e6cea5b8cba08b92aef3e7a07d3dbe",
+      "optical_px": [
+        512,
+        512
+      ],
+      "vertical_world_span_m": 0.14298470318317413,
+      "center_m": [
+        0.043,
+        0,
+        1.444
+      ],
+      "look_from": [
+        0,
+        1,
+        0
+      ],
+      "expression": {
+        "Fcl_EYE_Close": 1.0,
+        "Fcl_MTH_Up": 0.43,
+        "Fcl_MTH_Fun": 0.18,
+        "Fcl_BRW_Fun": 0.055
+      }
+    },
+    "healing_face": {
+      "path": "healing_face.png",
+      "sha256": "28a6db305514538c00bfc761702a8b1464fd0e317650efaabeffeba99799f2c3",
+      "optical_px": [
+        420,
+        450
+      ],
+      "vertical_world_span_m": 0.5026805996894836,
+      "center_m": [
+        0,
+        0,
+        1.48284516
+      ],
+      "look_from": [
+        0,
+        1,
+        0
+      ],
+      "expression": {
+        "Fcl_EYE_Joy": 1.0,
+        "Fcl_MTH_Up": 0.58,
+        "Fcl_MTH_Fun": 0.395,
+        "Fcl_BRW_Joy": 0.19,
+        "Fcl_MTH_SkinFung": 0.092
+      }
+    },
+    "open_face": {
+      "path": "open_face.png",
+      "sha256": "573b4a362281669ac1840914cd8bb3cb6bfddea455cd3242be24b86193141c89",
+      "optical_px": [
+        420,
+        450
+      ],
+      "vertical_world_span_m": 0.5026805996894836,
+      "center_m": [
+        0,
+        0,
+        1.48284516
+      ],
+      "look_from": [
+        0,
+        1,
+        0
+      ],
+      "expression": {
+        "Fcl_MTH_Joy": 0.79,
+        "Fcl_MTH_A": 0.07,
+        "Fcl_MTH_Up": 0.38,
+        "Fcl_EYE_Joy": 0.3,
+        "Fcl_BRW_Joy": 0.36,
+        "Fcl_MTH_SkinFung": 0.095
+      }
+    },
+    "natural_half": {
+      "path": "natural_half.png",
+      "sha256": "2bc9acc7bc3107f40073a4e10c5830758a1cafd6800685392c0283c4bee4a409",
+      "optical_px": [
+        512,
+        680
+      ],
+      "vertical_world_span_m": 0.8259999752044678,
+      "center_m": [
+        0,
+        0,
+        1.298
+      ],
+      "look_from": [
+        0,
+        1,
+        0
+      ],
+      "expression": {
+        "Fcl_MTH_Up": 0.473,
+        "Fcl_MTH_Fun": 0.17,
+        "Fcl_BRW_Fun": 0.125,
+        "Fcl_EYE_Joy": 0.075
+      }
+    },
+    "natural_face": {
+      "path": "natural_face.png",
+      "sha256": "3f9f30291d624d3565b5b718922e25091f058ced64080e85587c57d159c4597c",
+      "optical_px": [
+        420,
+        450
+      ],
+      "vertical_world_span_m": 0.5026805996894836,
+      "center_m": [
+        0,
+        0,
+        1.48284516
+      ],
+      "look_from": [
+        0,
+        1,
+        0
+      ],
+      "expression": {
+        "Fcl_MTH_Up": 0.473,
+        "Fcl_MTH_Fun": 0.17,
+        "Fcl_BRW_Fun": 0.125,
+        "Fcl_EYE_Joy": 0.075
+      }
+    },
+    "natural_full": {
+      "path": "natural_full.png",
+      "sha256": "0f1d55ef5e7dafa81e2bebbc665a1f2e3ff35068c7a62fd1632a299e72cd62b4",
+      "optical_px": [
+        560,
+        808
+      ],
+      "vertical_world_span_m": 1.8300000429153442,
+      "center_m": [
+        0,
+        0,
+        0.85
+      ],
+      "look_from": [
+        0,
+        1,
+        0
+      ],
+      "expression": {
+        "Fcl_MTH_Up": 0.473,
+        "Fcl_MTH_Fun": 0.17,
+        "Fcl_BRW_Fun": 0.125,
+        "Fcl_EYE_Joy": 0.075
+      }
+    },
+    "eye_anatomical_L": {
+      "path": "eye_anatomical_L.png",
+      "sha256": "4e77c591d463655bc948cb47d2edbf1de0556156bab9d2b520dcd8250b455c81",
+      "optical_px": [
+        512,
+        512
+      ],
+      "vertical_world_span_m": 0.14298470318317413,
+      "center_m": [
+        -0.043,
+        0,
+        1.444
+      ],
+      "look_from": [
+        0,
+        1,
+        0
+      ],
+      "expression": {
+        "Fcl_MTH_Up": 0.473,
+        "Fcl_MTH_Fun": 0.17,
+        "Fcl_BRW_Fun": 0.125,
+        "Fcl_EYE_Joy": 0.075
+      }
+    },
+    "eye_anatomical_R": {
+      "path": "eye_anatomical_R.png",
+      "sha256": "e1e6ea9458b2d543242bb4e3767045cef04f7649fe9e924254febce68b5bf370",
+      "optical_px": [
+        512,
+        512
+      ],
+      "vertical_world_span_m": 0.14298470318317413,
+      "center_m": [
+        0.043,
+        0,
+        1.444
+      ],
+      "look_from": [
+        0,
+        1,
+        0
+      ],
+      "expression": {
+        "Fcl_MTH_Up": 0.473,
+        "Fcl_MTH_Fun": 0.17,
+        "Fcl_BRW_Fun": 0.125,
+        "Fcl_EYE_Joy": 0.075
+      }
+    },
+    "surprise_face": {
+      "path": "surprise_face.png",
+      "sha256": "e5c61bfbf94156490b73e19d1df1c41ba10c3bd033b959e21d3e6a4a346efa58",
+      "optical_px": [
+        420,
+        450
+      ],
+      "vertical_world_span_m": 0.5026805996894836,
+      "center_m": [
+        0,
+        0,
+        1.48284516
+      ],
+      "look_from": [
+        0,
+        1,
+        0
+      ],
+      "expression": {
+        "Fcl_MTH_O": 0.46,
+        "Fcl_MTH_U": 0.29,
+        "Fcl_BRW_Surprised": 0.415,
+        "Fcl_MTH_Small": 0.66,
+        "Fcl_EYE_Joy": 0.042
+      }
+    },
+    "wink_face": {
+      "path": "wink_face.png",
+      "sha256": "aace68e702f7bea53b6d50fa23e5fbeee14238108288d7ce77a597f8a9e532a9",
+      "optical_px": [
+        420,
+        450
+      ],
+      "vertical_world_span_m": 0.5026805996894836,
+      "center_m": [
+        0,
+        0,
+        1.48284516
+      ],
+      "look_from": [
+        0,
+        1,
+        0
+      ],
+      "expression": {
+        "Fcl_EYE_Close_L": 1.0,
+        "Fcl_MTH_Up": 0.43,
+        "Fcl_MTH_Fun": 0.39,
+        "Fcl_BRW_Fun": 0.16,
+        "Fcl_MTH_SkinFung": 0.062
+      }
+    },
+    "wink_macro_L": {
+      "path": "wink_macro_L.png",
+      "sha256": "d5edd2a3d636c664a52c9ccacba33b41e1b9fd5b77ff82b5d75e54c4dafb88e6",
+      "optical_px": [
+        512,
+        512
+      ],
+      "vertical_world_span_m": 0.14298470318317413,
+      "center_m": [
+        -0.043,
+        0,
+        1.444
+      ],
+      "look_from": [
+        0,
+        1,
+        0
+      ],
+      "expression": {
+        "Fcl_EYE_Close_L": 1.0,
+        "Fcl_MTH_Up": 0.43,
+        "Fcl_MTH_Fun": 0.39,
+        "Fcl_BRW_Fun": 0.16,
+        "Fcl_MTH_SkinFung": 0.062
+      }
+    },
+    "closed_left3": {
+      "path": "closed_left3.png",
+      "sha256": "1c6c0d4f062da41626cf5fc467ce05e26b1b9cfe79f80e7f71d01dba15d03d7f",
+      "optical_px": [
+        420,
+        450
+      ],
+      "vertical_world_span_m": 0.5026805996894836,
+      "center_m": [
+        0,
+        0,
+        1.48284516
+      ],
+      "look_from": [
+        -0.7071067811865476,
+        0.7071067811865476,
+        0
+      ],
+      "expression": {
+        "Fcl_EYE_Close": 1.0,
+        "Fcl_MTH_Up": 0.43,
+        "Fcl_MTH_Fun": 0.18,
+        "Fcl_BRW_Fun": 0.055
+      }
+    },
+    "healing_left3": {
+      "path": "healing_left3.png",
+      "sha256": "c1c9433fa09fe4ab8991a5d3bf5cd6d01791dd78a58c75df021f35cc6f98b045",
+      "optical_px": [
+        420,
+        450
+      ],
+      "vertical_world_span_m": 0.5026805996894836,
+      "center_m": [
+        0,
+        0,
+        1.48284516
+      ],
+      "look_from": [
+        -0.7071067811865476,
+        0.7071067811865476,
+        0
+      ],
+      "expression": {
+        "Fcl_EYE_Joy": 1.0,
+        "Fcl_MTH_Up": 0.58,
+        "Fcl_MTH_Fun": 0.395,
+        "Fcl_BRW_Joy": 0.19,
+        "Fcl_MTH_SkinFung": 0.092
+      }
+    },
+    "wink_left3": {
+      "path": "wink_left3.png",
+      "sha256": "7efd54d807ab74c45063f53629b3a446e5f550c501befa014565c50323811f78",
+      "optical_px": [
+        420,
+        450
+      ],
+      "vertical_world_span_m": 0.5026805996894836,
+      "center_m": [
+        0,
+        0,
+        1.48284516
+      ],
+      "look_from": [
+        -0.7071067811865476,
+        0.7071067811865476,
+        0
+      ],
+      "expression": {
+        "Fcl_EYE_Close_L": 1.0,
+        "Fcl_MTH_Up": 0.43,
+        "Fcl_MTH_Fun": 0.39,
+        "Fcl_BRW_Fun": 0.16,
+        "Fcl_MTH_SkinFung": 0.062
+      }
+    }
+  }
+}

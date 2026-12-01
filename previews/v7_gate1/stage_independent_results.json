@@ -1,0 +1,140 @@
+{
+  "tested_source_sha256": "fd95fe07bfcb87792e102bd9543dcf82b85e8902dbf185a75306ec8ad5211385",
+  "tested_glb_sha256": "b814d76d4f7ceaed89d1f1844687472a730116caf2f506cc8ed7e425d0edb54c",
+  "closed_geometry_checks": {
+    "closed": {
+      "opaque_eye_surface_leaks": 0,
+      "rays": 967483,
+      "pitch_m": 0.00024,
+      "view_yaws_degrees": [
+        -55,
+        -35,
+        -18,
+        0,
+        18,
+        35,
+        55
+      ]
+    },
+    "joy": {
+      "opaque_eye_surface_leaks": 0,
+      "rays": 784271,
+      "pitch_m": 0.00024,
+      "view_yaws_degrees": [
+        -35,
+        -18,
+        0,
+        18,
+        35
+      ]
+    },
+    "wink": {
+      "opaque_eye_surface_leaks": 0,
+      "rays": 784552,
+      "pitch_m": 0.00024,
+      "view_yaws_degrees": [
+        -35,
+        -18,
+        0,
+        18,
+        35
+      ]
+    }
+  },
+  "actual_optics_512_cell_grid_checks": {
+    "eye_screen_right__closed": {
+      "samples": 262144,
+      "opaque_iris_sclera_highlight": 0
+    },
+    "eye_screen_left__closed": {
+      "samples": 262144,
+      "opaque_iris_sclera_highlight": 0
+    },
+    "eye_screen_right__wink": {
+      "samples": 262144,
+      "opaque_iris_sclera_highlight": 0
+    },
+    "eye_screen_right__joy": {
+      "samples": 262144,
+      "opaque_iris_sclera_highlight": 0
+    },
+    "eye_screen_left__joy": {
+      "samples": 262144,
+      "opaque_iris_sclera_highlight": 0
+    }
+  },
+  "historical_fine_witness": {
+    "samples": 16810,
+    "pitch_m": 3.5e-05,
+    "opaque_leaks": 0
+  },
+  "all_observed_pose_rays_zero_opaque_eye_leaks": true,
+  "open_eyes_positive_control": {
+    "L": {
+      "skin": 67153,
+      "FaceEyeline": 3925,
+      "EyeWhite": 5297,
+      "EyeIris": 10649,
+      "FaceEyelash": 929
+    },
+    "R": {
+      "skin": 66881,
+      "FaceEyeline": 3909,
+      "EyeWhite": 5332,
+      "EyeIris": 10621,
+      "FaceEyelash": 929
+    }
+  },
+  "nonface_scope": {
+    "missing_protected_objects": [],
+    "unexpected_non_face_objects": [],
+    "changed_protected_objects_fields": {},
+    "missing_action_names": [],
+    "changed_original_action_names": [],
+    "added_actions_recorded": [],
+    "exact_non_face_pass": true
+  },
+  "neutral_rim": [
+    {
+      "anatomical_eye": "L",
+      "outer_extension_mm": 0.0,
+      "top_raised_mm": 0.0,
+      "centroid_raised_mm_from_bbox": 0.0,
+      "width_change_percent": 0.0,
+      "height_change_percent": 0.0,
+      "equivalent_aperture_linear_percent": 0.0
+    },
+    {
+      "anatomical_eye": "R",
+      "outer_extension_mm": 0.0,
+      "top_raised_mm": 0.0,
+      "centroid_raised_mm_from_bbox": 0.0,
+      "width_change_percent": 0.0,
+      "height_change_percent": 0.0,
+      "equivalent_aperture_linear_percent": 0.0
+    }
+  ],
+  "portable_scope": {
+    "schema": "v7_gate1_no_offscope_asset_edit_portable",
+    "exact_v6_gate2_glb_sha256": "1a03c6010d6f4fff243c5826d10882ed55b15b96afdeb669e0e10a288a37a927",
+    "candidate_glb_sha256": "b814d76d4f7ceaed89d1f1844687472a730116caf2f506cc8ed7e425d0edb54c",
+    "candidate_bytes": 10988716,
+    "material_and_render_mesh_primitive_changes_outside_face": [],
+    "protected_mesh_count": 177,
+    "all_resource_uris_internal_no_external": true,
+    "native_shape_targets": 57,
+    "native_texture_count": 10,
+    "original_channel_tracks": {
+      "Suzu V5 native 11.4s performance": 559
+    },
+    "original_clip_payloads_intact": true,
+    "original_node_transforms_intact": true,
+    "original_skin_bind_and_all_186_joints_intact": true
+  },
+  "report_inputs": {
+    "scoped_source_and_closure.json": "fdf59aac5c9256b94980ea57db0ae8cb20153ae1df31ece359655e353567430d",
+    "optic_roles/roles_manifest.json": "2e2331c9ab4e5a42ddb175a96af3f65653c227625b60ee58d108b2b048448dbc",
+    "historical_witness_rerays.json": "1c36b521035f4a32883b7c68d459b538df83a951f323727e0449d2cb5995a19b",
+    "portable_scope.json": "a808d9d2044c4727d5906c59f0de7dcb5b34bc0fbde0e29057ce16b337d23a2a"
+  }
+}

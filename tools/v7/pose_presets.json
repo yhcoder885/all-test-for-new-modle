@@ -1,0 +1,53 @@
+{
+  "space": "native AliceChan Fcl key weights; other Face keys are zero",
+  "scope": "Gate1 static inspection, no motion",
+  "anatomical_eye_convention": {
+    "screen_right": "L",
+    "screen_left": "R",
+    "Blender_x": "L negative, R positive"
+  },
+  "poses": {
+    "neutral": {},
+    "natural": {
+      "Fcl_MTH_Up": 0.473,
+      "Fcl_MTH_Fun": 0.17,
+      "Fcl_BRW_Fun": 0.125,
+      "Fcl_EYE_Joy": 0.075
+    },
+    "open": {
+      "Fcl_MTH_Joy": 0.79,
+      "Fcl_MTH_A": 0.07,
+      "Fcl_MTH_Up": 0.38,
+      "Fcl_EYE_Joy": 0.3,
+      "Fcl_BRW_Joy": 0.36,
+      "Fcl_MTH_SkinFung": 0.095
+    },
+    "healing": {
+      "Fcl_EYE_Joy": 1.0,
+      "Fcl_MTH_Up": 0.58,
+      "Fcl_MTH_Fun": 0.395,
+      "Fcl_BRW_Joy": 0.19,
+      "Fcl_MTH_SkinFung": 0.092
+    },
+    "surprise": {
+      "Fcl_MTH_O": 0.46,
+      "Fcl_MTH_U": 0.29,
+      "Fcl_BRW_Surprised": 0.415,
+      "Fcl_MTH_Small": 0.66,
+      "Fcl_EYE_Joy": 0.042
+    },
+    "wink": {
+      "Fcl_EYE_Close_L": 1.0,
+      "Fcl_MTH_Up": 0.43,
+      "Fcl_MTH_Fun": 0.39,
+      "Fcl_BRW_Fun": 0.16,
+      "Fcl_MTH_SkinFung": 0.062
+    },
+    "closed": {
+      "Fcl_EYE_Close": 1.0,
+      "Fcl_MTH_Up": 0.43,
+      "Fcl_MTH_Fun": 0.18,
+      "Fcl_BRW_Fun": 0.055
+    }
+  }
+}
