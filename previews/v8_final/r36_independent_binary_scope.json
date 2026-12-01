@@ -1,0 +1,689 @@
+{
+  "exact_old_signed_glb_sha256": "7c6e484e5c78afb5743b653b0b1917b51e3a7a92caf356688e82c0c579ae900a",
+  "exact_corrected_glb_sha256": "83512800e6c5fda08cdf04775307e79e404c25cb81b48274b27d191aee115ecf",
+  "byte_exact_original_bin_prefix_including_uv_images_morphs_atlas": 27421594,
+  "corrected_len": 29935592,
+  "ten_tracks_no_dance_modification": true,
+  "targeted_active_local_rotation_channels": 72,
+  "unchanged_all_nontarget_channels": true,
+  "held_mesh_roles_actual_nonzero_skin_weights": {
+    "J_Sec_Hair2_06": [
+      "Step 2A fitted gilt jacket hem",
+      "Step 2A fitted short academy jacket",
+      "Step 2A fitted short academy jacket / navy hull"
+    ],
+    "J_Sec_Hair2_05": [
+      "Step 2A fitted gilt jacket hem",
+      "Step 2A fitted short academy jacket",
+      "Step 2A fitted short academy jacket / navy hull"
+    ],
+    "J_Sec_Hair2_07": [
+      "Step 2A fitted gilt jacket hem",
+      "Step 2A fitted short academy jacket",
+      "Step 2A fitted short academy jacket / navy hull"
+    ],
+    "J_Sec_Hair1_06": [
+      "Step 2A fitted short academy jacket",
+      "Step 2A fitted short academy jacket / navy hull"
+    ],
+    "J_Sec_Hair2_08": [
+      "Step 2A fitted gilt jacket hem",
+      "Step 2A fitted short academy jacket",
+      "Step 2A fitted short academy jacket / navy hull"
+    ],
+    "J_Sec_Hair1_07": [
+      "Step 2A fitted short academy jacket",
+      "Step 2A fitted short academy jacket / navy hull"
+    ],
+    "J_Sec_Hair1_08": [
+      "Step 2A fitted short academy jacket",
+      "Step 2A fitted short academy jacket / navy hull"
+    ],
+    "J_Sec_Hair1_05": [
+      "Step 2A fitted short academy jacket",
+      "Step 2A fitted short academy jacket / navy hull"
+    ]
+  },
+  "whole_nine_true_sample_count": 941,
+  "game_clip_detail": {
+    "01_Idle": {
+      "states": 121,
+      "peak_original_deg": 0.40188107781280863,
+      "peak_corrected_deg": 0.0,
+      "all": [
+        {
+          "hem": "J_Sec_Hair1_05",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 0.32896413985628115,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 4.0,
+          "states_including_true_endpoint": 121
+        },
+        {
+          "hem": "J_Sec_Hair2_05",
+          "parent": "J_Sec_Hair1_05",
+          "angles_before_peak": 0.3788981215441066,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 4.0,
+          "states_including_true_endpoint": 121
+        },
+        {
+          "hem": "J_Sec_Hair1_06",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 0.3605936374353686,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 4.0,
+          "states_including_true_endpoint": 121
+        },
+        {
+          "hem": "J_Sec_Hair2_06",
+          "parent": "J_Sec_Hair1_06",
+          "angles_before_peak": 0.33289503530164605,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 4.0,
+          "states_including_true_endpoint": 121
+        },
+        {
+          "hem": "J_Sec_Hair1_07",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 0.40188107781280863,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 4.0,
+          "states_including_true_endpoint": 121
+        },
+        {
+          "hem": "J_Sec_Hair2_07",
+          "parent": "J_Sec_Hair1_07",
+          "angles_before_peak": 0.2972142631009224,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 4.0,
+          "states_including_true_endpoint": 121
+        },
+        {
+          "hem": "J_Sec_Hair1_08",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 0.3254329393920519,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 4.0,
+          "states_including_true_endpoint": 121
+        },
+        {
+          "hem": "J_Sec_Hair2_08",
+          "parent": "J_Sec_Hair1_08",
+          "angles_before_peak": 0.303453091216402,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 4.0,
+          "states_including_true_endpoint": 121
+        }
+      ]
+    },
+    "02_EasterEgg_Cheer": {
+      "states": 147,
+      "peak_original_deg": 68.94111448262852,
+      "peak_corrected_deg": 0.0,
+      "all": [
+        {
+          "hem": "J_Sec_Hair1_05",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 46.91070055881981,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 4.866666793823242,
+          "states_including_true_endpoint": 147
+        },
+        {
+          "hem": "J_Sec_Hair2_05",
+          "parent": "J_Sec_Hair1_05",
+          "angles_before_peak": 65.35528673704343,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 4.866666793823242,
+          "states_including_true_endpoint": 147
+        },
+        {
+          "hem": "J_Sec_Hair1_06",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 26.47634662333531,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 4.866666793823242,
+          "states_including_true_endpoint": 147
+        },
+        {
+          "hem": "J_Sec_Hair2_06",
+          "parent": "J_Sec_Hair1_06",
+          "angles_before_peak": 68.94111448262852,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 4.866666793823242,
+          "states_including_true_endpoint": 147
+        },
+        {
+          "hem": "J_Sec_Hair1_07",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 44.73999196087716,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 4.866666793823242,
+          "states_including_true_endpoint": 147
+        },
+        {
+          "hem": "J_Sec_Hair2_07",
+          "parent": "J_Sec_Hair1_07",
+          "angles_before_peak": 57.56495753716421,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 4.866666793823242,
+          "states_including_true_endpoint": 147
+        },
+        {
+          "hem": "J_Sec_Hair1_08",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 31.870949728002543,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 4.866666793823242,
+          "states_including_true_endpoint": 147
+        },
+        {
+          "hem": "J_Sec_Hair2_08",
+          "parent": "J_Sec_Hair1_08",
+          "angles_before_peak": 53.78286892889991,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 4.866666793823242,
+          "states_including_true_endpoint": 147
+        }
+      ]
+    },
+    "03_EasterEgg_Bow": {
+      "states": 205,
+      "peak_original_deg": 23.026690589401724,
+      "peak_corrected_deg": 0.0,
+      "all": [
+        {
+          "hem": "J_Sec_Hair1_05",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 8.220436412675754,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 6.800000190734863,
+          "states_including_true_endpoint": 205
+        },
+        {
+          "hem": "J_Sec_Hair2_05",
+          "parent": "J_Sec_Hair1_05",
+          "angles_before_peak": 14.500384124536867,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 6.800000190734863,
+          "states_including_true_endpoint": 205
+        },
+        {
+          "hem": "J_Sec_Hair1_06",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 9.983909057851111,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 6.800000190734863,
+          "states_including_true_endpoint": 205
+        },
+        {
+          "hem": "J_Sec_Hair2_06",
+          "parent": "J_Sec_Hair1_06",
+          "angles_before_peak": 18.29850662702297,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 6.800000190734863,
+          "states_including_true_endpoint": 205
+        },
+        {
+          "hem": "J_Sec_Hair1_07",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 7.9256926170336985,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 6.800000190734863,
+          "states_including_true_endpoint": 205
+        },
+        {
+          "hem": "J_Sec_Hair2_07",
+          "parent": "J_Sec_Hair1_07",
+          "angles_before_peak": 21.506265469684152,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 6.800000190734863,
+          "states_including_true_endpoint": 205
+        },
+        {
+          "hem": "J_Sec_Hair1_08",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 8.827350641665126,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 6.800000190734863,
+          "states_including_true_endpoint": 205
+        },
+        {
+          "hem": "J_Sec_Hair2_08",
+          "parent": "J_Sec_Hair1_08",
+          "angles_before_peak": 23.026690589401724,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 6.800000190734863,
+          "states_including_true_endpoint": 205
+        }
+      ]
+    },
+    "04_Walk": {
+      "states": 121,
+      "peak_original_deg": 79.29436005361065,
+      "peak_corrected_deg": 0.0,
+      "all": [
+        {
+          "hem": "J_Sec_Hair1_05",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 65.53671176466679,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 4.0,
+          "states_including_true_endpoint": 121
+        },
+        {
+          "hem": "J_Sec_Hair2_05",
+          "parent": "J_Sec_Hair1_05",
+          "angles_before_peak": 77.79969848676731,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 4.0,
+          "states_including_true_endpoint": 121
+        },
+        {
+          "hem": "J_Sec_Hair1_06",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 57.314879015620136,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 4.0,
+          "states_including_true_endpoint": 121
+        },
+        {
+          "hem": "J_Sec_Hair2_06",
+          "parent": "J_Sec_Hair1_06",
+          "angles_before_peak": 51.97026411158,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 4.0,
+          "states_including_true_endpoint": 121
+        },
+        {
+          "hem": "J_Sec_Hair1_07",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 63.76562291146604,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 4.0,
+          "states_including_true_endpoint": 121
+        },
+        {
+          "hem": "J_Sec_Hair2_07",
+          "parent": "J_Sec_Hair1_07",
+          "angles_before_peak": 79.29436005361065,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 4.0,
+          "states_including_true_endpoint": 121
+        },
+        {
+          "hem": "J_Sec_Hair1_08",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 51.96055632952279,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 4.0,
+          "states_including_true_endpoint": 121
+        },
+        {
+          "hem": "J_Sec_Hair2_08",
+          "parent": "J_Sec_Hair1_08",
+          "angles_before_peak": 66.49579669961665,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 4.0,
+          "states_including_true_endpoint": 121
+        }
+      ]
+    },
+    "05_Walk_Stop": {
+      "states": 76,
+      "peak_original_deg": 98.24400519388833,
+      "peak_corrected_deg": 0.0,
+      "all": [
+        {
+          "hem": "J_Sec_Hair1_05",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 88.59420899160261,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.5,
+          "states_including_true_endpoint": 76
+        },
+        {
+          "hem": "J_Sec_Hair2_05",
+          "parent": "J_Sec_Hair1_05",
+          "angles_before_peak": 70.24893698614052,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.5,
+          "states_including_true_endpoint": 76
+        },
+        {
+          "hem": "J_Sec_Hair1_06",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 56.43160206753246,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.5,
+          "states_including_true_endpoint": 76
+        },
+        {
+          "hem": "J_Sec_Hair2_06",
+          "parent": "J_Sec_Hair1_06",
+          "angles_before_peak": 64.09781537610313,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.5,
+          "states_including_true_endpoint": 76
+        },
+        {
+          "hem": "J_Sec_Hair1_07",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 98.24400519388833,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.5,
+          "states_including_true_endpoint": 76
+        },
+        {
+          "hem": "J_Sec_Hair2_07",
+          "parent": "J_Sec_Hair1_07",
+          "angles_before_peak": 88.72613398199151,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.5,
+          "states_including_true_endpoint": 76
+        },
+        {
+          "hem": "J_Sec_Hair1_08",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 64.31235222320399,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.5,
+          "states_including_true_endpoint": 76
+        },
+        {
+          "hem": "J_Sec_Hair2_08",
+          "parent": "J_Sec_Hair1_08",
+          "angles_before_peak": 73.83784940175337,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.5,
+          "states_including_true_endpoint": 76
+        }
+      ]
+    },
+    "06_Walk_to_Run": {
+      "states": 61,
+      "peak_original_deg": 111.96879146152287,
+      "peak_corrected_deg": 0.0,
+      "all": [
+        {
+          "hem": "J_Sec_Hair1_05",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 96.21796309046177,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.0,
+          "states_including_true_endpoint": 61
+        },
+        {
+          "hem": "J_Sec_Hair2_05",
+          "parent": "J_Sec_Hair1_05",
+          "angles_before_peak": 61.68899427451616,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.0,
+          "states_including_true_endpoint": 61
+        },
+        {
+          "hem": "J_Sec_Hair1_06",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 77.32279945988034,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.0,
+          "states_including_true_endpoint": 61
+        },
+        {
+          "hem": "J_Sec_Hair2_06",
+          "parent": "J_Sec_Hair1_06",
+          "angles_before_peak": 54.660677985689134,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.0,
+          "states_including_true_endpoint": 61
+        },
+        {
+          "hem": "J_Sec_Hair1_07",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 111.96879146152287,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.0,
+          "states_including_true_endpoint": 61
+        },
+        {
+          "hem": "J_Sec_Hair2_07",
+          "parent": "J_Sec_Hair1_07",
+          "angles_before_peak": 82.63922169292135,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.0,
+          "states_including_true_endpoint": 61
+        },
+        {
+          "hem": "J_Sec_Hair1_08",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 79.87444175011471,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.0,
+          "states_including_true_endpoint": 61
+        },
+        {
+          "hem": "J_Sec_Hair2_08",
+          "parent": "J_Sec_Hair1_08",
+          "angles_before_peak": 79.4609649228752,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.0,
+          "states_including_true_endpoint": 61
+        }
+      ]
+    },
+    "07_Run": {
+      "states": 73,
+      "peak_original_deg": 128.78219397491114,
+      "peak_corrected_deg": 0.0,
+      "all": [
+        {
+          "hem": "J_Sec_Hair1_05",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 116.21183049110056,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.4000000953674316,
+          "states_including_true_endpoint": 73
+        },
+        {
+          "hem": "J_Sec_Hair2_05",
+          "parent": "J_Sec_Hair1_05",
+          "angles_before_peak": 123.09423022804985,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.4000000953674316,
+          "states_including_true_endpoint": 73
+        },
+        {
+          "hem": "J_Sec_Hair1_06",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 101.68659066641366,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.4000000953674316,
+          "states_including_true_endpoint": 73
+        },
+        {
+          "hem": "J_Sec_Hair2_06",
+          "parent": "J_Sec_Hair1_06",
+          "angles_before_peak": 73.7807179390697,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.4000000953674316,
+          "states_including_true_endpoint": 73
+        },
+        {
+          "hem": "J_Sec_Hair1_07",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 123.01421283143513,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.4000000953674316,
+          "states_including_true_endpoint": 73
+        },
+        {
+          "hem": "J_Sec_Hair2_07",
+          "parent": "J_Sec_Hair1_07",
+          "angles_before_peak": 128.78219397491114,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.4000000953674316,
+          "states_including_true_endpoint": 73
+        },
+        {
+          "hem": "J_Sec_Hair1_08",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 90.28860437913175,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.4000000953674316,
+          "states_including_true_endpoint": 73
+        },
+        {
+          "hem": "J_Sec_Hair2_08",
+          "parent": "J_Sec_Hair1_08",
+          "angles_before_peak": 98.6083630959468,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.4000000953674316,
+          "states_including_true_endpoint": 73
+        }
+      ]
+    },
+    "08_Run_to_Walk": {
+      "states": 61,
+      "peak_original_deg": 118.17088070665744,
+      "peak_corrected_deg": 0.0,
+      "all": [
+        {
+          "hem": "J_Sec_Hair1_05",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 101.32195327075311,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.0,
+          "states_including_true_endpoint": 61
+        },
+        {
+          "hem": "J_Sec_Hair2_05",
+          "parent": "J_Sec_Hair1_05",
+          "angles_before_peak": 78.66533180392088,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.0,
+          "states_including_true_endpoint": 61
+        },
+        {
+          "hem": "J_Sec_Hair1_06",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 86.66158913874207,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.0,
+          "states_including_true_endpoint": 61
+        },
+        {
+          "hem": "J_Sec_Hair2_06",
+          "parent": "J_Sec_Hair1_06",
+          "angles_before_peak": 68.02409608111368,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.0,
+          "states_including_true_endpoint": 61
+        },
+        {
+          "hem": "J_Sec_Hair1_07",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 118.17088070665744,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.0,
+          "states_including_true_endpoint": 61
+        },
+        {
+          "hem": "J_Sec_Hair2_07",
+          "parent": "J_Sec_Hair1_07",
+          "angles_before_peak": 87.04487893157693,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.0,
+          "states_including_true_endpoint": 61
+        },
+        {
+          "hem": "J_Sec_Hair1_08",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 86.98038278030421,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.0,
+          "states_including_true_endpoint": 61
+        },
+        {
+          "hem": "J_Sec_Hair2_08",
+          "parent": "J_Sec_Hair1_08",
+          "angles_before_peak": 84.11975300031337,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.0,
+          "states_including_true_endpoint": 61
+        }
+      ]
+    },
+    "09_Run_Stop": {
+      "states": 76,
+      "peak_original_deg": 126.24280634612686,
+      "peak_corrected_deg": 0.0,
+      "all": [
+        {
+          "hem": "J_Sec_Hair1_05",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 110.05922308781359,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.5,
+          "states_including_true_endpoint": 76
+        },
+        {
+          "hem": "J_Sec_Hair2_05",
+          "parent": "J_Sec_Hair1_05",
+          "angles_before_peak": 95.39469438250572,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.5,
+          "states_including_true_endpoint": 76
+        },
+        {
+          "hem": "J_Sec_Hair1_06",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 86.37233897944769,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.5,
+          "states_including_true_endpoint": 76
+        },
+        {
+          "hem": "J_Sec_Hair2_06",
+          "parent": "J_Sec_Hair1_06",
+          "angles_before_peak": 78.89442290843952,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.5,
+          "states_including_true_endpoint": 76
+        },
+        {
+          "hem": "J_Sec_Hair1_07",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 126.24280634612686,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.5,
+          "states_including_true_endpoint": 76
+        },
+        {
+          "hem": "J_Sec_Hair2_07",
+          "parent": "J_Sec_Hair1_07",
+          "angles_before_peak": 94.22705865998195,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.5,
+          "states_including_true_endpoint": 76
+        },
+        {
+          "hem": "J_Sec_Hair1_08",
+          "parent": "J_Bip_C_Spine",
+          "angles_before_peak": 86.82571238536822,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.5,
+          "states_including_true_endpoint": 76
+        },
+        {
+          "hem": "J_Sec_Hair2_08",
+          "parent": "J_Sec_Hair1_08",
+          "angles_before_peak": 124.56672393239508,
+          "angles_after_peak": 0.0,
+          "valid_last_applies_at_s": 2.5,
+          "states_including_true_endpoint": 76
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "angular_count": 360,
+  "radius_range_m": [
+    0.028,
+    0.26
+  ],
+  "search_up_from_actual_facing_rim_m": 0.081,
+  "resolution_alert_mm": 0.1,
+  "asset_sha256": "abe2d7d728ed8707c4cffb1a678b978eb2e12e7b4fcb81bc953de255b4ed9bdc",
+  "scope": [
+    "01_Idle",
+    "02_EasterEgg_Cheer",
+    "03_EasterEgg_Bow",
+    "04_Walk",
+    "05_Walk_Stop",
+    "06_Walk_to_Run",
+    "07_Run",
+    "08_Run_to_Walk",
+    "09_Run_Stop"
+  ],
+  "debug_neutral_hem_diagnostic_only": false,
+  "opaque_upper_roles": [
+    "Step 2A fitted short academy jacket",
+    "Step 2A fitted short academy jacket / navy hull",
+    "Step 2A fitted gilt jacket hem",
+    "Step 2A inward tucked Oxford blouse"
+  ],
+  "waist_facing_role": "Step 2A continuous tailored waist facing",
+  "hem_names": [
+    "J_Sec_Hair1_05",
+    "J_Sec_Hair1_06",
+    "J_Sec_Hair1_07",
+    "J_Sec_Hair1_08",
+    "J_Sec_Hair2_05",
+    "J_Sec_Hair2_06",
+    "J_Sec_Hair2_07",
+    "J_Sec_Hair2_08"
+  ],
+  "clip_summaries": {
+    "01_Idle": {
+      "poses": 121,
+      "gaps_over_0p1mm_poses": 0,
+      "maximum_gap_mm": 0.0,
+      "worst_local_0based_phase": 0,
+      "worst_subframe": 0,
+      "bone_peak_deg": 0.0,
+      "bone_peak_name": "J_Sec_Hair1_05",
+      "bone_peak_local_0based_phase": 0,
+      "invalid_slices_sum": 0,
+      "maximum_gap_capture": {
+        "native_f": 602,
+        "worst_angle_deg": 0.0,
+        "interval_z_mm": [
+          1054.45081,
+          1054.45081
+        ],
+        "angles_over_0p1mm": 0
+      }
+    },
+    "02_EasterEgg_Cheer": {
+      "poses": 147,
+      "gaps_over_0p1mm_poses": 0,
+      "maximum_gap_mm": 0.0,
+      "worst_local_0based_phase": 0,
+      "worst_subframe": 0,
+      "bone_peak_deg": 0.0,
+      "bone_peak_name": "J_Sec_Hair1_05",
+      "bone_peak_local_0based_phase": 0,
+      "invalid_slices_sum": 0,
+      "maximum_gap_capture": {
+        "native_f": 723,
+        "worst_angle_deg": 0.0,
+        "interval_z_mm": [
+          1054.00368,
+          1054.00368
+        ],
+        "angles_over_0p1mm": 0
+      }
+    },
+    "03_EasterEgg_Bow": {
+      "poses": 205,
+      "gaps_over_0p1mm_poses": 0,
+      "maximum_gap_mm": 0.0,
+      "worst_local_0based_phase": 0,
+      "worst_subframe": 0,
+      "bone_peak_deg": 0.0,
+      "bone_peak_name": "J_Sec_Hair1_05",
+      "bone_peak_local_0based_phase": 0,
+      "invalid_slices_sum": 0,
+      "maximum_gap_capture": {
+        "native_f": 870,
+        "worst_angle_deg": 0.0,
+        "interval_z_mm": [
+          1055.53038,
+          1055.53038
+        ],
+        "angles_over_0p1mm": 0
+      }
+    },
+    "04_Walk": {
+      "poses": 121,
+      "gaps_over_0p1mm_poses": 0,
+      "maximum_gap_mm": 0.0,
+      "worst_local_0based_phase": 0,
+      "worst_subframe": 0,
+      "bone_peak_deg": 0.0,
+      "bone_peak_name": "J_Sec_Hair1_05",
+      "bone_peak_local_0based_phase": 0,
+      "invalid_slices_sum": 0,
+      "maximum_gap_capture": {
+        "native_f": 1075,
+        "worst_angle_deg": 0.0,
+        "interval_z_mm": [
+          1055.54656,
+          1055.54656
+        ],
+        "angles_over_0p1mm": 0
+      }
+    },
+    "05_Walk_Stop": {
+      "poses": 76,
+      "gaps_over_0p1mm_poses": 0,
+      "maximum_gap_mm": 0.0,
+      "worst_local_0based_phase": 0,
+      "worst_subframe": 0,
+      "bone_peak_deg": 0.0,
+      "bone_peak_name": "J_Sec_Hair1_05",
+      "bone_peak_local_0based_phase": 0,
+      "invalid_slices_sum": 0,
+      "maximum_gap_capture": {
+        "native_f": 1196,
+        "worst_angle_deg": 0.0,
+        "interval_z_mm": [
+          1052.71957,
+          1052.71957
+        ],
+        "angles_over_0p1mm": 0
+      }
+    },
+    "06_Walk_to_Run": {
+      "poses": 61,
+      "gaps_over_0p1mm_poses": 0,
+      "maximum_gap_mm": 0.0,
+      "worst_local_0based_phase": 0,
+      "worst_subframe": 0,
+      "bone_peak_deg": 0.0,
+      "bone_peak_name": "J_Sec_Hair1_05",
+      "bone_peak_local_0based_phase": 0,
+      "invalid_slices_sum": 0,
+      "maximum_gap_capture": {
+        "native_f": 1272,
+        "worst_angle_deg": 0.0,
+        "interval_z_mm": [
+          1047.58955,
+          1047.58955
+        ],
+        "angles_over_0p1mm": 0
+      }
+    },
+    "07_Run": {
+      "poses": 73,
+      "gaps_over_0p1mm_poses": 0,
+      "maximum_gap_mm": 0.0,
+      "worst_local_0based_phase": 0,
+      "worst_subframe": 0,
+      "bone_peak_deg": 0.0,
+      "bone_peak_name": "J_Sec_Hair1_05",
+      "bone_peak_local_0based_phase": 0,
+      "invalid_slices_sum": 0,
+      "maximum_gap_capture": {
+        "native_f": 1333,
+        "worst_angle_deg": 0.0,
+        "interval_z_mm": [
+          1054.85159,
+          1054.85159
+        ],
+        "angles_over_0p1mm": 0
+      }
+    },
+    "08_Run_to_Walk": {
+      "poses": 61,
+      "gaps_over_0p1mm_poses": 0,
+      "maximum_gap_mm": 0.0,
+      "worst_local_0based_phase": 0,
+      "worst_subframe": 0,
+      "bone_peak_deg": 0.0,
+      "bone_peak_name": "J_Sec_Hair1_05",
+      "bone_peak_local_0based_phase": 0,
+      "invalid_slices_sum": 0,
+      "maximum_gap_capture": {
+        "native_f": 1406,
+        "worst_angle_deg": 0.0,
+        "interval_z_mm": [
+          1049.63708,
+          1049.63708
+        ],
+        "angles_over_0p1mm": 0
+      }
+    },
+    "09_Run_Stop": {
+      "poses": 76,
+      "gaps_over_0p1mm_poses": 0,
+      "maximum_gap_mm": 0.0,
+      "worst_local_0based_phase": 0,
+      "worst_subframe": 0,
+      "bone_peak_deg": 0.0,
+      "bone_peak_name": "J_Sec_Hair1_05",
+      "bone_peak_local_0based_phase": 0,
+      "invalid_slices_sum": 0,
+      "maximum_gap_capture": {
+        "native_f": 1467,
+        "worst_angle_deg": 0.0,
+        "interval_z_mm": [
+          1048.76967,
+          1048.76967
+        ],
+        "angles_over_0p1mm": 0
+      }
+    }
+  }
+}
