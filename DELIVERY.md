@@ -1,19 +1,19 @@
-# 星野铃 V8.1 · 角色与展示
+# 星野铃 V8.1 · 完整交付候选
 
 分支：`feat/anime-girl-3d`。前两关的动作与物理验收记录见 [审片日志](REVIEW_LOG.md)；本页的校验值对应本分支的直接交付文件。
 
 
-V8.1 的十轨单文件、离线时间轴、K 第 53 帧封面与 360° 转台已更新。下表九条游戏动作总览暂列签收的 V8 历史成片；V8.1 的 1,067 帧四视角总览渲染完成后将在两处路径同时替换。原舞保持不变。
+十轨单文件与 8.5 秒待机离线时间轴同步。K 第 53 帧用于封面和 360° 转台。九条游戏动作的四视角总览共有 1,067 个真实展示帧，两处目录使用同一视频；原舞保持不变。
 
 ## 资产与展示
 
 | 项目 | 文件 | 规格 | 字节 | SHA-256 |
 | --- | --- | --- | ---: | --- |
-| Blender 工程 | [`suzu_final.blend`](assets/suzu_final.blend) | 单文件；贴图、骨架和动作轨都已打包 | 28,553,016 | `3febc7a3ccb87f43b27a8c8db0e09aeb362eb869c1fe769715d7a9f765881c0b` |
-| GLB 模型 | [`suzu_final.glb`](assets/suzu_final.glb) | 单文件；十条动作、11 组关节修正、57 个原生表情 | 32,973,752 | `dfc806129979f5bf49288123f416d54ccd80b5cf66a48d9fa524370238636152` |
+| Blender 工程 | [`suzu_final.blend`](assets/suzu_final.blend) | 单文件；贴图、骨架和动作轨都已打包 | 33,161,766 | `9c93ae47cd25686244024a1afc0f1293c069c4deab400ca0d77218a41be77698` |
+| GLB 模型 | [`suzu_final.glb`](assets/suzu_final.glb) | 单文件；十条动作、11 组关节修正、57 个原生表情 | 33,067,536 | `40b0c1b0aa39c2f262d1259f152489ef503387ef8505c45d6d61ac78ee4398aa` |
 | 正面舞蹈 | [`motion_final_1080p.mp4`](previews/final/motion_final_1080p.mp4) | 1080p30 · 20.000 秒 | 8,907,917 | `3cf9f0143ca512ca079e2d007cf1975996c42b4af8ab42fe209609013261b7ef` |
 | 四视角舞蹈 | [`dance_multiangle_1080p.mp4`](previews/final/dance_multiangle_1080p.mp4) | 1080p30 · 20.000 秒 | 11,703,734 | `8d74630d526d996ddeb57b2c074ee0ee04184969a57413aed1c670c8cde73923` |
-| 九条游戏动作（V8 历史版） | [`game_locomotion_showcase_1080p.mp4`](previews/final/game_locomotion_showcase_1080p.mp4) | 1080p30 · 31.067 秒 | 10,393,416 | `f29764375dc935f6990e073d1e878e06994cc13276ac2f1e2d5324dcf75c478d` |
+| 九条游戏动作 | [`game_locomotion_showcase_1080p.mp4`](previews/final/game_locomotion_showcase_1080p.mp4) | 1080p30 · 35.567 秒 | 21,721,872 | `24be4393f950cde8acba0462773529e20f2801c1ab5a61b2c9cb3fcde62b702c` |
 | 360° 转台 | [`turntable_final_1080p.mp4`](previews/final/turntable_final_1080p.mp4) | 1080p30 · 12.000 秒 | 3,596,897 | `52fab6402efe6f5cc28164eef20e1ec3b607eac289ba6f8332edcc7b2e98680a` |
 | 角色封面 | [`suzu_hero_render.png`](previews/final/suzu_hero_render.png) | 1800 × 2400 | 643,451 | `1b35e13f4ec34d4db25cae56bac4d929566f63cf973c693b7df24597eecdf7fd` |
 
@@ -52,3 +52,5 @@ python3 viewer/start.py
 - [九条游戏动作、适配与碰撞度量](previews/v8_gate2/)
 - [Round 35：第二关正式签收](https://github.com/yiggeror/all-test-for-new-modle/commit/71f89099ba11be700e47e75711f67ce840a56814)
 - [Round 35.5：检视器界面签收与实时地速完善](https://github.com/yiggeror/all-test-for-new-modle/commit/e2a46a0a43e040f1bd7355ce6d2d606a6dfbe531)
+
+[V8.1 九动作 36 格联图](previews/v8_gate2/game_actions_contact_sheet.png) · [完整时间与独立解码复核](previews/v8_1/reel_verified.json)

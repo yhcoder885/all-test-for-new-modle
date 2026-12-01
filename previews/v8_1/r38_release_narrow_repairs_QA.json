@@ -1,0 +1,20 @@
+{
+  "scope": "R38 release / eight 02 hem-rotation channels isolated and no other 02 writes; 54 existing anchored 03–09 hair quaternion streams only.",
+  "portable_actual_bytes": 33067536,
+  "portable_sha256": "40b0c1b0aa39c2f262d1259f152489ef503387ef8505c45d6d61ac78ee4398aa",
+  "native_actual_bytes": 33161766,
+  "native_sha256": "9c93ae47cd25686244024a1afc0f1293c069c4deab400ca0d77218a41be77698",
+  "03_09_new_collision_phases_native": 0,
+  "03_09_new_collision_phases_portable": 0,
+  "each_environment_verified_all_seven_03_09_tracks_actually_673_key_poses": true,
+  "unchanged_body_cloth_and_face_tracks": true,
+  "rig_position_cross_env_difference_um": 3.2939913023312175,
+  "hair_body_cloth_face_skin_dependency_changes": {},
+  "witness_02_formal_r36_waist": {
+    "maximum_visible_bare_seam_opening_mm": 2.220446049250313e-13,
+    "max_r36_hem_rot_deg": 0.0,
+    "window_scope": "All 147 poses and real opaque garment triangles; approved cloth source not replaced"
+  },
+  "signed_reviewed_02_material_preserved_except_strict_hem_requirement": true,
+  "approved_02_old_existing_hair_cloth_qc_contacts_not_in_scope_to_replace": true
+}
