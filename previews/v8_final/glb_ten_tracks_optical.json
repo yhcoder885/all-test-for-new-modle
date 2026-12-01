@@ -1,0 +1,587 @@
+{
+  "combined_sha256": "7c6e484e5c78afb5743b653b0b1917b51e3a7a92caf356688e82c0c579ae900a",
+  "one_actor_twenty_actual_1080p_frames": true,
+  "all_leaf_reports": {
+    "Dance_20s": {
+      "actual_sample_f1": 405,
+      "original_source_glb_sha256": "3477a96e320e7d8426de3c3bc5c1202ab03a2aaed3a278c5a4c20922718c45cc",
+      "target_source_glb_sha256": "7c6e484e5c78afb5743b653b0b1917b51e3a7a92caf356688e82c0c579ae900a",
+      "original_scene_sha256": "ff3501b348062936224e2418d81641de489cf89f7fdd14a728c8cb06a2048156",
+      "camera_code_unchanged": true,
+      "views": {
+        "front": {
+          "pixels": 2073600,
+          "exact_rgb_pixels": 2072134,
+          "any_rgb_changed_pixels": 1466,
+          "max_channel_diff": 24,
+          "mean_absolute_per_channel": 0.0002999614197530864,
+          "avg_abs_on_changed_pixels_only": 0.4242837653478854,
+          "channel_rms": 0.02734618410277765,
+          "psnr_db": 79.39286894317061,
+          "pixels_with_max_channel_delta_gt_4": 3,
+          "gt_16": 2,
+          "gt_32": 0,
+          "all_changes_bbox_xyxy": [
+            851,
+            479,
+            1037,
+            652
+          ],
+          "new_and_reference_sha256": [
+            "f4c6b79d2d8e7d9059903fd5803d280874007218e242679ac3d6133ed1ae296d",
+            "2dfb9f4d547713e4b34af466ae520c027f87dcd992fb01c4e3695df54abee6b3"
+          ]
+        },
+        "multi": {
+          "pixels": 2073600,
+          "exact_rgb_pixels": 2071589,
+          "any_rgb_changed_pixels": 2011,
+          "max_channel_diff": 14,
+          "mean_absolute_per_channel": 0.0003851594650205761,
+          "avg_abs_on_changed_pixels_only": 0.39714901375766615,
+          "channel_rms": 0.02125347960410564,
+          "psnr_db": 81.58220275704522,
+          "pixels_with_max_channel_delta_gt_4": 2,
+          "gt_16": 0,
+          "gt_32": 0,
+          "all_changes_bbox_xyxy": [
+            429,
+            225,
+            1467,
+            820
+          ],
+          "new_and_reference_sha256": [
+            "4118c33d66a7531f2185490d98d12995a3b3f56c8201fb5260f552455b8a469d",
+            "d905a70868b4b43aef83385b1da463af44e8dc0ee7289eced4bbdcd311c55f94"
+          ]
+        }
+      },
+      "visible_witness_max_component_m": 0.0,
+      "face_max_abs": 0,
+      "caption": "恢复渲染校验"
+    },
+    "01_Idle": {
+      "actual_sample_f1": 47,
+      "original_source_glb_sha256": "3e2cbd9bee24a3e26ae1e690bdbf23c9985477058eadb242eb80b648d8a10ebb",
+      "target_source_glb_sha256": "7c6e484e5c78afb5743b653b0b1917b51e3a7a92caf356688e82c0c579ae900a",
+      "original_scene_sha256": "ff3501b348062936224e2418d81641de489cf89f7fdd14a728c8cb06a2048156",
+      "camera_code_unchanged": true,
+      "views": {
+        "front": {
+          "pixels": 2073600,
+          "exact_rgb_pixels": 2072730,
+          "any_rgb_changed_pixels": 870,
+          "max_channel_diff": 25,
+          "mean_absolute_per_channel": 0.0003771219135802469,
+          "avg_abs_on_changed_pixels_only": 0.8988505747126436,
+          "channel_rms": 0.03298915612306808,
+          "psnr_db": 77.76337948375732,
+          "pixels_with_max_channel_delta_gt_4": 20,
+          "gt_16": 2,
+          "gt_32": 0,
+          "all_changes_bbox_xyxy": [
+            723,
+            524,
+            1055,
+            1022
+          ],
+          "new_and_reference_sha256": [
+            "3e3d17bedbe9afbe836f763555692d4903b3ee7088dc3a03a5f69ec45b5de2c2",
+            "42602c392da21e99dbfb2d0582f9ee000a5b5ce5d2336bb61b4b602722397f0b"
+          ]
+        },
+        "multi": {
+          "pixels": 2073600,
+          "exact_rgb_pixels": 2072672,
+          "any_rgb_changed_pixels": 928,
+          "max_channel_diff": 30,
+          "mean_absolute_per_channel": 0.00039432227366255145,
+          "avg_abs_on_changed_pixels_only": 0.8811063218390804,
+          "channel_rms": 0.04647592449712176,
+          "psnr_db": 74.78624285873308,
+          "pixels_with_max_channel_delta_gt_4": 24,
+          "gt_16": 5,
+          "gt_32": 0,
+          "all_changes_bbox_xyxy": [
+            391,
+            248,
+            1527,
+            1002
+          ],
+          "new_and_reference_sha256": [
+            "c2800819e115958995f6cde4df81acba4b755bd7d9f6c781dce90f561aab4392",
+            "449ab152c2ba1c0b0fd74024a2941b66101ebe08e652da0c9473a84a7b2b7413"
+          ]
+        }
+      },
+      "visible_witness_max_component_m": 0.0,
+      "face_max_abs": 0.0,
+      "caption": "待机"
+    },
+    "02_EasterEgg_Cheer": {
+      "actual_sample_f1": 55,
+      "original_source_glb_sha256": "33e2ae4b18d04ca74d5bbcc17b68ffefda65de7cf6364b52b85ee5ae56b804be",
+      "target_source_glb_sha256": "7c6e484e5c78afb5743b653b0b1917b51e3a7a92caf356688e82c0c579ae900a",
+      "original_scene_sha256": "ff3501b348062936224e2418d81641de489cf89f7fdd14a728c8cb06a2048156",
+      "camera_code_unchanged": true,
+      "views": {
+        "front": {
+          "pixels": 2073600,
+          "exact_rgb_pixels": 2072613,
+          "any_rgb_changed_pixels": 987,
+          "max_channel_diff": 29,
+          "mean_absolute_per_channel": 0.0004444765946502058,
+          "avg_abs_on_changed_pixels_only": 0.933806146572104,
+          "channel_rms": 0.04488532766876094,
+          "psnr_db": 75.08871560992831,
+          "pixels_with_max_channel_delta_gt_4": 23,
+          "gt_16": 5,
+          "gt_32": 0,
+          "all_changes_bbox_xyxy": [
+            750,
+            602,
+            1054,
+            1030
+          ],
+          "new_and_reference_sha256": [
+            "58513bd5538faae85663b00c24cb8b0a22e936ea58b25c29a7ba88ac0d5431e8",
+            "019754fd7d335d451be0a5b19cf9875874fb0b0f6ea3fb7c4d4cb0bf6aa0dd52"
+          ]
+        },
+        "multi": {
+          "pixels": 2073600,
+          "exact_rgb_pixels": 2072373,
+          "any_rgb_changed_pixels": 1227,
+          "max_channel_diff": 37,
+          "mean_absolute_per_channel": 0.0005219585905349794,
+          "avg_abs_on_changed_pixels_only": 0.8820972561803858,
+          "channel_rms": 0.05878763704060896,
+          "psnr_db": 72.7450835257849,
+          "pixels_with_max_channel_delta_gt_4": 24,
+          "gt_16": 9,
+          "gt_32": 1,
+          "all_changes_bbox_xyxy": [
+            405,
+            181,
+            1502,
+            1002
+          ],
+          "new_and_reference_sha256": [
+            "3a703dcecc2028a75f72e73b4f0d938b340173f8681961188650e18948e7db70",
+            "d307fb62ea6f4a88680b732f3cced8b2fed0ab3ca6492b2c078a4ec4c222792b"
+          ]
+        }
+      },
+      "visible_witness_max_component_m": 0.0,
+      "face_max_abs": 0,
+      "caption": "挥手彩蛋"
+    },
+    "03_EasterEgg_Bow": {
+      "actual_sample_f1": 69,
+      "original_source_glb_sha256": "0c0f814320aec332dfa8ae4643164343ed00c5d12403d3b370760bbf45dcac8e",
+      "target_source_glb_sha256": "7c6e484e5c78afb5743b653b0b1917b51e3a7a92caf356688e82c0c579ae900a",
+      "original_scene_sha256": "ff3501b348062936224e2418d81641de489cf89f7fdd14a728c8cb06a2048156",
+      "camera_code_unchanged": true,
+      "views": {
+        "front": {
+          "pixels": 2073600,
+          "exact_rgb_pixels": 2072413,
+          "any_rgb_changed_pixels": 1187,
+          "max_channel_diff": 30,
+          "mean_absolute_per_channel": 0.0005561985596707819,
+          "avg_abs_on_changed_pixels_only": 0.9716371805672563,
+          "channel_rms": 0.06143642319706267,
+          "psnr_db": 72.36228514236247,
+          "pixels_with_max_channel_delta_gt_4": 35,
+          "gt_16": 11,
+          "gt_32": 0,
+          "all_changes_bbox_xyxy": [
+            751,
+            343,
+            1125,
+            1024
+          ],
+          "new_and_reference_sha256": [
+            "deadaa489c24a699c5404ebf21903e5698e9cdf1b0ce6126f5425aa705551c75",
+            "527386e640ca873b62f45a51e8ef0c8e99c16e8fe6141283dfcaac42549047d5"
+          ]
+        },
+        "multi": {
+          "pixels": 2073600,
+          "exact_rgb_pixels": 2072196,
+          "any_rgb_changed_pixels": 1404,
+          "max_channel_diff": 36,
+          "mean_absolute_per_channel": 0.0005095807613168724,
+          "avg_abs_on_changed_pixels_only": 0.7526115859449193,
+          "channel_rms": 0.04781087293692514,
+          "psnr_db": 74.54027014525121,
+          "pixels_with_max_channel_delta_gt_4": 23,
+          "gt_16": 6,
+          "gt_32": 2,
+          "all_changes_bbox_xyxy": [
+            402,
+            148,
+            1521,
+            1003
+          ],
+          "new_and_reference_sha256": [
+            "289e1a28c3d0795a7cd94b0f4200901bb778af7269cc7cfc7001e99a758fcfa2",
+            "3f361f9cb652b72d083b8ebafd3584edf0f1224017271066b3b25c0d8e4238df"
+          ]
+        }
+      },
+      "visible_witness_max_component_m": 2.26977105999282e-07,
+      "face_max_abs": 0.0,
+      "caption": "鞠躬"
+    },
+    "04_Walk": {
+      "actual_sample_f1": 61,
+      "original_source_glb_sha256": "e15f0377398258f2dfc7f4b0a97ff0d14a7cd2e473ae5fb1981b483a679dbd63",
+      "target_source_glb_sha256": "7c6e484e5c78afb5743b653b0b1917b51e3a7a92caf356688e82c0c579ae900a",
+      "original_scene_sha256": "ff3501b348062936224e2418d81641de489cf89f7fdd14a728c8cb06a2048156",
+      "camera_code_unchanged": true,
+      "views": {
+        "front": {
+          "pixels": 2073600,
+          "exact_rgb_pixels": 2073460,
+          "any_rgb_changed_pixels": 140,
+          "max_channel_diff": 12,
+          "mean_absolute_per_channel": 0.00012522505144032923,
+          "avg_abs_on_changed_pixels_only": 1.8547619047619048,
+          "channel_rms": 0.027431288309846254,
+          "psnr_db": 79.36587951439499,
+          "pixels_with_max_channel_delta_gt_4": 20,
+          "gt_16": 0,
+          "gt_32": 0,
+          "all_changes_bbox_xyxy": [
+            845,
+            221,
+            1078,
+            692
+          ],
+          "new_and_reference_sha256": [
+            "644509957b319a9964123eaebfcbf1ad476914d435e9234d4586dd2e6a340781",
+            "647649ee38a8ee6c82ae3a5d725458c6b4836147929a26432ece5dc8a2d16f1d"
+          ]
+        },
+        "multi": {
+          "pixels": 2073600,
+          "exact_rgb_pixels": 2073417,
+          "any_rgb_changed_pixels": 183,
+          "max_channel_diff": 17,
+          "mean_absolute_per_channel": 9.532536008230452e-05,
+          "avg_abs_on_changed_pixels_only": 1.0801457194899817,
+          "channel_rms": 0.018263580965522216,
+          "psnr_db": 82.89908492336438,
+          "pixels_with_max_channel_delta_gt_4": 8,
+          "gt_16": 1,
+          "gt_32": 0,
+          "all_changes_bbox_xyxy": [
+            449,
+            106,
+            1471,
+            835
+          ],
+          "new_and_reference_sha256": [
+            "6704b879dd39a4ce682785ba9920cfe3ac2cac14558fa1763cc4e95ca4a353fa",
+            "770843e14b6c83f415a897830ab3dd3546cd1d3d8857fcd8f1b7e03f0376a411"
+          ]
+        }
+      },
+      "visible_witness_max_component_m": 0.0,
+      "face_max_abs": 0.0,
+      "caption": "走路"
+    },
+    "05_Walk_Stop": {
+      "actual_sample_f1": 35,
+      "original_source_glb_sha256": "53024bcdda0a792d53976430a2417df4d7fbafea05e21f9d70ef93da23c88e0a",
+      "target_source_glb_sha256": "7c6e484e5c78afb5743b653b0b1917b51e3a7a92caf356688e82c0c579ae900a",
+      "original_scene_sha256": "ff3501b348062936224e2418d81641de489cf89f7fdd14a728c8cb06a2048156",
+      "camera_code_unchanged": true,
+      "views": {
+        "front": {
+          "pixels": 2073600,
+          "exact_rgb_pixels": 2073485,
+          "any_rgb_changed_pixels": 115,
+          "max_channel_diff": 29,
+          "mean_absolute_per_channel": 8.294753086419753e-05,
+          "avg_abs_on_changed_pixels_only": 1.4956521739130435,
+          "channel_rms": 0.0304131782061693,
+          "psnr_db": 78.46956747460342,
+          "pixels_with_max_channel_delta_gt_4": 11,
+          "gt_16": 4,
+          "gt_32": 0,
+          "all_changes_bbox_xyxy": [
+            850,
+            534,
+            1075,
+            686
+          ],
+          "new_and_reference_sha256": [
+            "dbd1dbf5cf78094228d1fc2323bc07148603031982c85d4ee54cb2943faa3d55",
+            "9cac89d72d0b6c652f98b9e0a04a37599b882df82a31c3d6559870cb9d575c6d"
+          ]
+        },
+        "multi": {
+          "pixels": 2073600,
+          "exact_rgb_pixels": 2073457,
+          "any_rgb_changed_pixels": 143,
+          "max_channel_diff": 17,
+          "mean_absolute_per_channel": 7.490997942386831e-05,
+          "avg_abs_on_changed_pixels_only": 1.0862470862470863,
+          "channel_rms": 0.019699060482875386,
+          "psnr_db": 82.24189333603896,
+          "pixels_with_max_channel_delta_gt_4": 7,
+          "gt_16": 2,
+          "gt_32": 0,
+          "all_changes_bbox_xyxy": [
+            445,
+            278,
+            1465,
+            833
+          ],
+          "new_and_reference_sha256": [
+            "685a2612ef9388cdf60ffecdb9a79450f2c4f17efc1fa8ffa13a143694e6be80",
+            "e306c6eede0e3231287a5079b01e5bce54669ba998a4c705e95b3805e1ca7914"
+          ]
+        }
+      },
+      "visible_witness_max_component_m": 0.0,
+      "face_max_abs": 0.0,
+      "caption": "走路停止"
+    },
+    "06_Walk_to_Run": {
+      "actual_sample_f1": 36,
+      "original_source_glb_sha256": "c42cf664a9aa1db464bfd2bb3b8ca986d1812e5d71cff1c78858ae6dffee6f87",
+      "target_source_glb_sha256": "7c6e484e5c78afb5743b653b0b1917b51e3a7a92caf356688e82c0c579ae900a",
+      "original_scene_sha256": "ff3501b348062936224e2418d81641de489cf89f7fdd14a728c8cb06a2048156",
+      "camera_code_unchanged": true,
+      "views": {
+        "front": {
+          "pixels": 2073600,
+          "exact_rgb_pixels": 2073517,
+          "any_rgb_changed_pixels": 83,
+          "max_channel_diff": 21,
+          "mean_absolute_per_channel": 5.1440329218106995e-05,
+          "avg_abs_on_changed_pixels_only": 1.285140562248996,
+          "channel_rms": 0.016057542101320203,
+          "psnr_db": 84.01722222136507,
+          "pixels_with_max_channel_delta_gt_4": 4,
+          "gt_16": 1,
+          "gt_32": 0,
+          "all_changes_bbox_xyxy": [
+            833,
+            517,
+            1073,
+            668
+          ],
+          "new_and_reference_sha256": [
+            "45846f115b9fd9dfc6a344e799f0dc7da5c54ebfeea20619e780ce7a9e33ea62",
+            "8665d2e3dc61699dcf58356d00850f08024069160ec2cb705522e13709b88002"
+          ]
+        },
+        "multi": {
+          "pixels": 2073600,
+          "exact_rgb_pixels": 2073489,
+          "any_rgb_changed_pixels": 111,
+          "max_channel_diff": 13,
+          "mean_absolute_per_channel": 4.886831275720165e-05,
+          "avg_abs_on_changed_pixels_only": 0.9129129129129129,
+          "channel_rms": 0.01324915533902709,
+          "psnr_db": 85.6870397689471,
+          "pixels_with_max_channel_delta_gt_4": 6,
+          "gt_16": 0,
+          "gt_32": 0,
+          "all_changes_bbox_xyxy": [
+            443,
+            246,
+            1475,
+            827
+          ],
+          "new_and_reference_sha256": [
+            "63d9708f489a180198957e4e15566044aa39e58604a7682ac00065fce0e915c3",
+            "34a10edaa9a75f19102e36e62092c426d24bd83bbd4d9d0e804a06990c81f109"
+          ]
+        }
+      },
+      "visible_witness_max_component_m": 0.0,
+      "face_max_abs": 0.0,
+      "caption": "走路转跑步"
+    },
+    "07_Run": {
+      "actual_sample_f1": 32,
+      "original_source_glb_sha256": "be12a2a99a93076debd2ec6fc2336de7033dce40bf080ce04167f4411c4e22d0",
+      "target_source_glb_sha256": "7c6e484e5c78afb5743b653b0b1917b51e3a7a92caf356688e82c0c579ae900a",
+      "original_scene_sha256": "ff3501b348062936224e2418d81641de489cf89f7fdd14a728c8cb06a2048156",
+      "camera_code_unchanged": true,
+      "views": {
+        "front": {
+          "pixels": 2073600,
+          "exact_rgb_pixels": 2073547,
+          "any_rgb_changed_pixels": 53,
+          "max_channel_diff": 12,
+          "mean_absolute_per_channel": 3.198945473251029e-05,
+          "avg_abs_on_changed_pixels_only": 1.251572327044025,
+          "channel_rms": 0.012008067143931928,
+          "psnr_db": 86.54134145609075,
+          "pixels_with_max_channel_delta_gt_4": 6,
+          "gt_16": 0,
+          "gt_32": 0,
+          "all_changes_bbox_xyxy": [
+            854,
+            534,
+            1083,
+            665
+          ],
+          "new_and_reference_sha256": [
+            "d275fa86875ceec88668adac3823b1d778dd5076e33ff1999ec8936eb2100c53",
+            "5354dfd255f2bfa884f6963a8ad4c84c3203445572a38a6f66df104b318b5bc1"
+          ]
+        },
+        "multi": {
+          "pixels": 2073600,
+          "exact_rgb_pixels": 2073474,
+          "any_rgb_changed_pixels": 126,
+          "max_channel_diff": 17,
+          "mean_absolute_per_channel": 8.294753086419753e-05,
+          "avg_abs_on_changed_pixels_only": 1.3650793650793651,
+          "channel_rms": 0.02327511457550187,
+          "psnr_db": 80.79296705781493,
+          "pixels_with_max_channel_delta_gt_4": 13,
+          "gt_16": 2,
+          "gt_32": 0,
+          "all_changes_bbox_xyxy": [
+            453,
+            135,
+            1467,
+            818
+          ],
+          "new_and_reference_sha256": [
+            "21ab9bcd54bbe806eca904835c5b3fd9205e10931f2e7c62544447d0aebba512",
+            "5d71df140a7b6edb3f95d3f18d082fd8309d54ef3bbd4e561a2e63e1f867e8bf"
+          ]
+        }
+      },
+      "visible_witness_max_component_m": 0.0,
+      "face_max_abs": 0.0,
+      "caption": "跑步"
+    },
+    "08_Run_to_Walk": {
+      "actual_sample_f1": 35,
+      "original_source_glb_sha256": "8d47c6bd950b61b38452a57df0008a5815b36b960f7d4fe366dd81acc73b286e",
+      "target_source_glb_sha256": "7c6e484e5c78afb5743b653b0b1917b51e3a7a92caf356688e82c0c579ae900a",
+      "original_scene_sha256": "ff3501b348062936224e2418d81641de489cf89f7fdd14a728c8cb06a2048156",
+      "camera_code_unchanged": true,
+      "views": {
+        "front": {
+          "pixels": 2073600,
+          "exact_rgb_pixels": 2073529,
+          "any_rgb_changed_pixels": 71,
+          "max_channel_diff": 29,
+          "mean_absolute_per_channel": 5.610210905349794e-05,
+          "avg_abs_on_changed_pixels_only": 1.6384976525821595,
+          "channel_rms": 0.02518258928665827,
+          "psnr_db": 80.10879595972811,
+          "pixels_with_max_channel_delta_gt_4": 3,
+          "gt_16": 2,
+          "gt_32": 0,
+          "all_changes_bbox_xyxy": [
+            815,
+            521,
+            1052,
+            668
+          ],
+          "new_and_reference_sha256": [
+            "16bce98a21f1315fa8c868b11c6d74db5fac49d312a6f334d0974334a4bb2a7b",
+            "2f94f90a846f6c63e0dd4c5e0b2f038a61907b3fa8f0c54b12266a40845dfad8"
+          ]
+        },
+        "multi": {
+          "pixels": 2073600,
+          "exact_rgb_pixels": 2073408,
+          "any_rgb_changed_pixels": 192,
+          "max_channel_diff": 24,
+          "mean_absolute_per_channel": 8.825231481481481e-05,
+          "avg_abs_on_changed_pixels_only": 0.953125,
+          "channel_rms": 0.021971238938291275,
+          "psnr_db": 81.29371266699847,
+          "pixels_with_max_channel_delta_gt_4": 8,
+          "gt_16": 2,
+          "gt_32": 0,
+          "all_changes_bbox_xyxy": [
+            436,
+            247,
+            1478,
+            833
+          ],
+          "new_and_reference_sha256": [
+            "80800482f2039246878fc4bce50e60f01676142ea389af016c0c891a294b4062",
+            "52dd531efa518dd3cd79c639ceab34351f0e8be7c2511c39d4d47e6b6c61ef12"
+          ]
+        }
+      },
+      "visible_witness_max_component_m": 0.0,
+      "face_max_abs": 0.0,
+      "caption": "跑步转走路"
+    },
+    "09_Run_Stop": {
+      "actual_sample_f1": 39,
+      "original_source_glb_sha256": "b7b267963d4875300e401184600869629b5bda6d679da8e5f3c70aa1e65bd112",
+      "target_source_glb_sha256": "7c6e484e5c78afb5743b653b0b1917b51e3a7a92caf356688e82c0c579ae900a",
+      "original_scene_sha256": "ff3501b348062936224e2418d81641de489cf89f7fdd14a728c8cb06a2048156",
+      "camera_code_unchanged": true,
+      "views": {
+        "front": {
+          "pixels": 2073600,
+          "exact_rgb_pixels": 2073509,
+          "any_rgb_changed_pixels": 91,
+          "max_channel_diff": 27,
+          "mean_absolute_per_channel": 6.204989711934156e-05,
+          "avg_abs_on_changed_pixels_only": 1.413919413919414,
+          "channel_rms": 0.02251685479794315,
+          "psnr_db": 81.0806490638605,
+          "pixels_with_max_channel_delta_gt_4": 8,
+          "gt_16": 1,
+          "gt_32": 0,
+          "all_changes_bbox_xyxy": [
+            851,
+            257,
+            1076,
+            677
+          ],
+          "new_and_reference_sha256": [
+            "14ea45f0cd3bdde00018c6104f7d8a7cfa44ee68ebfa16333f581131ea7f310d",
+            "8113c9b99b26f8e1cff07fb6bfdbea2af1783342a5f7bc799f28c2c7e75d9f56"
+          ]
+        },
+        "multi": {
+          "pixels": 2073600,
+          "exact_rgb_pixels": 2073462,
+          "any_rgb_changed_pixels": 138,
+          "max_channel_diff": 21,
+          "mean_absolute_per_channel": 7.20164609053498e-05,
+          "avg_abs_on_changed_pixels_only": 1.0821256038647342,
+          "channel_rms": 0.021872243989669728,
+          "psnr_db": 81.3329367706634,
+          "pixels_with_max_channel_delta_gt_4": 9,
+          "gt_16": 1,
+          "gt_32": 0,
+          "all_changes_bbox_xyxy": [
+            421,
+            121,
+            1470,
+            837
+          ],
+          "new_and_reference_sha256": [
+            "7599f3c291f6ba5fed3ed8d80235c9e2e67e972fa12a919ffeb49aa027255b5e",
+            "07c5ac1b39735b673e0a56da8b7604bc61542397432496aeb30f46d403c7be82"
+          ]
+        }
+      },
+      "visible_witness_max_component_m": 0.0,
+      "face_max_abs": 0.0,
+      "caption": "跑步急停"
+    }
+  },
+  "remarks": "Direct PNG comparison using the same scene code and world-motion contract. Minor raster edge quantization is reported numerically. Source body/face, material, and cloth evidence are independent from this small actual-pose optical selection."
+}

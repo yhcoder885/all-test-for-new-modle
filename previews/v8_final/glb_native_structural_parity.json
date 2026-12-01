@@ -1,0 +1,312 @@
+{
+  "source_signed_glb": "ed21e932bc54ef7e275df3ea59d913d133f10d0430aad32f6fadf70b023813ca",
+  "source_and_final_native_sha256": "f3805d1fd7c4ed46255a0da37e745f6d875947eae7cfe967c6411a004c177efb",
+  "candidate_final_portable_sha256": "7c6e484e5c78afb5743b653b0b1917b51e3a7a92caf356688e82c0c579ae900a",
+  "candidate_bytes": 29838648,
+  "all_clips": [
+    {
+      "clip": "Suzu V8 | Dance_20s",
+      "old_and_new_endpoint": 20.0,
+      "original_skirt_bind_max_local_deviation_m": 0.0,
+      "max_skirt_translation_range_existing_float_noise_m": 0.0,
+      "protected_or_active_effective_channel": 162,
+      "actual_numeric_components_no_requantize": 412286,
+      "protected_morph": 11,
+      "fabric_sample_cache_tracks": 452
+    },
+    {
+      "clip": "Suzu V8 | 01_Idle",
+      "old_and_new_endpoint": 4.0,
+      "original_skirt_bind_max_local_deviation_m": 2.682209014892578e-07,
+      "max_skirt_translation_range_existing_float_noise_m": 3.8743019104003906e-07,
+      "removed_exact_no_op": 3,
+      "protected_or_active_effective_channel": 566,
+      "actual_numeric_components_no_requantize": 233893,
+      "unchanged_skirt_translation_nonzero_over_10_um": 0,
+      "protected_morph": 11,
+      "fabric_sample_cache_tracks": 452
+    },
+    {
+      "clip": "Suzu V8 | 02_EasterEgg_Cheer",
+      "old_and_new_endpoint": 4.866666793823242,
+      "original_skirt_bind_max_local_deviation_m": 2.8312206268310547e-07,
+      "max_skirt_translation_range_existing_float_noise_m": 4.172325134277344e-07,
+      "removed_exact_no_op": 3,
+      "protected_or_active_effective_channel": 566,
+      "actual_numeric_components_no_requantize": 284151,
+      "unchanged_skirt_translation_nonzero_over_10_um": 0,
+      "protected_morph": 11,
+      "fabric_sample_cache_tracks": 452
+    },
+    {
+      "clip": "Suzu V8 | 03_EasterEgg_Bow",
+      "old_and_new_endpoint": 6.800000190734863,
+      "original_skirt_bind_max_local_deviation_m": 2.682209014892578e-07,
+      "max_skirt_translation_range_existing_float_noise_m": 3.948807716369629e-07,
+      "removed_exact_no_op": 3,
+      "protected_or_active_effective_channel": 566,
+      "actual_numeric_components_no_requantize": 396265,
+      "unchanged_skirt_translation_nonzero_over_10_um": 0,
+      "protected_morph": 11,
+      "fabric_sample_cache_tracks": 452
+    },
+    {
+      "clip": "Suzu V8 | 04_Walk",
+      "old_and_new_endpoint": 4.0,
+      "original_skirt_bind_max_local_deviation_m": 7.972121238708496e-07,
+      "max_skirt_translation_range_existing_float_noise_m": 1.4007091522216797e-06,
+      "removed_exact_no_op": 3,
+      "protected_or_active_effective_channel": 566,
+      "actual_numeric_components_no_requantize": 233893,
+      "unchanged_skirt_translation_nonzero_over_10_um": 0,
+      "protected_morph": 11,
+      "fabric_sample_cache_tracks": 452
+    },
+    {
+      "clip": "Suzu V8 | 05_Walk_Stop",
+      "old_and_new_endpoint": 2.5,
+      "original_skirt_bind_max_local_deviation_m": 6.085737140892888e-07,
+      "max_skirt_translation_range_existing_float_noise_m": 9.83942300081253e-07,
+      "removed_exact_no_op": 3,
+      "protected_or_active_effective_channel": 566,
+      "actual_numeric_components_no_requantize": 146908,
+      "unchanged_skirt_translation_nonzero_over_10_um": 0,
+      "protected_morph": 11,
+      "fabric_sample_cache_tracks": 452
+    },
+    {
+      "clip": "Suzu V8 | 06_Walk_to_Run",
+      "old_and_new_endpoint": 2.0,
+      "original_skirt_bind_max_local_deviation_m": 6.123445928096771e-07,
+      "max_skirt_translation_range_existing_float_noise_m": 1.1846423149108887e-06,
+      "removed_exact_no_op": 3,
+      "protected_or_active_effective_channel": 566,
+      "actual_numeric_components_no_requantize": 117913,
+      "unchanged_skirt_translation_nonzero_over_10_um": 0,
+      "protected_morph": 11,
+      "fabric_sample_cache_tracks": 452
+    },
+    {
+      "clip": "Suzu V8 | 07_Run",
+      "old_and_new_endpoint": 2.4000000953674316,
+      "original_skirt_bind_max_local_deviation_m": 1.135747879743576e-06,
+      "max_skirt_translation_range_existing_float_noise_m": 1.767729145285557e-06,
+      "removed_exact_no_op": 3,
+      "protected_or_active_effective_channel": 566,
+      "actual_numeric_components_no_requantize": 141109,
+      "unchanged_skirt_translation_nonzero_over_10_um": 0,
+      "protected_morph": 11,
+      "fabric_sample_cache_tracks": 452
+    },
+    {
+      "clip": "Suzu V8 | 08_Run_to_Walk",
+      "old_and_new_endpoint": 2.0,
+      "original_skirt_bind_max_local_deviation_m": 8.164083737938199e-07,
+      "max_skirt_translation_range_existing_float_noise_m": 1.2628734111785889e-06,
+      "removed_exact_no_op": 3,
+      "protected_or_active_effective_channel": 566,
+      "actual_numeric_components_no_requantize": 117913,
+      "unchanged_skirt_translation_nonzero_over_10_um": 0,
+      "protected_morph": 11,
+      "fabric_sample_cache_tracks": 452
+    },
+    {
+      "clip": "Suzu V8 | 09_Run_Stop",
+      "old_and_new_endpoint": 2.5,
+      "original_skirt_bind_max_local_deviation_m": 8.783021030467353e-07,
+      "max_skirt_translation_range_existing_float_noise_m": 1.4007091522216797e-06,
+      "removed_exact_no_op": 3,
+      "protected_or_active_effective_channel": 566,
+      "actual_numeric_components_no_requantize": 146908,
+      "unchanged_skirt_translation_nonzero_over_10_um": 0,
+      "protected_morph": 11,
+      "fabric_sample_cache_tracks": 452
+    }
+  ],
+  "proof_bit_exact": {
+    "all_noncloth_attributes_morph_targets_skin_and_protected_sample_tracks": true,
+    "all_fabric_UV_SKIN_WEIGHTS_material_index_and_fixed_triangle_indices": true,
+    "all_10_source_PNG_physical_inputs": true,
+    "all_10_original_embedded_material_images": true,
+    "all_36_source_materials": true
+  },
+  "protected_groups": {
+    "face_targets": [
+      "Fcl_ALL_Neutral",
+      "Fcl_ALL_Angry",
+      "Fcl_ALL_Fun",
+      "Fcl_ALL_Joy",
+      "Fcl_ALL_Sorrow",
+      "Fcl_ALL_Surprised",
+      "Fcl_BRW_Angry",
+      "Fcl_BRW_Fun",
+      "Fcl_BRW_Joy",
+      "Fcl_BRW_Sorrow",
+      "Fcl_BRW_Surprised",
+      "Fcl_EYE_Natural",
+      "Fcl_EYE_Angry",
+      "Fcl_EYE_Close",
+      "Fcl_EYE_Close_R",
+      "Fcl_EYE_Close_L",
+      "Fcl_EYE_Fun",
+      "Fcl_EYE_Joy",
+      "Fcl_EYE_Joy_R",
+      "Fcl_EYE_Joy_L",
+      "Fcl_EYE_Sorrow",
+      "Fcl_EYE_Surprised",
+      "Fcl_EYE_Spread",
+      "Fcl_EYE_Iris_Hide",
+      "Fcl_EYE_Highlight_Hide",
+      "Fcl_MTH_Close",
+      "Fcl_MTH_Up",
+      "Fcl_MTH_Down",
+      "Fcl_MTH_Angry",
+      "Fcl_MTH_Small",
+      "Fcl_MTH_Large",
+      "Fcl_MTH_Neutral",
+      "Fcl_MTH_Fun",
+      "Fcl_MTH_Joy",
+      "Fcl_MTH_Sorrow",
+      "Fcl_MTH_Surprised",
+      "Fcl_MTH_SkinFung",
+      "Fcl_MTH_SkinFung_R",
+      "Fcl_MTH_SkinFung_L",
+      "Fcl_MTH_A",
+      "Fcl_MTH_I",
+      "Fcl_MTH_U",
+      "Fcl_MTH_E",
+      "Fcl_MTH_O",
+      "Fcl_HA_Hide",
+      "Fcl_HA_Fung1",
+      "Fcl_HA_Fung1_Low",
+      "Fcl_HA_Fung1_Up",
+      "Fcl_HA_Fung2",
+      "Fcl_HA_Fung2_Low",
+      "Fcl_HA_Fung2_Up",
+      "Fcl_HA_Fung3",
+      "Fcl_HA_Fung3_Up",
+      "Fcl_HA_Fung3_Low",
+      "Fcl_HA_Short",
+      "Fcl_HA_Short_Up",
+      "Fcl_HA_Short_Low"
+    ],
+    "PSD_meshes": {
+      "Body": [
+        "V7 hidden high-flex sock interior L",
+        "V7 hidden high-flex sock interior R",
+        "Corrective_Knee_L",
+        "Corrective_Knee_R",
+        "Corrective_Ankle_L",
+        "Corrective_Ankle_R",
+        "Corrective_Elbow_L",
+        "Corrective_Elbow_R"
+      ],
+      "Step 2A exposed neck, hands and legs warm hull": [
+        "Corrective_Knee_L",
+        "Corrective_Knee_R",
+        "Corrective_Ankle_L",
+        "Corrective_Ankle_R",
+        "Corrective_Elbow_L",
+        "Corrective_Elbow_R"
+      ],
+      "Step 2A slim continuous sleeve L": [
+        "Corrective_Elbow_L"
+      ],
+      "Step 2A slim continuous sleeve R": [
+        "Corrective_Elbow_R"
+      ],
+      "Step 2A second skin over-knee L": [
+        "Corrective_Knee_L",
+        "Corrective_Ankle_L"
+      ],
+      "Step 2A second skin over-knee R": [
+        "Corrective_Knee_R",
+        "Corrective_Ankle_R"
+      ],
+      "Step 2A slim continuous sleeve L / navy hull": [
+        "Corrective_Elbow_L"
+      ],
+      "Step 2A slim continuous sleeve R / navy hull": [
+        "Corrective_Elbow_R"
+      ],
+      "Step 2A second skin over-knee L / navy hull": [
+        "Corrective_Knee_L",
+        "Corrective_Ankle_L"
+      ],
+      "Step 2A second skin over-knee R / navy hull": [
+        "Corrective_Knee_R",
+        "Corrective_Ankle_R"
+      ]
+    }
+  },
+  "same_rig_joints": 186,
+  "source_PNGs": [
+    {
+      "clip": "Suzu V8 | Dance_20s",
+      "sha256": "6529ff5029475c625a36bb944fb882245d475f587f068786689b6a42abc64d48",
+      "bytes": 4194413,
+      "samples": 601
+    },
+    {
+      "clip": "Suzu V8 | 01_Idle",
+      "sha256": "b1dc93b4317087e08d91f6ae653dade24710d5c9f05506797ca89674261f662e",
+      "bytes": 471025,
+      "samples": 121
+    },
+    {
+      "clip": "Suzu V8 | 02_EasterEgg_Cheer",
+      "sha256": "370f5c08c3bfccd9da355e12c6f243dd540244f81c7a46b460b234fc1f17a904",
+      "bytes": 962140,
+      "samples": 147
+    },
+    {
+      "clip": "Suzu V8 | 03_EasterEgg_Bow",
+      "sha256": "f1384b56682986254762f4d8eaa667084f5e35e86ead5897d32b5faefce1f2eb",
+      "bytes": 1119816,
+      "samples": 205
+    },
+    {
+      "clip": "Suzu V8 | 04_Walk",
+      "sha256": "af58991a548eb58982ee8606df6a6cb9230fc88a5f9cc108dcdc47e2a1074d07",
+      "bytes": 878080,
+      "samples": 121
+    },
+    {
+      "clip": "Suzu V8 | 05_Walk_Stop",
+      "sha256": "ed8b5de5fc538023fe2664f40fcb8e91c7bb1ddfaba33bd4a1f90c02bb9a6f4d",
+      "bytes": 544417,
+      "samples": 76
+    },
+    {
+      "clip": "Suzu V8 | 06_Walk_to_Run",
+      "sha256": "d61fca1c8007acaa8a58443708307eae211fed99483753553114e9ab245e782c",
+      "bytes": 435279,
+      "samples": 61
+    },
+    {
+      "clip": "Suzu V8 | 07_Run",
+      "sha256": "9b9caf76fd10b2659bb6b6d7ff618d8844136f021e035a38d8d68313ca55d860",
+      "bytes": 527811,
+      "samples": 73
+    },
+    {
+      "clip": "Suzu V8 | 08_Run_to_Walk",
+      "sha256": "03e54e64d4ad5ae68b3189675990175c3aadbe08bb39365b721879f99941d046",
+      "bytes": 435820,
+      "samples": 61
+    },
+    {
+      "clip": "Suzu V8 | 09_Run_Stop",
+      "sha256": "a3339f84d455b4f4531fc2cf52d465c232e311c4e18a46ea0c5b14fc9900a31c",
+      "bytes": 539109,
+      "samples": 76
+    }
+  ],
+  "actual_storage": {
+    "dense_value_bytes_bit_identity": 15428573,
+    "sparse_value_bytes_bit_identity": 1613151,
+    "unmodified_motion_ready_primitives": 659
+  },
+  "requires_offline_extension_to_animate_clothing": "SUZU_physical_surface_cache",
+  "not_claimed": "The legacy numeric fabric weights are replaced by their signed native physical authoring inputs; see native wet-read numeric and visual comparison."
+}

@@ -1,0 +1,449 @@
+{
+  "engine": "180",
+  "single_actor": true,
+  "joints": 186,
+  "clothed_meshes": 452,
+  "morphed_meshes": 25,
+  "params_fixture": "Full 186 actual joint matrices, protected morph values, and mutable real render position/normal buffers for 452 garment meshes",
+  "numerical_values_per_real_pose": 62514,
+  "cuts": [
+    {
+      "name": "Suzu V8 | Dance_20s",
+      "sample1": 405,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "name": "Suzu V8 | 01_Idle",
+      "sample1": 47,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "name": "Suzu V8 | 02_EasterEgg_Cheer",
+      "sample1": 55,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "name": "Suzu V8 | 03_EasterEgg_Bow",
+      "sample1": 69,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "name": "Suzu V8 | 04_Walk",
+      "sample1": 61,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "name": "Suzu V8 | 05_Walk_Stop",
+      "sample1": 35,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "name": "Suzu V8 | 06_Walk_to_Run",
+      "sample1": 36,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "name": "Suzu V8 | 07_Run",
+      "sample1": 32,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "name": "Suzu V8 | 08_Run_to_Walk",
+      "sample1": 35,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "name": "Suzu V8 | 09_Run_Stop",
+      "sample1": 39,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "name": "Suzu V8 | 09_Run_Stop",
+      "sample1": 39,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "name": "Suzu V8 | 08_Run_to_Walk",
+      "sample1": 35,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "name": "Suzu V8 | 07_Run",
+      "sample1": 32,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "name": "Suzu V8 | 06_Walk_to_Run",
+      "sample1": 36,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "name": "Suzu V8 | 05_Walk_Stop",
+      "sample1": 35,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "name": "Suzu V8 | 04_Walk",
+      "sample1": 61,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "name": "Suzu V8 | 03_EasterEgg_Bow",
+      "sample1": 69,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "name": "Suzu V8 | 02_EasterEgg_Cheer",
+      "sample1": 55,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "name": "Suzu V8 | 01_Idle",
+      "sample1": 47,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "name": "Suzu V8 | Dance_20s",
+      "sample1": 405,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    }
+  ],
+  "normal_crossfades": [
+    {
+      "from": "Suzu V8 | Dance_20s",
+      "to": "Suzu V8 | 01_Idle",
+      "midpoint_weights": [
+        0.4999985694885254,
+        0.5000014305114746
+      ],
+      "actual_midpoint_max_fabric_error": 5.8349712617200566e-8,
+      "end_weights": [
+        0,
+        1
+      ],
+      "settled_destination_t": 0.25333333333333335,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "from": "Suzu V8 | 01_Idle",
+      "to": "Suzu V8 | 02_EasterEgg_Cheer",
+      "midpoint_weights": [
+        0.49999991059303284,
+        0.5000000596046448
+      ],
+      "actual_midpoint_max_fabric_error": 8.570933651697032e-8,
+      "end_weights": [
+        0,
+        1
+      ],
+      "settled_destination_t": 0.25333333333333335,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "from": "Suzu V8 | 02_EasterEgg_Cheer",
+      "to": "Suzu V8 | 03_EasterEgg_Bow",
+      "midpoint_weights": [
+        0.49999985098838806,
+        0.5000001788139343
+      ],
+      "actual_midpoint_max_fabric_error": 5.93727449427206e-8,
+      "end_weights": [
+        0,
+        1
+      ],
+      "settled_destination_t": 0.25333333333333335,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "from": "Suzu V8 | 03_EasterEgg_Bow",
+      "to": "Suzu V8 | 04_Walk",
+      "midpoint_weights": [
+        0.5,
+        0.5
+      ],
+      "actual_midpoint_max_fabric_error": 4.470348358154297e-8,
+      "end_weights": [
+        0,
+        1
+      ],
+      "settled_destination_t": 0.25333333333333335,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "from": "Suzu V8 | 04_Walk",
+      "to": "Suzu V8 | 05_Walk_Stop",
+      "midpoint_weights": [
+        0.5000000596046448,
+        0.4999999403953552
+      ],
+      "actual_midpoint_max_fabric_error": 5.736075081586023e-8,
+      "end_weights": [
+        0,
+        1
+      ],
+      "settled_destination_t": 0.25333333333333335,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "from": "Suzu V8 | 05_Walk_Stop",
+      "to": "Suzu V8 | 06_Walk_to_Run",
+      "midpoint_weights": [
+        0.5,
+        0.4999999701976776
+      ],
+      "actual_midpoint_max_fabric_error": 8.620915892265657e-8,
+      "end_weights": [
+        0,
+        1
+      ],
+      "settled_destination_t": 0.25333333333333335,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "from": "Suzu V8 | 06_Walk_to_Run",
+      "to": "Suzu V8 | 07_Run",
+      "midpoint_weights": [
+        0.49999988079071045,
+        0.5000001192092896
+      ],
+      "actual_midpoint_max_fabric_error": 5.702511884919659e-8,
+      "end_weights": [
+        0,
+        1
+      ],
+      "settled_destination_t": 0.25333333333333335,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "from": "Suzu V8 | 07_Run",
+      "to": "Suzu V8 | 08_Run_to_Walk",
+      "midpoint_weights": [
+        0.49999991059303284,
+        0.5000000596046448
+      ],
+      "actual_midpoint_max_fabric_error": 8.826896191749256e-8,
+      "end_weights": [
+        0,
+        1
+      ],
+      "settled_destination_t": 0.25333333333333335,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "from": "Suzu V8 | 08_Run_to_Walk",
+      "to": "Suzu V8 | 09_Run_Stop",
+      "midpoint_weights": [
+        0.5,
+        0.4999999701976776
+      ],
+      "actual_midpoint_max_fabric_error": 8.890417113605054e-8,
+      "end_weights": [
+        0,
+        1
+      ],
+      "settled_destination_t": 0.25333333333333335,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    },
+    {
+      "from": "Suzu V8 | 09_Run_Stop",
+      "to": "Suzu V8 | Dance_20s",
+      "midpoint_weights": [
+        0.5,
+        0.5
+      ],
+      "actual_midpoint_max_fabric_error": 4.470348358154297e-8,
+      "end_weights": [
+        0,
+        1
+      ],
+      "settled_destination_t": 0.25333333333333335,
+      "max_abs_bone_world_matrix": 0,
+      "max_abs_morph_weight": 0,
+      "max_abs_fabric_output": 0
+    }
+  ],
+  "linear_half_step": [
+    {
+      "name": "Suzu V8 | Dance_20s",
+      "time": 13.483333333333334,
+      "max_absolute_fabric_linear_subframe": 2.9802322387695312e-8
+    },
+    {
+      "name": "Suzu V8 | 01_Idle",
+      "time": 1.55,
+      "max_absolute_fabric_linear_subframe": 0.0000014528632164001465
+    },
+    {
+      "name": "Suzu V8 | 02_EasterEgg_Cheer",
+      "time": 1.8166666666666667,
+      "max_absolute_fabric_linear_subframe": 1.1827796697616577e-7
+    },
+    {
+      "name": "Suzu V8 | 03_EasterEgg_Bow",
+      "time": 2.283333333333333,
+      "max_absolute_fabric_linear_subframe": 2.9802322387695312e-8
+    },
+    {
+      "name": "Suzu V8 | 04_Walk",
+      "time": 2.0166666666666666,
+      "max_absolute_fabric_linear_subframe": 4.852190613746643e-7
+    },
+    {
+      "name": "Suzu V8 | 05_Walk_Stop",
+      "time": 1.15,
+      "max_absolute_fabric_linear_subframe": 8.493661880493164e-7
+    },
+    {
+      "name": "Suzu V8 | 06_Walk_to_Run",
+      "time": 1.1833333333333333,
+      "max_absolute_fabric_linear_subframe": 2.682209014892578e-7
+    },
+    {
+      "name": "Suzu V8 | 07_Run",
+      "time": 1.05,
+      "max_absolute_fabric_linear_subframe": 5.21540641784668e-7
+    },
+    {
+      "name": "Suzu V8 | 08_Run_to_Walk",
+      "time": 1.15,
+      "max_absolute_fabric_linear_subframe": 4.76837158203125e-7
+    },
+    {
+      "name": "Suzu V8 | 09_Run_Stop",
+      "time": 1.2833333333333332,
+      "max_absolute_fabric_linear_subframe": 3.320164978504181e-7
+    }
+  ],
+  "all_switches_match_independent_fresh_clip_pose": true,
+  "model_sha256": "7c6e484e5c78afb5743b653b0b1917b51e3a7a92caf356688e82c0c579ae900a",
+  "clips": [
+    {
+      "name": "Suzu V8 | Dance_20s",
+      "id": "Dance_20s",
+      "sample1": 405,
+      "rightEndpoint1": 601,
+      "t": 13.466666666666667
+    },
+    {
+      "name": "Suzu V8 | 01_Idle",
+      "id": "01_Idle",
+      "sample1": 47,
+      "rightEndpoint1": 121,
+      "t": 1.5333333333333334
+    },
+    {
+      "name": "Suzu V8 | 02_EasterEgg_Cheer",
+      "id": "02_EasterEgg_Cheer",
+      "sample1": 55,
+      "rightEndpoint1": 147,
+      "t": 1.8
+    },
+    {
+      "name": "Suzu V8 | 03_EasterEgg_Bow",
+      "id": "03_EasterEgg_Bow",
+      "sample1": 69,
+      "rightEndpoint1": 205,
+      "t": 2.2666666666666666
+    },
+    {
+      "name": "Suzu V8 | 04_Walk",
+      "id": "04_Walk",
+      "sample1": 61,
+      "rightEndpoint1": 121,
+      "t": 2
+    },
+    {
+      "name": "Suzu V8 | 05_Walk_Stop",
+      "id": "05_Walk_Stop",
+      "sample1": 35,
+      "rightEndpoint1": 76,
+      "t": 1.1333333333333333
+    },
+    {
+      "name": "Suzu V8 | 06_Walk_to_Run",
+      "id": "06_Walk_to_Run",
+      "sample1": 36,
+      "rightEndpoint1": 61,
+      "t": 1.1666666666666667
+    },
+    {
+      "name": "Suzu V8 | 07_Run",
+      "id": "07_Run",
+      "sample1": 32,
+      "rightEndpoint1": 73,
+      "t": 1.0333333333333334
+    },
+    {
+      "name": "Suzu V8 | 08_Run_to_Walk",
+      "id": "08_Run_to_Walk",
+      "sample1": 35,
+      "rightEndpoint1": 61,
+      "t": 1.1333333333333333
+    },
+    {
+      "name": "Suzu V8 | 09_Run_Stop",
+      "id": "09_Run_Stop",
+      "sample1": 39,
+      "rightEndpoint1": 76,
+      "t": 1.2666666666666666
+    }
+  ]
+}

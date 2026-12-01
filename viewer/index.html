@@ -4,8 +4,8 @@
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width, initial-scale=1">
  <meta name="theme-color" content="#101421">
- <meta name="description" content="星野铃 V7 · 星象学院离线 3D 检视器，含 20 秒动捕舞蹈">
- <title>星野铃 V7 · 星象学院</title>
+ <meta name="description" content="星野铃 V8 · 星象学院离线 3D 检视器，10 条真人动作与游戏串联">
+ <title>星野铃 V8 · 星象学院</title>
  <link rel="icon" href="./mark.svg" type="image/svg+xml">
  <link rel="stylesheet" href="./style.css">
  <script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.min.js","three/addons/":"./vendor/three/addons/"}}</script>
@@ -17,22 +17,30 @@
  <div class="registry">角色检视档案 <span>01 / SUZU HOSHINO</span></div>
 </header>
 <main class="shell">
- <section class="intro"><div><p>角色档案 · 01 <strong class="version-tag">V7 FINAL</strong></p><h1>星野铃<span> SUZU HOSHINO</span></h1></div><div class="ready" role="status"><i></i><span id="status">正在加载模型</span></div></section>
+ <section class="intro"><div><p>角色档案 · 01 <strong class="version-tag">V8 角色实验室</strong></p><h1>星野铃<span> SUZU HOSHINO</span></h1><p class="subtitle">角色动作检视器 <span>／</span> MOTION INSPECTOR</p></div><div class="ready" role="status"><i></i><span id="status">正在加载模型</span></div></section>
  <div class="workspace">
   <section class="stage" aria-label="实时 3D 画布">
-   <div class="stage-bar"><span><i class="locator"></i> 实时 3D 检视</span><span id="view-label">正面全身 / 二次元着色</span></div>
+   <div class="stage-bar"><span><i class="locator"></i> 实时 3D 检视</span><div><span id="view-label">正面全身 / 二次元着色</span><button type="button" id="grid" aria-pressed="true" title="显示或隐藏真实 1 米参考网格"><span aria-hidden="true">▦</span> 1 m 网格</button></div></div>
    <div class="viewport" id="viewport">
     <canvas id="scene" aria-label="星野铃模型。拖动旋转，滚轮或双指缩放，右键拖动平移。"></canvas>
+    <div class="stage-slate" aria-hidden="true"><span>星象学院 · 动作档案</span><strong id="slate-name">Idol Dance</strong><small id="slate-index">01 / 10</small></div>
+    <div class="stage-velocity" role="status" aria-label="当前动作原速瞬时地面速度（暂停和拖动仍显示）" aria-live="off" title="当前动作原速瞬时地面速度；暂停和倍速不改此读数。"><b id="root-speed">0.00</b><span>m/s<br>GROUND SPEED</span></div>
     <div id="loading" class="loading"><img src="./mark.svg" width="42" height="42" alt=""><span id="load-detail">正在读取星野铃</span><button type="button" id="retry" hidden>重新加载</button></div>
    </div>
    <div class="stage-foot"><span>拖动旋转 · 滚轮／双指缩放</span><span>右键拖动／双指移动平移</span></div>
   </section>
   <aside class="controls" aria-label="检视控件">
-   <section class="play" aria-labelledby="ani-title"><h2 id="ani-title">动捕舞蹈 <small>20S MOCAP</small></h2>
+   <section class="motion-deck" aria-labelledby="deck-title">
+    <div class="section-head"><h2 id="deck-title">游戏动作 <small>MOTION BANK</small></h2><span class="count">10 条</span></div>
+    <div id="clip-deck" class="motion-tiles" role="group" aria-label="10 条真人动捕动作"></div>
+    <button type="button" id="demo" class="demo-button" aria-pressed="false"><span class="chain-glyph" aria-hidden="true">⟐</span><span>状态机串联演示 <small>GAME DEMO CHAIN</small></span><span id="demo-counter" class="demo-counter">▶</span></button>
+   </section>
+   <section class="play" aria-labelledby="ani-title"><h2 id="ani-title">播放 <small id="current-action">IDOL DANCE</small><span class="fade-status" id="fade-state" aria-hidden="true">就绪</span></h2>
     <div class="play-controls">
      <button type="button" id="play" aria-label="播放" class="play-button"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path id="play-icon" d="M8 5v14l11-7Z" fill="currentColor"/></svg></button>
-     <div class="range"><label class="visually-hidden" for="timeline">动作进度</label><input id="timeline" type="range" min="0" max="20.00" step="0.01" value="0"><div class="timestamps"><output id="now">0.00</output><span> <output id="duration">20.00</output> s</span></div></div>
+     <div class="range"><label class="visually-hidden" for="timeline">动作进度</label><input id="timeline" type="range" min="0" max="20.00" step="any" value="0"><div class="timestamps"><output id="now">0.00</output><span> <output id="duration">20.00</output> s</span></div></div>
     </div>
+    <div class="speed-row" role="group" aria-label="播放速度"><span>速度</span><button type="button" data-speed="0.5">0.5×</button><button type="button" data-speed="1" aria-pressed="true">1×</button><button type="button" data-speed="1.5">1.5×</button><button type="button" data-speed="2">2×</button></div>
    </section>
    <section aria-labelledby="cam-title"><h2 id="cam-title">镜头 <small>CAMERA</small></h2>
     <div class="choices dual">
@@ -47,7 +55,7 @@
    <section aria-labelledby="light-title"><h2 id="light-title">灯光 <small>LIGHT</small></h2>
     <div class="choices dual"><button type="button" data-light="front" aria-pressed="true">正面棚拍</button><button type="button" data-light="left">左 45°</button><button type="button" data-light="right">右 45°</button><button type="button" data-light="back">柔和逆光</button></div>
    </section>
-   <section aria-labelledby="expr-title"><h2 id="expr-title">表情 <small>EXPRESSION</small><button class="text-btn" data-expression="neutral" type="button" title="恢复当前时刻的原舞蹈表情">跟随动作</button></h2>
+   <section aria-labelledby="expr-title"><h2 id="expr-title">表情 <small>EXPRESSION</small><button class="text-btn" data-expression="neutral" type="button" title="恢复当前动作的原生表情">跟随动作</button></h2>
     <div class="choices dual">
      <button type="button" data-expression="smile">自然微笑</button><button type="button" data-expression="laugh">元气张口笑</button>
      <button type="button" data-expression="joy">治愈眯眼笑</button><button type="button" data-expression="wink">俏皮 Wink</button>
@@ -56,7 +64,7 @@
    </section>
   </aside>
  </div>
- <footer class="footer"><span>SUZU HOSHINO <b>·</b> V7 · REALTIME MODEL ARCHIVE</span><div><a href="./credits.html">来源与署名</a> · <a href="../assets/suzu_final.glb" download>下载 GLB 模型 <span aria-hidden="true">↓</span></a></div></footer>
+ <footer class="footer"><span>SUZU HOSHINO <b>·</b> V8 · OFFLINE MOTION LAB</span><div><a href="./credits.html">来源与署名</a> · <a href="../assets/suzu_final.glb" download>下载 GLB 模型 <span aria-hidden="true">↓</span></a></div></footer>
 </main>
 <script>
  if (location.protocol === 'file:') {

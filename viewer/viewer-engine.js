@@ -1,9 +1,13 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { ClipDeck, ACTIONS, BY_ID, DEMO_CHAIN, FADE_SECONDS } from './motion-state.mjs';
+import { createGroundGuide } from './ground-guide.js';
+import { signedVelocity } from './root-motion.mjs';
+import { loadSuzuGLTF, prepareSuzuFabric, applySuzuFabric, hasSuzuFabric } from './suzu-fabric.mjs';
 
 const DEFAULT_MODEL_URL = '../assets/suzu_final.glb';
-export const STARLIGHT_CLIP = 'Suzu V7 | Optical Mocap Dance';
+export const STARLIGHT_CLIP = BY_ID.dance.clip;
 export const STARLIGHT_SECONDS = 20.0;
 const FACE_TRACK = 'Fcl_';
 const CAMERA_FRAME = Object.freeze({
@@ -150,6 +154,7 @@ export async function createViewer(canvas, {
   onState = () => {},
 } = {}) {
   if (!(canvas instanceof HTMLCanvasElement)) throw new TypeError('A canvas is required.');
+  const launchTime = performance.now();
   onProgress(0, { phase: 'loading' });
   const renderer = new THREE.WebGLRenderer({
     canvas, antialias: true, alpha: true, powerPreference: 'high-performance',
@@ -195,20 +200,27 @@ export async function createViewer(canvas, {
     suzuKeyGain: {value: 1},
   };
 
-  let gltf;
+  let gltf,assetReadyMs=0;
+  const assetStart=performance.now();
   try {
-    gltf = await new GLTFLoader().loadAsync(modelUrl, (event) => {
-      const fraction = event.lengthComputable ? event.loaded / event.total : 0;
-      onProgress(Math.min(.96, fraction * .96), { phase: 'loading', loaded: event.loaded, total: event.total });
+    gltf = await loadSuzuGLTF(new GLTFLoader(),modelUrl,{
+      initial: BY_ID.dance.clip,
+      progress(event) {
+        const fraction=event.lengthComputable ? event.loaded/event.total : 0;
+        onProgress(Math.min(.96,fraction*.96),{phase:'loading',loaded:event.loaded,total:event.total});
+      }
     });
   } catch (error) {
     orbit.dispose();
     renderer.dispose();
     throw error;
   }
+  assetReadyMs=performance.now()-assetStart;
   onProgress(.97, { phase: 'preparing' });
   const model = gltf.scene;
-  scene.add(model);
+  const displayCarrier = new THREE.Group();
+  displayCarrier.name='Viewer-only ground centering';
+  displayCarrier.add(model);scene.add(displayCarrier);
   const surfaces = [];
   const bones = new Set();
   model.traverse((object) => {
@@ -232,13 +244,14 @@ export async function createViewer(canvas, {
   });
 
   const morphs = readMorphPrimitives(model);
-  const rawClip = gltf.animations.find((clip) => clip.name === STARLIGHT_CLIP);
   const nativeMorphCount = Object.keys(morphs[0]?.indices ?? {}).length;
-  if (!rawClip || Math.abs(rawClip.duration - STARLIGHT_SECONDS) > .00002 ||
-      bones.size !== 186 || nativeMorphCount !== 57) {
+  const byName = new Map(gltf.animations.map(clip => [clip.name,clip]));
+  if (byName.size!==ACTIONS.length || gltf.animations.length!==ACTIONS.length ||
+      ACTIONS.some(spec=>!byName.has(spec.clip) || Math.abs(byName.get(spec.clip).duration-spec.duration)>.00002) ||
+      bones.size!==186 || nativeMorphCount!==57) {
     orbit.dispose();
     renderer.dispose();
-    throw new Error('需要 V7 GLB（20.0 秒动捕、186 骨和 57 个原生表情目标）。');
+    throw new Error('需要带全部 10 条原动作、186 骨及 57 个原生表情的星野铃 V8 GLB。');
   }
   for (const {indices} of morphs) {
     for (const keys of Object.values(FACE_PRESET)) {
@@ -247,19 +260,16 @@ export async function createViewer(canvas, {
       }
     }
   }
-  const mixer = new THREE.AnimationMixer(model);
-  const action = mixer.clipAction(rawClip);
-  action.setLoop(THREE.LoopOnce, 1);
-  action.clampWhenFinished = true;
-  action.play();
-  // This GLB already has the t=20.000 terminal pose. Never add 1/30s.
-  const duration = STARLIGHT_SECONDS;
+  const deck=new ClipDeck(), mixer=new THREE.AnimationMixer(model);
+  const runningActions=new Map();
+  const authorFabric=hasSuzuFabric(model);
+  let selection=0;
+  const manifest=Object.fromEntries(ACTIONS.map(a=>[a.id,byName.get(a.clip).tracks.length]));
   const state = {
-    ready: true, view: 'full', mode: 'shaded', light: 'front', clipName: STARLIGHT_CLIP,
-    playing: false, time: 0, duration, expression: 'neutral', expressionMode: 'timeline',
+    ready: true, view: 'full', mode: 'shaded', light: 'front',
+    expression: 'neutral', expressionMode: 'timeline',grid:true,
     meshCount: surfaces.length, boneCount: bones.size, morphTargetCount: nativeMorphCount,
   };
-
   const surfaceMaterials = new Set();
   const nativeTint = new Map();
   const originalTextures = new Set();
@@ -285,44 +295,96 @@ export async function createViewer(canvas, {
   let manual = null;
   let eyeAnchors = null;
 
+  let follower=null;
+  let gridGuide=null;
+  const visual = {rootWorld:[0,0,0],subjectCenterNDC:[0,0],groundSpeed:0};
+  let firstPaintMs=0;
   function restoreAuthoredMorphs() {
     if (!manual) return;
-    for (const { mesh, base } of morphs) {
-      for (let i = 0; i < base.length; i++) mesh.morphTargetInfluences[i] = base[i];
+    for (const {mesh,indices,base} of morphs) {
+      for (const i of Object.values(indices)) mesh.morphTargetInfluences[i]=base[i];
     }
-    manual = null;
+    manual=null;
   }
-
-  function sample(time) {
+  function sample(dt=0, direct=false) {
     restoreAuthoredMorphs();
-    action.time = Math.min(time, rawClip.duration);
+    const snapshot=deck.snapshot();
+    for (const [id,a] of runningActions) {
+      if (!snapshot.layers[id]) { a.stop(); runningActions.delete(id); }
+    }
+    for (const [id,item] of Object.entries(snapshot.layers)) {
+      let a=runningActions.get(id);
+      if (!a) {
+        a=mixer.clipAction(byName.get(BY_ID[id].clip));
+        a.reset().setLoop(THREE.LoopOnce,1).play();
+        a.clampWhenFinished=true;
+        runningActions.set(id,a);
+      }
+      a.enabled=true;a.setEffectiveWeight(item.weight);
+      a.time=Math.min(item.time,a.getClip().duration);
+    }
     mixer.update(0);
-    if (eyeAnchors && ['face','half'].includes(state.view) && followsPreset) applyFrame(state.view, false);
+    if (!applySuzuFabric(model,Object.entries(snapshot.layers).map(([id,x])=>({key:BY_ID[id].clip,time:x.time,weight:x.weight})))) {
+      throw new Error('物理衣料未预备：'+snapshot.clipName);
+    }
+    if (follower) follower(dt,direct,snapshot);
+    if (eyeAnchors && state.view==='face' && followsPreset) applyFrame('face',false);
   }
 
-  sample(0);
+  sample();
   model.updateMatrixWorld(true);
-  const bounds = new THREE.Box3().setFromObject(model, true);
-  const size = bounds.getSize(new THREE.Vector3());
-  const center = bounds.getCenter(new THREE.Vector3());
-  const modelHeight = size.y;
-  const hips = model.getObjectByName('J_Bip_C_Hips');
-  const hipsStart = new THREE.Vector3();
-  const hipsAtTime = new THREE.Vector3();
-  const stageMin = new THREE.Vector3(Infinity, Infinity, Infinity);
-  const stageMax = new THREE.Vector3(-Infinity, -Infinity, -Infinity);
-  if (hips) {
-    hips.getWorldPosition(hipsStart);
-    for (let i = 0; i <= 80; i++) {
-      sample(duration * (i / 80));
-      hips.getWorldPosition(hipsAtTime);
-      stageMin.min(hipsAtTime);
-      stageMax.max(hipsAtTime);
+  const bounds=new THREE.Box3().setFromObject(model,true);
+  const size=bounds.getSize(new THREE.Vector3());
+  const center=bounds.getCenter(new THREE.Vector3());
+  const modelHeight=size.y;
+  const hips=model.getObjectByName('J_Bip_C_Hips');
+  if (!hips) throw new Error('模型缺少髋骨，无法显示真实的运动方向。');
+  const hipsStart=hips.getWorldPosition(new THREE.Vector3());
+  const stageCenter=center.clone();
+  const rootVector=new THREE.Vector3(), speedVector=new THREE.Vector3();
+  const basis=new THREE.Matrix3().setFromMatrix4(hips.parent.matrixWorld);
+  const rootRoutes=new Map();
+  for (const spec of ACTIONS) {
+    const clip=byName.get(spec.clip);
+    const track=clip.tracks.find(t=>t.name===hips.name+'.position'||t.name===hips.uuid+'.position');
+    if (!track || track.values.length<6) {
+      if (spec.moving) throw new Error('缺少实际世界位移：'+spec.clip);
+      continue;
     }
-    sample(0);
-    model.updateMatrixWorld(true);
+    if (track.getInterpolation()!==THREE.InterpolateLinear) throw new Error('原生地面轨需保留线性采样：'+spec.clip);
+    const q=track.createInterpolant();
+    const first=new THREE.Vector3().fromArray(q.evaluate(0));
+    const cycle=new THREE.Vector3().fromArray(q.evaluate(spec.duration)).sub(first);
+    rootRoutes.set(spec.id,{q,first,cycle,track});
   }
-  const stageCenter = hips ? stageMin.clone().add(stageMax).multiplyScalar(.5).sub(hipsStart).add(center) : center;
+  gridGuide=createGroundGuide(scene,bounds.min.y);
+  const valueA=new THREE.Vector3(),travelled=new THREE.Vector3(),sourceRate=new THREE.Vector3(),components=[0,0,0];
+  function originalWorldRate(route,time) {
+    return valueA.fromArray(signedVelocity(route.track.times,route.track.values,time,components)).applyMatrix3(basis);
+  }
+  follower=(dt,direct,snapshot)=>{
+    hips.getWorldPosition(rootVector).sub(displayCarrier.position);
+    visual.rootWorld=rootVector.toArray();
+    displayCarrier.position.set(hipsStart.x-rootVector.x,0,hipsStart.z-rootVector.z);
+    displayCarrier.updateMatrixWorld(true);
+    speedVector.set(0,0,0);travelled.set(0,0,0);sourceRate.set(0,0,0);
+    const sourceRoute=rootRoutes.get(snapshot.id);
+    if(sourceRoute)sourceRate.copy(originalWorldRate(sourceRoute,snapshot.time));
+    // The readout is the signed clip's source measurement even when paused
+    // or scrubbed. Only the visual ground follows playback rate/fade inertia.
+    visual.groundSpeed=Math.hypot(sourceRate.x,sourceRate.z);
+    visual.sourceGroundVector=[sourceRate.x,sourceRate.z];
+    for(const [id,layer] of Object.entries(snapshot.layers)) {
+      const route=rootRoutes.get(id);
+      if(!route||layer.weight<=0)continue;
+      const {q,first,cycle}=route;
+      if(direct)travelled.addScaledVector(valueA.fromArray(q.evaluate(layer.time)).sub(first)
+        .addScaledVector(cycle,layer.cycles).applyMatrix3(basis),layer.weight);
+      speedVector.addScaledVector(originalWorldRate(route,layer.time),layer.weight*snapshot.speed);
+    }
+    if(direct)gridGuide.setPosition(travelled.x,travelled.z);
+    if(snapshot.playing)gridGuide.advance(speedVector.x,speedVector.z,dt);
+  };
 
   // glTF Y-up: the character's Blender +Y front is toward GLB -Z.
   // Use the actual opening anatomical hip rail to align the two opposite
@@ -345,7 +407,7 @@ export async function createViewer(canvas, {
       irisPoints.push(head.worldToLocal(scratch.clone().applyMatrix4(object.matrixWorld)));
     }
   }
-  if (!irisPoints.length) throw new Error('V7 虹膜几何未随模型导入。');
+  if (!irisPoints.length) throw new Error('原生虹膜几何未随模型导入。');
   const centerLocal = new THREE.Box3().setFromPoints(irisPoints).getCenter(new THREE.Vector3());
   const irisLeft = new THREE.Box3().setFromPoints(irisPoints.filter(p => p.x < centerLocal.x)).getCenter(new THREE.Vector3());
   const irisRight = new THREE.Box3().setFromPoints(irisPoints.filter(p => p.x >= centerLocal.x)).getCenter(new THREE.Vector3());
@@ -371,8 +433,14 @@ export async function createViewer(canvas, {
     const irisViewportNDC = state.view === 'face' && eyeAnchors
       ? eyeAnchors.iris.map(p => eyeAnchors.head.localToWorld(p.clone()).project(camera).toArray())
       : undefined;
-    return { ...state, morphWeights, anatomicalOpeningFrontAxis: privateFrontAxis.toArray(),
-      irisViewportNDC, cameraPosition: camera.position.toArray(), orbitTarget: orbit.target.toArray() };
+    const actual=deck.snapshot();
+    const rootNDC=hips.getWorldPosition(new THREE.Vector3()).project(camera).toArray();
+    return { ...state, ...actual, morphWeights, anatomicalOpeningFrontAxis: privateFrontAxis.toArray(),
+      irisViewportNDC, cameraPosition: camera.position.toArray(), orbitTarget: orbit.target.toArray(),
+      actualRootNDC:rootNDC, rawAnimatedHips:visual.rootWorld, stageOffset:displayCarrier.position.toArray(),
+      speedMps:visual.groundSpeed, sourceGroundVector:visual.sourceGroundVector, ground:gridGuide.summary(),
+      animationChannels:manifest, fadeSeconds:FADE_SECONDS, firstPaintMs, assetReadyMs, authorFabric };
+
   }
 
   function notify() {
@@ -388,25 +456,21 @@ export async function createViewer(canvas, {
   function frame(now) {
     raf = 0;
     if (destroyed) return;
-    const dt = previousTime ? Math.max(0, (now - previousTime) / 1000) : 0;
+    const dt = previousTime ? Math.min(.089,Math.max(0, (now - previousTime) / 1000)) : 0;
     previousTime = now;
-    const animated = state.playing;
+    const animated = deck.playing;
     if (animated) {
-      state.time = Math.min(state.duration, state.time + dt);
-      sample(state.time);
-      if (state.time >= state.duration) {
-        state.playing = false;
-        notify();
-      } else if (now - previousNotification > 73) {
-        notify();
-      }
+      const past=deck.id;
+      deck.tick(dt);
+      sample(dt);
+      if (!deck.playing || deck.id!==past || now - previousNotification > 73) notify();
     }
     const moved = orbit.update(Math.min(.067, dt));
     if (dirty || moved || animated) {
       renderer.render(scene, camera);
       dirty = false;
     }
-    if (state.playing || moved || cameraDirty) {
+    if (deck.playing || moved || cameraDirty) {
       cameraDirty = false;
       if (!raf) raf = requestAnimationFrame(frame);
     }
@@ -430,14 +494,8 @@ export async function createViewer(canvas, {
     const distance = Math.max(h, w / camera.aspect) / (2 * Math.tan(fov / 2)) + size.z * .18;
     const angle = THREE.MathUtils.degToRad(preset.angle) + openingAngle;
     const y = bounds.min.y + preset.focus * modelHeight;
-    if (hips && view === 'half') {
-      hips.getWorldPosition(hipsAtTime);
-      hipsAtTime.sub(hipsStart);
-    } else {
-      hipsAtTime.set(0, 0, 0);
-    }
-    const x = (view === 'half' ? center.x : stageCenter.x) + hipsAtTime.x;
-    const targetZ = (view === 'half' ? center.z : stageCenter.z) + hipsAtTime.z;
+    const x=stageCenter.x;
+    const targetZ=stageCenter.z;
     if (view === 'face' && eyeAnchors) {
       model.updateMatrixWorld(true);
       orbit.target.copy(eyeAnchors.head.localToWorld(eyeAnchors.center.clone()));
@@ -563,18 +621,18 @@ export async function createViewer(canvas, {
     restoreAuthoredMorphs();
     if (expression === 'neutral') {
       useTimeline();
-      sample(state.time);
+      sample();
       requestFrame();
       notify();
       return;
     }
-    state.playing = false;
+    deck.setPlaying(false);
     state.expression = expression;
     state.expressionMode = 'manual';
     manual = expression;
     for (const { mesh, indices, base } of morphs) {
       const influences = mesh.morphTargetInfluences;
-      for (let i = 0; i < influences.length; i++) {
+      for (const i of Object.values(indices)) {
         base[i] = influences[i];
         influences[i] = 0;
       }
@@ -592,28 +650,39 @@ export async function createViewer(canvas, {
   }
 
   function seek(seconds) {
-    const time = Number(seconds);
-    if (!Number.isFinite(time)) return;
-    state.time = Math.max(0, Math.min(state.duration, time));
-    useTimeline();
-    sample(state.time);
-    previousTime = performance.now();
-    requestFrame();
-    notify();
+    if (!deck.seek(seconds)) return;
+    useTimeline(); sample(0,true);
+    previousTime=performance.now();requestFrame();notify();
   }
 
   function setPlaying(playing) {
-    const next = Boolean(playing);
-    if (next === state.playing) return;
-    state.playing = next;
-    if (next) {
-      if (state.time >= duration - .0001) state.time = 0;
-      useTimeline();
-      sample(state.time);
-      previousTime = performance.now();
-    }
-    requestFrame();
-    notify();
+    if (Boolean(playing)===deck.playing) return;
+    deck.setPlaying(playing);
+    if (deck.playing) { useTimeline();sample();previousTime=performance.now(); }
+    requestFrame();notify();
+  }
+
+  async function selectAction(id) {
+    if (!BY_ID[id]) return;
+    const intent=++selection;
+    await prepareSuzuFabric(model,BY_ID[id].clip);
+    if(destroyed||intent!==selection||!deck.select(id)) return;
+    useTimeline();sample();previousTime=performance.now();requestFrame();notify();
+  }
+
+  function setSpeed(rate) {
+    if (deck.setSpeed(rate)) { requestFrame();notify(); }
+  }
+
+  async function toggleDemo() {
+    const intent=++selection;
+    if(!deck.demo) await Promise.all([...new Set(DEMO_CHAIN)].map(id=>prepareSuzuFabric(model,BY_ID[id].clip)));
+    if(destroyed||intent!==selection)return;
+    deck.toggleDemo();useTimeline();sample();previousTime=performance.now();requestFrame();notify();
+  }
+
+  function setGrid(enabled) {
+    state.grid=Boolean(enabled);gridGuide.view(state.grid);requestFrame();notify();
   }
 
   function destroy() {
@@ -629,6 +698,7 @@ export async function createViewer(canvas, {
     for (const m of surfaceMaterials) m.dispose();
     for (const m of clayCache.values()) m.dispose();
     commonWire?.dispose();
+    gridGuide.dispose();
     if (contactShadow) {
       contactShadow.geometry.dispose();
       contactShadow.material.map.dispose();
@@ -645,9 +715,11 @@ export async function createViewer(canvas, {
   raf = 0;
   dirty = false;
   cameraDirty = false;
-  renderer.render(scene, camera);
+  sample(0,true);
+  renderer.render(scene,camera);
+  firstPaintMs=performance.now()-launchTime;
   onProgress(1, { phase: 'ready' });
   notify();
-  return { setView, setMode, setLight, setExpression, setPlaying, seek, getState,
+  return { setView, setMode, setLight, setExpression, setPlaying, selectAction, setSpeed, setGrid, toggleDemo, seek, getState,
     reset: () => setView(state.view), destroy };
 }

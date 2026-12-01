@@ -1,0 +1,1030 @@
+{
+  "all_native_1542_checked": true,
+  "phase_count": 1542,
+  "native_sha256": "f3805d1fd7c4ed46255a0da37e745f6d875947eae7cfe967c6411a004c177efb",
+  "untouched_png_bitstream_sha256": "ff6f7b63a1c93f5242b2b5de229c26d7a28dfeb78fe94679b4b5021d1b81a329",
+  "cold_blender_reference_sha256": "3a2458859f7528894012095e1e7e536c866ca34d93e9b0c6fe781f0ca2294496",
+  "clip_phase_frame_coordinate_unit": "pre-Hips raw native meters; normals component vector",
+  "per_clip": {
+    "Suzu V8 | Dance_20s": {
+      "0": {
+        "position": {
+          "bitwise_identical_components": 2176348,
+          "total_components": 2423232,
+          "max_component": 7.152557373046875e-07,
+          "max_vector": 7.493669367241954e-07,
+          "worst_frame1": 280,
+          "worst_vertex": 999,
+          "rms_vector": 8.988738812004526e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 747027,
+          "total_components": 2423232,
+          "max_component": 0.00011745095252990723,
+          "max_vector": 0.0001300428768285151,
+          "worst_frame1": 543,
+          "worst_vertex": 42,
+          "rms_vector": 1.9820759558303716e-06
+        }
+      },
+      "1": {
+        "position": {
+          "bitwise_identical_components": 2253589,
+          "total_components": 2783832,
+          "max_component": 7.897615432739258e-07,
+          "max_vector": 1.0606026440426258e-06,
+          "worst_frame1": 573,
+          "worst_vertex": 284,
+          "rms_vector": 5.8628322705112316e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 450224,
+          "total_components": 2783832,
+          "max_component": 8.846074342727661e-05,
+          "max_vector": 9.24679428324285e-05,
+          "worst_frame1": 573,
+          "worst_vertex": 282,
+          "rms_vector": 9.128945493282457e-06
+        }
+      },
+      "2": {
+        "position": {
+          "bitwise_identical_components": 2267415,
+          "total_components": 2783832,
+          "max_component": 9.98377799987793e-07,
+          "max_vector": 1.3396135625635115e-06,
+          "worst_frame1": 573,
+          "worst_vertex": 284,
+          "rms_vector": 1.108583562394005e-07
+        },
+        "normal": {
+          "bitwise_identical_components": 599748,
+          "total_components": 2783832,
+          "max_component": 0.00010606646537780762,
+          "max_vector": 0.0001174065402985122,
+          "worst_frame1": 573,
+          "worst_vertex": 280,
+          "rms_vector": 8.747969611534313e-06
+        }
+      },
+      "3": {
+        "position": {
+          "bitwise_identical_components": 651352,
+          "total_components": 692352,
+          "max_component": 8.940696716308594e-07,
+          "max_vector": 9.021050255099124e-07,
+          "worst_frame1": 226,
+          "worst_vertex": 236,
+          "rms_vector": 4.3247308434950395e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 316934,
+          "total_components": 692352,
+          "max_component": 1.8574297428131104e-05,
+          "max_vector": 2.153426960979565e-05,
+          "worst_frame1": 226,
+          "worst_vertex": 237,
+          "rms_vector": 8.452838865454895e-07
+        }
+      },
+      "6": {
+        "position": {
+          "bitwise_identical_components": 2105715,
+          "total_components": 2423232,
+          "max_component": 9.5367431640625e-07,
+          "max_vector": 1.1310167854515269e-06,
+          "worst_frame1": 574,
+          "worst_vertex": 1001,
+          "rms_vector": 9.012254771577736e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 657597,
+          "total_components": 2423232,
+          "max_component": 0.00024187564849853516,
+          "max_vector": 0.00033928439892507177,
+          "worst_frame1": 543,
+          "worst_vertex": 43,
+          "rms_vector": 2.086054897097219e-06
+        }
+      }
+    },
+    "Suzu V8 | 01_Idle": {
+      "0": {
+        "position": {
+          "bitwise_identical_components": 455561,
+          "total_components": 487872,
+          "max_component": 7.748603820800781e-07,
+          "max_vector": 7.953647461582731e-07,
+          "worst_frame1": 111,
+          "worst_vertex": 940,
+          "rms_vector": 8.440535461464277e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 163681,
+          "total_components": 487872,
+          "max_component": 1.806020736694336e-05,
+          "max_vector": 2.071267838090748e-05,
+          "worst_frame1": 26,
+          "worst_vertex": 941,
+          "rms_vector": 1.4323637956048841e-06
+        }
+      },
+      "1": {
+        "position": {
+          "bitwise_identical_components": 475925,
+          "total_components": 560472,
+          "max_component": 1.7881393432617188e-07,
+          "max_vector": 2.291886272321943e-07,
+          "worst_frame1": 73,
+          "worst_vertex": 340,
+          "rms_vector": 4.3561983077795385e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 78477,
+          "total_components": 560472,
+          "max_component": 0.0015612244606018066,
+          "max_vector": 0.002336779895580384,
+          "worst_frame1": 21,
+          "worst_vertex": 192,
+          "rms_vector": 1.4436646070055528e-05
+        }
+      },
+      "2": {
+        "position": {
+          "bitwise_identical_components": 484325,
+          "total_components": 560472,
+          "max_component": 3.725290298461914e-07,
+          "max_vector": 4.174985207951635e-07,
+          "worst_frame1": 53,
+          "worst_vertex": 286,
+          "rms_vector": 9.819703053160478e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 129269,
+          "total_components": 560472,
+          "max_component": 0.0018488764762878418,
+          "max_vector": 0.002067938322618237,
+          "worst_frame1": 30,
+          "worst_vertex": 216,
+          "rms_vector": 1.3804896343044186e-05
+        }
+      },
+      "3": {
+        "position": {
+          "bitwise_identical_components": 139073,
+          "total_components": 139392,
+          "max_component": 5.960464477539063e-08,
+          "max_vector": 5.960464477539063e-08,
+          "worst_frame1": 2,
+          "worst_vertex": 313,
+          "rms_vector": 2.092230612677453e-09
+        },
+        "normal": {
+          "bitwise_identical_components": 68959,
+          "total_components": 139392,
+          "max_component": 3.2410025596618652e-06,
+          "max_vector": 3.5739185572292356e-06,
+          "worst_frame1": 60,
+          "worst_vertex": 184,
+          "rms_vector": 1.497075359653901e-07
+        }
+      },
+      "6": {
+        "position": {
+          "bitwise_identical_components": 446482,
+          "total_components": 487872,
+          "max_component": 7.748603820800781e-07,
+          "max_vector": 7.953647461582731e-07,
+          "worst_frame1": 111,
+          "worst_vertex": 940,
+          "rms_vector": 8.474563547959108e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 148784,
+          "total_components": 487872,
+          "max_component": 3.358721733093262e-05,
+          "max_vector": 3.3988983597170035e-05,
+          "worst_frame1": 59,
+          "worst_vertex": 1324,
+          "rms_vector": 1.5161691346715267e-06
+        }
+      }
+    },
+    "Suzu V8 | 02_EasterEgg_Cheer": {
+      "0": {
+        "position": {
+          "bitwise_identical_components": 547871,
+          "total_components": 592704,
+          "max_component": 6.854534149169922e-07,
+          "max_vector": 7.10896279923711e-07,
+          "worst_frame1": 8,
+          "worst_vertex": 972,
+          "rms_vector": 8.592150101587646e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 188750,
+          "total_components": 592704,
+          "max_component": 3.5040080547332764e-05,
+          "max_vector": 3.544592557395163e-05,
+          "worst_frame1": 8,
+          "worst_vertex": 1000,
+          "rms_vector": 1.4408134219541552e-06
+        }
+      },
+      "1": {
+        "position": {
+          "bitwise_identical_components": 573853,
+          "total_components": 680904,
+          "max_component": 2.980232238769531e-07,
+          "max_vector": 3.386737607662963e-07,
+          "worst_frame1": 8,
+          "worst_vertex": 328,
+          "rms_vector": 4.3121830718624836e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 120037,
+          "total_components": 680904,
+          "max_component": 8.801405783742666e-05,
+          "max_vector": 8.926106678939878e-05,
+          "worst_frame1": 12,
+          "worst_vertex": 322,
+          "rms_vector": 8.794263649275547e-06
+        }
+      },
+      "2": {
+        "position": {
+          "bitwise_identical_components": 576622,
+          "total_components": 680904,
+          "max_component": 5.289912223815918e-07,
+          "max_vector": 6.05288029062447e-07,
+          "worst_frame1": 8,
+          "worst_vertex": 333,
+          "rms_vector": 1.072921790446296e-07
+        },
+        "normal": {
+          "bitwise_identical_components": 152353,
+          "total_components": 680904,
+          "max_component": 9.866058826446533e-05,
+          "max_vector": 9.946168160240129e-05,
+          "worst_frame1": 16,
+          "worst_vertex": 334,
+          "rms_vector": 8.255042538373416e-06
+        }
+      },
+      "3": {
+        "position": {
+          "bitwise_identical_components": 164219,
+          "total_components": 169344,
+          "max_component": 1.1920928955078125e-07,
+          "max_vector": 1.341104507446289e-07,
+          "worst_frame1": 40,
+          "worst_vertex": 239,
+          "rms_vector": 9.402498394485305e-09
+        },
+        "normal": {
+          "bitwise_identical_components": 77948,
+          "total_components": 169344,
+          "max_component": 6.571412086486816e-06,
+          "max_vector": 6.864390982930385e-06,
+          "worst_frame1": 40,
+          "worst_vertex": 47,
+          "rms_vector": 3.6142350536568935e-07
+        }
+      },
+      "6": {
+        "position": {
+          "bitwise_identical_components": 535548,
+          "total_components": 592704,
+          "max_component": 6.92903995513916e-07,
+          "max_vector": 7.183534379717082e-07,
+          "worst_frame1": 8,
+          "worst_vertex": 972,
+          "rms_vector": 8.612988649350912e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 170179,
+          "total_components": 592704,
+          "max_component": 3.9093196392059326e-05,
+          "max_vector": 3.9241532006870475e-05,
+          "worst_frame1": 7,
+          "worst_vertex": 920,
+          "rms_vector": 1.499940635752986e-06
+        }
+      }
+    },
+    "Suzu V8 | 03_EasterEgg_Bow": {
+      "0": {
+        "position": {
+          "bitwise_identical_components": 775473,
+          "total_components": 826560,
+          "max_component": 5.662441253662109e-07,
+          "max_vector": 5.670278546345367e-07,
+          "worst_frame1": 98,
+          "worst_vertex": 975,
+          "rms_vector": 8.502598531484462e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 273609,
+          "total_components": 826560,
+          "max_component": 1.2189149856567383e-05,
+          "max_vector": 1.4030185137043597e-05,
+          "worst_frame1": 145,
+          "worst_vertex": 1000,
+          "rms_vector": 1.2646380510406862e-06
+        }
+      },
+      "1": {
+        "position": {
+          "bitwise_identical_components": 820483,
+          "total_components": 949560,
+          "max_component": 1.9371509552001953e-07,
+          "max_vector": 2.03224743857769e-07,
+          "worst_frame1": 41,
+          "worst_vertex": 125,
+          "rms_vector": 3.984285404246513e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 178496,
+          "total_components": 949560,
+          "max_component": 8.134357631206512e-05,
+          "max_vector": 8.144092681124282e-05,
+          "worst_frame1": 176,
+          "worst_vertex": 350,
+          "rms_vector": 8.101442153383018e-06
+        }
+      },
+      "2": {
+        "position": {
+          "bitwise_identical_components": 825518,
+          "total_components": 949560,
+          "max_component": 4.470348358154297e-07,
+          "max_vector": 4.5123708038707733e-07,
+          "worst_frame1": 98,
+          "worst_vertex": 126,
+          "rms_vector": 1.031344170823804e-07
+        },
+        "normal": {
+          "bitwise_identical_components": 218027,
+          "total_components": 949560,
+          "max_component": 7.996568456292152e-05,
+          "max_vector": 8.00071752698108e-05,
+          "worst_frame1": 10,
+          "worst_vertex": 490,
+          "rms_vector": 7.711114649012397e-06
+        }
+      },
+      "3": {
+        "position": {
+          "bitwise_identical_components": 232922,
+          "total_components": 236160,
+          "max_component": 5.960464477539063e-08,
+          "max_vector": 7.300048299977713e-08,
+          "worst_frame1": 84,
+          "worst_vertex": 226,
+          "rms_vector": 5.392250276337634e-09
+        },
+        "normal": {
+          "bitwise_identical_components": 109610,
+          "total_components": 236160,
+          "max_component": 9.119510650634766e-06,
+          "max_vector": 9.44484450697849e-06,
+          "worst_frame1": 82,
+          "worst_vertex": 185,
+          "rms_vector": 3.117885522002136e-07
+        }
+      },
+      "6": {
+        "position": {
+          "bitwise_identical_components": 759297,
+          "total_components": 826560,
+          "max_component": 5.662441253662109e-07,
+          "max_vector": 5.670278546345367e-07,
+          "worst_frame1": 98,
+          "worst_vertex": 975,
+          "rms_vector": 8.524927477932672e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 248262,
+          "total_components": 826560,
+          "max_component": 1.3262033462524414e-05,
+          "max_vector": 1.4821225578619788e-05,
+          "worst_frame1": 146,
+          "worst_vertex": 113,
+          "rms_vector": 1.3175518505596005e-06
+        }
+      }
+    },
+    "Suzu V8 | 04_Walk": {
+      "0": {
+        "position": {
+          "bitwise_identical_components": 452684,
+          "total_components": 487872,
+          "max_component": 6.854534149169922e-07,
+          "max_vector": 7.957833959352189e-07,
+          "worst_frame1": 13,
+          "worst_vertex": 967,
+          "rms_vector": 8.580985039019893e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 160264,
+          "total_components": 487872,
+          "max_component": 3.618793562054634e-05,
+          "max_vector": 3.619948149310629e-05,
+          "worst_frame1": 107,
+          "worst_vertex": 971,
+          "rms_vector": 1.7803111320201146e-06
+        }
+      },
+      "1": {
+        "position": {
+          "bitwise_identical_components": 474676,
+          "total_components": 560472,
+          "max_component": 2.980232238769531e-07,
+          "max_vector": 3.3488267090870593e-07,
+          "worst_frame1": 50,
+          "worst_vertex": 309,
+          "rms_vector": 4.392352189362913e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 103678,
+          "total_components": 560472,
+          "max_component": 8.369190618395805e-05,
+          "max_vector": 0.00010353170905673498,
+          "worst_frame1": 60,
+          "worst_vertex": 1169,
+          "rms_vector": 8.451673882040975e-06
+        }
+      },
+      "2": {
+        "position": {
+          "bitwise_identical_components": 477478,
+          "total_components": 560472,
+          "max_component": 5.438923835754395e-07,
+          "max_vector": 6.049325472350281e-07,
+          "worst_frame1": 13,
+          "worst_vertex": 61,
+          "rms_vector": 1.0547729819911102e-07
+        },
+        "normal": {
+          "bitwise_identical_components": 131479,
+          "total_components": 560472,
+          "max_component": 9.360164403915405e-05,
+          "max_vector": 9.369855283333943e-05,
+          "worst_frame1": 46,
+          "worst_vertex": 290,
+          "rms_vector": 8.169388024462182e-06
+        }
+      },
+      "3": {
+        "position": {
+          "bitwise_identical_components": 136551,
+          "total_components": 139392,
+          "max_component": 1.1920928955078125e-07,
+          "max_vector": 1.341104507446289e-07,
+          "worst_frame1": 59,
+          "worst_vertex": 308,
+          "rms_vector": 1.0349204452374727e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 67605,
+          "total_components": 139392,
+          "max_component": 7.152557373046875e-06,
+          "max_vector": 7.1528678071683744e-06,
+          "worst_frame1": 91,
+          "worst_vertex": 338,
+          "rms_vector": 3.37998247264709e-07
+        }
+      },
+      "6": {
+        "position": {
+          "bitwise_identical_components": 440828,
+          "total_components": 487872,
+          "max_component": 6.854534149169922e-07,
+          "max_vector": 7.981602904916548e-07,
+          "worst_frame1": 13,
+          "worst_vertex": 967,
+          "rms_vector": 8.601203592849449e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 142997,
+          "total_components": 487872,
+          "max_component": 3.377813845872879e-05,
+          "max_vector": 3.561803044183917e-05,
+          "worst_frame1": 28,
+          "worst_vertex": 971,
+          "rms_vector": 1.8273484686273064e-06
+        }
+      }
+    },
+    "Suzu V8 | 05_Walk_Stop": {
+      "0": {
+        "position": {
+          "bitwise_identical_components": 283051,
+          "total_components": 306432,
+          "max_component": 9.834766387939453e-07,
+          "max_vector": 1.0137171358880371e-06,
+          "worst_frame1": 56,
+          "worst_vertex": 913,
+          "rms_vector": 8.732997348289565e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 97524,
+          "total_components": 306432,
+          "max_component": 7.648393511772156e-05,
+          "max_vector": 8.798766941319638e-05,
+          "worst_frame1": 51,
+          "worst_vertex": 998,
+          "rms_vector": 2.706031175517032e-06
+        }
+      },
+      "1": {
+        "position": {
+          "bitwise_identical_components": 293055,
+          "total_components": 352032,
+          "max_component": 5.662441253662109e-07,
+          "max_vector": 5.91746856321835e-07,
+          "worst_frame1": 67,
+          "worst_vertex": 316,
+          "rms_vector": 5.098487951016976e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 57634,
+          "total_components": 352032,
+          "max_component": 0.00033255666494369507,
+          "max_vector": 0.0003452840925958224,
+          "worst_frame1": 15,
+          "worst_vertex": 308,
+          "rms_vector": 9.482733920356468e-06
+        }
+      },
+      "2": {
+        "position": {
+          "bitwise_identical_components": 296135,
+          "total_components": 352032,
+          "max_component": 6.407499313354492e-07,
+          "max_vector": 6.436133064779299e-07,
+          "worst_frame1": 67,
+          "worst_vertex": 319,
+          "rms_vector": 1.074333418687931e-07
+        },
+        "normal": {
+          "bitwise_identical_components": 76864,
+          "total_components": 352032,
+          "max_component": 0.0003934204578399658,
+          "max_vector": 0.0004115196889223854,
+          "worst_frame1": 29,
+          "worst_vertex": 1212,
+          "rms_vector": 9.636680311200465e-06
+        }
+      },
+      "3": {
+        "position": {
+          "bitwise_identical_components": 84958,
+          "total_components": 87552,
+          "max_component": 8.940696716308594e-08,
+          "max_vector": 1.228781230931777e-07,
+          "worst_frame1": 13,
+          "worst_vertex": 222,
+          "rms_vector": 1.076918727168431e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 40570,
+          "total_components": 87552,
+          "max_component": 7.8640878200531e-06,
+          "max_vector": 8.620808729243201e-06,
+          "worst_frame1": 26,
+          "worst_vertex": 137,
+          "rms_vector": 4.4485341083016815e-07
+        }
+      },
+      "6": {
+        "position": {
+          "bitwise_identical_components": 274108,
+          "total_components": 306432,
+          "max_component": 9.98377799987793e-07,
+          "max_vector": 1.031281540553607e-06,
+          "worst_frame1": 56,
+          "worst_vertex": 913,
+          "rms_vector": 8.75507855832885e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 85416,
+          "total_components": 306432,
+          "max_component": 9.079277515411377e-05,
+          "max_vector": 0.00010027350104883753,
+          "worst_frame1": 51,
+          "worst_vertex": 998,
+          "rms_vector": 2.743031152926164e-06
+        }
+      }
+    },
+    "Suzu V8 | 06_Walk_to_Run": {
+      "0": {
+        "position": {
+          "bitwise_identical_components": 230144,
+          "total_components": 245952,
+          "max_component": 8.046627044677734e-07,
+          "max_vector": 9.009967123169288e-07,
+          "worst_frame1": 2,
+          "worst_vertex": 995,
+          "rms_vector": 8.592669839666298e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 82047,
+          "total_components": 245952,
+          "max_component": 4.4792890548706055e-05,
+          "max_vector": 5.133127126586913e-05,
+          "worst_frame1": 2,
+          "worst_vertex": 995,
+          "rms_vector": 1.6738281063422253e-06
+        }
+      },
+      "1": {
+        "position": {
+          "bitwise_identical_components": 241960,
+          "total_components": 282552,
+          "max_component": 8.195638656616211e-07,
+          "max_vector": 8.497929370231227e-07,
+          "worst_frame1": 2,
+          "worst_vertex": 284,
+          "rms_vector": 4.423862891165402e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 51348,
+          "total_components": 282552,
+          "max_component": 8.83340835571289e-05,
+          "max_vector": 9.004806601221452e-05,
+          "worst_frame1": 2,
+          "worst_vertex": 285,
+          "rms_vector": 8.676822919510966e-06
+        }
+      },
+      "2": {
+        "position": {
+          "bitwise_identical_components": 243479,
+          "total_components": 282552,
+          "max_component": 8.493661880493164e-07,
+          "max_vector": 8.915904684435673e-07,
+          "worst_frame1": 2,
+          "worst_vertex": 286,
+          "rms_vector": 1.0565907920365884e-07
+        },
+        "normal": {
+          "bitwise_identical_components": 66702,
+          "total_components": 282552,
+          "max_component": 9.190291166305542e-05,
+          "max_vector": 9.710929808690009e-05,
+          "worst_frame1": 2,
+          "worst_vertex": 281,
+          "rms_vector": 8.082834353049819e-06
+        }
+      },
+      "3": {
+        "position": {
+          "bitwise_identical_components": 69783,
+          "total_components": 70272,
+          "max_component": 5.960464477539063e-08,
+          "max_vector": 8.560065398421926e-08,
+          "worst_frame1": 30,
+          "worst_vertex": 234,
+          "rms_vector": 3.973694671820479e-09
+        },
+        "normal": {
+          "bitwise_identical_components": 33960,
+          "total_components": 70272,
+          "max_component": 4.678964614868164e-06,
+          "max_vector": 5.333616653320269e-06,
+          "worst_frame1": 30,
+          "worst_vertex": 253,
+          "rms_vector": 2.481660474576185e-07
+        }
+      },
+      "6": {
+        "position": {
+          "bitwise_identical_components": 224094,
+          "total_components": 245952,
+          "max_component": 8.046627044677734e-07,
+          "max_vector": 8.99401119373162e-07,
+          "worst_frame1": 2,
+          "worst_vertex": 995,
+          "rms_vector": 8.614167736167817e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 72475,
+          "total_components": 245952,
+          "max_component": 5.0067901611328125e-05,
+          "max_vector": 5.806266475550774e-05,
+          "worst_frame1": 2,
+          "worst_vertex": 995,
+          "rms_vector": 1.7455676537434433e-06
+        }
+      }
+    },
+    "Suzu V8 | 07_Run": {
+      "0": {
+        "position": {
+          "bitwise_identical_components": 269663,
+          "total_components": 294336,
+          "max_component": 6.854534149169922e-07,
+          "max_vector": 7.281775309366355e-07,
+          "worst_frame1": 31,
+          "worst_vertex": 973,
+          "rms_vector": 8.581771526580483e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 90985,
+          "total_components": 294336,
+          "max_component": 0.00032967329025268555,
+          "max_vector": 0.0004235641520674785,
+          "worst_frame1": 17,
+          "worst_vertex": 944,
+          "rms_vector": 2.6443391506451017e-06
+        }
+      },
+      "1": {
+        "position": {
+          "bitwise_identical_components": 279408,
+          "total_components": 338136,
+          "max_component": 5.960464477539062e-07,
+          "max_vector": 6.306449971602872e-07,
+          "worst_frame1": 29,
+          "worst_vertex": 346,
+          "rms_vector": 4.3299227997473965e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 57744,
+          "total_components": 338136,
+          "max_component": 8.730590343475342e-05,
+          "max_vector": 8.82653136187226e-05,
+          "worst_frame1": 21,
+          "worst_vertex": 510,
+          "rms_vector": 8.761566494783979e-06
+        }
+      },
+      "2": {
+        "position": {
+          "bitwise_identical_components": 281604,
+          "total_components": 338136,
+          "max_component": 5.960464477539062e-07,
+          "max_vector": 6.629577734067501e-07,
+          "worst_frame1": 29,
+          "worst_vertex": 350,
+          "rms_vector": 1.0457196116521954e-07
+        },
+        "normal": {
+          "bitwise_identical_components": 76409,
+          "total_components": 338136,
+          "max_component": 7.700920104980469e-05,
+          "max_vector": 0.00010142077106002257,
+          "worst_frame1": 29,
+          "worst_vertex": 345,
+          "rms_vector": 8.38924203948129e-06
+        }
+      },
+      "3": {
+        "position": {
+          "bitwise_identical_components": 80862,
+          "total_components": 84096,
+          "max_component": 1.4901161193847656e-07,
+          "max_vector": 1.4901161193847656e-07,
+          "worst_frame1": 17,
+          "worst_vertex": 170,
+          "rms_vector": 1.2559814518901747e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 38353,
+          "total_components": 84096,
+          "max_component": 1.1689960956573486e-05,
+          "max_vector": 1.1737578083291112e-05,
+          "worst_frame1": 51,
+          "worst_vertex": 132,
+          "rms_vector": 5.284120224687172e-07
+        }
+      },
+      "6": {
+        "position": {
+          "bitwise_identical_components": 261223,
+          "total_components": 294336,
+          "max_component": 6.854534149169922e-07,
+          "max_vector": 7.281775309366355e-07,
+          "worst_frame1": 31,
+          "worst_vertex": 973,
+          "rms_vector": 8.603660239834532e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 80024,
+          "total_components": 294336,
+          "max_component": 0.000401914119720459,
+          "max_vector": 0.0004825187662584226,
+          "worst_frame1": 17,
+          "worst_vertex": 944,
+          "rms_vector": 2.8449152708189506e-06
+        }
+      }
+    },
+    "Suzu V8 | 08_Run_to_Walk": {
+      "0": {
+        "position": {
+          "bitwise_identical_components": 230141,
+          "total_components": 245952,
+          "max_component": 7.152557373046875e-07,
+          "max_vector": 7.3787083644509e-07,
+          "worst_frame1": 51,
+          "worst_vertex": 997,
+          "rms_vector": 8.578207431630469e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 81358,
+          "total_components": 245952,
+          "max_component": 6.188452243804932e-05,
+          "max_vector": 6.8158015371907e-05,
+          "worst_frame1": 61,
+          "worst_vertex": 437,
+          "rms_vector": 1.9051897298850845e-06
+        }
+      },
+      "1": {
+        "position": {
+          "bitwise_identical_components": 240999,
+          "total_components": 282552,
+          "max_component": 4.3213367462158203e-07,
+          "max_vector": 4.588009213906721e-07,
+          "worst_frame1": 52,
+          "worst_vertex": 307,
+          "rms_vector": 4.361998838384733e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 51271,
+          "total_components": 282552,
+          "max_component": 9.056925773620605e-05,
+          "max_vector": 0.00011434619818895556,
+          "worst_frame1": 61,
+          "worst_vertex": 285,
+          "rms_vector": 8.5901263381079e-06
+        }
+      },
+      "2": {
+        "position": {
+          "bitwise_identical_components": 243010,
+          "total_components": 282552,
+          "max_component": 5.662441253662109e-07,
+          "max_vector": 6.281506689893601e-07,
+          "worst_frame1": 53,
+          "worst_vertex": 293,
+          "rms_vector": 1.0530235794962863e-07
+        },
+        "normal": {
+          "bitwise_identical_components": 67260,
+          "total_components": 282552,
+          "max_component": 0.0008478760719299316,
+          "max_vector": 0.000990956765376145,
+          "worst_frame1": 61,
+          "worst_vertex": 356,
+          "rms_vector": 9.096815024406282e-06
+        }
+      },
+      "3": {
+        "position": {
+          "bitwise_identical_components": 69907,
+          "total_components": 70272,
+          "max_component": 5.960464477539063e-08,
+          "max_vector": 6.664001874625056e-08,
+          "worst_frame1": 30,
+          "worst_vertex": 270,
+          "rms_vector": 3.4422672863796952e-09
+        },
+        "normal": {
+          "bitwise_identical_components": 34967,
+          "total_components": 70272,
+          "max_component": 7.636845111846924e-05,
+          "max_vector": 7.793709632472426e-05,
+          "worst_frame1": 55,
+          "worst_vertex": 353,
+          "rms_vector": 7.913911100076248e-07
+        }
+      },
+      "6": {
+        "position": {
+          "bitwise_identical_components": 224115,
+          "total_components": 245952,
+          "max_component": 7.152557373046875e-07,
+          "max_vector": 7.3787083644509e-07,
+          "worst_frame1": 51,
+          "worst_vertex": 997,
+          "rms_vector": 8.597288573460158e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 72088,
+          "total_components": 245952,
+          "max_component": 0.00013750791549682617,
+          "max_vector": 0.00017493739845940743,
+          "worst_frame1": 61,
+          "worst_vertex": 437,
+          "rms_vector": 2.155065882077117e-06
+        }
+      }
+    },
+    "Suzu V8 | 09_Run_Stop": {
+      "0": {
+        "position": {
+          "bitwise_identical_components": 282344,
+          "total_components": 306432,
+          "max_component": 5.364418029785156e-07,
+          "max_vector": 5.817181258184653e-07,
+          "worst_frame1": 11,
+          "worst_vertex": 974,
+          "rms_vector": 8.617611583699083e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 97248,
+          "total_components": 306432,
+          "max_component": 3.466010093688965e-05,
+          "max_vector": 4.788136126621364e-05,
+          "worst_frame1": 28,
+          "worst_vertex": 807,
+          "rms_vector": 1.9959909490288424e-06
+        }
+      },
+      "1": {
+        "position": {
+          "bitwise_identical_components": 293695,
+          "total_components": 352032,
+          "max_component": 2.384185791015625e-07,
+          "max_vector": 2.893282151065409e-07,
+          "worst_frame1": 48,
+          "worst_vertex": 344,
+          "rms_vector": 4.330733950334974e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 55873,
+          "total_components": 352032,
+          "max_component": 0.00020897388458251953,
+          "max_vector": 0.00023518072543264536,
+          "worst_frame1": 62,
+          "worst_vertex": 772,
+          "rms_vector": 9.429342345345073e-06
+        }
+      },
+      "2": {
+        "position": {
+          "bitwise_identical_components": 296087,
+          "total_components": 352032,
+          "max_component": 4.172325134277344e-07,
+          "max_vector": 4.541799621024183e-07,
+          "worst_frame1": 13,
+          "worst_vertex": 118,
+          "rms_vector": 1.0470385954256845e-07
+        },
+        "normal": {
+          "bitwise_identical_components": 77681,
+          "total_components": 352032,
+          "max_component": 0.00014862418174743652,
+          "max_vector": 0.00014978870777453598,
+          "worst_frame1": 69,
+          "worst_vertex": 1538,
+          "rms_vector": 9.080118056259399e-06
+        }
+      },
+      "3": {
+        "position": {
+          "bitwise_identical_components": 85433,
+          "total_components": 87552,
+          "max_component": 1.1920928955078125e-07,
+          "max_vector": 1.228781230931777e-07,
+          "worst_frame1": 13,
+          "worst_vertex": 370,
+          "rms_vector": 9.902400063140172e-09
+        },
+        "normal": {
+          "bitwise_identical_components": 41170,
+          "total_components": 87552,
+          "max_component": 8.4657222032547e-06,
+          "max_vector": 8.466561478982764e-06,
+          "worst_frame1": 68,
+          "worst_vertex": 294,
+          "rms_vector": 4.447982575408984e-07
+        }
+      },
+      "6": {
+        "position": {
+          "bitwise_identical_components": 274565,
+          "total_components": 306432,
+          "max_component": 5.438923835754395e-07,
+          "max_vector": 5.91746856321835e-07,
+          "worst_frame1": 11,
+          "worst_vertex": 974,
+          "rms_vector": 8.643163764880741e-08
+        },
+        "normal": {
+          "bitwise_identical_components": 86860,
+          "total_components": 306432,
+          "max_component": 3.579258918762207e-05,
+          "max_vector": 4.355697864625629e-05,
+          "worst_frame1": 13,
+          "worst_vertex": 216,
+          "rms_vector": 2.087115747861854e-06
+        }
+      }
+    }
+  }
+}

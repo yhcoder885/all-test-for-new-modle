@@ -1,0 +1,14 @@
+{
+  "source_sha": "ed21e932bc54ef7e275df3ea59d913d133f10d0430aad32f6fadf70b023813ca",
+  "candidate_sha256": "7c6e484e5c78afb5743b653b0b1917b51e3a7a92caf356688e82c0c579ae900a",
+  "size": 29838648,
+  "json_bytes": 2417024,
+  "bin_bytes": 27421594,
+  "static_and_body_bytes": 19730738,
+  "physical_payload_bytes": 10107910,
+  "extension": "SUZU_physical_surface_cache",
+  "face_psd_and_bone_sampler_bytes_unchanged_unless_equal_effective_base": true,
+  "true_RGB16_native_inputs_copied_bitwise": true,
+  "this_is_not_per_channel_bit_exact_legacy_GLTF_cloth": true,
+  "requires_explicit_local_fabric_decoder": true
+}

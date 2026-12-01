@@ -1,0 +1,255 @@
+{
+  "scope": "Synchronized four-angle actual final candidate spot checks against previously captured signed standard GLB with exactly matched cameras. This optical test is not a global proof of per-vertex bits and is not a replacement for the all-clip geometry audit.",
+  "approved_standard_GLBSHA256": "ed21e932bc54ef7e275df3ea59d913d133f10d0430aad32f6fadf70b023813ca",
+  "candidateGLBSHA256": "7c6e484e5c78afb5743b653b0b1917b51e3a7a92caf356688e82c0c579ae900a",
+  "actual_same_physical_original_camera_set_sha256": "3e3e367b72158e64c04f3763d6a28981f799503a9af07c27bca30e63c8b329cf",
+  "used_final_decoder_module_sha256": "f634be1742bde224e826bfd58f85c074b056a07d8902b00ae7d0fca0a1bfc398",
+  "actual_capture_receipt_sha256": "a92b79e6ffe18b49d98404e667a22a5e960f63ed00fcc34ffee3782442343ee6",
+  "actual_native_png_reader_sha256": "89eb54823e8bfaf330190b2644b4f421b5fa18300854fca7d48da4b1e22e5c55",
+  "native_actual_1point5x_framebuffer": [
+    2880,
+    1620
+  ],
+  "optical_change_limits": {
+    "meanRGB_codes": 0.1,
+    "above_4_code_pixels": 2074,
+    "maximum_connected_above_12_code_pixels": 26
+  },
+  "optical_quantitative_criteria_pass": true,
+  "fixture_only": false,
+  "views": [
+    {
+      "id": "03_EasterEgg_Bow",
+      "native_frame1": 69,
+      "pts_s": 2.2666666666666666,
+      "actual_bone_max_m": 0,
+      "actual_face_max_abs": 0,
+      "live_fabric_application": {
+        "actual_bound_fabric_mesh_draws": 452,
+        "actual_local_position_scalars_updated": 29520,
+        "maximum_live_local_position_change_m": 0.07278469204902649
+      },
+      "files": {
+        "front": {
+          "signed_sha256": "5343650e6dfb70b9dfb881ff5b94744707297d2952641b36131376d308fb653e",
+          "optimized_sha256": "deadaa489c24a699c5404ebf21903e5698e9cdf1b0ce6126f5425aa705551c75",
+          "equal_rgb_pixels": 2073553,
+          "max_channel_error": 30,
+          "percentile_abs_difference_8bit_p95_p99_p999": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full_frame_RGB_MAE_8bit": 8.005401234567901e-05,
+          "full_frame_RGB_PSNR_dB": 76.989780781658,
+          "pixels_above_4_code": 16,
+          "pixels_above_12_code": 4,
+          "largest_4_connected_component_above_12": 1,
+          "worst_component_rect_xyxy_px": [
+            890,
+            538,
+            891,
+            539
+          ]
+        },
+        "multi": {
+          "signed_sha256": "04dd6431abee1fc73835adc95190ec80c652582cbd93f385405f3ca68537e39a",
+          "optimized_sha256": "289e1a28c3d0795a7cd94b0f4200901bb778af7269cc7cfc7001e99a758fcfa2",
+          "equal_rgb_pixels": 2073521,
+          "max_channel_error": 21,
+          "percentile_abs_difference_8bit_p95_p99_p999": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full_frame_RGB_MAE_8bit": 5.3530092592592594e-05,
+          "full_frame_RGB_PSNR_dB": 81.50712444420083,
+          "pixels_above_4_code": 5,
+          "pixels_above_12_code": 3,
+          "largest_4_connected_component_above_12": 1,
+          "worst_component_rect_xyxy_px": [
+            1465,
+            319,
+            1466,
+            320
+          ]
+        }
+      }
+    },
+    {
+      "id": "09_Run_Stop",
+      "native_frame1": 39,
+      "pts_s": 1.2666666666666666,
+      "actual_bone_max_m": 0,
+      "actual_face_max_abs": 0,
+      "live_fabric_application": {
+        "actual_bound_fabric_mesh_draws": 452,
+        "actual_local_position_scalars_updated": 29513,
+        "maximum_live_local_position_change_m": 0.10143505036830902
+      },
+      "files": {
+        "front": {
+          "signed_sha256": "d5da9c5f6ce8ea4901d041a3bd4d7010063798882c4b3a33d665584b6039939b",
+          "optimized_sha256": "8dac096e056e7bee6d403dbbbb79b789b34944374a2e47b5741e91eb78f84d5c",
+          "equal_rgb_pixels": 2073468,
+          "max_channel_error": 30,
+          "percentile_abs_difference_8bit_p95_p99_p999": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full_frame_RGB_MAE_8bit": 0.00014740869341563787,
+          "full_frame_RGB_PSNR_dB": 76.27605902396047,
+          "pixels_above_4_code": 28,
+          "pixels_above_12_code": 5,
+          "largest_4_connected_component_above_12": 1,
+          "worst_component_rect_xyxy_px": [
+            1002,
+            534,
+            1003,
+            535
+          ]
+        },
+        "multi": {
+          "signed_sha256": "90eadf69154633d99bc52f02422370cf5d8107b194e18ef2202a414599b3eb1b",
+          "optimized_sha256": "5277ccb53b15b89a16952b314d8e7d97514cc5cf3591e126bcb81ee047b2fdec",
+          "equal_rgb_pixels": 2073387,
+          "max_channel_error": 27,
+          "percentile_abs_difference_8bit_p95_p99_p999": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full_frame_RGB_MAE_8bit": 0.00013294110082304528,
+          "full_frame_RGB_PSNR_dB": 78.64751556554394,
+          "pixels_above_4_code": 18,
+          "pixels_above_12_code": 4,
+          "largest_4_connected_component_above_12": 1,
+          "worst_component_rect_xyxy_px": [
+            1411,
+            309,
+            1412,
+            310
+          ]
+        }
+      }
+    },
+    {
+      "id": "Dance_20s",
+      "native_frame1": 405,
+      "pts_s": 13.466666666666667,
+      "actual_bone_max_m": 0,
+      "actual_face_max_abs": 0,
+      "live_fabric_application": {
+        "actual_bound_fabric_mesh_draws": 452,
+        "actual_local_position_scalars_updated": 29520,
+        "maximum_live_local_position_change_m": 0.12545965611934662
+      },
+      "files": {
+        "front": {
+          "signed_sha256": "2dfb9f4d547713e4b34af466ae520c027f87dcd992fb01c4e3695df54abee6b3",
+          "optimized_sha256": "911dbbdb8b7f5c614aeb0f98007cdc9d290500bca9e3cb64d6df78407e7c528d",
+          "equal_rgb_pixels": 2072108,
+          "max_channel_error": 24,
+          "percentile_abs_difference_8bit_p95_p99_p999": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full_frame_RGB_MAE_8bit": 0.000324877829218107,
+          "full_frame_RGB_PSNR_dB": 78.66327086966916,
+          "pixels_above_4_code": 10,
+          "pixels_above_12_code": 2,
+          "largest_4_connected_component_above_12": 2,
+          "worst_component_rect_xyxy_px": [
+            862,
+            635,
+            864,
+            636
+          ]
+        },
+        "multi": {
+          "signed_sha256": "d905a70868b4b43aef83385b1da463af44e8dc0ee7289eced4bbdcd311c55f94",
+          "optimized_sha256": "d9856cb4dccc64ee1c99453467796b1eb5d4a24d00c1a2b88d721e10ed27eb3f",
+          "equal_rgb_pixels": 2071568,
+          "max_channel_error": 14,
+          "percentile_abs_difference_8bit_p95_p99_p999": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full_frame_RGB_MAE_8bit": 0.0003917502572016461,
+          "full_frame_RGB_PSNR_dB": 81.50712444420083,
+          "pixels_above_4_code": 2,
+          "pixels_above_12_code": 1,
+          "largest_4_connected_component_above_12": 1,
+          "worst_component_rect_xyxy_px": [
+            1425,
+            292,
+            1426,
+            293
+          ]
+        }
+      }
+    },
+    {
+      "id": "01_Idle",
+      "native_frame1": 47,
+      "pts_s": 1.5333333333333334,
+      "actual_bone_max_m": 0,
+      "actual_face_max_abs": 0,
+      "live_fabric_application": {
+        "actual_bound_fabric_mesh_draws": 452,
+        "actual_local_position_scalars_updated": 29520,
+        "maximum_live_local_position_change_m": 0.10453242063522339
+      },
+      "files": {
+        "front": {
+          "signed_sha256": "261c94d5b54e8fdddfb65db5f27051815bb88735f3e99c6a7b47b033a8014caf",
+          "optimized_sha256": "b2348bbcec31a6d0d316ff60d6825281b490c9baf59141227d74f51ef5e2e00b",
+          "equal_rgb_pixels": 2073493,
+          "max_channel_error": 19,
+          "percentile_abs_difference_8bit_p95_p99_p999": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full_frame_RGB_MAE_8bit": 8.391203703703703e-05,
+          "full_frame_RGB_PSNR_dB": 81.25770728950037,
+          "pixels_above_4_code": 12,
+          "pixels_above_12_code": 3,
+          "largest_4_connected_component_above_12": 1,
+          "worst_component_rect_xyxy_px": [
+            966,
+            297,
+            967,
+            298
+          ]
+        },
+        "multi": {
+          "signed_sha256": "2dfb0fbf274137369cd992056600157424e19dcd8699f7a81a4edbba96e6501e",
+          "optimized_sha256": "f8d163c17eddd6a9e36ecb9a370f9831dbe4fb09839227dd21e60cb9431cbe42",
+          "equal_rgb_pixels": 2073481,
+          "max_channel_error": 14,
+          "percentile_abs_difference_8bit_p95_p99_p999": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "full_frame_RGB_MAE_8bit": 4.999356995884774e-05,
+          "full_frame_RGB_PSNR_dB": 86.01317154417792,
+          "pixels_above_4_code": 6,
+          "pixels_above_12_code": 1,
+          "largest_4_connected_component_above_12": 1,
+          "worst_component_rect_xyxy_px": [
+            479,
+            829,
+            480,
+            830
+          ]
+        }
+      }
+    }
+  ],
+  "contact_board_sha256": "91c38ce986861bb184743dfd545c6c474af0270c7956e99f67732c0ee03880c9"
+}

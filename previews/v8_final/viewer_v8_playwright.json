@@ -1,0 +1,507 @@
+{
+  "errors": {
+    "console": [],
+    "page": [],
+    "request": [],
+    "http": [],
+    "external": []
+  },
+  "complete": true,
+  "actions": {
+    "dance": {
+      "duration": 20,
+      "track": "Suzu V8 | Dance_20s",
+      "realWorldMidDisplacement": 0.06501827626861804,
+      "grid": {
+        "translation": [
+          -0.056728906154221014,
+          -0.03176802213162635
+        ],
+        "speed": 0,
+        "majorMeters": 1
+      },
+      "framedRootNDC": [
+        -0.0156324051415203,
+        0.09638778399423205,
+        0.9260145815583853
+      ],
+      "terminalSamplePreserved": true,
+      "channels": 176
+    },
+    "idle": {
+      "duration": 4,
+      "track": "Suzu V8 | 01_Idle",
+      "realWorldMidDisplacement": 0.002272456888576276,
+      "grid": {
+        "translation": [
+          -0.0019155068602998973,
+          0.0012226586132223546
+        ],
+        "speed": 0,
+        "majorMeters": 1
+      },
+      "framedRootNDC": [
+        -0.015632563066026506,
+        0.09787158666596076,
+        0.9260135664125078
+      ],
+      "terminalSamplePreserved": true,
+      "channels": 580
+    },
+    "cheer": {
+      "duration": 4.866666666666666,
+      "track": "Suzu V8 | 02_EasterEgg_Cheer",
+      "realWorldMidDisplacement": 0.08578770469700468,
+      "grid": {
+        "translation": [
+          0.027659042723994234,
+          0.08120657605941835
+        ],
+        "speed": 0,
+        "majorMeters": 1
+      },
+      "framedRootNDC": [
+        -0.015611897652197938,
+        -0.09629331520983549,
+        0.926146404628418
+      ],
+      "terminalSamplePreserved": true,
+      "channels": 580
+    },
+    "bow": {
+      "duration": 6.8,
+      "track": "Suzu V8 | 03_EasterEgg_Bow",
+      "realWorldMidDisplacement": 0.02688372273095836,
+      "grid": {
+        "translation": [
+          -0.02147732823554292,
+          -0.016169691830735626
+        ],
+        "speed": 0,
+        "majorMeters": 1
+      },
+      "framedRootNDC": [
+        -0.015629848840681936,
+        0.07236968759591307,
+        0.9260310135759346
+      ],
+      "terminalSamplePreserved": true,
+      "channels": 580
+    },
+    "walk": {
+      "duration": 4,
+      "track": "Suzu V8 | 04_Walk",
+      "realWorldMidDisplacement": 2.0915466743181343,
+      "grid": {
+        "translation": [
+          0.005931786383027393,
+          -2.091538222679888
+        ],
+        "speed": 0,
+        "majorMeters": 1
+      },
+      "framedRootNDC": [
+        -0.01563000610016025,
+        0.07384724190136197,
+        0.9260300027048867
+      ],
+      "terminalSamplePreserved": true,
+      "channels": 580
+    },
+    "walk-stop": {
+      "duration": 2.5,
+      "track": "Suzu V8 | 05_Walk_Stop",
+      "realWorldMidDisplacement": 1.7520711805789746,
+      "grid": {
+        "translation": [
+          -0.08567402541281177,
+          -1.7499752326654587
+        ],
+        "speed": 0,
+        "majorMeters": 1
+      },
+      "framedRootNDC": [
+        -0.01563034833260928,
+        0.07706273666164822,
+        0.9260278028192064
+      ],
+      "terminalSamplePreserved": true,
+      "channels": 580
+    },
+    "walk-to-run": {
+      "duration": 2,
+      "track": "Suzu V8 | 06_Walk_to_Run",
+      "realWorldMidDisplacement": 1.9089684357253043,
+      "grid": {
+        "translation": [
+          -0.10337858466118402,
+          -1.9061671778413045
+        ],
+        "speed": 0,
+        "majorMeters": 1
+      },
+      "framedRootNDC": [
+        -0.015635194566216308,
+        0.12259622951022837,
+        0.925996651010122
+      ],
+      "terminalSamplePreserved": true,
+      "channels": 580
+    },
+    "run": {
+      "duration": 2.4,
+      "track": "Suzu V8 | 07_Run",
+      "realWorldMidDisplacement": 2.535402090924038,
+      "grid": {
+        "translation": [
+          0.10951990904687567,
+          -2.5330355509457374
+        ],
+        "speed": 0,
+        "majorMeters": 1
+      },
+      "framedRootNDC": [
+        -0.015626913471061436,
+        0.04478999531086073,
+        0.9260498822647817
+      ],
+      "terminalSamplePreserved": true,
+      "channels": 580
+    },
+    "run-to-walk": {
+      "duration": 2,
+      "track": "Suzu V8 | 08_Run_to_Walk",
+      "realWorldMidDisplacement": 2.6864853456675197,
+      "grid": {
+        "translation": [
+          -0.1646743142508958,
+          -2.681433465683961
+        ],
+        "speed": 0,
+        "majorMeters": 1
+      },
+      "framedRootNDC": [
+        -0.01563186931632072,
+        0.0913533603838075,
+        0.9260180258670324
+      ],
+      "terminalSamplePreserved": true,
+      "channels": 580
+    },
+    "run-stop": {
+      "duration": 2.5,
+      "track": "Suzu V8 | 09_Run_Stop",
+      "realWorldMidDisplacement": 3.1846731243043753,
+      "grid": {
+        "translation": [
+          -0.3612577806129926,
+          -3.164116878626551
+        ],
+        "speed": 0,
+        "majorMeters": 1
+      },
+      "framedRootNDC": [
+        -0.015634438714389087,
+        0.11549451371189902,
+        0.9260015096598956
+      ],
+      "terminalSamplePreserved": true,
+      "channels": 580
+    }
+  },
+  "expressions": {
+    "smile": {
+      "BRW_Fun": 0.125,
+      "EYE_Joy": 0.075,
+      "MTH_Up": 0.473,
+      "MTH_Fun": 0.17
+    },
+    "laugh": {
+      "BRW_Joy": 0.36,
+      "EYE_Joy": 0.3,
+      "MTH_Up": 0.38,
+      "MTH_Joy": 0.79,
+      "MTH_SkinFung": 0.095,
+      "MTH_A": 0.07
+    },
+    "joy": {
+      "BRW_Joy": 0.19,
+      "EYE_Joy": 1,
+      "MTH_Up": 0.58,
+      "MTH_Fun": 0.395,
+      "MTH_SkinFung": 0.092
+    },
+    "wink": {
+      "BRW_Joy": 0.24,
+      "EYE_Joy_L": 1,
+      "MTH_Up": 0.5,
+      "MTH_Fun": 0.44
+    },
+    "closed": {
+      "BRW_Fun": 0.14,
+      "EYE_Close": 1,
+      "MTH_Up": 0.43,
+      "MTH_Fun": 0.18
+    },
+    "surprise": {
+      "BRW_Surprised": 0.415,
+      "EYE_Joy": 0.042,
+      "MTH_Small": 0.66,
+      "MTH_U": 0.29,
+      "MTH_O": 0.46
+    }
+  },
+  "cameras": {
+    "half": {
+      "actualPosition": [
+        -0.22910889560644782,
+        1.3271370215432363,
+        -1.7580583638573262
+      ],
+      "actualTarget": [
+        0.012088311256690689,
+        1.2945627043011145,
+        -0.0606719303647329
+      ]
+    },
+    "back": {
+      "actualPosition": [
+        0.017289560600285005,
+        0.912874682143778,
+        3.343675722981598
+      ],
+      "actualTarget": [
+        0.012088311256690687,
+        0.8345745947309466,
+        -0.060671930364732896
+      ]
+    },
+    "side": {
+      "actualPosition": [
+        -3.3922593420896403,
+        0.8345745947309469,
+        -0.0554706810211392
+      ],
+      "actualTarget": [
+        0.012088311256690687,
+        0.8345745947309466,
+        -0.060671930364732896
+      ]
+    },
+    "full": {
+      "actualPosition": [
+        0.006887061913096788,
+        0.912874682143778,
+        -3.4650195837110638
+      ],
+      "actualTarget": [
+        0.012088311256690687,
+        0.8345745947309466,
+        -0.060671930364732896
+      ]
+    },
+    "face": {
+      "actualPosition": [
+        0.32720940218448646,
+        1.1883902450328305,
+        -0.6553062716959408
+      ],
+      "actualTarget": [
+        0.08059707100288423,
+        1.436745645515367,
+        -0.03914855039159609
+      ],
+      "irisViewportNDC": [
+        [
+          0.14503198688898727,
+          -0.08218263705547665,
+          0.5371229374127279
+        ],
+        [
+          -0.12022763113836539,
+          -0.13391088575312957,
+          0.5436302598427705
+        ]
+      ]
+    }
+  },
+  "lights": [
+    "left",
+    "right",
+    "back",
+    "front"
+  ],
+  "modes": [
+    "clay",
+    "wire",
+    "shaded"
+  ],
+  "rates": [
+    0.5,
+    1,
+    1.5,
+    2,
+    1
+  ],
+  "demo": [
+    "idle",
+    "walk",
+    "walk-to-run",
+    "run",
+    "run-stop",
+    "cheer",
+    "bow",
+    "idle"
+  ],
+  "images": [
+    {
+      "file": "viewer_v8_01_opening.png",
+      "clip": "dance",
+      "status": "original 20 s track title; exact main viewer page",
+      "sha256": "243584171404b17aeea61dd97799d6b2af5be3b9d861f2f9125076b1343c4dd4"
+    },
+    {
+      "file": "viewer_v8_02_run.png",
+      "clip": "run",
+      "status": "centered actor with true traveled grid",
+      "sha256": "84503d4716a532578479b1910d0a8008011bd3cac184ffccdb7085c6bff16eaa"
+    },
+    {
+      "file": "viewer_v8_03_brake.png",
+      "clip": "run-stop",
+      "status": "original accelerated braking, cropped only by 3D camera",
+      "sha256": "138a140fd2a80a8309263b9c8d69555ce19a5afd2f7e19889ad01ea9511b430f"
+    },
+    {
+      "file": "viewer_v8_09_paused_source_speed.png",
+      "clip": "run",
+      "status": "R35.5: source velocity at 0.44 s independent of pause/playback rate",
+      "sha256": "ff108e0e39160eb844c36e94068003f038ca78f150ddcb8d0df97398f620dfe5"
+    },
+    {
+      "file": "viewer_v8_04_face_wink.png",
+      "clip": "walk",
+      "status": "exact signed native wink in face camera",
+      "sha256": "5a7ac8602f21588bd74e34114cdccecc35f90a8db3720075b986d95ff7a2683c"
+    },
+    {
+      "file": "viewer_v8_05_clay.png",
+      "clip": "walk",
+      "status": "real native shaded shape, gray inspection materials",
+      "sha256": "1faa42d4a8a31c81199da1955f5e1c161690369581aabd14df419aef281214dc"
+    },
+    {
+      "file": "viewer_v8_06_wire.png",
+      "clip": "walk",
+      "status": "live outline and underlying mesh geometry",
+      "sha256": "fcbf79b728fca1b2e02b73e130a25ff340d7486a1a7930f344bec5c410065a0e"
+    },
+    {
+      "file": "viewer_v8_07_game_chain.png",
+      "clip": "walk-to-run",
+      "status": "automatic third game-demo state; true chain indicator",
+      "sha256": "a61fd2050db689a89d2b12b24d10bcd0ea80df6ed052b4f12370899949263916"
+    },
+    {
+      "file": "viewer_v8_08_mobile.png",
+      "clip": "cheer",
+      "status": "responsive 390×844 viewport, same signed asset and actual render",
+      "sha256": "948c31995f4529a2e94075f42174c8095c43a3841f7dc77cf85a85a999c3c92d"
+    }
+  ],
+  "localRequests": [
+    "/viewer/",
+    "/viewer/style.css",
+    "/viewer/app.js",
+    "/viewer/mark.svg",
+    "/viewer/viewer-engine.js",
+    "/viewer/motion-state.mjs",
+    "/viewer/vendor/three/build/three.module.min.js",
+    "/viewer/vendor/three/addons/controls/OrbitControls.js",
+    "/viewer/vendor/three/addons/loaders/GLTFLoader.js",
+    "/viewer/ground-guide.js",
+    "/viewer/root-motion.mjs",
+    "/viewer/suzu-fabric.mjs",
+    "/viewer/suzu-native-atlas.mjs",
+    "/viewer/vendor/three/addons/utils/BufferGeometryUtils.js",
+    "/viewer/vendor/three/build/three.core.min.js",
+    "/assets/suzu_final.glb"
+  ],
+  "asset": {
+    "bytes": 29838648,
+    "sha256": "7c6e484e5c78afb5743b653b0b1917b51e3a7a92caf356688e82c0c579ae900a",
+    "kind": "full_10_native_atlas"
+  },
+  "chromium": "158.0.8127.88",
+  "wallToReadyMs": 4522.8192930000005,
+  "firstActualRenderMs": 4148.0999999996275,
+  "initial": {
+    "totalClips": 10,
+    "allBoneSlots": 186,
+    "authoredFaceMorphs": 57,
+    "authorFabric": true,
+    "assetToParseAndFirstClothMs": 2603.800000000745,
+    "fadeSeconds": 0.22,
+    "clipName": "Suzu V8 | Dance_20s"
+  },
+  "sourceGroundSpeed": {
+    "run": [
+      {
+        "t": 0.44,
+        "sourceMps": 1.719774669421165,
+        "nodeText": "1.72"
+      }
+    ],
+    "walk-to-run": [
+      {
+        "t": 0,
+        "sourceMps": 0.6353042633997297,
+        "nodeText": "0.64"
+      },
+      {
+        "t": 1,
+        "sourceMps": 2.361325743880859,
+        "nodeText": "2.36"
+      },
+      {
+        "t": 1.5,
+        "sourceMps": 2.581578235464527,
+        "nodeText": "2.58"
+      }
+    ],
+    "run-stop": [
+      {
+        "t": 0.44,
+        "sourceMps": 2.795377367504918,
+        "nodeText": "2.80"
+      },
+      {
+        "t": 2.1,
+        "sourceMps": 0.04206409600002637,
+        "nodeText": "0.04"
+      },
+      {
+        "t": 2.5,
+        "sourceMps": 0.021160810096458354,
+        "nodeText": "0.02"
+      }
+    ]
+  },
+  "transition": {
+    "effectiveSeconds": 0.22,
+    "liveLayerWeights": {
+      "run-stop": {
+        "time": 2.5,
+        "cycles": 0,
+        "weight": 1
+      },
+      "walk": {
+        "time": 0,
+        "cycles": 0,
+        "weight": 0
+      }
+    },
+    "pausedStable": true
+  },
+  "gridToggle": true
+}

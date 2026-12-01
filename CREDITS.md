@@ -58,3 +58,37 @@ V6 继续使用上文 AliceChan 许可。改作增加独立体积发束、星夜
 - 动作输入取自 [tulay-hub/dance-dataset 固定文件](https://github.com/tulay-hub/dance-dataset/blob/f0ee78c67826a282722d93e90a7684065be559ba/raw_bvh/original_bvh/apt.bvh)。原文件 SHA-256：`e5db4d56e73291db9db95111ce27aa1b5176eada5e1e35f2187ae77cc576b7a2`。项目核实的是 BVH 的原始字节、约 120 Hz 的帧间隔及 46.0–66.0 秒采样区间，不据此判定设备或表演者。
 - 上游 [README](https://github.com/tulay-hub/dance-dataset/blob/f0ee78c67826a282722d93e90a7684065be559ba/README.md) 提醒公开前核对舞蹈数据的许可、表演者与第三方限制；仓库的[通用软件许可](https://github.com/tulay-hub/dance-dataset/blob/f0ee78c67826a282722d93e90a7684065be559ba/LICENSE)不在此扩张为原始动作数据授权。套件不转存原 BVH，也不包含歌曲或音频。
 - V7 离线检视器继续随包提供 Three.js 与其 MIT 许可。角色底模和舞蹈数据的来源分列。
+
+## V8 终版角色与动作库
+
+V8 延续上文 V7 的 Alice Chan (Uniform ver.) 衍生角色，角色网格及改作贴图沿用 **CC BY-SA 4.0**。Pixiv 的 VRM1 Twist 与 Base_Female 属于上文列出的早期制作阶段；终版的实际角色基底是 Alice Chan。动作来源单独署名，角色与网页程序的许可不替代动作数据的条款。
+
+- **偶像舞**：tulay-hub/dance-dataset 的 [`apt.bvh`](https://github.com/tulay-hub/dance-dataset/blob/f0ee78c67826a282722d93e90a7684065be559ba/raw_bvh/original_bvh/apt.bvh)，commit `f0ee78c67826a282722d93e90a7684065be559ba`；原片约 120 Hz，使用 **46.0–66.0 秒**，30 fps 交付 600 帧，另保留独立终点。原始 SHA-256 见上。上游 README 要求核对发布许可、表演者和第三方限制；上游软件许可不自动授予该舞蹈数据和配乐的再发行权。工程仅包含重定向后的动作，不包含源 BVH 和配乐。
+- **MotionMatching 示例包**：© 2022–present **Jose Luis Ponton**，使用 [`jl_motionMatching_hd.txt`](https://github.com/JLPM22/MotionMatching/blob/35fc8ee9a0fd97f12de458ea81eaef7c8219d87a/com.jlpm.motionmatching/Samples~/Examples/Animations/BVH/jl_motionMatching_hd.txt)，commit `35fc8ee9a0fd97f12de458ea81eaef7c8219d87a`；官方示例包 [MIT 原文](https://github.com/JLPM22/MotionMatching/blob/35fc8ee9a0fd97f12de458ea81eaef7c8219d87a/LICENSE)，[随附许可](licenses/JLPM22-MotionMatching-MIT.txt)。
+- **Bandai Namco Research Motiondataset 1**：© **Bandai Namco Research Inc.**，[固定数据集](https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/tree/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1)，commit `74ead3ba1ae4696404e6086233779f60de8bf9ef`；[数据许可 CC BY-NC 4.0](https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/blob/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/LICENSE) · [许可正文](https://creativecommons.org/licenses/by-nc/4.0/legalcode)。本项目将片段裁切、降采样至 30 fps、滤波并重定向到星野铃骨架，加入关节形变修正及头发、衣料次级动画。四条衍生动作及含其演出的展示按署名、非商业使用条款保留；若用于商业产品，需替换相应动作或另取得许可。文件名中的 `feminine` 是上游动作风格标签。
+
+### 九条游戏动作来源窗口
+
+帧号为原始文件的 **零基半开区间**：取始帧，不取右端；右端单独采样作为结束姿态见证，不计入播放帧。预览和交付动作均为 30 fps。
+
+| 动作 | 固定来源 | 原采样 | 原帧窗口 |
+| --- | --- | ---: | --- |
+| `01_Idle` | [`jl_motionMatching_hd.txt`](https://github.com/JLPM22/MotionMatching/blob/35fc8ee9a0fd97f12de458ea81eaef7c8219d87a/com.jlpm.motionmatching/Samples~/Examples/Animations/BVH/jl_motionMatching_hd.txt) | 60 Hz | `[105, 345)` |
+| `02_EasterEgg_Cheer` | [`dataset-1_byebye_happy_001.bvh`](https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/blob/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_byebye_happy_001.bvh) | 30 Hz | `[0, 146)` |
+| `03_EasterEgg_Bow` | [`dataset-1_bow_feminine_001.bvh`](https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/blob/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_bow_feminine_001.bvh) | 30 Hz | `[0, 204)` |
+| `04_Walk` | [`dataset-1_walk_feminine_001.bvh`](https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/blob/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_walk_feminine_001.bvh) | 30 Hz | `[48, 168)` |
+| `05_Walk_Stop` | [`jl_motionMatching_hd.txt`](https://github.com/JLPM22/MotionMatching/blob/35fc8ee9a0fd97f12de458ea81eaef7c8219d87a/com.jlpm.motionmatching/Samples~/Examples/Animations/BVH/jl_motionMatching_hd.txt) | 60 Hz | `[6615, 6765)` |
+| `06_Walk_to_Run` | [`jl_motionMatching_hd.txt`](https://github.com/JLPM22/MotionMatching/blob/35fc8ee9a0fd97f12de458ea81eaef7c8219d87a/com.jlpm.motionmatching/Samples~/Examples/Animations/BVH/jl_motionMatching_hd.txt) | 60 Hz | `[2940, 3060)` |
+| `07_Run` | [`dataset-1_run_feminine_001.bvh`](https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/blob/74ead3ba1ae4696404e6086233779f60de8bf9ef/dataset/Bandai-Namco-Research-Motiondataset-1/data/dataset-1_run_feminine_001.bvh) | 30 Hz | `[21, 93)` |
+| `08_Run_to_Walk` | [`jl_motionMatching_hd.txt`](https://github.com/JLPM22/MotionMatching/blob/35fc8ee9a0fd97f12de458ea81eaef7c8219d87a/com.jlpm.motionmatching/Samples~/Examples/Animations/BVH/jl_motionMatching_hd.txt) | 60 Hz | `[7246, 7366)` |
+| `09_Run_Stop` | [`jl_motionMatching_hd.txt`](https://github.com/JLPM22/MotionMatching/blob/35fc8ee9a0fd97f12de458ea81eaef7c8219d87a/com.jlpm.motionmatching/Samples~/Examples/Animations/BVH/jl_motionMatching_hd.txt) | 60 Hz | `[4290, 4440)` |
+
+源文件 SHA-256（对应上表固定版本）：
+
+- `jl_motionMatching_hd.txt`：`f590b2082a49016dfaea3c4fd2d2058016d25488b9762dc7a371b751fcf36d2e`
+- `dataset-1_byebye_happy_001.bvh`：`c5d674446b9473cc54ed5c764c6fcb2689d191726079132eb504ec1826b228cc`
+- `dataset-1_bow_feminine_001.bvh`：`0f701a2df34d251d03a5f1310d90a8c5394745021ecc708d4f90cb3cc76f957f`
+- `dataset-1_walk_feminine_001.bvh`：`6bec50f7b5f541cd54e9691e571d5505133a50623abfef9ba3ba3ee788a33eb3`
+- `dataset-1_run_feminine_001.bvh`：`27c9e6b67e7da608613917dc7c44776634fbfc47673851df70a4b0a674d85ce0`
+
+原始动捕文件不随仓库分发。精确时间轴、动作去抖和布料复验见 [V8 Gate 2 验收数据](previews/v8_gate2/gate2_evidence.json)。
