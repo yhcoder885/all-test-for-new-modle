@@ -4,6 +4,8 @@
 - [十轨同机位复拍](glb_ten_tracks_optical.jpg) · [四个关键动作独立 A/B](optimized_glb_optical_ab.jpg) · [Playwright 实机报告](viewer_v8_playwright.json)
 - [正面偶像舞](../final/motion_final_1080p.mp4) · [四视角舞蹈](../final/dance_multiangle_1080p.mp4) · [九轨总览](../final/game_locomotion_showcase_1080p.mp4) · [360° 转台](../final/turntable_final_1080p.mp4)
 
+- [离线检视器实机短片：待机 → 奔跑 → 急停 → Wink](viewer_v8_interaction.mp4)（同一实际网页、逐帧定时渲染，共 141 帧）
+
 ## 模型与实测结果
 
 - Blender 原件 33,586,682 B，沿用第二关签收文件。轻量 GLB 29,838,648 B，内嵌十份原 Blender RGB16 衣料图集的原始字节，随包 Three.js 解码。 [结构校验](glb_native_structural_parity.json) · [来源与体积](glb_size_and_provenance.json)
