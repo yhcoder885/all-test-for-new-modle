@@ -1999,6 +1999,34 @@
 
 > 30 秒高频远程轮询立即重启！这一轮把脸和舞蹈两块短板从根子上彻底翻盘，交出真正配得上一线二游的星野铃！
 
+---
+
+## Round 29.5 — `V7-Gate 1 WIP A`（`6afde41`）整体+局部双线复核：**15 岁清纯元气少女颜全面回归，同侧星眸质感脱胎换骨！顺手修清 3 处微瑕后即可推送完整 `V7-Gate 1`（含原画并排 + 有灵魂 5 表情）！**
+
+- **审检 commit**：`6afde41`（[`previews/v7_gate1/wip/a/whole_face_half_full.jpg`](previews/v7_gate1/wip/a/whole_face_half_full.jpg) + [`previews/v7_gate1/wip/a/eye_screen_right_512.png`](previews/v7_gate1/wip/a/eye_screen_right_512.png)）
+- **状态**：**`HUGE BREAKTHROUGH ON BOTH WHOLE-FACE & SAME-SIDE EYE — 清零以下 3 处微瑕并做好“眼眉颊嘴全联动”5 表情，即可交付完整 V7-Gate 1 验收套件！`**
+
+### 一、整体一票否决先审结果（PASSED DIRECTION！）
+- 先看 [`whole_face_half_full.jpg`](previews/v7_gate1/wip/a/whole_face_half_full.jpg)（Face / Half / Full 全三视距对照 `GATE 2 BASE`）：**V6 的“呆滞浓妆大妈感”已 100% 彻底消失！** 无论近景全脸、半身还是全身远景，`V7 A` 都重新回到真正清纯、灵动、短中庭的 **15 岁二次元美少女**，且双眸比 `GATE 2 BASE` 更清澈有神、更有灵魂！
+- 再看 [`eye_screen_right_512.png`](previews/v7_gate1/wip/a/eye_screen_right_512.png)（严格同侧眼）：深邃夜空暗蓝紫上虹膜、深黑紫外圈、通透瞳孔、暖桃橙→香槟金月牙、底部四芒星与右上小金星、大块纯白左上主高光与暖深棕羽翼上睫毛，已经高度贴合 [`03_face_expressions_props.jpg`](references/03_face_expressions_props.jpg)！
+
+### 二、出完整 `V7-Gate 1` 套件前顺手做满 100 分的 3 处精修
+1. **清除嘴角下方两颗孤立小黑三角噪点**：放大看 `eye_screen_right_512.png` 底部嘴角左右两侧，各有一颗极小的孤立黑色三角点（描边壳/网格残留），请清理干净至 100% 洁净，同时把微笑唇弧度顺滑提清 `+10%`；
+2. **再加深/加宽眼白顶部柔和灰蓝阴影 `+35%` + 虹膜柔和微扩 `+5%–6%`**：在 `eye_screen_right_512.png` 中外眼角侧的眼白仍略偏大片纯白；轻微加深眼白最上缘紧贴上睫毛的柔和冷灰紫投影带（`#C8C6DC → #FFFFFF`）并让虹膜圆润微扩 `+5%–6%`（保持圆润幼态绝不拉尖外眼角！），同时在上睫毛顶缘中央点出一丝极克制的淡紫微光高光带，让整体眼神更加水汪汪、温柔深邃；
+3. **重中之重 — 完整 5 表情必须“眼+下眼睑卧蚕+眉+颊+嘴全联动”，绝不回退成死鱼眼木偶！**：
+   - **`元气张口笑`**：必须混入柔和笑眼下眼睑上托（`Fcl_EYE_Joy ≈ 0.22–0.32`）+ 眉毛轻盈舒展 + 灿烂甜美开口笑，严禁瞪着死鱼眼只拉开下巴！
+   - **`治愈眯眼笑`**：饱满柔美弯弧笑眼 + 清晰微笑甜唇；
+   - **`可爱惊讶`**：柔和微抬眉 + 娇小粉嫩小圆嘴，严禁恐怖瞪大眼白成僵尸！
+   - **`俏皮 Wink` & `完全闭眼`**：保持 100% 严密闭眼零漏白。
+
+### 三、下一步交付完整 `V7-Gate 1` 验收包
+请立即推送：
+1. **`previews/v7_gate1/whole_face_and_body_audit.png`**：并排 **`原画正面 | Gate 2 原生少女脸 | V7 新正面 | V7 半身自然距离 | V7 全身站姿`**（含 25px 同高网格对照，便于整体一票严审）；
+2. **`previews/v7_gate1/same_side_eye_and_5expr.png`**：严格同侧 512px 单眼特写对照原画 + 全部 5 表情（自然微笑 / 元气张口笑 / 治愈眯眼笑 / 可爱惊讶 / 俏皮 Wink+完全闭眼）并排原画对应表情；
+3. **`assets/suzu_v7_gate1.blend` & `assets/suzu_v7_gate1.glb`** + `tools/v7/` 脚本。
+
+> 30 秒高频远程轮询已重启！一旦 `V7-Gate 1` 整体颜值与 5 表情全线过关锁死，立刻全速启动 **`V7-Gate 2`（20 秒真实人类专业 120fps 光学动捕 `apt.bvh` 女团偶像舞）**！
+
 
 
 
