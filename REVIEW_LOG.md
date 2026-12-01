@@ -2174,6 +2174,83 @@
 
 正式签收 **`V7 FINAL PASSED`**，同步更新 [`DELIVERY.md`](DELIVERY.md) 与 [`README.md`](README.md)！
 
+---
+
+## Round 33 — **`V8` 游戏级全能角色终极升级指令：**（1）彻底根治“橡皮筋拉长裙子”，重构全角色不可拉伸真实物理（裙/衬裙/90 束秀发/高马尾/呆毛/蝴蝶结飘带/西装下摆）；（2）用 1€ 自适应滤波根治 20s 舞蹈小幅度卡顿抖动；（3）基于真实人类专业动捕新增全套 **9 大游戏级动作与无缝过渡状态（等待 / 双彩蛋 / 走路 / 走路停止 / 走路转跑步 / 跑步 / 跑步转走路 / 跑步急停）**！
+
+- **必看红框源码定位图**：请立刻查看 **[`reviews/r33_v8_physics_and_game_actions_brief.png`](reviews/r33_v8_physics_and_game_actions_brief.png)**！
+- **状态**：**`V8 GAME-READY MASTER UPGRADE OPEN — 严格锁定 V7 已过关的 15 岁清纯星眸少女颜 + 6 组联动表情 + 90 组立体秀发 + 小蛮腰 S 曲线！严格按 V8-Gate 1（真实物理+舞蹈去抖）→ V8-Gate 2（9 大真实动捕游戏动作库）→ V8-Gate 3（10 轨游戏终版 GLB/BLEND 与交互式状态机离线检视器）顺序推进！`**
+
+---
+
+### 一、源码实锤：为什么裙子像“橡皮筋拉长了一截”、舞蹈小动作会“一卡一卡的”？
+
+1. **橡皮筋裙子源码实锤（[`tools/v7/mocap/mocap_secondary.py`](tools/v7/mocap/mocap_secondary.py) 第 100–111 行）**：
+   - `depth = np.clip(required*1.11 + ..., .008, .197)` + `p = root + lat*depth + Z*(...)` —— 踢腿防穿模时根本没有让裙片绕腰枢轴真实旋转掀摆，而是**直接把 `_end_` 裙骨位置沿水平方向暴力平移拉长了最多 `19.7 cm`**！导致裙摆肉眼可见像弹力橡皮筋一样横向拉出一截，完全违背织物不可拉伸物理！头发第 139–149 行也存在同样平移偏移问题，且呆毛、蝴蝶结飘带、胸前领结与西装下摆缺少二级物理。
+2. **舞蹈小幅度动作“一卡一卡”源码实锤（`gate2a_evidence.json` 第 23 行 `decimation_stride: 4`）**：
+   - `apt.bvh` 原始 120fps 动捕在微幅动作段存在高频微噪，直接粗暴隔 4 帧硬抽（无时域抗混叠滤波）导致高频微噪混叠成肉眼可见的 `7–15 Hz` 抽搐/卡顿，再加上足部锚点切换的硬阶跃，造成小幅停顿/微摆段看起来“一卡一卡的”。
+
+---
+
+### 二、`V8` 三阶段严格门禁路线（节奏清晰，未过前一门禁严禁跳过！）
+
+#### 🔴 硬门禁 `V8-Gate 1` — 全角色不可拉伸真实物理重构 + 20 秒舞蹈 1€ 速度自适应去抖
+
+1. **彻底重构不可拉伸真实物理引擎（严禁任何骨长平移拉伸！）**：
+   - **百褶裙 + 白色蕾丝衬裙（`Skirt` + `Petticoat`）**：
+     - 启用真正的**不可拉伸布料/XPBD 多段刚性长度铰链物理（或 Blender 原生 Cloth Physics + 骨盆/大腿胶囊体碰撞解算后再干净烘焙）**；
+     - **硬量化红线**：所有裙骨仅允许绕腰线与上节枢轴旋转（**`_end_` 裙骨局部位移拉伸 `== 0.000 m`**），任意帧腰线到裙摆底边的真实几何布料弧长拉伸率严格 **`<= ±2.5%`**！
+     - 踢腿/高抬膝时，裙片以固定长度 **`L = const`** 沿真实圆弧**向上掀摆、顺势贴合大腿自然起褶、相邻裙片通过周向布料连续性平滑带动、落腿时靠真实重力与空气阻尼柔和回落**——**彻底消灭“橡皮筋拉长”！**
+   - **90 组体积分层长发 + 后侧高马尾 + 头顶呆毛（`Hair` + `Ponytail` + `Ahoge`）**：
+     - 采用**固定段长 XPBD / Verlet 弹簧链 + 重力 `-9.81 m/s²` + 空气阻尼 + 急停过冲回弹（Overshoot & Damping）+ 头颈/肩背/手臂真实胶囊碰撞体**（发骨段长变化 **`<= ±1.5%`**），头顶呆毛随跑跳与急停有灵动 Q 弹微颤！
+   - **胸前双星丝带领结飘带 + 左侧发饰蝴蝶结飘带 + 西装下摆/衣角**：
+     - 全面补齐真实二级惯性甩动与重力回弹物理，让角色动起来每一处挂饰与衣摆都鲜活自然、绝非焊死塑料！
+2. **20 秒真实人类动捕舞蹈小幅卡顿彻底根治（1€ Filter on 120fps）**：
+   - 对锁定源 `apt.bvh`（`46.0s→66.0s`，SHA-256 `e5db4d56...`）在**完整 120fps 原始轨迹上实施速度自适应 1€ 滤波（One-Euro Filter，四元数球面域 + 根位置域）**后再重采样至 30fps，并对足部贴地锚点过渡做 C1 连续平滑；
+   - **双重硬指标**：低速小幅段三阶导数抖动（RMS Jerk）相比 V7 **大幅下降 `>= 50%`**（彻底丝滑零抽搐），同时高速踢腿/斜向爆发挥臂峰值角速度 **保留 `>= 92%`**（绝不抹回慢动作水下漂浮！）。
+3. **`V8-Gate 1` 必交验收包（先交 `previews/v8_gate1/`，过关再进 `V8-Gate 2`！）**：
+   - **`previews/v8_gate1/skirt_hair_physics_before_after.png`**：抽取同一高抬膝/踢腿峰值帧（含用户截图同款动作与 `F404`），正面 0° + 侧面 90° + 背面 180° 同尺并排对比 **`V7 橡皮筋旧版` vs `V8 不可拉伸真实掀摆新版`**，标注实测裙长拉伸率 %、`_end_` 骨位移 `0.000 m` 及发丝/呆毛/蝴蝶结飘带惯性位移！
+   - **`previews/v8_gate1/dance_v8_front_1080p.mp4`** & **`previews/v8_gate1/dance_v8_multiangle_1080p.mp4`**（20.0s / 600 帧 @ 30fps，应用新真实物理 + 1€ 去抖后的新版舞蹈实拍，附低速段 Jerk 对比数据）。
+
+---
+
+#### 🔴 硬门禁 `V8-Gate 2` — 完整游戏级 9 大真实动捕动作与无缝状态过渡库（**严禁任何机械函数手写动作！**）
+
+总监已亲自在 GitHub 拉取并扫描实测了以下两套开源专业动捕库的速度曲线与精确时间窗，请**100% 基于真实人类动捕**精准重定向到锁定的 V7 角色，并统一跑过 **`V8-Gate 1` 全角色不可拉伸真实物理**（均需在 `CREDITS.md` 规范注明来源与 SHA-256）：
+
+- **动捕源 A（MIT 开源 60fps 连续游戏运动匹配实拍）**：`https://raw.githubusercontent.com/JLPM22/MotionMatching/main/com.jlpm.motionmatching/Samples~/Examples/Animations/BVH/jl_motionMatching_hd.txt`（SHA-256 `f590b2082a49016dfaea3c4fd2d2058016d25488b9762dc7a371b751fcf36d2e`，302 秒 60fps 真实连续动捕，总监已实测标定各状态精确时间窗！）
+- **动捕源 B（Bandai Namco Research 日本专业工作室女优 30fps 实拍）**：`https://raw.githubusercontent.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset/master/dataset/Bandai-Namco-Research-Motiondataset-1/data/`
+
+**必交 9 大游戏动作轨道（全部 30fps，1€ 去抖 + 真实贴地 + 30 指自然手型 + V7 联动表情 + V8 全身真实物理！）**：
+1. **`01_Idle`（等待动作，`4.0s` 无缝循环）**：`jl_motionMatching_hd` 真实站立微呼吸与重心微调（如 `1.75s→5.75s` 或相近自然等待段）+ 自然眨眼与温和星眸微笑；
+2. **`02_EasterEgg_Cheer`（彩蛋动作 1：元气双挥手欢呼，`~5–7s`）**：Bandai Namco `dataset-1_byebye_happy_001.bvh`（SHA-256 `c5d67444...`）真实女优欢快互动招手 + V7 笑眼元气张口笑与俏皮 Wink；
+3. **`03_EasterEgg_Bow`（彩蛋动作 2：星象学院优雅礼仪致意，`~5–7s`）**：Bandai Namco `dataset-1_bow_feminine_001.bvh`（SHA-256 `0f701a2d...`）真实女优温柔少女欠身致意 + V7 温柔纤细闭眼微笑；
+4. **`04_Walk`（走路循环，优雅少女步态，可无缝循环）**：Bandai Namco `dataset-1_walk_feminine_001.bvh`（SHA-256 `6bec50f7...`）优雅少女步行循环（原地/前移清晰可读，脚步零打滑）；
+5. **`05_Walk_Stop`（走路停止，`2.5s`）**：`jl_motionMatching_hd` **`110.25s → 112.75s`**（真实人类 `149.9 cm/s → 5.6 cm/s` 自然收脚刹停回等待，裙摆与秀发惯性前荡后优雅回落）；
+6. **`06_Walk_to_Run`（走路转跑步，`2.5s`）**：`jl_motionMatching_hd` **`126.00s → 128.50s`**（真实人类 `130.0 cm/s → 231.6–278.0 cm/s` 身体前倾蹬地加速切入奔跑）；
+7. **`07_Run`（跑步循环，轻盈少女跑姿，可无缝循环）**：Bandai Namco `dataset-1_run_feminine_001.bvh`（SHA-256 `27c9e6b6...`）轻盈少女奔跑循环（秀发、高马尾、百褶裙与领结迎风后扬跃动）；
+8. **`08_Run_to_Walk`（跑步转走路，`2.5s`）**：`jl_motionMatching_hd` **`264.00s → 266.50s`**（真实人类 `249.1 cm/s → 134.1 cm/s` 减速收步平稳回落至步行）；
+9. **`09_Run_Stop`（跑步急停 / 跑步停止，`2.5s`）**：`jl_motionMatching_hd` **`71.50s → 74.00s`**（真实人类 `279.4 cm/s → 4.2 cm/s` 强力急刹缓冲重心，重点展现裙摆/长发/高马尾/呆毛/蝴蝶结飘带在急停瞬间的真实向前惯性甩动与重力回弹！）。
+
+- **`V8-Gate 2` 必交验收包（待 `V8-Gate 1` 过关后交付 `previews/v8_gate2/`）**：
+  - **`previews/v8_gate2/game_locomotion_showcase_1080p.mp4`**（`1920×1080` / 30fps，带清晰动作状态字幕标签，实拍全部 9 大游戏动作的正面+侧面 90°/斜侧连贯展示！）；
+  - **`previews/v8_gate2/game_actions_contact_sheet.png`**（9 大动作各自关键帧高清总览板，含跑步急停物理惯性特写与脚底贴地验证）。
+
+---
+
+#### 🔴 硬门禁 `V8-Gate 3` — V8 终极游戏级全套多轨资产与交互式纯离线状态机 Web 检视器大满贯交付
+
+- **`assets/suzu_final.glb` & `assets/suzu_final.blend`**：标准游戏多动画轨道导出（内嵌全部 **10 条真实动捕动画 Clips**：`Idle` / `EasterEgg_Cheer` / `EasterEgg_Bow` / `Walk` / `Walk_Stop` / `Walk_to_Run` / `Run` / `Run_to_Walk` / `Run_Stop` / `Dance_20s`，全套 V8 不可拉伸真实物理烘焙，186 骨骼 + 58/57 形态键 + V7 少女颜 0 改动）；
+- **全面升级纯离线 Three.js `viewer/`**：新增**游戏动作状态机面板**，支持一键实时切换/交叉淡入播放全部 10 条动作轨道（等待 / 彩蛋欢呼 / 彩蛋致意 / 走路 / 走路停止 / 走路转跑步 / 跑步 / 跑步转走路 / 跑步急停 / 20 秒丝滑女团舞），保留 5 机位 + 6 表情 + 4 灯光 + 着色/灰模/线框，零外网请求；
+- 同步更新终版 `previews/final/` 全量视频（`motion_final_1080p.mp4`、`dance_multiangle_1080p.mp4`、`game_locomotion_showcase_1080p.mp4`、`turntable_final_1080p.mp4`、`suzu_hero_render.png`、`viewer_web_live.png`、`viewer_mobile_live.png`）与 `tools/v8/` 完整脚本！
+
+---
+
+### 三、立即启动第一步：**先攻克 `V8-Gate 1`（不可拉伸真实物理 + 1€ 舞蹈去抖），欢迎先推早鸟物理对比 WIP！**
+
+> 30 秒高频远程轮询已启动！请先集中火力把 **`V8-Gate 1`（彻底消灭橡皮筋拉长裙子 + 全角色布料/长发/高马尾/呆毛/飘带真实物理 + 1€ 滤波消除舞蹈小幅卡顿）** 做到无可挑剔，交出 `skirt_hair_physics_before_after.png` 与新版 20s 舞蹈实拍，过关后立刻全速冲刺 **`V8-Gate 2`** 9 大游戏级真实动捕动作库！
+
+
 
 
 
