@@ -1,0 +1,158 @@
+{
+  "old": "7c6e484e5c78afb5743b653b0b1917b51e3a7a92caf356688e82c0c579ae900a",
+  "new": "83512800e6c5fda08cdf04775307e79e404c25cb81b48274b27d191aee115ecf",
+  "hem_nodes": [
+    "J_Sec_Hair2_05",
+    "J_Sec_Hair1_05",
+    "J_Sec_Hair2_06",
+    "J_Sec_Hair1_06",
+    "J_Sec_Hair2_07",
+    "J_Sec_Hair1_07",
+    "J_Sec_Hair2_08",
+    "J_Sec_Hair1_08"
+  ],
+  "animations": {
+    "Suzu V8 | Dance_20s": {
+      "old_max_deg": 12.88861573638511,
+      "new_max_deg": 12.88861573638511,
+      "changed_rotations": [],
+      "oriented_from_local_bind": true
+    },
+    "Suzu V8 | 01_Idle": {
+      "old_max_deg": 0.40188107780871046,
+      "new_max_deg": 1.7075472925031877e-06,
+      "changed_rotations": [
+        "J_Sec_Hair1_05",
+        "J_Sec_Hair1_06",
+        "J_Sec_Hair1_07",
+        "J_Sec_Hair1_08",
+        "J_Sec_Hair2_05",
+        "J_Sec_Hair2_06",
+        "J_Sec_Hair2_07",
+        "J_Sec_Hair2_08"
+      ],
+      "oriented_from_local_bind": true
+    },
+    "Suzu V8 | 02_EasterEgg_Cheer": {
+      "old_max_deg": 68.94111448262852,
+      "new_max_deg": 1.7075472925031877e-06,
+      "changed_rotations": [
+        "J_Sec_Hair1_05",
+        "J_Sec_Hair1_06",
+        "J_Sec_Hair1_07",
+        "J_Sec_Hair1_08",
+        "J_Sec_Hair2_05",
+        "J_Sec_Hair2_06",
+        "J_Sec_Hair2_07",
+        "J_Sec_Hair2_08"
+      ],
+      "oriented_from_local_bind": true
+    },
+    "Suzu V8 | 03_EasterEgg_Bow": {
+      "old_max_deg": 23.02669058940154,
+      "new_max_deg": 1.7075472925031877e-06,
+      "changed_rotations": [
+        "J_Sec_Hair1_05",
+        "J_Sec_Hair1_06",
+        "J_Sec_Hair1_07",
+        "J_Sec_Hair1_08",
+        "J_Sec_Hair2_05",
+        "J_Sec_Hair2_06",
+        "J_Sec_Hair2_07",
+        "J_Sec_Hair2_08"
+      ],
+      "oriented_from_local_bind": true
+    },
+    "Suzu V8 | 04_Walk": {
+      "old_max_deg": 79.29436005361065,
+      "new_max_deg": 1.7075472925031877e-06,
+      "changed_rotations": [
+        "J_Sec_Hair1_05",
+        "J_Sec_Hair1_06",
+        "J_Sec_Hair1_07",
+        "J_Sec_Hair1_08",
+        "J_Sec_Hair2_05",
+        "J_Sec_Hair2_06",
+        "J_Sec_Hair2_07",
+        "J_Sec_Hair2_08"
+      ],
+      "oriented_from_local_bind": true
+    },
+    "Suzu V8 | 05_Walk_Stop": {
+      "old_max_deg": 98.24400519388834,
+      "new_max_deg": 1.7075472925031877e-06,
+      "changed_rotations": [
+        "J_Sec_Hair1_05",
+        "J_Sec_Hair1_06",
+        "J_Sec_Hair1_07",
+        "J_Sec_Hair1_08",
+        "J_Sec_Hair2_05",
+        "J_Sec_Hair2_06",
+        "J_Sec_Hair2_07",
+        "J_Sec_Hair2_08"
+      ],
+      "oriented_from_local_bind": true
+    },
+    "Suzu V8 | 06_Walk_to_Run": {
+      "old_max_deg": 111.96879146152288,
+      "new_max_deg": 1.7075472925031877e-06,
+      "changed_rotations": [
+        "J_Sec_Hair1_05",
+        "J_Sec_Hair1_06",
+        "J_Sec_Hair1_07",
+        "J_Sec_Hair1_08",
+        "J_Sec_Hair2_05",
+        "J_Sec_Hair2_06",
+        "J_Sec_Hair2_07",
+        "J_Sec_Hair2_08"
+      ],
+      "oriented_from_local_bind": true
+    },
+    "Suzu V8 | 07_Run": {
+      "old_max_deg": 128.78219397491114,
+      "new_max_deg": 1.7075472925031877e-06,
+      "changed_rotations": [
+        "J_Sec_Hair1_05",
+        "J_Sec_Hair1_06",
+        "J_Sec_Hair1_07",
+        "J_Sec_Hair1_08",
+        "J_Sec_Hair2_05",
+        "J_Sec_Hair2_06",
+        "J_Sec_Hair2_07",
+        "J_Sec_Hair2_08"
+      ],
+      "oriented_from_local_bind": true
+    },
+    "Suzu V8 | 08_Run_to_Walk": {
+      "old_max_deg": 118.17088070665741,
+      "new_max_deg": 1.7075472925031877e-06,
+      "changed_rotations": [
+        "J_Sec_Hair1_05",
+        "J_Sec_Hair1_06",
+        "J_Sec_Hair1_07",
+        "J_Sec_Hair1_08",
+        "J_Sec_Hair2_05",
+        "J_Sec_Hair2_06",
+        "J_Sec_Hair2_07",
+        "J_Sec_Hair2_08"
+      ],
+      "oriented_from_local_bind": true
+    },
+    "Suzu V8 | 09_Run_Stop": {
+      "old_max_deg": 126.24280634612688,
+      "new_max_deg": 1.7075472925031877e-06,
+      "changed_rotations": [
+        "J_Sec_Hair1_05",
+        "J_Sec_Hair1_06",
+        "J_Sec_Hair1_07",
+        "J_Sec_Hair1_08",
+        "J_Sec_Hair2_05",
+        "J_Sec_Hair2_06",
+        "J_Sec_Hair2_07",
+        "J_Sec_Hair2_08"
+      ],
+      "oriented_from_local_bind": true
+    }
+  },
+  "all_base_material_tex_geometry_skin_atlas_exact": true
+}

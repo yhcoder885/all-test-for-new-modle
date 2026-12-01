@@ -1,5 +1,4 @@
-"""Restore reviewed final model files from SHA-bound same-repository pieces."""
-import gzip
+"""Assemble both exact V8 release binaries from verified branch-local transfer parts."""
 import hashlib
 import json
 import re
@@ -8,73 +7,66 @@ import struct
 import tempfile
 from pathlib import Path
 
-LOCKED_BLEND = {"size": 33586682, "sha256": "f3805d1fd7c4ed46255a0da37e745f6d875947eae7cfe967c6411a004c177efb"}
-BLOCK = 1 << 20
+ASSETS = ("suzu_final.blend", "suzu_final.glb")
 PART_LIMIT = 8_000_000
-GLB_LIMIT = 90_000_000
+FILE_LIMIT = 35_000_000
 
-def verify_record(row, kind):
-    if not isinstance(row.get("size"), int) or row["size"] <= 0:
-        raise ValueError(f"{kind} size is invalid")
-    if re.fullmatch(r"[0-9a-f]{64}", row.get("sha256", "")) is None:
-        raise ValueError(f"{kind} SHA-256 is invalid")
+def check_sha(s):
+    if re.fullmatch(r"[0-9a-f]{64}", s or "") is None:
+        raise ValueError("Invalid SHA-256")
+
+def fingerprint(p):
+    with p.open("rb") as raw:
+        return hashlib.file_digest(raw, "sha256").hexdigest()
 
 def verify_file(path, row):
-    verify_record(row, path.name)
-    with path.open("rb") as f:
-        sha = hashlib.file_digest(f, "sha256").hexdigest()
-    if path.stat().st_size != row["size"] or sha != row["sha256"]:
-        raise ValueError(f"{path.name} failed verification")
+    check_sha(row["sha256"])
+    if path.stat().st_size != row["size"] or fingerprint(path) != row["sha256"]:
+        raise ValueError(f"{path.name}: bytes do not match review manifest")
 
-def join(parts, directory, destination, filename):
-    if not (1 <= len(parts) <= 15):
-        raise ValueError(f"{filename}: invalid part count")
-    with destination.open("xb") as out:
-        for i, row in enumerate(parts):
-            name = row.get("file")
-            expected = filename(i)
-            if name != expected or not 1 <= row.get("size", 0) <= PART_LIMIT:
-                raise ValueError(f"Unexpected part {name!r} (wanted {expected!r})")
-            f = directory / name
-            verify_file(f, row)
-            with f.open("rb") as stream:
-                shutil.copyfileobj(stream, out, BLOCK)
+def stage_one(transfer, out, row):
+    if not isinstance(row["size"], int) or not 8 < row["size"] < FILE_LIMIT:
+        raise ValueError("R36 final file must be <35,000,000 bytes")
+    parts = row["parts"]
+    if not 1 <= len(parts) <= 5:
+        raise ValueError("Unexpected part count")
+    with out.open("xb") as stream:
+        for i, p in enumerate(parts):
+            expected = f"{out.name}.{i:03}.part"
+            if p["file"] != expected or not 1 <= p["size"] <= PART_LIMIT:
+                raise ValueError("Unexpected part name or size")
+            source = transfer / expected
+            verify_file(source, p)
+            with source.open("rb") as readable:
+                shutil.copyfileobj(readable, stream, 1024 * 1024)
+    verify_file(out, row)
+    with out.open("rb") as raw:
+        head = raw.read(12)
+    if out.suffix == ".glb":
+        if struct.unpack("<4sII", head) != (b"glTF", 2, row["size"]):
+            raise ValueError("Invalid GLB header")
+    elif not head.startswith((b"BLENDER", b"\x28\xb5\x2f\xfd", b"\x1f\x8b")):
+        raise ValueError("Invalid Blender header")
+    print(out.name, row["size"], row["sha256"])
 
 def assemble(repo):
-    assets = repo / "assets"
-    base = assets / "v8_gate2_exact"
     transfer = repo / "tools/v8/finalize/transfer"
     manifest = json.loads((transfer / "manifest.json").read_text())
-    if manifest.get("schema") != 1:
-        raise ValueError("Unknown transfer schema")
-    glb = manifest["glb"]
-    verify_record(glb, "GLB")
-    if not 24 <= glb["size"] < GLB_LIMIT:
-        raise ValueError("Final GLB must be <90,000,000 bytes")
-    blend = json.loads((base / "manifest.json").read_text())["assets"]["suzu_v8_gate2.blend"]
-    if any(blend.get(k) != v for k, v in LOCKED_BLEND.items()):
-        raise ValueError("Locked Blender fingerprint mismatch")
-
-    # Verify both staged outputs before replacing either delivery path.
-    with tempfile.TemporaryDirectory(dir=assets, prefix=".suzu-final-") as directory:
-        temp = Path(directory)
-        g = temp / "suzu_final.glb"
-        join(glb["parts"], transfer, g, lambda i: f"suzu_final.glb.{i:03}.part")
-        verify_file(g, glb)
-        with g.open("rb") as f:
-            if struct.unpack("<4sII", f.read(12)) != (b"glTF", 2, glb["size"]):
-                raise ValueError("Invalid GLB header")
-        z = temp / "signed.blend.gz"
-        b = temp / "suzu_final.blend"
-        join(blend["parts"], base, z, lambda i: f"suzu_v8_gate2.blend.gz.part{i + 1:03}")
-        verify_file(z, blend["gzip"])
-        with gzip.open(z, "rb") as stream, b.open("xb") as out:
-            shutil.copyfileobj(stream, out, BLOCK)
-        verify_file(b, LOCKED_BLEND)
-        b.replace(assets / b.name)
-        g.replace(assets / g.name)
-    print(f"suzu_final.blend {LOCKED_BLEND['size']} B {LOCKED_BLEND['sha256']}")
-    print(f"suzu_final.glb   {glb['size']} B {glb['sha256']}")
+    if manifest.get("schema") != 2 or set(manifest["assets"]) != set(ASSETS):
+        raise ValueError("Use the two-file R36 manifest")
+    rows = manifest["assets"]
+    assets = repo / "assets"
+    for name in ASSETS:
+        check_sha(rows[name]["base_sha256"])
+        if fingerprint(assets/name) != rows[name]["base_sha256"]:
+            raise ValueError(f"Unexpected source asset {name}")
+    # Corrupt transport parts must leave both existing direct binaries in place.
+    with tempfile.TemporaryDirectory(dir=assets, prefix=".suzu-review-") as tmp:
+        p = Path(tmp)
+        for name in ASSETS:
+            stage_one(transfer, p/name, rows[name])
+        for name in ASSETS:
+            (p/name).replace(assets/name)
 
 if __name__ == "__main__":
     assemble(Path(__file__).resolve().parents[3])

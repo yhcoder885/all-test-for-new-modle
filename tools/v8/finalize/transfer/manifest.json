@@ -1,0 +1,64 @@
+{
+  "schema": 2,
+  "assets": {
+    "suzu_final.blend": {
+      "size": 33083996,
+      "sha256": "abe2d7d728ed8707c4cffb1a678b978eb2e12e7b4fcb81bc953de255b4ed9bdc",
+      "base_sha256": "f3805d1fd7c4ed46255a0da37e745f6d875947eae7cfe967c6411a004c177efb",
+      "parts": [
+        {
+          "file": "suzu_final.blend.000.part",
+          "size": 8000000,
+          "sha256": "3fc7ac225f3f5d40ce1258ac901074648adb842728553ce83e821cface643900"
+        },
+        {
+          "file": "suzu_final.blend.001.part",
+          "size": 8000000,
+          "sha256": "6003b84567b9da881526067da65bf85a970bed305fe199af21eaec3cb2baf512"
+        },
+        {
+          "file": "suzu_final.blend.002.part",
+          "size": 8000000,
+          "sha256": "f2d68cb32a0e83deb8f5b76bdca3d950757a27b828b6b2a9423e5b3c1c5ed494"
+        },
+        {
+          "file": "suzu_final.blend.003.part",
+          "size": 8000000,
+          "sha256": "35ff83c7412cb683319d04d743804954ddad7e847a3aad19d4ea88a7075e81ee"
+        },
+        {
+          "file": "suzu_final.blend.004.part",
+          "size": 1083996,
+          "sha256": "3d2d3cb9ba8e75dba318cfc64e91027c6f006ac708bde785c25f85a7a1422071"
+        }
+      ]
+    },
+    "suzu_final.glb": {
+      "size": 29935592,
+      "sha256": "83512800e6c5fda08cdf04775307e79e404c25cb81b48274b27d191aee115ecf",
+      "base_sha256": "7c6e484e5c78afb5743b653b0b1917b51e3a7a92caf356688e82c0c579ae900a",
+      "parts": [
+        {
+          "file": "suzu_final.glb.000.part",
+          "size": 8000000,
+          "sha256": "27e20c233cf7bf78fbcbdae2a24bf2afeec631bdffdb251ac0e878e409b69ca1"
+        },
+        {
+          "file": "suzu_final.glb.001.part",
+          "size": 8000000,
+          "sha256": "c843402b580c2bfa720d46bfb2d1cafa7589823b7cf429e4e61acfc823f0b5cf"
+        },
+        {
+          "file": "suzu_final.glb.002.part",
+          "size": 8000000,
+          "sha256": "5a7bb308030d793ec926e52436d3eee40e006d1b689a55e82130eeb1aa914e53"
+        },
+        {
+          "file": "suzu_final.glb.003.part",
+          "size": 5935592,
+          "sha256": "162ab9a83337a2179d02d5ff77a979e716f6040bc6efc017641259d06c6d926b"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "scope": "Same-camera, same-phase rendered image audit. This does not replace native all-frame garment clearance controls.",
+  "before_sha256": "7c6e484e5c78afb5743b653b0b1917b51e3a7a92caf356688e82c0c579ae900a",
+  "after_sha256": "83512800e6c5fda08cdf04775307e79e404c25cb81b48274b27d191aee115ecf",
+  "all_camera_and_motion_signed_source_readings_equal": true,
+  "exact_four_view_crop_bounds": [
+    338,
+    379,
+    594,
+    571
+  ],
+  "captures": {
+    "front_exact": {
+      "label": "Front",
+      "actual_time_s": 0.83,
+      "ground_speed_mps": 2.0681190964562366,
+      "camera": [
+        0.006887061913096788,
+        0.912874682143778,
+        -3.4650195837110638
+      ],
+      "camera_target": [
+        0.012088311256690687,
+        0.8345745947309466,
+        -0.060671930364732896
+      ],
+      "max_rgb_change": 195,
+      "visibly_changed_pixels_rgb_ge_8": 1648,
+      "changed_bounds_in_1280x1008": [
+        414,
+        443,
+        508,
+        497
+      ],
+      "pixels_changed_ge8_outside_upper_torso_control": 0,
+      "two_original_capture_sha256": [
+        "d23cf6f425d37faff3bf6d1a0dc0c67985fabe41324371a20afe6c18b38b06ca",
+        "f753660b901f160f79ce9dac787f51cc670f6236fc90f539036b973e55f0b4bd"
+      ]
+    },
+    "oblique_45_exact": {
+      "label": "+45 deg",
+      "actual_time_s": 0.83,
+      "ground_speed_mps": 2.0681190964562366,
+      "camera": [
+        2.411706691317386,
+        0.912874682143778,
+        -2.4755097360805323
+      ],
+      "camera_target": [
+        0.012088311256690687,
+        0.8345745947309466,
+        -0.060671930364732896
+      ],
+      "max_rgb_change": 198,
+      "visibly_changed_pixels_rgb_ge_8": 1567,
+      "changed_bounds_in_1280x1008": [
+        409,
+        452,
+        489,
+        496
+      ],
+      "pixels_changed_ge8_outside_upper_torso_control": 0,
+      "two_original_capture_sha256": [
+        "07eb5b02d4a70ddb31acfb8796f3ae88f323bb8b87a3686d17235ad0188f826d",
+        "a9ef54d1708ba29e1a8a0f8997a491a19a4ff4b05292369e1d69cc63720c4b2e"
+      ]
+    },
+    "left_90_exact": {
+      "label": "Left 90 deg",
+      "actual_time_s": 0.83,
+      "ground_speed_mps": 2.0681190964562366,
+      "camera": [
+        -3.3922593420896403,
+        0.8345745947309469,
+        -0.0554706810211392
+      ],
+      "camera_target": [
+        0.012088311256690687,
+        0.8345745947309466,
+        -0.060671930364732896
+      ],
+      "max_rgb_change": 194,
+      "visibly_changed_pixels_rgb_ge_8": 1726,
+      "changed_bounds_in_1280x1008": [
+        432,
+        440,
+        523,
+        495
+      ],
+      "pixels_changed_ge8_outside_upper_torso_control": 0,
+      "two_original_capture_sha256": [
+        "78c3e653459e40a1133737c0e56cff99e2d8878e63a5e88078114aa6082f102b",
+        "715c4ded62dc1aeceff8af650d27bfc900c94397dd839d7049bbbbcdecc57d39"
+      ]
+    },
+    "back_180_exact": {
+      "label": "Rear 180 deg",
+      "actual_time_s": 0.83,
+      "ground_speed_mps": 2.0681190964562366,
+      "camera": [
+        0.017289560600285005,
+        0.912874682143778,
+        3.343675722981598
+      ],
+      "camera_target": [
+        0.012088311256690687,
+        0.8345745947309466,
+        -0.060671930364732896
+      ],
+      "max_rgb_change": 220,
+      "visibly_changed_pixels_rgb_ge_8": 1154,
+      "changed_bounds_in_1280x1008": [
+        444,
+        442,
+        519,
+        495
+      ],
+      "pixels_changed_ge8_outside_upper_torso_control": 0,
+      "two_original_capture_sha256": [
+        "1df4f170177b992857514d0696014f0f6e225f74c999b2364250179962d76f79",
+        "e835d8090f32a78b81f3dc5e9e947c0c5213bc23ddb01f89b35676a0e0f3b7a3"
+      ]
+    },
+    "r36_same_view_live_ui": {
+      "label": "Published full viewer",
+      "actual_time_s": 0.83,
+      "ground_speed_mps": 2.0681190964562366,
+      "camera": [
+        0.006887061913096788,
+        0.912874682143778,
+        -3.4650195837110638
+      ],
+      "camera_target": [
+        0.012088311256690687,
+        0.8345745947309466,
+        -0.060671930364732896
+      ],
+      "max_rgb_change": 195,
+      "visibly_changed_pixels_rgb_ge_8": 1648,
+      "changed_bounds_in_1280x1008": [
+        414,
+        443,
+        508,
+        497
+      ],
+      "pixels_changed_ge8_outside_upper_torso_control": 0,
+      "two_original_capture_sha256": [
+        "d964f1a8ffc384d4de04f55b497f38624e2af8c34038781827161e8b582e2c1d",
+        "d36cdf4509045054d0d321e5c6accdb87e4ce407249ec5b8cb207bad8194a5c2"
+      ]
+    },
+    "reel_zero_based_frame_25": {
+      "label": "Reel F25 reference",
+      "actual_time_s": 0.833333333333333,
+      "ground_speed_mps": 1.8720720479249036,
+      "camera": [
+        0.006887061913096788,
+        0.912874682143778,
+        -3.4650195837110638
+      ],
+      "camera_target": [
+        0.012088311256690687,
+        0.8345745947309466,
+        -0.060671930364732896
+      ],
+      "max_rgb_change": 195,
+      "visibly_changed_pixels_rgb_ge_8": 1670,
+      "changed_bounds_in_1280x1008": [
+        416,
+        448,
+        507,
+        498
+      ],
+      "pixels_changed_ge8_outside_upper_torso_control": 0,
+      "two_original_capture_sha256": [
+        "50bf7f79c36c98d1a1d03e17e937a68d954571e1f2a8eb81f48dcda1091d21ac",
+        "0a1cee87abc29b14e25a5af0a05f30dfb16be8988edaffcecd05864bc53d7c3a"
+      ]
+    }
+  },
+  "comparison_board_sha256": "0a92e2e9a49433bd408799e2073d14cf607bb58ae621ca6f7d233987a9a025b3"
+}

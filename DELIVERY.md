@@ -2,12 +2,15 @@
 
 分支：`feat/anime-girl-3d`。前两关的动作与物理验收记录见 [审片日志](REVIEW_LOG.md)；本页的校验值对应本分支的直接交付文件。
 
+
+本次仅修正九个游戏动作的短西装下摆跟随，舞蹈和检视器不变。两处四机位游戏总览正在重渲；下表视频校验值为当前仓库内实际文件。
+
 ## 资产与展示
 
 | 项目 | 文件 | 规格 | 字节 | SHA-256 |
 | --- | --- | --- | ---: | --- |
-| Blender 工程 | [`suzu_final.blend`](assets/suzu_final.blend) | 单文件；贴图、骨架和动作轨都已打包 | 33,586,682 | `f3805d1fd7c4ed46255a0da37e745f6d875947eae7cfe967c6411a004c177efb` |
-| GLB 模型 | [`suzu_final.glb`](assets/suzu_final.glb) | 单文件；十条动作、11 组关节修正、57 个原生表情 | 29,838,648 | `7c6e484e5c78afb5743b653b0b1917b51e3a7a92caf356688e82c0c579ae900a` |
+| Blender 工程 | [`suzu_final.blend`](assets/suzu_final.blend) | 单文件；贴图、骨架和动作轨都已打包 | 33,083,996 | `abe2d7d728ed8707c4cffb1a678b978eb2e12e7b4fcb81bc953de255b4ed9bdc` |
+| GLB 模型 | [`suzu_final.glb`](assets/suzu_final.glb) | 单文件；十条动作、11 组关节修正、57 个原生表情 | 29,935,592 | `83512800e6c5fda08cdf04775307e79e404c25cb81b48274b27d191aee115ecf` |
 | 正面舞蹈 | [`motion_final_1080p.mp4`](previews/final/motion_final_1080p.mp4) | 1080p30 · 20.000 秒 | 8,907,917 | `3cf9f0143ca512ca079e2d007cf1975996c42b4af8ab42fe209609013261b7ef` |
 | 四视角舞蹈 | [`dance_multiangle_1080p.mp4`](previews/final/dance_multiangle_1080p.mp4) | 1080p30 · 20.000 秒 | 11,703,734 | `8d74630d526d996ddeb57b2c074ee0ee04184969a57413aed1c670c8cde73923` |
 | 九条游戏动作 | [`game_locomotion_showcase_1080p.mp4`](previews/final/game_locomotion_showcase_1080p.mp4) | 1080p30 · 31.067 秒 | 9,709,026 | `76480e6c611ffcd4aca15047f30b046fa523c7a3908767595b2fd088f7777363` |

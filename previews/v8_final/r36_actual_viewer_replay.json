@@ -1,0 +1,320 @@
+{
+  "modelSha256": "83512800e6c5fda08cdf04775307e79e404c25cb81b48274b27d191aee115ecf",
+  "scope": "R36_neutral_hem_provisional_only",
+  "viewerLocked": "e2ceef5 unchanged",
+  "chronology": "Exact .830000000 s plus separate reel sample F25 (zero-based, 25/30 s). The actual app clock was stopped between renders; Play was restored by its real button for the review-matched state without advancing the pose.",
+  "elapsedMs": 23738.408692,
+  "observed": {
+    "r36_same_view_live_ui": {
+      "hud": "2.07",
+      "displayTime": "0.83",
+      "badge": "播放中",
+      "width": 1280,
+      "height": 1008,
+      "viewport": [
+        25,
+        215.71875,
+        883,
+        703
+      ],
+      "time": 0.83,
+      "playing": true,
+      "view": "full",
+      "speedMps": 2.0681190964562366,
+      "rawAnimatedHips": [
+        0.05269838900877968,
+        0.9377863138707906,
+        -1.53216181255744
+      ],
+      "sourceGroundVector": [
+        -0.18710332670326493,
+        -2.0596380609863303
+      ],
+      "camera": [
+        0.006887061913096788,
+        0.912874682143778,
+        -3.4650195837110638
+      ],
+      "target": [
+        0.012088311256690687,
+        0.8345745947309466,
+        -0.060671930364732896
+      ],
+      "grid": {
+        "translation": [
+          0.05269838840611031,
+          -1.5321618651151503
+        ],
+        "speed": 0,
+        "majorMeters": 1
+      }
+    },
+    "front_exact": {
+      "hud": "2.07",
+      "displayTime": "0.83",
+      "badge": "暂停",
+      "width": 1280,
+      "height": 1008,
+      "viewport": [
+        25,
+        215.71875,
+        883,
+        703
+      ],
+      "time": 0.83,
+      "playing": false,
+      "view": "full",
+      "speedMps": 2.0681190964562366,
+      "rawAnimatedHips": [
+        0.05269838900877968,
+        0.9377863138707906,
+        -1.53216181255744
+      ],
+      "sourceGroundVector": [
+        -0.18710332670326493,
+        -2.0596380609863303
+      ],
+      "camera": [
+        0.006887061913096788,
+        0.912874682143778,
+        -3.4650195837110638
+      ],
+      "target": [
+        0.012088311256690687,
+        0.8345745947309466,
+        -0.060671930364732896
+      ],
+      "grid": {
+        "translation": [
+          0.05269838840611031,
+          -1.5321618651151503
+        ],
+        "speed": 0,
+        "majorMeters": 1
+      }
+    },
+    "oblique_45_exact": {
+      "hud": "2.07",
+      "displayTime": "0.83",
+      "badge": "暂停",
+      "width": 1280,
+      "height": 1008,
+      "viewport": [
+        25,
+        215.71875,
+        883,
+        703
+      ],
+      "time": 0.83,
+      "playing": false,
+      "view": "full",
+      "speedMps": 2.0681190964562366,
+      "rawAnimatedHips": [
+        0.05269838900877968,
+        0.9377863138707906,
+        -1.53216181255744
+      ],
+      "sourceGroundVector": [
+        -0.18710332670326493,
+        -2.0596380609863303
+      ],
+      "camera": [
+        2.411706691317386,
+        0.912874682143778,
+        -2.4755097360805323
+      ],
+      "target": [
+        0.012088311256690687,
+        0.8345745947309466,
+        -0.060671930364732896
+      ],
+      "grid": {
+        "translation": [
+          0.05269838840611031,
+          -1.5321618651151503
+        ],
+        "speed": 0,
+        "majorMeters": 1
+      },
+      "yawDeltaDegrees": 44.90641546873728
+    },
+    "left_90_exact": {
+      "hud": "2.07",
+      "displayTime": "0.83",
+      "badge": "暂停",
+      "width": 1280,
+      "height": 1008,
+      "viewport": [
+        25,
+        215.71875,
+        883,
+        703
+      ],
+      "time": 0.83,
+      "playing": false,
+      "view": "side",
+      "speedMps": 2.0681190964562366,
+      "rawAnimatedHips": [
+        0.05269838900877968,
+        0.9377863138707906,
+        -1.53216181255744
+      ],
+      "sourceGroundVector": [
+        -0.18710332670326493,
+        -2.0596380609863303
+      ],
+      "camera": [
+        -3.3922593420896403,
+        0.8345745947309469,
+        -0.0554706810211392
+      ],
+      "target": [
+        0.012088311256690687,
+        0.8345745947309466,
+        -0.060671930364732896
+      ],
+      "grid": {
+        "translation": [
+          0.05269838840611031,
+          -1.5321618651151503
+        ],
+        "speed": 0,
+        "majorMeters": 1
+      }
+    },
+    "back_180_exact": {
+      "hud": "2.07",
+      "displayTime": "0.83",
+      "badge": "暂停",
+      "width": 1280,
+      "height": 1008,
+      "viewport": [
+        25,
+        215.71875,
+        883,
+        703
+      ],
+      "time": 0.83,
+      "playing": false,
+      "view": "back",
+      "speedMps": 2.0681190964562366,
+      "rawAnimatedHips": [
+        0.05269838900877968,
+        0.9377863138707906,
+        -1.53216181255744
+      ],
+      "sourceGroundVector": [
+        -0.18710332670326493,
+        -2.0596380609863303
+      ],
+      "camera": [
+        0.017289560600285005,
+        0.912874682143778,
+        3.343675722981598
+      ],
+      "target": [
+        0.012088311256690687,
+        0.8345745947309466,
+        -0.060671930364732896
+      ],
+      "grid": {
+        "translation": [
+          0.05269838840611031,
+          -1.5321618651151503
+        ],
+        "speed": 0,
+        "majorMeters": 1
+      }
+    },
+    "reel_zero_based_frame_25": {
+      "hud": "1.87",
+      "displayTime": "0.83",
+      "badge": "暂停",
+      "width": 1280,
+      "height": 1008,
+      "viewport": [
+        25,
+        215.71875,
+        883,
+        703
+      ],
+      "time": 0.833333333333333,
+      "playing": false,
+      "view": "full",
+      "speedMps": 1.8720720479249036,
+      "rawAnimatedHips": [
+        0.05207471158051122,
+        0.9352813543141947,
+        -1.5390272688793176
+      ],
+      "sourceGroundVector": [
+        -0.1706242893243974,
+        -1.8642803181158907
+      ],
+      "camera": [
+        0.006887061913096788,
+        0.912874682143778,
+        -3.4650195837110638
+      ],
+      "target": [
+        0.012088311256690687,
+        0.8345745947309466,
+        -0.060671930364732896
+      ],
+      "grid": {
+        "translation": [
+          0.05207471124522067,
+          -1.5390272472454516
+        ],
+        "speed": 0,
+        "majorMeters": 1
+      }
+    }
+  },
+  "files": {
+    "r36_same_view_live_ui": {
+      "name": "viewer_v8_10_moving_speed.png",
+      "sha256": "d36cdf4509045054d0d321e5c6accdb87e4ce407249ec5b8cb207bad8194a5c2"
+    },
+    "front_exact": {
+      "name": "run_t083_front.png",
+      "sha256": "f753660b901f160f79ce9dac787f51cc670f6236fc90f539036b973e55f0b4bd"
+    },
+    "oblique_45_exact": {
+      "name": "run_t083_45.png",
+      "sha256": "a9ef54d1708ba29e1a8a0f8997a491a19a4ff4b05292369e1d69cc63720c4b2e"
+    },
+    "left_90_exact": {
+      "name": "run_t083_left.png",
+      "sha256": "715c4ded62dc1aeceff8af650d27bfc900c94397dd839d7049bbbbcdecc57d39"
+    },
+    "back_180_exact": {
+      "name": "run_t083_back.png",
+      "sha256": "e835d8090f32a78b81f3dc5e9e947c0c5213bc23ddb01f89b35676a0e0f3b7a3"
+    },
+    "reel_zero_based_frame_25": {
+      "name": "run_f025_front.png",
+      "sha256": "0a1cee87abc29b14e25a5af0a05f30dfb16be8988edaffcecd05864bc53d7c3a"
+    }
+  },
+  "requests": [
+    "/viewer/",
+    "/viewer/style.css",
+    "/viewer/app.js",
+    "/viewer/mark.svg",
+    "/viewer/viewer-engine.js",
+    "/viewer/motion-state.mjs",
+    "/viewer/vendor/three/build/three.module.min.js",
+    "/viewer/vendor/three/addons/controls/OrbitControls.js",
+    "/viewer/vendor/three/addons/loaders/GLTFLoader.js",
+    "/viewer/ground-guide.js",
+    "/viewer/root-motion.mjs",
+    "/viewer/suzu-fabric.mjs",
+    "/viewer/suzu-native-atlas.mjs",
+    "/viewer/vendor/three/addons/utils/BufferGeometryUtils.js",
+    "/viewer/vendor/three/build/three.core.min.js",
+    "/assets/suzu_final.glb"
+  ],
+  "errors": [],
+  "exactClothLoader": true
+}

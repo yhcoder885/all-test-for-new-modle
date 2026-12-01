@@ -1,0 +1,95 @@
+{
+  "scope": "Independently parsed float32 keys plus unanimated ancestor basis. Model file only; no viewer velocity algorithm imported.",
+  "records": [
+    {
+      "modelSha256": "7c6e484e5c78afb5743b653b0b1917b51e3a7a92caf356688e82c0c579ae900a",
+      "unchanged_track_bytes_sha256": "25c4f972ce9b9f9c33b8773bbecae246e5e0b4eeee2413b9053b77c240c5f8a6",
+      "ancestors": [
+        "Root",
+        "Armature"
+      ],
+      "native_root_samples": 73,
+      "observed": {
+        "r36_same_view_live_ui": {
+          "time": 0.83,
+          "original_native_sample_pair": [
+            24,
+            25
+          ],
+          "interval": [
+            0.800000011920929,
+            0.8333333134651184
+          ],
+          "mps": 2.068119096456236,
+          "hud": "2.07",
+          "world_ground_vector": [
+            -0.18710332670326493,
+            -2.0596380609863303
+          ]
+        },
+        "reel_zero_based_frame_25": {
+          "time": 0.833333333333333,
+          "original_native_sample_pair": [
+            25,
+            26
+          ],
+          "interval": [
+            0.8333333134651184,
+            0.8666666746139526
+          ],
+          "mps": 1.8720720479249038,
+          "hud": "1.87",
+          "world_ground_vector": [
+            -0.1706242893243974,
+            -1.864280318115891
+          ]
+        }
+      }
+    },
+    {
+      "modelSha256": "83512800e6c5fda08cdf04775307e79e404c25cb81b48274b27d191aee115ecf",
+      "unchanged_track_bytes_sha256": "25c4f972ce9b9f9c33b8773bbecae246e5e0b4eeee2413b9053b77c240c5f8a6",
+      "ancestors": [
+        "Root",
+        "Armature"
+      ],
+      "native_root_samples": 73,
+      "observed": {
+        "r36_same_view_live_ui": {
+          "time": 0.83,
+          "original_native_sample_pair": [
+            24,
+            25
+          ],
+          "interval": [
+            0.800000011920929,
+            0.8333333134651184
+          ],
+          "mps": 2.068119096456236,
+          "hud": "2.07",
+          "world_ground_vector": [
+            -0.18710332670326493,
+            -2.0596380609863303
+          ]
+        },
+        "reel_zero_based_frame_25": {
+          "time": 0.833333333333333,
+          "original_native_sample_pair": [
+            25,
+            26
+          ],
+          "interval": [
+            0.8333333134651184,
+            0.8666666746139526
+          ],
+          "mps": 1.8720720479249038,
+          "hud": "1.87",
+          "world_ground_vector": [
+            -0.1706242893243974,
+            -1.864280318115891
+          ]
+        }
+      }
+    }
+  ]
+}
