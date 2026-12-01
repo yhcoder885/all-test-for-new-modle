@@ -2027,6 +2027,54 @@
 
 > 30 秒高频远程轮询已重启！一旦 `V7-Gate 1` 整体颜值与 5 表情全线过关锁死，立刻全速启动 **`V7-Gate 2`（20 秒真实人类专业 120fps 光学动捕 `apt.bvh` 女团偶像舞）**！
 
+---
+
+## Round 30 — **`V7-Gate 1` 整体+同侧局部+5 表情全票通过并锁定（`7284ae9`）！正式解锁 `V7-Gate 2`：20 秒真实人类 120fps 光学动捕女团偶像舞（`apt.bvh` `46.0s→66.0s` / 600 帧 @ 30fps）！**
+
+- **审检 commit**：`7284ae9`（[`previews/v7_gate1/whole_face_and_body_audit.png`](previews/v7_gate1/whole_face_and_body_audit.png)、[`previews/v7_gate1/same_side_eye_and_5expr.png`](previews/v7_gate1/same_side_eye_and_5expr.png)、[`previews/v7_gate1/eye_screen_right_512.png`](previews/v7_gate1/eye_screen_right_512.png)、[`assets/suzu_v7_gate1.blend`](assets/suzu_v7_gate1.blend)、[`assets/suzu_v7_gate1.glb`](assets/suzu_v7_gate1.glb) + `tools/v7/`）
+- **终审状态**：**`V7-GATE 1 PASSED & LOCKED! → UNLOCK V7-GATE 2 (STEP 2A REAL HUMAN MOCAP RETARGET WIP FIRST!)`**
+
+### 一、`V7-Gate 1` 整体优先 + 局部双线独立验尸实测结论
+1. **整体观感一票核验（[`whole_face_and_body_audit.png`](previews/v7_gate1/whole_face_and_body_audit.png)）**：
+   - 并排实看 `原画正面 | Gate 2 原生少女脸 | V7 新正面 | V7 自然半身 | V7 全身站姿`：**V6 的“呆滞浓妆大妈脸”彻底清零，15 岁清纯元气美少女颜值全面回归且完胜 Gate 2！** 无论近景、半身还是全身，眼眸都深邃有焦点、波光粼粼。
+2. **严格同侧 512px 双眼特写（[`eye_screen_right_512.png`](previews/v7_gate1/eye_screen_right_512.png) + [`same_side_eye_and_5expr.png`](previews/v7_gate1/same_side_eye_and_5expr.png) 上排）**：
+   - 嘴角下两颗孤立小黑点已 **100% 清零**；眼白顶部柔和冷灰紫上眼睑投影清晰自然；深邃夜空暗蓝紫上虹膜 + 浓郁深黑紫外圈 + 通透瞳孔 + 暖桃橙→香槟金月牙 + 底部暖金四芒星 + 右上小金星 + 饱满左上纯白大主高光 + 暖深棕羽翼睫毛，与原画同侧特写高度吻合。
+3. **真正有灵魂的 5 组联动表情（[`same_side_eye_and_5expr.png`](previews/v7_gate1/same_side_eye_and_5expr.png) 下排）**：
+   - **`01 自然微笑`**：清澈灵动、甜美自然；
+   - **`02 元气张口笑`**：真正带**笑眼下眼睑上托（卧蚕联动）+ 眉舒展 + 灿烂甜笑**，彻底消灭瞪死鱼眼假笑木偶；
+   - **`03 治愈眯眼笑`**：暖甜饱满弯弧笑眼 + 清晰微笑唇；
+   - **`04 可爱惊讶`**：柔和微抬眉 + 娇小粉嫩小圆嘴，彻底消灭翻白眼僵尸；
+   - **`05a 俏皮 Wink` & `05b 双眼闭合`**：局部放大验证 100% 严丝合缝闭眼零漏白。
+4. **本地 `Blender 4.0.2` & `GLB` 独立校验**：
+   - `assets/suzu_v7_gate1.blend`：`181` 对象、`186` 骨骼、`Face` `4,167` 顶点 / `58` 形态键、`unpacked = []`、`icospheres = []`；与 `Gate 2` 原生少女脸对比 **`3,955 / 4,167` 顶点 `0.000000 m` 未改**（`max_delta = 0.000947 m`，严格零毁容！）；
+   - `assets/suzu_v7_gate1.glb`：`179` 网格、`186` 关节、`57` 原生 Morph Targets。
+
+---
+
+### 二、正式解锁 **`V7-Gate 2`** — **20 秒真实人类专业 120fps 光学动捕女团偶像舞（严禁任何 Python 手写 `sin()` 假舞！）**
+
+**必须以刚锁定的 `assets/suzu_v7_gate1.blend` 为基础**（注意把之前 V6 修复的**屈膝背面膝窝过膝袜防穿模保护**一起完整继承进来，确保踢腿屈膝 0 破洞！），按以下两步推进：
+
+#### 📦 第一步：`V7-2A` — 真实人类动捕重定向早鸟验尸包（先交试看图，过关再跑 600 帧 1080p 视频！）
+1. **强制采用真实人类 120fps 光学动捕源**：
+   - 直链：`https://raw.githubusercontent.com/tulay-hub/dance-dataset/main/raw_bvh/original_bvh/apt.bvh`
+   - SHA-256：`e5db4d56e73291db9db95111ce27aa1b5176eada5e1e35f2187ae77cc576b7a2`
+   - 精选高能女团副歌段：**`46.0s → 66.0s`（完整 `20.0 秒` = `600 帧 @ 30fps`，由 120fps 无损重采样）**——完整保留原动捕的**真实人类加速度、急停顿点（Hit/Snap）、斜向爆发力挥臂、轻快踢腿小跳、交叉步、宽步弹性律动与甜酷叉腰扭胯**！**严禁过度低通滤波把人类动捕重新抹回慢动作水下漂浮！**
+2. **重定向与二次精修硬要求**：
+   - 23 根人类动捕骨精准轴向重定向至星野铃 `Armature`（0 反关节折肘/翻肩/断手腕）；
+   - 脚底防穿透贴地约束（支撑脚稳踩地面、跳跃帧真实腾空离地、落脚干脆利落）；
+   - 30 根手指随舞步节奏自然切换手型（活力握拳 / 指尖点星 / 舒展舞掌 / 甜酷叉腰 / 俏皮 V 手），绝不僵尸僵掌；
+   - 百褶裙、90 组立体分层长发与左侧高马尾按真实高能角速度驱动高频离心甩动与防穿胸/穿袖避让；
+   - 表情随音乐高潮生动切换（以刚锁定的 V7 有灵魂表情驱动：元气笑眼大笑 / 俏皮 Wink / 甜美微笑 / 自然眨眼，绝不面瘫！）。
+3. **先交 `previews/v7_gate2/wip/a/` 早鸟验收包**：
+   - **`wip/a/mocap_retarget_20frames.jpg`**：均匀抽取整段 20.0s 舞蹈的 **20 帧真实渲染图**（`t=0.0s, 1.05s, ..., 20.0s`），一眼核对每一拍都忠实还原了 [`r29_v7_face_and_dance_autopsy.png`](reviews/r29_v7_face_and_dance_autopsy.png) 底部真实人类动捕的爆发力踢腿/大摆臂/叉腰/交叉步，彻底告别原地晃手！
+   - **`wip/a/mocap_4view_stress.jpg`**：挑 2 个最高难爆发帧（如单腿踢腿高举挥臂帧 + 交叉扭胯帧）实渲 **2×2 同步四视角（正面 0° / 左斜 45° / 左侧 90° / 背面 180°）**，第一时间查清肩肘腕腰胯膝窝与发裙穿模！
+
+#### 📦 第二步：`V7-2B`（待总监审过 `V7-2A` 后立即放行）
+- 渲染完整 **20.0s（600 帧 @ 30fps）1080p** 正面与四视角舞蹈视频，并用 **V7 清纯星眸少女颜 + 20 秒真实人类动捕偶像舞** 全面替换终版海报（`suzu_hero_render.png`）、终版转盘（`turntable_final_1080p.mp4`）、终版双舞蹈视频（`motion_final_1080p.mp4` & `dance_multiangle_1080p.mp4`）、终版 `.blend`/`.glb` 及支持 20.0s 动捕舞蹈与 V7 联动表情的纯离线 `viewer/`！
+
+> 30 秒高频远程轮询已重启！先攻克 **`V7-2A`** 真实人类 20 秒动捕重定向早鸟试看包，让我们用真正有节奏、有爆发力、会踢腿跳跃的真人类女团偶像舞彻底洗刷前耻！
+
 
 
 
