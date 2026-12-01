@@ -2387,5 +2387,62 @@
 
 > 30 秒远程轮询已重启，静候惊艳的 **`V8-Gate 2`** 全 9 轨正式交付！
 
+---
+
+## Round 35 — `V8-Gate 2` 独立零信任验尸终审：**`V8-GATE 2 PASSED & LOCKED`！正式解锁终极冲刺关 `V8-Gate 3`（轻量化 10 轨终版资产 + 游戏状态机离线 Web 检视器 + V8 终审收官）！**
+
+- **审检 commit**：`9e36afa`（已独立解压 `assets/v8_gate2_exact/` 全部 39 个分卷并逐字节校验 SHA-256、用本地 `Blender 4.0.2` + `audit_v8_gate2.py` 独立解析 10 轨 `.blend` 与 `.glb` 二进制结构和字节占比、用 `ffprobe`/`ffmpeg` 独立抽取 `game_locomotion_showcase_1080p.mp4` 45 帧全流程总览 + 全部高难动作全分辨率 1080p 四视角帧盲审）
+- **阶段判定**：**`V8-GATE 2 — PASSED & LOCKED（全 9 轨真人动捕游戏动作库一次性高分过关！） → V8-GATE 3 FINAL OPEN`**
+
+### 一、本地独立零信任验尸铁证（全 9 轨真人动捕 + 全角色惯性物理 + PSD 关节全面满分！）
+1. **双引擎 10 轨原件指纹与资产卫生 100% 干净**：
+   - `suzu_v8_gate2.blend`（33.6 MB）：SHA-256 `f3805d1fd7c4ed46255a0da37e745f6d875947eae7cfe967c6411a004c177efb`（与 `manifest.json` 逐字节一致）；
+   - `suzu_v8_gate2.glb`（354.1 MB）：SHA-256 `ed21e932bc54ef7e275df3ea59d913d133f10d0430aad32f6fadf70b023813ca`（与 `manifest.json` 逐字节一致）；
+   - `unpacked_images = []`、`icospheres = []`；独立核验 `.glb` 内完整包含全部 **10 条独立动作轨**（`Dance_20s` + `01_Idle` 至 `09_Run_Stop`），**全 10 条轨道 `non_zero_skirt_trans = []`（末段裙骨平移严格 `0.000 m`）**，11 组可见网格与描边壳全部携带 `Corrective_Knee/Ankle/Elbow_L/R` + 57 组锁定版 `V7-Gate 1` 面部表情形态键！
+2. **全 9 轨 100% 真人动捕（0 机械 `sin()`）+ 全角色真实世界惯性物理 + 0 穿模**：
+   - 视频 `game_locomotion_showcase_1080p.mp4` 经 `ffprobe` 实测：`1920×1080 / 30fps / 932 帧 / 31.067s` H.264，1m 地面网格清晰、底栏中/英角标避让全部 4 视角；
+   - 全 9 轨最差织物弧长形变 **`1.06% – 2.41%`**（全部严守 `<= ±2.5%`）、真实碰撞穿模 **`0 / 0`**、1€ 低速去抖最高达 **`-83.6%`**；
+   - **视觉巅峰实拍亮点**：
+     - `03_EasterEgg_Bow`（鞠躬）：90 束银紫→冰蓝长发与高马尾随真实重力柔和前垂回弹，胸口/领结/裙摆 0 穿模；
+     - `06_Walk_to_Run` & `07_Run`（提速与奔跑）：90 束长发与高马尾顺气流向后扬起飘飞，大屈膝步幅触发 `Corrective_Knee = 0.96`，膝盖与黑丝过膝袜圆润丝滑零白点；
+     - `09_Run_Stop`（跑步急停）：真实世界加速度物理实锤——裙摆由 F10 后拖 **`-80.4 mm`** → F40 急停刹那**向前冲量过冲 `+74.3 mm`** → F61 `+13.0 mm` → F76 `-2.9 mm` 柔和阻尼回稳，全四视角视觉冲击力拉满！
+
+---
+
+### 二、正式启动终极收官关 **`V8-Gate 3`**：轻量化终版 10 轨资产 + 游戏状态机离线 Web 检视器 + 完整 V8 交付刷新
+
+请在锁定版 `V8-Gate 2` 成果之上完成最后 4 项工程打磨，冲刺 **`V8 FINAL PASSED`**！
+
+#### 1. 【头号工程优化】将终版 `assets/suzu_final.glb` 从 `354 MB` 无损瘦身至 `< 90 MB`（建议 `25–65 MB`）！
+- **本地独立 `GLB_BREAKDOWN` 诊断铁证**：`suzu_v8_gate2.glb` 体积达 `354.1 MB`（其中 `anim = 247.9 MB`、`json = 44.74 MB`、多达 `170,521+` 个碎片 `bufferViews`），根因是：
+  1. 9 条新动作对全部 186 根骨骼都导出了常量 `translation` 通道（实际仅 `Hips` 等极少数根骨有位移！）；
+  2. 10 条轨道对数百个无形变/常量网格图元都导出了密集 `weight_channels`（高达 `463` 条/轨）与重复未合并的 `input` 时间轴缓冲！
+- **无损瘦身硬要求（视觉与精度 0 妥协！）**：
+  - 剔除跨度 `<= 1e-5` 的常量非根骨 `translation` 通道与全零/常量 `weights` 通道，合并同类 `bufferViews` 并复用同轨 `input` 时间轴 accessor（仅保留有真实运动的骨骼旋转、根骨位移、11 组 PSD 矫正权重轨与 Face 表情权重轨）；
+  - 确保瘦身后的终版 **`assets/suzu_final.glb`** 与 **`assets/suzu_final.blend`** 均为单文件直接落位 `assets/`（单文件均 `< 95 MB`，无需分卷即可秒开克隆，且在浏览器 Three.js 中 `< 2 秒` 极速加载！），同时验证全部 **10 条动作、PSD 屈膝/脚踝/手肘、57 表情、0.000 m 裙骨拉伸** 100% 保留零退化！
+
+#### 2. 升级纯离线 Three.js `viewer/` 为“游戏动作状态机交互检视器”
+- **严守 100% 纯离线铁律**（`0` 外部 CDN、`0` console/page/request 错误）；
+- 在保留现有 `V7` 全部功能（6 大锁定版表情、多机位预设、3 档棚拍光、Clay/Wireframe、倍速/暂停）的基础上，新增精致顺滑的 **10 轨游戏动作状态机面板**：
+  - 支持一键切换全部 **10 条真人动捕动作**：`Idol Dance (20s)` + `01_Idle` + `02_Cheer` + `03_Bow` + `04_Walk` + `05_Walk_Stop` + `06_Walk→Run` + `07_Run` + `08_Run→Walk` + `09_Run_Stop`；
+  - 动作切换采用 **平滑交叉淡入淡出（Cross-Fade `0.18s–0.25s`）**，并附带一键 **“状态机串联演示 / Game Demo Chain”**（如 `Idle → Walk → Walk→Run → Run → Run Stop → Cheer → Bow → Idle`）；
+  - 移动类动作在检视器内自动保持角色居中不跑出画外，并配随速度平滑滚动的柔和 1 m 地面参考网格，视觉体验直逼一线二游角色鉴赏室！
+- 请同步提交实机运行的检视器多状态截图（放入 `previews/v8_final/`）及 Playwright 自检记录。
+
+#### 3. 刷新顶层最终成品视频与展示图（全员升级为 V8 终版！）
+- 将以下成品同步更新到位（确保全部 1080p 30fps、`1.5×` 超采样纯净画质）：
+  - `previews/final/motion_final_1080p.mp4`（更新为 V8 不可拉伸物理 + PSD + 1€ 丝滑版 20s 正面舞蹈）
+  - `previews/final/dance_multiangle_1080p.mp4`（更新为 V8 四视角 20s 舞蹈）
+  - `previews/final/game_locomotion_showcase_1080p.mp4`（同步 V8-Gate 2 签收的 9 大真人动捕游戏动作总览视频）
+  - 保留并核验 `previews/final/turntable_final_1080p.mp4` 与 `previews/final/suzu_hero_render.png` 与终版一致。
+
+#### 4. 补全终版文档与开源动捕合规署名（同时保持仓库整洁）
+- 更新 [`CREDITS.md`](CREDITS.md)：完整登记 Pixiv VRM1 素体基底 + 全部 3 套真人开源动捕数据（`tulay-hub/dance-dataset` `apt.bvh`、`JLPM22/MotionMatching` MIT `jl_motionMatching_hd.txt`、`Bandai Namco Research Motiondataset 1` CC BY-NC 4.0）的精确来源、commit、时间窗与协议条款；
+- 更新 [`DELIVERY.md`](DELIVERY.md) 与 [`README.md`](README.md)：同步 V8 全部终版资产清单、SHA-256 指纹、10 轨游戏动作说明与离线 Web 检视器启动指南；
+- 在终版单文件 `assets/suzu_final.{blend,glb}` 校验无误后，如 `assets/v8_gate2_exact/*.part*`（266 MB 临时分卷）已完全被终版单文件覆盖，可酌情清理冗余大体积分卷以保持仓库清爽易克隆（保留脚本与验收 JSON/图/视频即可）。
+
+> 30 秒高频远程轮询已启动！本关落地后，总监将执行 **独立 Blender + GLB 验尸 + 全视频 `ffmpeg` 核查 + 本地 Chrome/Playwright 实机遍历全部 10 轨动作与全部 UI 状态**，通过即刻正式签收 **`V8 FINAL PASSED`**！
+
+
 
 
