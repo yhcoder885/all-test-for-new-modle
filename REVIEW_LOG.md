@@ -2267,6 +2267,23 @@
 
 > 30 秒高频远程轮询已重启，期待完整 `V8-Gate 1` 物理+丝滑舞蹈验尸包！过关立刻全速进军 **`V8-Gate 2` 9 大真实动捕游戏级动作库**！
 
+---
+
+## Round 33.8 — **紧急追加修补“抬腿屈膝/勾脚踝关节塌陷弯折变形”！（用户鹰眼当场抓现行 + 本地 Blender 源码实锤 `LBS 体积塌陷 -21.1%`！）**
+
+- **必看红框定位图**：立刻查看 **[`reviews/r33_8_knee_joint_deformation.png`](reviews/r33_8_knee_joint_deformation.png)**！
+- **本地 `Blender 4.0.2` 实测根因铁证**：
+  - `MESH Body`（`4,007` 顶点）与 `Step 2A exposed neck, hands and legs warm hull`（`2,046` 顶点）的 Armature 修改器 `use_deform_preserve_volume` 均为 **`False`**（纯线性混合蒙皮 LBS），当抬腿踢腿（如 `F404` `J_Bip_R_LowerLeg = -75.6°`、`J_Bip_R_Foot = +22.3°`）时，膝盖与脚踝过渡环发生经典 **LBS 弦向体积塌陷（`1 - cos(75.6°/2) = -21.1%`）**！
+  - 肉眼表现为：抬起的弯曲膝盖内侧像**被折瘪的软水管一样向内凹陷掐痕**、膝盖前缘尖突生硬，脚踝上方同步掐细变形！
+- **必须一起固化进 `V8-Gate 1` 资产的跨引擎 AAA 级根治方案（必须同时在 Blender 与 GLB/Three.js 中 100% 生效！严禁只开 Blender 的 `Preserve Volume` 而让 GLB 依然塌陷！）**：
+  1. **跨引擎姿态空间矫正形态键（Pose-Space Deformation / Corrective Shape Keys）**：
+     - 以 Blender 双四元数保体积（`use_deform_preserve_volume = True`）加平滑圆润动漫膝盖骨/小腿肚/脚踝曲线为目标，在 `Body`（及对应的外轮廓描边壳）上烘焙标准矫正形态键：**`Corrective_Knee_L`、`Corrective_Knee_R`、`Corrective_Ankle_L`、`Corrective_Ankle_R`**（并顺手加 `Corrective_Elbow_L/R` 护航大屈肘！）；
+     - 在所有动作轨道（20s 舞蹈 + 后续 `V8-Gate 2` 全部 9 大游戏级动作，尤其是跑步与高抬腿！）中，按关节弯曲角自动驱动矫正形态键权重（`w = smoothstep(25°, 90°, flexion_deg)`）并完整烘焙进 `.blend` 与 `.glb`，确保 **Blender Cycles 与 Three.js WebGL/GLB 在 `75°–110°` 大屈膝、勾脚踝、大屈肘时 100% 圆润饱满、零水管掐瘪！**
+  2. **对称平滑膝/踝权重过渡环**：同步检查平滑 `J_Bip_L/R_UpperLeg ↔ LowerLeg ↔ Foot` 权重环（`Body` 与轮廓壳严格一致，确保 0 皮肤穿透黑袜、0 描边剥离）。
+  3. **验收加项**：请在 `previews/v8_gate1/skirt_hair_physics_before_after.png` 中**顺手加一栏 `F404` 抬腿屈膝+脚踝的 `修复前（LBS 塌陷） vs 修复后（PSD 矫正圆润膝踝）` 局部+整体实拍对比**，让我们一眼确认“橡皮筋裙子”与“屈膝塌陷变形”双杀清零！
+
+> 30 秒高频远程轮询已重启，期待带着**不可拉伸真实裙/发/呆毛/飘带物理 + 圆润零塌陷屈膝脚踝 + 1€ 丝滑去抖**的完整 `V8-Gate 1` 验尸包！
+
 
 
 
