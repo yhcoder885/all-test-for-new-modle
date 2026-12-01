@@ -1,0 +1,26 @@
+name: Assemble Suzu V8 final assets
+on:
+  push:
+    branches: [feat/anime-girl-3d]
+    paths: [tools/v8/finalize/transfer/manifest.json]
+permissions:
+  contents: write
+jobs:
+  assemble:
+    if: github.repository == 'yiggeror/all-test-for-new-modle'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+      - name: Assemble and verify both reviewed direct files
+        run: |
+          python3 tools/v8/finalize/assemble.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/suzu_final.blend assets/suzu_final.glb
+          git rm -r -- tools/v8/finalize/transfer
+          git commit -m 'release(suzu): install exact V8 final single-file models'
+          git push origin HEAD:refs/heads/feat/anime-girl-3d

@@ -1,0 +1,40 @@
+{
+  "kind": "Signed Gate2 07-only diagnostic with identical signedVelocity engine and actual cloth/face; not complete final viewer",
+  "assetSHA": "be12a2a99a93076debd2ec6fc2336de7033dce40bf080ce04167f4411c4e22d0",
+  "run": {
+    "t": 0.44,
+    "speedMps": 1.719774669421165,
+    "hud": "1.72",
+    "grid": {
+      "translation": [
+        0.06627080048497634,
+        -0.8110801910361503
+      ],
+      "speed": 0,
+      "majorMeters": 1
+    },
+    "sourceVector": [
+      0.2129074473921993,
+      -1.706544852158189
+    ]
+  },
+  "run2": {
+    "t": 0.44,
+    "speedMps": 1.719774669421165,
+    "hud": "1.72",
+    "grid": {
+      "translation": [
+        0.06627080048497634,
+        -0.8110801910361503
+      ],
+      "speed": 0,
+      "majorMeters": 1
+    },
+    "sourceVector": [
+      0.2129074473921993,
+      -1.706544852158189
+    ]
+  },
+  "errors": [],
+  "realGLBSlope": true
+}

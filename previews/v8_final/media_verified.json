@@ -1,0 +1,365 @@
+{
+  "scope": "Round 35 final media; unchanged reviewer-approved dance and nine-action video sources, new photographic V8 portrait and 360° orbit only",
+  "review_open": "71f89099ba11be700e47e75711f67ce840a56814",
+  "signoff_sets": {
+    "dance_native": "844a9cbac84885b3ba8912a7017001432d9c735378c5818d64281d0c43955f40",
+    "source_window_seconds": [
+      46,
+      66
+    ],
+    "dance_gate1_ssaa_receipt_sha256": "51edb28519a321b9a01ae4f1bf7976832ba04fa7a3ebfd1be20eaad0094e7674",
+    "four_view_from_same_600_original_rasters_transport": {
+      "file": "dance_v8_multiangle_1080p.mp4",
+      "bytes": 11703734,
+      "sha256": "8d74630d526d996ddeb57b2c074ee0ee04184969a57413aed1c670c8cde73923",
+      "top_level_atoms": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "duration_seconds": 20.0,
+      "continuous_exact_pts_at_fps": 30,
+      "number_of_presented_images": 600,
+      "codec_name": "h264",
+      "codec_type": "video",
+      "profile": "High",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "avg_frame_rate": "30/1",
+      "r_frame_rate": "30/1",
+      "color_space": "bt709",
+      "color_range": "tv",
+      "color_primaries": "bt709",
+      "color_transfer": "bt709",
+      "time_base": "1/30000",
+      "start_pts": 0,
+      "duration_ts": 600000,
+      "original_master_file_sha256": "d43849f67411a8743c1b2f6c96359a5abc50296cbc6173a343f7e4479cfc56ab",
+      "ssim_all_vs_master": 0.998061,
+      "encoded_from_same_verified_600_original_spatial_sampled_rasters": true,
+      "recompression_from_master_mp4": false
+    },
+    "locomotion": {
+      "actual_capture": "Real 1.5× spatial raster at 2880×1620, downsampled to 1920×1080. Four synchronized physical cameras. Meter-grid and smooth camera tracking for locomotion.",
+      "true_frame_clock": "466/15",
+      "frame_count": 932,
+      "fps": 30,
+      "hero_sheet_sha256": "aaa6092161b0b7e1e46dcbb0f01e6aefb03a17f76caf63da489105159025beb1",
+      "full_master_sha256": "1272825e531ff197450a60134c7ebe28c10a2e2c7ce3ceecbba719a03f868715",
+      "reel_yuv_proof_sha256": "51f7606ec1a690f1367b86c63cf1cbc14ce780739050fee947a558240e7b3648",
+      "repo_transport": {
+        "frame_count": 932,
+        "fps": 30,
+        "same_order_and_clock": true,
+        "canonical_master_sha256": "1272825e531ff197450a60134c7ebe28c10a2e2c7ce3ceecbba719a03f868715",
+        "repo_transport_sha256": "76480e6c611ffcd4aca15047f30b046fa523c7a3908767595b2fd088f7777363",
+        "repo_transport_bytes": 9709026,
+        "copied_exactly": false,
+        "transport_crf": 19,
+        "ssim_min": 0.995639,
+        "ssim_mean": 0.9979413068669527
+      }
+    }
+  },
+  "reused_decoded_QA": {
+    "scope": "R35 approved picture reuse, byte identical without re-encode",
+    "review_commit": "71f89099ba11be700e47e75711f67ce840a56814",
+    "actual": {
+      "motion_final_1080p.mp4": {
+        "bytes": 8907917,
+        "file_sha256": "3cf9f0143ca512ca079e2d007cf1975996c42b4af8ab42fe209609013261b7ef",
+        "git_blob": "f6017b7d531e8909e2886cb5d362a99fae63b0d5",
+        "width": 1920,
+        "height": 1080,
+        "frames": 600,
+        "fps": 30,
+        "exact_duration_s": "20",
+        "time_base": "1/30000",
+        "last_pts_s": "599/30",
+        "all_pts_exact": true,
+        "codec": "H264 High yuv420p",
+        "color": "BT.709 limited, primaries+matrix+transfer",
+        "faststart_boxes": [
+          "ftyp",
+          "moov",
+          "free",
+          "mdat"
+        ],
+        "audio_tracks": 0,
+        "strict_decoded_yuv_count": 600,
+        "unique_decoded_full_YUV_frames": 600,
+        "ordered_decoded_YUV_sha256_aggregate": "d03b77964043eb27f21457f922bbf1e99c3b475bfdff93605858a5dcbe9b69ae",
+        "adjacent_Y_MAD_8bit": {
+          "min": 0.42322193287037035,
+          "median": 2.050380015432099,
+          "p95": 3.258521267361111,
+          "max": 4.267491801697531
+        },
+        "minimum_motion_transition_zero_based": [
+          497,
+          498
+        ],
+        "last_to_first_Y_MAD_8bit": 7.118163580246914
+      },
+      "dance_multiangle_1080p.mp4": {
+        "bytes": 11703734,
+        "file_sha256": "8d74630d526d996ddeb57b2c074ee0ee04184969a57413aed1c670c8cde73923",
+        "git_blob": "9a9b5ba67d102208ccbb1275b4cb46541a645b96",
+        "width": 1920,
+        "height": 1080,
+        "frames": 600,
+        "fps": 30,
+        "exact_duration_s": "20",
+        "time_base": "1/30000",
+        "last_pts_s": "599/30",
+        "all_pts_exact": true,
+        "codec": "H264 High yuv420p",
+        "color": "BT.709 limited, primaries+matrix+transfer",
+        "faststart_boxes": [
+          "ftyp",
+          "moov",
+          "free",
+          "mdat"
+        ],
+        "audio_tracks": 0,
+        "strict_decoded_yuv_count": 600,
+        "unique_decoded_full_YUV_frames": 600,
+        "ordered_decoded_YUV_sha256_aggregate": "57f0ebdbab8b7def416aa456b0fdb4392166d4608e5ab63ffaaab1f9c8fe0331",
+        "adjacent_Y_MAD_8bit": {
+          "min": 0.4525684799382716,
+          "median": 1.8060450424382717,
+          "p95": 2.5561657986111115,
+          "max": 2.9942631172839507
+        },
+        "minimum_motion_transition_zero_based": [
+          497,
+          498
+        ],
+        "last_to_first_Y_MAD_8bit": 6.419178722993827
+      },
+      "game_locomotion_showcase_1080p.mp4": {
+        "bytes": 9709026,
+        "file_sha256": "76480e6c611ffcd4aca15047f30b046fa523c7a3908767595b2fd088f7777363",
+        "git_blob": "4e292886dede493024c6c2f3189108bc6e038643",
+        "width": 1920,
+        "height": 1080,
+        "frames": 932,
+        "fps": 30,
+        "exact_duration_s": "466/15",
+        "time_base": "1/30000",
+        "last_pts_s": "931/30",
+        "all_pts_exact": true,
+        "codec": "H264 High yuv420p",
+        "color": "BT.709 limited, primaries+matrix+transfer",
+        "faststart_boxes": [
+          "ftyp",
+          "moov",
+          "free",
+          "mdat"
+        ],
+        "audio_tracks": 0,
+        "strict_decoded_yuv_count": 932,
+        "unique_decoded_full_YUV_frames": 932,
+        "ordered_decoded_YUV_sha256_aggregate": "3cff5582cfd73038de37a2b4c83a47e7fa48e66b99f9693b630cc4be917731ac",
+        "adjacent_Y_MAD_8bit": {
+          "min": 0.01197096836419753,
+          "median": 0.5308617862654321,
+          "p95": 2.2993699363425923,
+          "max": 6.272617669753086
+        },
+        "minimum_motion_transition_zero_based": [
+          96,
+          97
+        ],
+        "last_to_first_Y_MAD_8bit": 3.368212287808642
+      }
+    },
+    "dance_synchronization": {
+      "same_phase_front_vs_grid_front": {
+        "min": 0.6037229938271605,
+        "median": 0.648431712962963,
+        "p95": 0.6709793595679012,
+        "max": 0.6876832561728395
+      },
+      "preceding_phase_negative_control": {
+        "min": 0.853852237654321,
+        "median": 2.4195698302469135,
+        "p95": 3.624447723765432,
+        "max": 4.631130401234568
+      },
+      "same_correct_phase_closer_in_599_of_599": true,
+      "independent_quadrants_front_comparison_Y_MAD": {
+        "left45": {
+          "min": 3.9054243827160495,
+          "median": 6.0778616898148154,
+          "p95": 8.756264564043208,
+          "max": 11.599336419753087
+        },
+        "left90": {
+          "min": 5.125254629629629,
+          "median": 7.36494888117284,
+          "p95": 11.459591435185185,
+          "max": 12.7608487654321
+        },
+        "back": {
+          "min": 3.656815200617284,
+          "median": 8.480707947530863,
+          "p95": 12.520766107253086,
+          "max": 13.543269675925925
+        }
+      },
+      "individual_quadrant_motion_Y_MAD": {
+        "front": {
+          "min": 0.35193287037037035,
+          "median": 1.964957561728395,
+          "p95": 3.1734789737654325,
+          "max": 4.171674382716049
+        },
+        "left45": {
+          "min": 0.430102237654321,
+          "median": 1.7374845679012345,
+          "p95": 2.658388310185186,
+          "max": 3.653846450617284
+        },
+        "left90": {
+          "min": 0.40512538580246915,
+          "median": 1.277577160493827,
+          "p95": 2.368659336419753,
+          "max": 4.260644290123457
+        },
+        "back": {
+          "min": 0.43618055555555557,
+          "median": 1.8872665895061729,
+          "p95": 3.0649066358024695,
+          "max": 3.916815200617284
+        }
+      }
+    }
+  },
+  "optical_capture": {
+    "range_360_proof": {
+      "true_whole_character_projection_checked_poses": 360,
+      "min_vertical_margin_fraction": 0.08114016803130371,
+      "largest_vertical_content_fraction": 0.8334381376867617
+    },
+    "source_asset_sha256": "3e2cbd9bee24a3e26ae1e690bdbf23c9985477058eadb242eb80b648d8a10ebb",
+    "source_pose": "01_Idle F47 (1-based), exact evaluated pose, no figure masking, no exposure/color editing or replacement pixels",
+    "native_binding": {
+      "blender": "4.3.2",
+      "standalone_native_sha256": "2c19a20555c7fd6bc008c5aa27eaada7eff38f8a674bba501fa9c3e3a09923e5",
+      "final_native_sha256": "f3805d1fd7c4ed46255a0da37e745f6d875947eae7cfe967c6411a004c177efb",
+      "paired_true_native_frames_1_based": [
+        47,
+        648
+      ],
+      "every_actor_material_slot_visibility_and_polygon_count_match": true,
+      "actor_meshes": 179,
+      "actual_posed_vertices": 117519,
+      "max_actual_world_vertex_delta_m": 1.1936343753404799e-06,
+      "per_mesh_bit_exact_positions": 0,
+      "all_186_bone_matrices_max_abs_delta": 1.7285346984863281e-06,
+      "same_face_shape_values_58_max_abs_delta": 0.0
+    },
+    "three_version": "180",
+    "browser_version": "158.0.8127.88",
+    "actual_renderer": "fixed Three.js directional-shadow studio; true camera visits every one-degree view; actual framebuffer supersampled spatially and downsampled once",
+    "raster_samples_per_axis": 1.5,
+    "msaa_samples": 0,
+    "external_requests": 0,
+    "actual_capture_manifest_sha256": "da9e43c6dc3f21964e0ab0486bad073b3bec330d6efc8c85a34edbda650a932a",
+    "render_tool_sha256": {
+      "host": "b9400013f664d3d1947fda8431563c3eba0fca0c6ebd7a6a3c80fd96bdaa535e",
+      "scene": "89710e0b3e66552ecf639cf36e2d8aba7db8e1fb4022fc5d96ed83e6272fafc9"
+    }
+  },
+  "hero": {
+    "file": "suzu_hero_render.png",
+    "sha256": "436f427411723a75a780fcedf633414166e4ac2264670bc366e59fa5afef698e",
+    "bytes": 1636868,
+    "true_upper_and_lower_margin_fraction": [
+      0.09223182564572151,
+      0.08585196987535065
+    ],
+    "software_framebuffer_px": [
+      2700,
+      3600
+    ],
+    "output_px": [
+      1800,
+      2400
+    ],
+    "blender_yaw_deg": -8.5,
+    "blender_pitch_deg": 4.7,
+    "projected_true_actor_box_px": [
+      616.0221855152514,
+      221.35638154973162,
+      1221.2052201255265,
+      2193.9552722991584
+    ]
+  },
+  "orbit": {
+    "file": "turntable_final_1080p.mp4",
+    "raw_unique_view_count": 360,
+    "actual_capture_yaw_interval_deg": [
+      0,
+      -359
+    ],
+    "fixed_ssaa_input_px": [
+      2880,
+      1620
+    ],
+    "actual_fixed_actor_pose_all_frames": true,
+    "video": {
+      "bytes": 4067930,
+      "file_sha256": "3358aee1b336530d9348c8b210adfc2bf1383abc5c006c38978634f5090fb75b",
+      "git_blob": "5a3af2485c5104f10d6345e90005c4f5959f6755",
+      "width": 1920,
+      "height": 1080,
+      "frames": 360,
+      "fps": 30,
+      "exact_duration_s": "12",
+      "time_base": "1/30000",
+      "last_pts_s": "359/30",
+      "all_pts_exact": true,
+      "codec": "H264 High yuv420p",
+      "color": "BT.709 limited, primaries+matrix+transfer",
+      "faststart_boxes": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "audio_tracks": 0,
+      "strict_decoded_yuv_count": 360,
+      "unique_decoded_full_YUV_frames": 360,
+      "ordered_decoded_YUV_sha256_aggregate": "169354db36a3caf7a85db0642e4d8cc726dcc58ab5c2776f0191eede7b12ecc3",
+      "adjacent_Y_MAD_8bit": {
+        "min": 0.40959104938271607,
+        "median": 0.4674483989197531,
+        "p95": 0.5115736882716049,
+        "max": 0.5320307677469136
+      },
+      "minimum_motion_transition_zero_based": [
+        90,
+        91
+      ],
+      "last_to_first_Y_MAD_8bit": 0.573656925154321,
+      "seam_to_typical_change_ratio": 1.2272090919126257
+    },
+    "before_metadata_only_color_fix_sha256": "eb2ec0ab19b413f4c7141b37f39bbda4a904eb5fd06b8af9c910e2e7c6523f0d",
+    "same_all_360_decoded_planes_and_timestamps_before_after_color_tag_fix": true,
+    "before_and_after_common_framehash_file_sha256": "dfac51677b24dc700972da4f9ff911954eab49f2cd9b282df530b094e8a9dcf3"
+  },
+  "why_replace_legacy": {
+    "old_source_is_v7_native_sha256": "8f0c53a68204bd4dccf6ebaa56065a9ba9bb51d5a6a4c41fc4a3a010a84b19e3",
+    "legacy_orbit_raster_scale": 1.0,
+    "retained_presentation": [
+      "1800×2400 full figure hero",
+      "12.0s 360° turntable at 1°/frame",
+      "soft lavender studio",
+      "no change to role design"
+    ]
+  }
+}
