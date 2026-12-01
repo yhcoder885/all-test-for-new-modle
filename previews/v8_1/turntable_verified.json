@@ -1,0 +1,51 @@
+{
+  "file": "turntable_final_1080p.mp4",
+  "sha256": "52fab6402efe6f5cc28164eef20e1ec3b607eac289ba6f8332edcc7b2e98680a",
+  "bytes": 3596897,
+  "source_capture_manifest_sha256": "feb37d8ef7f55257210ead147e374341e3de805e48e4d8e85134b1451bb9d089",
+  "source_native_sha256": "7ec0cec1456fcf381cb01664cb7e13b3358e0a83782319bb106c687419e6b01a",
+  "source_frozen_geometry_sha256": "15411981be359458ef3e0f38b68dcd2275b4b8dd2c45bed20052e354b08b9f74",
+  "held_posture": "01_Idle K F053",
+  "real_3d_angle_count": 360,
+  "angle_interval_degrees": [
+    0,
+    -359
+  ],
+  "minimum_character_vertical_margin_fraction": 0.084,
+  "exact_pts_1000_ticks_per_frame": true,
+  "video": {
+    "codec_name": "h264",
+    "profile": "High",
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "time_base": "1/30000",
+    "duration_ts": 360000,
+    "duration": "12.000000",
+    "nb_frames": "360"
+  },
+  "mp4_boxes": [
+    "ftyp",
+    "moov",
+    "free",
+    "mdat"
+  ],
+  "VUI_BT709_only_normalization_all_decoded_frames_and_times_equal": true,
+  "true_unique_decoded_frames": 360,
+  "ordered_frame_hashes_aggregate": "12bf4c665c9bd8e341e67da7117eed7ea5418f066c542a23af15ddcccee49d83",
+  "temporal_interpolation": false,
+  "decoded_luma_MAD": {
+    "min": 0.3661694637345679,
+    "median": 0.45730854552469136,
+    "max": 0.5514945023148148,
+    "seam": 0.5572709297839507,
+    "seam_vs_median": 1.2185884896258998
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "optical_source": {
+    "source_file": "local_v81_K_NATIVE_REPACK.blend",
+    "sha256": "7ec0cec1456fcf381cb01664cb7e13b3358e0a83782319bb106c687419e6b01a",
+    "global_frame": 654,
+    "native_meshes": 179,
+    "native_vertices": 117519
+  },
+  "assembled_source": {
+    "source_file": "suzu_final.blend",
+    "sha256": "3febc7a3ccb87f43b27a8c8db0e09aeb362eb869c1fe769715d7a9f765881c0b",
+    "global_frame": 654,
+    "native_meshes": 179,
+    "native_vertices": 117519
+  },
+  "same_v7_face_lock": {
+    "iris_and_eye_packed_sha256": {
+      "V7_night_iris_RGBA_2K.png": "597141b651adeac0367e0376bbaa08dcd47cb1bccbca06c98881340c8834a4a1",
+      "V7_sclera_top_lid_shadow.png": "b69085e2ee4e743ff9e9701cbe57490aa270fa4e4e32970ce1a8aa05a29a5085",
+      "V7_warm_upper_lash.png": "58172cbf08f2a2d9a92e207a48581e276f31486e7c2caa51a92607bfe7ec40d6",
+      "V7_high_blush_and_rose_lips.png": "7007004290a6fe0af4e126da079bdfa74cf71eeb6f02a388b0f6ce0cd4c7b0fd"
+    },
+    "face_all_native_keys_sha256": "517530e977af3131e70837f8b245a962bd3cb2e13d6de4067710925f997f254c",
+    "native_face_shape_count": 58,
+    "face_vertices": 4167,
+    "character_bones": 186
+  },
+  "face_morph_state_same": true,
+  "all_materials_slots_indices_and_topologies_match": true,
+  "max_world_mesh_vertex_delta_m": 0.0,
+  "world_meshes_bit_exact": 179,
+  "max_bone_matrix_delta": 0.0,
+  "pose": "Signed Idle K F053 physical skirt and hair, exact native context and global F654"
+}
