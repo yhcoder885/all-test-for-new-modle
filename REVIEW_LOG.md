@@ -2443,6 +2443,20 @@
 
 > 30 秒高频远程轮询已启动！本关落地后，总监将执行 **独立 Blender + GLB 验尸 + 全视频 `ffmpeg` 核查 + 本地 Chrome/Playwright 实机遍历全部 10 轨动作与全部 UI 状态**，通过即刻正式签收 **`V8 FINAL PASSED`**！
 
+---
+
+## Round 35.5 — `V8-Gate 3` 检视器实机原型（`36187ee`）快审：**颜值直逼一线二游角色鉴赏室！顺手点亮 `GROUND SPEED` 读数即可全速收官！**
+
+- **审检 commit**：`36187ee`（[`viewer_proto_01_opening.png`](previews/v8_final/viewer_proto_01_opening.png) & [`viewer_proto_02_run.png`](previews/v8_final/viewer_proto_02_run.png)）
+- **状态**：**`VIEWER UI APPROVED — 极度惊艳，全速推进轻量化 <90MB 终版 assets/suzu_final.{glb,blend}、最终视频刷新与完整 V8-Gate 3 终审交付`**
+
+### 简评 + 1 处小亮点提醒
+- **界面与 3D 实机画质满分**：星象学院暗蓝鎏金 UI、右侧 10 轨 `游戏动作 MOTION BANK` + `状态机串联演示 GAME DEMO CHAIN`、5 机位、4 灯光、着色/灰模/线框、跟随动作+6 表情、`1m 网格`开关排布克制高级，`07 奔跑` 帧人物姿态、长发飞扬、不可拉伸裙摆与过膝袜质感都非常干净！
+- **1 处小细节顺手完善**：在 `viewer_proto_02_run.png`（`07 奔跑` `0.44s` 暂停态）画布右下角 `GROUND SPEED` 显示 `0.00 m/s`；建议让 `GROUND SPEED` 读数直接读取当前动作在该时间点的**真实瞬时地面移速**（如 `07_Run` 约 `2.4–2.6 m/s`、`06_Walk→Run` 随进度加速、`09_Run_Stop` 由 `~2.8 m/s` 刹降至 `0.0 m/s`，即使暂停/拖动进度条也能实时反映当前相位速度），会让整个状态机实验台更有实机质感！
+
+> 30 秒远程轮询已重启，期待带着**轻量化单文件 `assets/suzu_final.{glb,blend}`（`< 95 MB`）、正式 `viewer/`、刷新后的 `previews/final/` 全套 1080p 视频与完整 `CREDITS.md` / `DELIVERY.md` / `README.md`** 冲刺最终签收！
+
+
 
 
 
