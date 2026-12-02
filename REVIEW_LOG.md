@@ -3231,6 +3231,71 @@
 
 > **施工约束（快速精准收口，不推倒重来！）**：以上 4 项均为**保留现成已验证骨架、站/蹲姿态与一体化拓扑前提下的局部精细收口与蕾丝轻量化**。修净后更新 `assets/suzu_v9_gate1.{blend,glb}` 并仅重交受影响的微距特写（`02_shoulder_L/R`、`03_bent_hosiery_L/R`、`05_skirt_gilt_lace_rear45`、`06_collar_front/threequarter/right`）与 `crouch_back`（Native + WebGL），复核全净立刻正式签发 **`V9-Gate 1 FINAL PASSED`** 并全速解锁 **`V9-Gate 2`（统一单风格 17 轨核心游戏动作库 + 蹲走/跳跃 + 舞蹈 74 处脚步卡顿清零）**！30 秒远端轮询已启动。
 
+---
+
+## Round 43 — `V9-Gate 1 FINAL PASSED & LOCKED`（`fea4135` + `f39bca3` 独立验尸全绿）→ 正式解锁 **`V9-Gate 2`（统一单风格 17 轨核心游戏动作库 + 蹲走/跳跃 + 独立舞蹈 74 处脚步卡顿清零！）**
+
+### 一、`V9-Gate 1` 正式签收独立实测记录（全部 4 项 Round 42 微距拦截 100% 闭环）
+已在本地 `Blender 4.0.2` 独立冷开 [`assets/suzu_v9_gate1.blend`](assets/suzu_v9_gate1.blend)（`101,787,884` bytes，SHA-256 `4162108b...` 吻合）与 [`assets/suzu_v9_gate1.glb`](assets/suzu_v9_gate1.glb)（**`34,442,064` bytes / `32.85 MiB`**，SHA-256 `0923027c...` 吻合，factory-startup Blender 零报错冷导入），并逐张复核 `previews/v9_gate1/round42/` 全部 10 张微距与背面实拍：
+1. **领口与翻领 4 处微距瑕疵清零**（`06_collar_front / threequarter / right`）：白立领顶缘悬空细褐线消失、双侧蓝色翻领尖角折叠突起清零、白衬衫金扣饱满外显、西装领肩外角 90° 台阶平滑收顺；
+2. **双上臂中段环形焊接台阶清零**（`02_shoulder_L / R`、`06_collar_right`）：袖管过渡圆润顺滑；
+3. **后裙揉皱整理 + 商业级 GLB 瘦身达标**（`05_skirt_gilt_lace_rear45`、`crouch_back_native/webgl`）：后裙柔顺平滑且双金线连续，蕾丝与底衬从 `128,192` 降至 **`11,264` 三角面**，GLB 从 `90 MB` 降至 **`34.44 MB`**；
+4. **125° 屈膝后窝折角已柔顺且 0 袜面穿肤**（`03_bent_hosiery_L / R`）；
+5. **底层硬锁 100% 保持**：`Face = 4,167` 顶点 / `58` 形态键 / `8` 张脸图原字节不动、`Unpacked images: []`、Frame 25 深蹲 `Hips/Chest/Head dX = 0.0 mm`、`Shoulder dZ = 0.0 mm`、双肘严格正向生理屈曲 `+76.1° / +75.1°`。
+
+**正式签发 `V9-Gate 1 FINAL PASSED & LOCKED`！锁定 [`assets/suzu_v9_gate1.blend`](assets/suzu_v9_gate1.blend) 为 V9 唯一底模（后续严禁改动底模几何、材质与 V7 脸部），立即开启 `V9-Gate 2`！**
+
+---
+
+### 二、正式解锁 **`V9-Gate 2`** — 统一单风格 17 轨核心游戏动作库 + 独立可扩展舞蹈槽位（严守唯一锚点、单风格步态与 0 脚步卡顿！）
+
+全部动作均直接构建于刚锁死的 **`assets/suzu_v9_gate1.blend`** 之上，严格落实用户 6 段录屏暴露的所有问题与游戏资产工程架构：
+
+#### 1. 架构分层与 18 轨完整动作清单
+- **A. 核心可玩游戏动作库（17 轨，供 Gate 3 装入 `assets/suzu_game_core.glb`）**：
+  1. `01_Idle`（`~8–9s` 灵动自然的游戏主角常态待机：轻柔呼吸、重心微晃、偶尔自然轻转头/眨眼微动作，起止闭环锁 `Canonical_Stand`）；
+  2. `02_Walk_Start`（`Canonical_Stand` → 顺滑起步衔接 `03_Walk_Loop`）；
+  3. `03_Walk_Loop`（无缝循环走）；
+  4. `04_Walk_Stop`（行走自然刹停回落 `Canonical_Stand`）；
+  5. `05_Walk_to_Run`（走顺滑加速过渡至跑）；
+  6. `06_Run_Loop`（无缝循环跑）；
+  7. `07_Run_to_Walk`（跑顺滑减速回落至走）；
+  8. `08_Run_Stop`（跑缓冲刹停回落 `Canonical_Stand`）；
+  9. `09_Crouch_Enter`（`Canonical_Stand` → 顺滑压低重心进入 `Canonical_Crouch`）；
+  10. `10_Crouch_Idle`（潜行下蹲常态呼吸 + 警戒微动作循环，起止锁 `Canonical_Crouch`）；
+  11. `11_Crouch_Walk`（**真实潜行下蹲走无缝循环**：重心低位平稳推进、双腿自然交替迈步、裙前片随抬腿自然上滑无橡皮筋拉伸无穿模、紧身安全裤严密包裹零穿帮）；
+  12. `12_Crouch_Exit`（`Canonical_Crouch` → 顺滑起身回落 `Canonical_Stand`）；
+  13. `13_Jump_Start`（`Canonical_Stand` → 蓄力下压 → 蹬地起跳）；
+  14. `14_Jump_Air_Loop`（空中自然平衡滞空循环，长发与裙摆具备合理空气拖曳与重力感）；
+  15. `15_Jump_Land`（前掌着地屈膝缓冲卸力 → 顺滑起身回落 `Canonical_Stand`）；
+  16. `16_Emote_Wave`（从 `Canonical_Stand` 起手优雅元气挥手 → 顺滑回落 `Canonical_Stand`）；
+  17. `17_Emote_Bow`（从 `Canonical_Stand` 优雅鞠躬致意 → 回落 `Canonical_Stand`，**必须彻底根除 V8.1 右手穿插进象牙白衬衫与蝴蝶结的穿模缺陷！**）。
+- **B. 独立展示/彩蛋舞蹈槽位（`18_Dance_20s`，供 Gate 3 装入独立可扩展的 `assets/suzu_showcase_dance.glb`，预留标准插件槽便于用户后续继续新增更多复杂舞蹈）**：
+  - 共享完全一致的骨架与 **`Canonical_Stand` 入场（`0.4–0.5s` 由站姿平滑起舞）与收势（`0.4–0.5s` 优雅收回归位 `Canonical_Stand`）**；
+  - **彻底清零 V8.1 `Dance_20s` 中全部 74 处脚步一卡一卡抽搐毛刺（重点根治 `F119`、`F180` 与 `10–13s` 踢腿换脚段！）**。
+
+#### 2. 四项不可妥协的工程硬红线（总监将用本地 Blender 逐帧脚本实测！）
+1. **唯一锚点边界锁（`≤ 2.0°`）**：
+   - 所有站姿起/止边界（`01_Idle` 起止、`02_Walk_Start` 起、`04_Walk_Stop` 止、`08_Run_Stop` 止、`09_Crouch_Enter` 起、`12_Crouch_Exit` 止、`13_Jump_Start` 起、`15_Jump_Land` 止、`16_Emote_Wave` 起止、`17_Emote_Bow` 起止、`Dance_20s` 起止）相对 Gate 1 `Canonical_Stand`（Frame 1）最大骨骼角差 **`≤ 2.0°`**；
+   - 所有蹲姿边界（`09_Crouch_Enter` 止、`10_Crouch_Idle` 起止、`11_Crouch_Walk` 起止、`12_Crouch_Exit` 起）相对 Gate 1 `Canonical_Crouch`（Frame 25）最大骨骼角差 **`≤ 2.0°`**！
+2. **单一统一主角步态风格（彻底终结“潇洒走 vs 呆板人偶走”割裂！）**：
+   - `02–08` 全套走/跑/启停/切速必须统一采用**同一动捕/生物力学风格**（推荐 MIT 开源 `JLPM22` 同源或同一统一风格；严禁使用 `CC BY-NC-ND` 禁止衍生的 `LAFAN1`！），步频、摆臂幅度、骨盆起伏与灵动气质 100% 统一。
+3. **Foot-Plant Contact IK + 零脚步卡顿毛刺**：
+   - 全部 18 轨（尤其是 `Dance_20s` 与 `Walk/Run/Crouch_Walk`）施加足底贴地接触 IK 与踝/趾零相位滤波：**脚部角速度/加速度突刺毛刺数 `== 0`**、所有支撑帧 **`shoe_sole_min_z ≥ 0.000 m`**（0 穿地、0 滑步、0 抽搐抖脚！）。
+4. **全帧解剖与衣料物理零退化**：
+   - 全 18 轨每一帧严格遵守：**双肘有符号生理前屈 `θ_elbow ≥ +3°`（严禁反关节！）**、抬头自然不呆板低头看鞋、R36 西装下摆 8 骨 `0.00°`、裙骨平移 `0.000 m`、袜面/安全裤/裙摆/发丝/衬衫零穿模！
+
+#### 3. `V9-Gate 2` 必交验收套件（放入 `previews/v9_gate2/`）
+1. **三段 30fps 一镜到底多角度衔接视频（严禁切镜遮盖接缝！）**：
+   - **`locomotion_chain_audit.mp4`**：`Idle → Walk_Start → Walk_Loop → Walk_to_Run → Run_Loop → Run_to_Walk → Run_Stop → Idle`（正面 + 斜45° + 侧面90° 同屏）；
+   - **`crouch_jump_chain_audit.mp4`**：`Stand → Crouch_Enter → Crouch_Idle → Crouch_Walk → Crouch_Exit → Stand → Jump_Start → Jump_Air_Loop → Jump_Land → Stand`（斜45° + 侧面90° + 背面180° 同屏，重点验证蹲走步态、不可拉伸裙随动与跳跃落地缓冲）；
+   - **`emotes_and_dance_audit.mp4`**：`Stand → Emote_Wave → Stand → Emote_Bow（附右胸/手特写验 0 穿衬衫）→ Stand` + **`Dance_20s` 完整 20 秒多角度实拍**（重点验 `Canonical_Stand` 平滑起止与 74 处脚步卡顿 100% 清零！）；
+2. **`gate2_metrics.json`**：全部 18 轨的逐轨量化检测报告（起止锚点骨角差、脚步突刺数、鞋底最低 Z、双肘最小有符号屈曲角、穿模碰撞计数）；
+3. **可冷开复核的 Gate 2 动画源工程或同步阶段核验**（最终完整打包留至 Gate 3，但 Gate 2 须确保总监能以视频逐帧拆解 + 量化数据 + 必要时实模验证全部 18 轨无瑕疵！）。
+
+> **全速开启 `V9-Gate 2`！** 保持清晰研发节奏，30 秒远端轮询持续在线。
+
+
 
 
 
