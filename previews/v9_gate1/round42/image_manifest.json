@@ -1,0 +1,106 @@
+{
+  "native": {
+    "path": "assets/suzu_v9_gate1.blend",
+    "sha256": "4162108b0f1d4f6a775cfeb9cde16bd28cfa3e63c9d2aa2209a075680e2c601c",
+    "bytes": 101787884
+  },
+  "glb": {
+    "path": "assets/suzu_v9_gate1.glb",
+    "sha256": "0923027c1364e8bc50a4241a16155ac3e861a2fccb980dec222772b98ba7f67e",
+    "bytes": 34442064
+  },
+  "images": [
+    {
+      "file": "06_collar_right.png",
+      "sha256": "dd16deec3a27573f992133bb27e5e73e2aa2afbada072e057d820d0376f6e751",
+      "bytes": 858628,
+      "wh": [
+        768,
+        832
+      ]
+    },
+    {
+      "file": "crouch_back_native.png",
+      "sha256": "63a17a1c40eb9cc47a1e5e3b8e6b89bc757eada2a279a9a6a4d26e87a2457e99",
+      "bytes": 502379,
+      "wh": [
+        576,
+        792
+      ]
+    },
+    {
+      "file": "05_skirt_gilt_lace_rear45.png",
+      "sha256": "1421b0acd0b1f1d7ffc291bc6c8a40fc74eac1d4f6ff03f672fa8684ac4cefab",
+      "bytes": 940080,
+      "wh": [
+        960,
+        880
+      ]
+    },
+    {
+      "file": "02_shoulder_L.png",
+      "sha256": "be2f2ca1be6e30ab2dc4d90c2b8667ce88a7fc3d41b6099932501b2663913aed",
+      "bytes": 754306,
+      "wh": [
+        832,
+        736
+      ]
+    },
+    {
+      "file": "02_shoulder_R.png",
+      "sha256": "34c0ef013e542be1e7162cb675f57f86b79f6577b7d04704f89b6f4d5d208ecc",
+      "bytes": 788482,
+      "wh": [
+        832,
+        736
+      ]
+    },
+    {
+      "file": "06_collar_front.png",
+      "sha256": "04ab6749555f25e8733186e95697719ab769e5a680402bc66a9979f6c941bfe3",
+      "bytes": 807246,
+      "wh": [
+        896,
+        672
+      ]
+    },
+    {
+      "file": "06_collar_threequarter.png",
+      "sha256": "695db9f13f28b359708b98127b886b7f95aa5ae73d4443f153429054c53a2c65",
+      "bytes": 787984,
+      "wh": [
+        896,
+        672
+      ]
+    },
+    {
+      "file": "03_bent_hosiery_L.png",
+      "sha256": "e2b27417125c05c81b86839ac6da98722200ab93f71c2d777f8a10c24779edba",
+      "bytes": 594281,
+      "wh": [
+        720,
+        864
+      ]
+    },
+    {
+      "file": "03_bent_hosiery_R.png",
+      "sha256": "ff3b2d711a16b35ff8f4303a834b75d459639247d431cf927a98b4c7651c047b",
+      "bytes": 689772,
+      "wh": [
+        720,
+        864
+      ]
+    },
+    {
+      "file": "crouch_back_webgl.png",
+      "sha256": "82ebc8951b591a5f0c4a97dcc81286ecac21e40c0ef9cff3493e6b89d075adcd",
+      "bytes": 106785,
+      "wh": [
+        576,
+        792
+      ]
+    }
+  ],
+  "technical_check": "independent cold open, same 2 poses and rear camera",
+  "external_signoff": null
+}

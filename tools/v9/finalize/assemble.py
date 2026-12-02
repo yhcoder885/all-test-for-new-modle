@@ -7,11 +7,19 @@ from pathlib import Path
 import re
 import stat
 import struct
+import subprocess
 import sys
 from tempfile import TemporaryDirectory
 
 ASSETS = ("suzu_v9_gate1.blend", "suzu_v9_gate1.glb")
 TRANSFER = Path("tools/v9/finalize/transfer")
+# A deliberate one-revision authorization, never a general overwrite flag.
+D2_REVISION = "D2-97135d50"
+D2_PREDECESSOR = {
+    ASSETS[0]: {"size": 97_990_587, "sha256": "37e149130332fc12ed1cef2b6580d5a84d771004c2b35e8ebd9f640c783f8327"},
+    ASSETS[1]: {"size": 94_125_972, "sha256": "86260857282471d258d5ae497b5629d4514d8ecaf3380b415a5e0296a1f12dd3"},
+}
+
 PART_LIMIT = 16_000_000
 FILE_LIMIT = 104_857_600
 MAX_PARTS = 32  # 6 MB transport chunks need up to 18 parts for one file.
@@ -59,10 +67,14 @@ def read_manifest(transfer):
     if len(raw) > MANIFEST_LIMIT:
         raise ValueError("manifest is too large")
     doc = json.loads(raw, object_pairs_hook=unique_object)
-    if (not isinstance(doc, dict) or set(doc) != {"schema", "assets"}
-            or type(doc["schema"]) is not int or doc["schema"] != 1
-            or not isinstance(doc["assets"], dict) or set(doc["assets"]) != set(ASSETS)):
-        raise ValueError("expected schema 1 and the exact two V9 asset names")
+    if (not isinstance(doc, dict) or type(doc.get("schema")) is not int
+            or not isinstance(doc.get("assets"), dict) or set(doc["assets"]) != set(ASSETS)):
+        raise ValueError("expected the exact two V9 asset names")
+    schema = doc["schema"]
+    if not (schema == 1 and set(doc) == {"schema", "assets"} or
+            schema == 2 and set(doc) == {"schema", "assets", "base_revision"}
+            and doc["base_revision"] == D2_REVISION):
+        raise ValueError("expected the original install or explicitly reviewed D2 replacement")
 
     rows = doc["assets"]
     listed = {"manifest.json"}
@@ -93,7 +105,7 @@ def read_manifest(transfer):
             raise ValueError(f"{name}: part sizes do not add up to file size")
     if {entry.name for entry in transfer.iterdir()} != listed:
         raise ValueError("unexpected transfer entries (manifest and declared parts only)")
-    return rows
+    return schema, rows
 
 
 def stage_one(transfer, staged, row):
@@ -159,17 +171,102 @@ def install_pair(assets, staged, rows):
         raise
 
 
+def measure(stream):
+    total = 0
+    stamp = hashlib.sha256()
+    while block := stream.read(CHUNK_SIZE):
+        total += len(block)
+        if total >= FILE_LIMIT:
+            raise ValueError("the required previous asset exceeds the approved size limit")
+        stamp.update(block)
+    return {"size": total, "sha256": stamp.hexdigest()}
+
+
+def actual_git_head(repo, name):
+    cmd = ["git", "cat-file", "blob", "HEAD:assets/" + name]
+    with subprocess.Popen(cmd, cwd=repo, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL) as p:
+        stats = measure(p.stdout)
+        if p.wait():
+            raise ValueError(name + ": matching Git HEAD asset is missing")
+    return stats
+
+
+def worktree_stamp(path):
+    try:
+        stream = open_file(path)
+    except FileNotFoundError as exc:
+        raise ValueError("the whole existing pair must already be installed") from exc
+    with stream:
+        return measure(stream), os.fstat(stream.fileno())
+
+
+def reviewed_precondition(repo, assets, rows):
+    wanted = {n: {k: rows[n][k] for k in ("sha256", "size")} for n in ASSETS}
+    head = {name: actual_git_head(repo, name) for name in ASSETS}
+    if head not in (D2_PREDECESSOR, wanted):
+        raise ValueError("Git HEAD does not contain the exact reviewed D2 predecessor pair")
+    held = {name: worktree_stamp(assets / name) for name in ASSETS}
+    worktree = {name: held[name][0] for name in ASSETS}
+    if worktree == wanted:
+        return None
+    if worktree != D2_PREDECESSOR or head != D2_PREDECESSOR:
+        raise ValueError("the whole existing pair must match the reviewed D2 bytes")
+    if any(wanted[name] == D2_PREDECESSOR[name] for name in ASSETS):
+        raise ValueError("use one freshly verified replacement package for both assets")
+    return {name: held[name][1] for name in ASSETS}
+
+
+def install_reviewed_revision(repo, assets, staged, rows, original):
+    # First protect both actual prior inodes; checked inputs stay recoverable
+    # even if the second local replace fails. Git sees both in one later commit.
+    prior = staged / ".reviewed-d2"
+    prior.mkdir()
+    again = reviewed_precondition(repo, assets, rows)
+    if again is None or not all(os.path.samestat(again[n], original[n]) for n in ASSETS):
+        raise ValueError("the checked D2 worktree changed before the replacement")
+    for name in ASSETS:
+        os.link(assets / name, prior / name, follow_symlinks=False)
+        if not os.path.samestat(original[name], (prior / name).lstat()):
+            raise ValueError("the previously verified D2 inode no longer matches")
+    replaced = []
+    try:
+        for name in ASSETS:
+            target = assets / name
+            new = staged / name
+            if not os.path.samestat(target.lstat(), (prior / name).lstat()):
+                raise ValueError("the target changed before its verified update")
+            result = new.stat()
+            os.replace(new, target)
+            replaced.append((name, result))
+        for name in ASSETS:
+            if not existing_identical(assets / name, rows[name]):
+                raise ValueError("post-update worktree does not contain the exact pair")
+    except BaseException:
+        for name, new_stat in reversed(replaced):
+            target = assets / name
+            if target.exists() and os.path.samestat(target.lstat(), new_stat):
+                os.replace(prior / name, target)
+        raise
+
+
 def assemble(repo):
     transfer = folder(repo, TRANSFER)
     assets = folder(repo, Path("assets"))
-    rows = read_manifest(transfer)
-    for name in ASSETS:
-        existing_identical(assets / name, rows[name])
+    schema, rows = read_manifest(transfer)
+    original = None
+    if schema == 1:
+        for name in ASSETS:
+            existing_identical(assets / name, rows[name])
+    else:
+        original = reviewed_precondition(repo, assets, rows)
     with TemporaryDirectory(dir=assets, prefix=".suzu-v9-") as temp:
         staged = Path(temp)
         for name in ASSETS:
             stage_one(transfer, staged / name, rows[name])
-        install_pair(assets, staged, rows)
+        if schema == 1:
+            install_pair(assets, staged, rows)
+        elif original is not None:
+            install_reviewed_revision(repo, assets, staged, rows, original)
     for name in ASSETS:
         print(f"{name} {rows[name]['size']} {rows[name]['sha256']}")
 

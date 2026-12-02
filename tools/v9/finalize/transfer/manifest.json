@@ -1,0 +1,133 @@
+{
+  "schema": 2,
+  "base_revision": "D2-97135d50",
+  "assets": {
+    "suzu_v9_gate1.blend": {
+      "size": 101787884,
+      "sha256": "4162108b0f1d4f6a775cfeb9cde16bd28cfa3e63c9d2aa2209a075680e2c601c",
+      "parts": [
+        {
+          "file": "suzu_v9_gate1.blend.000.part",
+          "size": 6000000,
+          "sha256": "c0a6a27e209a3501f9af822015d9aad1a047ecaffd603b50f5fef94157d210de"
+        },
+        {
+          "file": "suzu_v9_gate1.blend.001.part",
+          "size": 6000000,
+          "sha256": "a7ff1eb0bf4f07491f6aa077815cd9c64447cb1fa7a547d1e91e44c7837133e4"
+        },
+        {
+          "file": "suzu_v9_gate1.blend.002.part",
+          "size": 6000000,
+          "sha256": "ed88cfc5fd5a090c280eb4df036342e644c444071385d8059e814c280f0e544e"
+        },
+        {
+          "file": "suzu_v9_gate1.blend.003.part",
+          "size": 6000000,
+          "sha256": "7ad045e6e789df1f055d4de87988f4260461faaa13a63fd1cd2e890ae2eb5408"
+        },
+        {
+          "file": "suzu_v9_gate1.blend.004.part",
+          "size": 6000000,
+          "sha256": "f3e6f7be278ba67e0f942a997383bfd070923fcbb61a8539b448cb4f3d52bd5c"
+        },
+        {
+          "file": "suzu_v9_gate1.blend.005.part",
+          "size": 6000000,
+          "sha256": "0aaa1e5f21946bf66c8871f98fffd03d9c45b8b84a9a4224ec139a53a0cdbd49"
+        },
+        {
+          "file": "suzu_v9_gate1.blend.006.part",
+          "size": 6000000,
+          "sha256": "43f805285d6cd04a748f68831c327e7951a5c42d3cead49d6922b61ffc8c41fc"
+        },
+        {
+          "file": "suzu_v9_gate1.blend.007.part",
+          "size": 6000000,
+          "sha256": "26f692ba61cca52a80e895b3e69008d2b3c163aefa23ca6525fe156ba8dcf425"
+        },
+        {
+          "file": "suzu_v9_gate1.blend.008.part",
+          "size": 6000000,
+          "sha256": "40d2f1a77f41ab8069621f8d20b8975f2669a63011fb6ec90132eaf1bb6bebc0"
+        },
+        {
+          "file": "suzu_v9_gate1.blend.009.part",
+          "size": 6000000,
+          "sha256": "733627de4e66068f01b8351f34d976898e27f975fe901cbc784266c3be567bc5"
+        },
+        {
+          "file": "suzu_v9_gate1.blend.010.part",
+          "size": 6000000,
+          "sha256": "1f8b0e0396ef01fbf476771162a7ccb9114a4567d82a1ff98c28fcf09478f855"
+        },
+        {
+          "file": "suzu_v9_gate1.blend.011.part",
+          "size": 6000000,
+          "sha256": "4a82c6405c2fc4d2c4be9169078d58331800f4b7a0be4f9aa218139859dc1cb0"
+        },
+        {
+          "file": "suzu_v9_gate1.blend.012.part",
+          "size": 6000000,
+          "sha256": "9f148cfbdfa1cdca07f0a5e0f502427d76002bf94e655ea6df766b9889472aea"
+        },
+        {
+          "file": "suzu_v9_gate1.blend.013.part",
+          "size": 6000000,
+          "sha256": "924b5b66c77cc708e288af3208d256acdd438659ad640cc6e8513dcd4ab1149c"
+        },
+        {
+          "file": "suzu_v9_gate1.blend.014.part",
+          "size": 6000000,
+          "sha256": "e4fa978446ed92034aaf8ab23883b327cb04f6bd3e370d04e2ed27b4d60e5f3f"
+        },
+        {
+          "file": "suzu_v9_gate1.blend.015.part",
+          "size": 6000000,
+          "sha256": "2a197cf6b2b5c2bdf21295cb9f1a89bcab308ee77cf6600e0e58f686ce688eaa"
+        },
+        {
+          "file": "suzu_v9_gate1.blend.016.part",
+          "size": 5787884,
+          "sha256": "1c7641687de02ff6355d0cb8f6d3620105f7e77b201fb914381ebc80209e13db"
+        }
+      ]
+    },
+    "suzu_v9_gate1.glb": {
+      "size": 34442064,
+      "sha256": "0923027c1364e8bc50a4241a16155ac3e861a2fccb980dec222772b98ba7f67e",
+      "parts": [
+        {
+          "file": "suzu_v9_gate1.glb.000.part",
+          "size": 6000000,
+          "sha256": "3b44c68d3bff88af0f1c722418908aedcdd6a12c4d1752ba5add65cc7c345184"
+        },
+        {
+          "file": "suzu_v9_gate1.glb.001.part",
+          "size": 6000000,
+          "sha256": "4a0f926fe1e3fc8582e6dabe9ce26ce2c80f07eef4f0d5528458426984e23642"
+        },
+        {
+          "file": "suzu_v9_gate1.glb.002.part",
+          "size": 6000000,
+          "sha256": "1f09df2c5309edeab0896ec1e6df9b8945c78afdd1baeae88cf8597de05ca9bb"
+        },
+        {
+          "file": "suzu_v9_gate1.glb.003.part",
+          "size": 6000000,
+          "sha256": "84e8ae683d29b968bb9f91e74146edc97c16340fac41745c694c628fef915c06"
+        },
+        {
+          "file": "suzu_v9_gate1.glb.004.part",
+          "size": 6000000,
+          "sha256": "25d136c0adac41ed210c704887fa77e247b106868966bde948c77d06142ad6f1"
+        },
+        {
+          "file": "suzu_v9_gate1.glb.005.part",
+          "size": 4442064,
+          "sha256": "4f3eea7cd93770e1760f4fa7fa33c7f99dc3eb56f76361f6f87cecfe984f0120"
+        }
+      ]
+    }
+  }
+}
