@@ -1,0 +1,321 @@
+{
+  "native_model_sha256": "37e149130332fc12ed1cef2b6580d5a84d771004c2b35e8ebd9f640c783f8327",
+  "portable_model_sha256": "86260857282471d258d5ae497b5629d4514d8ecaf3380b415a5e0296a1f12dd3",
+  "files": [
+    {
+      "relative": "native/stand_front.png",
+      "wh": [
+        576,
+        792
+      ],
+      "bytes": 539263,
+      "sha256": "06cce873e74fa3683b7a1287bdcba7828986e48bcf7baa91d1bbc00654b5a6ae"
+    },
+    {
+      "relative": "web/stand_front.png",
+      "wh": [
+        576,
+        792
+      ],
+      "bytes": 112841,
+      "sha256": "f4449f6b88e25614375809cf04e3ff8901f64e839a4a439ed4c107ac652e71ce"
+    },
+    {
+      "relative": "native/stand_threequarter.png",
+      "wh": [
+        576,
+        792
+      ],
+      "bytes": 544411,
+      "sha256": "7620a6ff90ce085778840978d395c7c70c222402b9b175a52dd34893c97d61b8"
+    },
+    {
+      "relative": "web/stand_threequarter.png",
+      "wh": [
+        576,
+        792
+      ],
+      "bytes": 104378,
+      "sha256": "e9b2b68e123a28938e8f264fa8d3258df1ed09dfc4ad9898141a815f3dfbb3ca"
+    },
+    {
+      "relative": "native/stand_left.png",
+      "wh": [
+        576,
+        792
+      ],
+      "bytes": 510298,
+      "sha256": "8b99f8fd8be0d3fb03775f7a336703fb954304abc2dce57811245ac6077e16c2"
+    },
+    {
+      "relative": "web/stand_left.png",
+      "wh": [
+        576,
+        792
+      ],
+      "bytes": 93409,
+      "sha256": "f472dc7c0935a4b9b1bca90c98155c3c10c7f97b4af15c8f68fae4427e91c06c"
+    },
+    {
+      "relative": "native/stand_right.png",
+      "wh": [
+        576,
+        792
+      ],
+      "bytes": 542453,
+      "sha256": "1ab58fc398b93f819808d7b7f12fbe78e87810a9cb0eaa5d1da0d5412deaab5a"
+    },
+    {
+      "relative": "web/stand_right.png",
+      "wh": [
+        576,
+        792
+      ],
+      "bytes": 89762,
+      "sha256": "112e92daa8b58621bf98a112f87a8b5def2ade94d69dd1a933b3f3a51a739ac3"
+    },
+    {
+      "relative": "native/stand_back.png",
+      "wh": [
+        576,
+        792
+      ],
+      "bytes": 525661,
+      "sha256": "cc0d8d59baa4eee35f1e433fa952cf6c7a0e2cd138fd1085afcde85996cb3fb4"
+    },
+    {
+      "relative": "web/stand_back.png",
+      "wh": [
+        576,
+        792
+      ],
+      "bytes": 106527,
+      "sha256": "514ba84ec085796eb5e02a2d69519d8ae9d151f25d3479c1d13aaefbd5d455ee"
+    },
+    {
+      "relative": "native/crouch_front.png",
+      "wh": [
+        576,
+        792
+      ],
+      "bytes": 527409,
+      "sha256": "0285ec921638f766dd823d6f3b244e9ecd34ae2c87d14a7a92e536ea0f0ad8e4"
+    },
+    {
+      "relative": "web/crouch_front.png",
+      "wh": [
+        576,
+        792
+      ],
+      "bytes": 121699,
+      "sha256": "5b7b6e1053c31e6a78eb47e1e6378e331c1df0cb9b45a0ab2f4662fa39f55e86"
+    },
+    {
+      "relative": "native/crouch_threequarter.png",
+      "wh": [
+        576,
+        792
+      ],
+      "bytes": 541336,
+      "sha256": "2ec08d8a120a14c491421b0c7c192fc00bfbfad3304f83e9776cf1824149f19d"
+    },
+    {
+      "relative": "web/crouch_threequarter.png",
+      "wh": [
+        576,
+        792
+      ],
+      "bytes": 126993,
+      "sha256": "43902f96681c77f3532f2e62d89ba7733ca1fae72602ed76c30eacdb732e6b10"
+    },
+    {
+      "relative": "native/crouch_left.png",
+      "wh": [
+        576,
+        792
+      ],
+      "bytes": 525454,
+      "sha256": "ceca149796eb468a70d611a550afb37fe5a95531219625ea8244a49479f11532"
+    },
+    {
+      "relative": "web/crouch_left.png",
+      "wh": [
+        576,
+        792
+      ],
+      "bytes": 124985,
+      "sha256": "5495df98f4b844d7577ec7113757f003e9750174c59dde20ec44c45815b1e139"
+    },
+    {
+      "relative": "native/crouch_right.png",
+      "wh": [
+        576,
+        792
+      ],
+      "bytes": 548525,
+      "sha256": "c589dff306fa79e55899d0f62c5aceb15d0ddc9ffbc8dc458e6f65efb8b3b847"
+    },
+    {
+      "relative": "web/crouch_right.png",
+      "wh": [
+        576,
+        792
+      ],
+      "bytes": 121547,
+      "sha256": "6bb5d599fddb82133ef1bfa81debb3f91803c266708c58b9df76565b5bf29825"
+    },
+    {
+      "relative": "native/crouch_back.png",
+      "wh": [
+        576,
+        792
+      ],
+      "bytes": 502656,
+      "sha256": "b169cb57ef5d5719d19f920ac11cd5b6e30d996702bd0d015ba8c39930f86334"
+    },
+    {
+      "relative": "web/crouch_back.png",
+      "wh": [
+        576,
+        792
+      ],
+      "bytes": 108218,
+      "sha256": "bcf982fcfa3bcb59b338c5d15e9c0bfc5e6b4e2615c543ed793c09814113276f"
+    },
+    {
+      "relative": "details/01_elbow_L.png",
+      "wh": [
+        736,
+        832
+      ],
+      "bytes": 856709,
+      "sha256": "e172604b8ced657ae8c8d81a77e11df82212bb6dc1b84d7bedd65f3c4e1b08b0"
+    },
+    {
+      "relative": "details/01_elbow_R.png",
+      "wh": [
+        736,
+        832
+      ],
+      "bytes": 821900,
+      "sha256": "fec8165ac83cf7579929e8f40df7006d7ef82291c89bdb8622c4191edfc50bb9"
+    },
+    {
+      "relative": "details/01_wrist_L.png",
+      "wh": [
+        736,
+        768
+      ],
+      "bytes": 877137,
+      "sha256": "9920e479410a45b221f60d62e9f45474deaa1f03ec9c87cdbce8cbfa667cd243"
+    },
+    {
+      "relative": "details/01_wrist_R.png",
+      "wh": [
+        736,
+        768
+      ],
+      "bytes": 889036,
+      "sha256": "92f14dc162f76efdbea1323221fffc9bfc62da2c3ce0fff46ccef367ef0a5197"
+    },
+    {
+      "relative": "details/02_shoulder_L.png",
+      "wh": [
+        832,
+        736
+      ],
+      "bytes": 755223,
+      "sha256": "2e64317705ebdf7b639ff864e7ff157c1b5fe89e55caf178356aa63df4c19668"
+    },
+    {
+      "relative": "details/03_bent_hosiery_L.png",
+      "wh": [
+        720,
+        864
+      ],
+      "bytes": 594884,
+      "sha256": "234e1a3274284353ad15f35d776591851c2da7fcb9106910b98fbc3737e600de"
+    },
+    {
+      "relative": "details/02_shoulder_R.png",
+      "wh": [
+        832,
+        736
+      ],
+      "bytes": 788733,
+      "sha256": "1d91469624a2dc654696a05163c03365d258ee7362a3821473ed3ec659c2a85e"
+    },
+    {
+      "relative": "details/03_bent_hosiery_R.png",
+      "wh": [
+        720,
+        864
+      ],
+      "bytes": 689931,
+      "sha256": "0890bc74e5d8fcba5db7636a25913a4f69625279dce42a65649f3b6a9b04a1ca"
+    },
+    {
+      "relative": "details/04_shorts_front.png",
+      "wh": [
+        724,
+        724
+      ],
+      "bytes": 509932,
+      "sha256": "7e636bf94ff3326a99456bbdaa606158a9dd494b73bb19c7916a00649d59ef4d"
+    },
+    {
+      "relative": "details/04_shorts_threequarter.png",
+      "wh": [
+        724,
+        724
+      ],
+      "bytes": 492485,
+      "sha256": "6667cb71a20615bb0fcb27a11a7384d7dfe0be40062022248a3f23f2c4a6c6a3"
+    },
+    {
+      "relative": "details/05_skirt_gilt_lace_front45.png",
+      "wh": [
+        960,
+        880
+      ],
+      "bytes": 1196217,
+      "sha256": "f4890aea8868b962239365060cc2697756aaaaa1ba29cc28a52d18fe272ed07f"
+    },
+    {
+      "relative": "details/05_skirt_gilt_lace_rear45.png",
+      "wh": [
+        960,
+        880
+      ],
+      "bytes": 942112,
+      "sha256": "1739e05d4ed00ad212be0af3e6ce15404555c9564e3c369b7c850987e5046d72"
+    },
+    {
+      "relative": "details/06_collar_front.png",
+      "wh": [
+        896,
+        672
+      ],
+      "bytes": 808618,
+      "sha256": "e85d05898c33e7353744db944ad43f6ffe27e1d7042dc23a2be015d2e0797281"
+    },
+    {
+      "relative": "details/06_collar_threequarter.png",
+      "wh": [
+        896,
+        672
+      ],
+      "bytes": 788664,
+      "sha256": "0078d55d6a9be6713bb28c0ae451213a18088170382f1f92515c0c628aa3f881"
+    },
+    {
+      "relative": "details/06_collar_right.png",
+      "wh": [
+        768,
+        832
+      ],
+      "bytes": 859148,
+      "sha256": "0413aa1db51097e27721f4aa8b2bad420af59512bf6787f3c6c4b56b9adcd689"
+    }
+  ]
+}

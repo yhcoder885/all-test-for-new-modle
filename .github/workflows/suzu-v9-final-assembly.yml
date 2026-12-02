@@ -1,0 +1,41 @@
+name: Assemble Suzu V9 Gate 1 assets
+on:
+  push:
+    branches: [feat/anime-girl-3d]
+    paths: [tools/v9/finalize/transfer/manifest.json]
+permissions: {}
+concurrency:
+  group: suzu-v9-final-assembly-feat-anime-girl-3d
+  cancel-in-progress: false
+jobs:
+  assemble:
+    if: github.repository == 'yiggeror/all-test-for-new-modle' && github.ref == 'refs/heads/feat/anime-girl-3d'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+      - name: Install the verified pair and remove staged parts
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ ! -e tools/v9/finalize/transfer/manifest.json ]; then
+            exit 0
+          fi
+          python3 tools/v9/finalize/assemble.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/suzu_v9_gate1.blend assets/suzu_v9_gate1.glb
+          for asset in assets/suzu_v9_gate1.blend assets/suzu_v9_gate1.glb; do
+            if ! git cat-file blob ":$asset" | cmp -s -- "$asset" -; then
+              printf 'Git index changed the reviewed bytes: %s\n' "$asset" >&2
+              exit 1
+            fi
+          done
+          git rm -r -- tools/v9/finalize/transfer
+          git commit -m 'release(suzu): install exact V9 Gate 1 models'
+          git push origin HEAD:refs/heads/feat/anime-girl-3d
