@@ -2682,3 +2682,78 @@
 - **纯离线交互检视器 [`viewer/`](viewer/)**：`node --test viewer/tests/deck.test.mjs` `5/5` 通过；独立 `/usr/bin/google-chrome` + `Playwright` 实机加载终版 DQ1 `assets/suzu_final.glb` 切换全部动作/视角/表情，**`0` console errors、`0` page errors、`0` failed requests、`0` external requests**。
 
 > 星野铃（Suzu Hoshino）V8.1 全部资产、十轨动作库、物理与关节修正、1080p 展示成片及离线交互检视器至此**正式终审通过、交付闭环**！
+
+
+---
+
+## Round 40 — `V9` 商业级可游玩游戏资产重构与材质/动作全面升级立项书（`V9-Gate 1 → Gate 3`）
+
+**背景与铁证复盘**：用户将 6 段实录视频上传至云盘，我们逐段抽帧并对照当前 [`assets/suzu_final.blend`](assets/suzu_final.blend) 跑了全骨骼/材质底层取证（详见图证 [`reviews/r40_v9_user_video_forensics.png`](reviews/r40_v9_user_video_forensics.png)），全部问题均获 100% 实测证实：
+
+1. **同名动作“分裂成两个演员”**：`04_Walk` 来自 Bandai Namco `walk_feminine_001`（手臂僵硬外垂、步态呆板，`arm_swing = 0.139 m`，`hip_z = 0.907 m`），而 `05_Walk_Stop / 06_Walk_to_Run / 08_Run_to_Walk / 09_Run_Stop` 来自 JLPM22 `jl_motionMatching_hd.txt`（自然潇洒迈步，`arm_swing = 0.233–0.256 m`，`hip_z = 0.931 m`）；`07_Run` 又跳回 Bandai `run_feminine_001`。导致“同样叫走路/跑步”风格完全割裂！
+2. **起止站姿完全不统一（无精打采起手）**：以 `01_Idle F1` 为基准，其余轨首尾姿态偏差高达：`02_Cheer` `14.7°/16.0°`（且 `head_pitch = 82.19°` 屈膝驼背）、`03_Bow` `49.9°/47.5°`（且右手直接**穿模插进白色衬衫/领结**、收势左手尴尬僵伸）、`05_Walk_Stop` 末帧 `19.1°`、`09_Run_Stop` 末帧 `23.0°`、`Dance_20s` 首尾 `72.8°/104.0°` 直接硬切！
+3. **脚步/脚踝高频卡顿抖动（“一卡一卡的”）**：全 10 轨实测高频急停/反向抽动尖峰数：**`Dance_20s` 高达 `74` 处**（如 `F119 t=3.93s foot_drot=[15.8°, 16.2°]`、`F180 acc=70.7 m/s²` 及用户录屏 `10–13s` 踢腿重心转换段），`07_Run` `16` 处、`04_Walk` `11` 处、`06_Walk_to_Run` `5` 处（`acc=213.5`）、`05_Walk_Stop` `4` 处（`acc=145.4`）、`09_Run_Stop` `3` 处（`acc=220.7`）——根因是重定向上缺少 **Foot-Plant Contact IK 脚部贴地锁止 + 踝/趾零相位样条平滑**！
+4. **服装、鞋子、丝袜与肌理缺乏商业游戏质感**：实测当前全部 15 个材质 **`norm=False / rough=False / metal=False`（0/15 有法线/粗糙度/金属度贴图！）**，且鞋子仅 `512×512`、领结仅 `256×256`、百褶裙仅 `1024×512`、头发仅 `1024×1024`，放大看扁平塑胶感明显。
+
+---
+
+### 一、V9 商业级游戏工程架构（分离“核心游戏资产”与“独立演出/复杂舞蹈插槽”）
+
+严格按照一线二游（UE5 / Unity / 原神 / 鸣潮 / 绝区零）角色管线标准拆分，**共享同一套标准人形骨架、统一 `Root` 地面根骨与统一 `Canonical_Stand` 基准站姿**：
+
+1. **核心游戏资产包：`assets/suzu_game_core.glb`（+ 完整母工程 `assets/suzu_final.blend`）**
+   - **唯一统一基准站姿 `Canonical_Stand` + 唯一统一蹲姿 `Canonical_Crouch`**：
+     - 所有站立起止的动作（`Idle`、`Walk_Start` 首、`Walk_Stop` 尾、`Run_Stop` 尾、`Crouch_Enter` 首、`Crouch_Exit` 尾、`Jump_Start` 首、`Jump_Land` 尾、`Emote_Wave` 首尾、`Emote_Bow` 首尾）首/尾帧相对 `Canonical_Stand` **最大骨骼角误差 `<= 2.0°`**！彻底杜绝“挥手/鞠躬从无精打采屈膝开始”！
+   - **单一连贯运动风格（彻底根除两种走路打架！）**：
+     - 全套地面移动（`Walk_Start / Walk_Loop / Walk_Stop / Walk_to_Run / Run_Loop / Run_to_Walk / Run_Stop`）**统一采用同源自然潇洒的真实动捕步态体系**（如基于 `JLPM22` MIT 单演员连续运动匹配源做少女肩胯/抬头/秀气手型/Foot-IK 精修，**彻底淘汰僵硬呆板的 `walk_feminine_001`**），确保走/跑/加减速/急停像同一个活生生的人！
+   - **完整游戏必备动作集（16 条核心游戏轨，全输入驱动无缝衔接）**：
+     1. `01_Idle`（8.5s 活体主角待机循环，首尾严锁 `Canonical_Stand`）
+     2. `02_Walk_Start`（`Canonical_Stand → Walk_Loop`，0.5–0.8s 自然起步）
+     3. `03_Walk_Loop`（2 步无缝循环行走，零漂移，Foot-IK 锁地）
+     4. `04_Walk_Stop`（`Walk → Canonical_Stand` 柔和收步站定）
+     5. `05_Walk_to_Run`（相位匹配流畅提速）
+     6. `06_Run_Loop`（与 Walk 同源风格，2 步无缝循环奔跑，Foot-IK 锁地）
+     7. `07_Run_to_Walk`（相位匹配流畅减速回走）
+     8. `08_Run_Stop`（奔跑刹步缓冲 → 严锁回 `Canonical_Stand`）
+     9. `09_Crouch_Enter`（`Canonical_Stand → Canonical_Crouch`，少女优雅收膝下蹲，严防裙摆穿模与走光）
+     10. `10_Crouch_Idle`（`Canonical_Crouch` 活体蹲姿待机循环，含呼吸与轻柔环顾）
+     11. `11_Crouch_Walk`（无缝蹲行潜行循环，Foot-IK 锁地，大腿/膝盖与百褶裙 0 穿模）
+     12. `12_Crouch_Exit`（`Canonical_Crouch → Canonical_Stand` 流畅起立）
+     13. `13_Jump_Start`（蓄力微蹲 + 轻盈起跳上升，从站/走/跑皆可短交叉融合切入）
+     14. `14_Jump_Air_Loop`（滞空/下落循环，双腿轻收、百褶裙与 90 束长发真实向上浮力/气动拖尾）
+     15. `15_Jump_Land`（轻盈屈膝缓冲落地 + 弹性起身回 `Canonical_Stand`，裙发向下惯性回弹）
+     16. `16_Emote_Wave` & `17_Emote_Bow`（游戏内交互彩蛋，**首尾严锁 `Canonical_Stand <= 2.0°`**；`Emote_Bow` 必须彻底修掉右手穿模插进胸口白衬衫与收势僵臂！）
+   - **零脚步卡顿 & 零穿地硬指标**：
+     - 全轨启用 **Foot-Plant Contact IK 贴地锁止 + 踝/趾零相位平滑**，确保 `shoe_sole_min_z >= 0.000 m`、承重脚滑动/抖动 `<= 1.5 mm`、脚步卡顿尖峰 `= 0`！
+2. **独立演出/复杂舞蹈插槽包：`assets/suzu_showcase_dance.glb`（面向后续更多复杂舞蹈的可扩展插件架构！）**
+   - 与 `suzu_game_core.glb` **共享 100% 相同骨骼命名、层级、Rest Pose 与 `Canonical_Stand` 锚点**；
+   - 将现有 `Dance_20s` 独立拆入此包，并完成两项根治改造：
+     1. **彻底清除全部 `74` 处脚步/脚踝卡顿尖峰**（尤其 `3.9s / 6.0s / 10–13s` 单腿踢跳与重心切换段，通过 Foot-IK 贴地锁止 + 踝/趾平滑彻底丝滑化！）；
+     2. **首尾无缝衔接 `Canonical_Stand`**（开头 `0.4s` 从 `Canonical_Stand` 优雅起手进入舞蹈，结尾 `0.5s` 优雅收势回 `Canonical_Stand`，不再突兀硬切！）；
+   - 提供标准导出规范/脚本（`tools/v9/`），方便用户后续直接挂载更多高难度独立舞蹈 `.glb` 而无需重改角色本体！
+
+---
+
+### 二、商业级服装、鞋袜与人物肌理质感升级（严格锁死 V7 少女面部几何与可爱感！）
+
+**红线**：严禁改动已签收的 V7 15 岁少女面部网格（`face_max_delta_vs_v7_m = 0.000000 m`）与 6 组表情！严禁做成油腻/显老的写实皮肤！保持一线二游通透清澈的 **NPR+PBR 混合高级质感**：
+1. **海军蓝星象学院短西装 & 百褶裙（`2048×2048` Color + Normal + ORM）**：精细羊毛斜纹织物法线与细腻粗糙度（`0.72–0.85`）、真金属高光织锦金边与星盘校徽/星形纽扣（`Metallic 0.85–0.90 / Roughness 0.22–0.28` + 法线微浮雕）、百褶裙褶谷深度 AO 层次；
+2. **象牙白衬衫、双星领结（`256px → 1024px+`）与蕾丝衬裙（`2048×2048` Color + Normal + ORM）**：细腻棉布织理与门襟缝线法线、丝绸缎面领结光泽（`Roughness 0.38–0.48` + 金属星扣）、裙底花边蕾丝绣花细节；
+3. **玛丽珍低跟鞋（`512px → 2048×2048` Color + Normal + ORM）**：漆皮/小牛皮鞋面细腻高光（`Roughness 0.22–0.32`）、哑光防滑橡胶鞋底与鞋跟（`Roughness 0.78–0.88`）、缝线沿条法线、真金属金色搭扣（`Metallic 0.92 / Roughness 0.18`）；
+4. **过膝袜、星形袜圈与少女肌理（`2048×2048` Color + Normal + ORM）**：高端二游半透细丹尼丝袜质感（大腿/膝盖受拉处自然微透暖肤色 + 细腻针织微纹 + 边缘柔和菲涅尔丝光）、金属星星吊饰袜圈、细腻通透少女肌肤微红润过渡（膝盖/肘部/指尖/锁骨/耳廓柔和暖桃色，杜绝蜡像油光）；
+5. **银紫渐变冰蓝发丝（`1024px → 2048×2048` Color + Normal + Roughness）**：发束流向法线沟槽 + 丝滑二游 **“天使光环”各向异性发丝高光带**！
+6. 所有贴图按标准 **glTF 2.0 PBR**（`baseColorTexture` / `normalTexture` / `metallicRoughnessTexture`）打包进 GLB，确保导入 Unity / UE5 / Godot / Blender / Three.js 离线检视器立即可见细腻材质质感！
+
+---
+
+### 三、分三关推进（Gate 1 → Gate 2 → Gate 3，杜绝返工！）
+
+- **V9-Gate 1（材质肌理 Look-Dev + `Canonical_Stand / Canonical_Crouch` 基准锁版）—— 请立即先做这一关！**
+  - 完成全部 2K PBR+NPR 材质贴图升级（保持 V7 面部 `0.000000 m` 零改动），在 Blender 与离线 WebGL 中实拍 **V8.1 vs V9 同机位对比图**：包含全身四视角 + **西装校徽金边特写 / 玛丽珍鞋皮质与金扣特写 / 过膝丝袜与星形袜圈特写 / 蕾丝衬裙特写 / 头发天使光环与脸部特写**；
+  - 提交 `Canonical_Stand` 与 `Canonical_Crouch`（四视角）定版图审阅，确认材质质感惊艳且零穿模、少女感 100% 在线后再进入 Gate 2！
+- **V9-Gate 2（统一风格 16/17 轨核心游戏动作 + 蹲/跳/彩蛋 + `Dance_20s` 74 处脚步卡顿清零 + 全轨起止严锁 `Canonical_Stand`）**
+  - 提交核心游戏动作 + `Dance_20s` 修复版的多视角连续审核片与自动化零卡顿/零穿模/起止误差 `<= 2.0°` 报告。
+- **V9-Gate 3（双包分离打包 `suzu_game_core.glb` + `suzu_showcase_dance.glb` + 可游玩 WASD/Shift/C/Space 实机操控离线检视器 + 终版 1080p 展示片 & SHA256SUMS）**
+  - 离线 `viewer/` 升级为**“实机游戏操控（WASD 走 + Shift 跑 + C 蹲/蹲走 + Space 跳 + 1/2/3 挥手/鞠躬/独立舞蹈无缝起止）+ 资产/材质近景检视器”**双模式，并保留模块化插槽方便用户下一步直接扩展更多复杂独立舞蹈！
+
+> **当前指令**：请 `6.2astra` 立即启动 **V9-Gate 1（商业级 2K PBR+NPR 材质肌理精修 + `Canonical_Stand / Canonical_Crouch` 基准定型）**，先交轻量 Look-Dev 对比图（全身 + 服装/鞋子/丝袜/头发/面部微距特写）供盲审签收！30 秒远端高频轮询已启动！
