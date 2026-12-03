@@ -1,0 +1,51 @@
+{
+  "new_complete_A1_sha": "3e4a9dc5214c4934d86091c4aacf9c8f30710e7f5595223bd97e0b2632a402f6",
+  "exact_source_shoulder_candidate": "82bb8cb66b975409b06616756bb5027ef800f8f86d6eae6a03eca3f9a8688e27",
+  "signed_R52_source_unchanged": "82539704fe3106ff245cae4addea9b9a4a728444c7d43d7a4c1164c5d3821415",
+  "lower_applied_as_per_original_vertex_id": {
+    "old_original_raw_on_source": "89b069433dc77679bbe24cd6e6ff4a7a324e083887fc772fda294fba9b9b4d4a",
+    "source_patch_sha256": "2335864c0c4c5e3229e95aa514cd8752c6e51fa2229e25f3c298fb8019b58826",
+    "changed_old_point_count": 4314,
+    "shape_values_original_including_upper": [
+      [
+        "Basis",
+        0.0
+      ],
+      [
+        "R54_neutral_down_anatomical_support_L",
+        1.0
+      ],
+      [
+        "R54_neutral_down_anatomical_support_R",
+        1.0
+      ],
+      [
+        "R54_lifted_deltoid_and_axillary_support_L",
+        0.0
+      ],
+      [
+        "R54_lifted_deltoid_and_axillary_support_R",
+        0.0
+      ]
+    ],
+    "lower_original_weight_and_order_never_touched": true
+  },
+  "optional_pose_following_fold_free_toe_relief": {
+    "bound_native_unchanged_vertex_order": 210210,
+    "changed_true_mesh_vertices": 914,
+    "max_prebind_registered_neighbor_error_mm": 0.0,
+    "max_actual_delta_mm": 3.838113518688067,
+    "target_local_orientation_residual_mm": [
+      7.654144875121592e-06
+    ],
+    "exact_bytes_above_45_mm_after_native_evaluation": true,
+    "original_bone_topology_and_weights_not_changed": true,
+    "binding_source_data_sha256": "affe6d4fd4ceeb87bb7210f26eb3171b6cdb9e6387aa1f5c2a56423c53b35b5d"
+  },
+  "verified_rebuilt_upper_render_positions_byte_exact_from_first_candidate_above_565mm": 133364,
+  "raw_outside_lower_identical_in_active_upper_before_and_after_count": 8826,
+  "bones_original_rig_weight_pose_and_optics_still_exact": true,
+  "physical_body_separated_from_all_clothes": true,
+  "new_real_full_sole_minm": 2.3404249077429995e-05,
+  "hold_Stage_A2_and_Stage_B": true
+}

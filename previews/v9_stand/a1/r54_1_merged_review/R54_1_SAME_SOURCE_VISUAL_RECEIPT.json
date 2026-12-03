@@ -1,0 +1,667 @@
+{
+  "state": "R54.1 · A-1 底模候审",
+  "accepted": false,
+  "native": {
+    "name": "Suzu_V9_A1_R54_1_Standing.blend",
+    "bytes": 32460787,
+    "sha256": "3e4a9dc5214c4934d86091c4aacf9c8f30710e7f5595223bd97e0b2632a402f6"
+  },
+  "archived_signed_R52_exact_sha": "82539704fe3106ff245cae4addea9b9a4a728444c7d43d7a4c1164c5d3821415",
+  "three_static_native_states": {
+    "stand": {
+      "mode": "stand",
+      "shape_keys": {
+        "R54_neutral_down_anatomical_support_L": 1.0,
+        "R54_neutral_down_anatomical_support_R": 1.0,
+        "R54_lifted_deltoid_and_axillary_support_L": 0.0,
+        "R54_lifted_deltoid_and_axillary_support_R": 0.0
+      },
+      "raw_self": {
+        "strict_pairs": 0,
+        "examples": []
+      },
+      "subdiv2_self": {
+        "strict_pairs": 0,
+        "examples": []
+      },
+      "actual_native_static_alignment": null
+    },
+    "raise65": {
+      "mode": "raise65",
+      "shape_keys": {
+        "R54_neutral_down_anatomical_support_L": 0.0,
+        "R54_neutral_down_anatomical_support_R": 0.0,
+        "R54_lifted_deltoid_and_axillary_support_L": 1.0,
+        "R54_lifted_deltoid_and_axillary_support_R": 1.0
+      },
+      "raw_self": {
+        "strict_pairs": 0,
+        "examples": []
+      },
+      "subdiv2_self": {
+        "strict_pairs": 0,
+        "examples": []
+      },
+      "actual_native_static_alignment": {
+        "L": {
+          "clavicle_lift_from_original_rest_deg": 17.499991380062973,
+          "humerus_up_from_horizontal_deg": 65.00000946991275,
+          "actual_shoulder_axis": [
+            -0.9865682125091553,
+            0.0,
+            0.16334982216358185
+          ],
+          "local_UpperArm_Z_radians": -0.8440418839454651
+        },
+        "R": {
+          "clavicle_lift_from_original_rest_deg": 17.499991380062973,
+          "humerus_up_from_horizontal_deg": 65.00000348822368,
+          "actual_shoulder_axis": [
+            0.9865682125091553,
+            0.0,
+            0.16334982216358185
+          ],
+          "local_UpperArm_Z_radians": 0.8440415859222412
+        }
+      }
+    },
+    "rest": {
+      "mode": "rest",
+      "shape_keys": {
+        "R54_neutral_down_anatomical_support_L": 0.0,
+        "R54_neutral_down_anatomical_support_R": 0.0,
+        "R54_lifted_deltoid_and_axillary_support_L": 0.0,
+        "R54_lifted_deltoid_and_axillary_support_R": 0.0
+      },
+      "raw_self": {
+        "strict_pairs": 0,
+        "examples": []
+      },
+      "subdiv2_self": {
+        "strict_pairs": 0,
+        "examples": []
+      },
+      "actual_native_static_alignment": null
+    }
+  },
+  "entire_lower_independent_cold_receipt_sha": "e7d0005d6179ca3f7b7c25fe980bcca903269abbc6fd21cb58a5e22561bcaabe",
+  "unchanged_above_565mm_when_installing_legs": 133364,
+  "unchanged_authored_main_skeleton_channels_face_hair": true,
+  "local_toes": {
+    "bound_native_unchanged_vertex_order": 210210,
+    "changed_true_mesh_vertices": 914,
+    "max_prebind_registered_neighbor_error_mm": 0.0,
+    "max_actual_delta_mm": 3.838113518688067,
+    "target_local_orientation_residual_mm": [
+      7.654144875121592e-06
+    ],
+    "exact_bytes_above_45_mm_after_native_evaluation": true,
+    "original_bone_topology_and_weights_not_changed": true,
+    "binding_source_data_sha256": "affe6d4fd4ceeb87bb7210f26eb3171b6cdb9e6387aa1f5c2a56423c53b35b5d"
+  },
+  "untouched_Stage_A2_and_Stage_B": true,
+  "figures": {
+    "01_中性覆盖全身": {
+      "R54_Covered_Whole_Front": {
+        "file": "R54_Covered_Whole_Front.png",
+        "native_resolution_px": [
+          708,
+          994
+        ],
+        "actual_camera": [
+          [
+            0.0,
+            -0.021,
+            0.841
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          1.842,
+          805,
+          1130,
+          true
+        ],
+        "sha256": "327153a839281f2f604225dd8adcea2e875bded3f741e8ab5140486bcd0182c3"
+      },
+      "R54_Covered_Whole_Right": {
+        "file": "R54_Covered_Whole_Right.png",
+        "native_resolution_px": [
+          708,
+          994
+        ],
+        "actual_camera": [
+          [
+            0.0,
+            -0.021,
+            0.841
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          1.842,
+          805,
+          1130,
+          true
+        ],
+        "sha256": "f1bf395a9284e554cd09a1296948f0d85c213b9d17af28662bdc9cd32b4b5ddc"
+      },
+      "R54_Covered_Whole_Back": {
+        "file": "R54_Covered_Whole_Back.png",
+        "native_resolution_px": [
+          708,
+          994
+        ],
+        "actual_camera": [
+          [
+            0.0,
+            -0.021,
+            0.841
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          1.842,
+          805,
+          1130,
+          true
+        ],
+        "sha256": "f45604fe68c832f23cd9481dac9e8b22a0801684dd51051e69b5ff0ad6f3585f"
+      },
+      "R54_Covered_Whole_Left": {
+        "file": "R54_Covered_Whole_Left.png",
+        "native_resolution_px": [
+          708,
+          994
+        ],
+        "actual_camera": [
+          [
+            0.0,
+            -0.021,
+            0.841
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          1.842,
+          805,
+          1130,
+          true
+        ],
+        "sha256": "24e94c8c592b9c776b5d87ea2e21e171f74a3ae79a148d6d0067011a49577304"
+      },
+      "R54_Covered_Whole_Quarter": {
+        "file": "R54_Covered_Whole_Quarter.png",
+        "native_resolution_px": [
+          708,
+          994
+        ],
+        "actual_camera": [
+          [
+            0.0,
+            -0.021,
+            0.841
+          ],
+          [
+            0.56,
+            0.828,
+            0.0
+          ],
+          1.842,
+          805,
+          1130,
+          true
+        ],
+        "sha256": "ccfb25de92717977424174eba5212aa21fdb68a0634ef873881f6a3aa110ef40"
+      }
+    },
+    "02_肩腋同机位与侧背": {
+      "R54_Stand_Same_Camera": {
+        "file": "R54_Stand_Same_Camera.png",
+        "native_resolution_px": [
+          736,
+          754
+        ],
+        "actual_camera": [
+          [
+            0.0,
+            -0.029,
+            1.315
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          0.52,
+          800,
+          820,
+          false
+        ],
+        "sha256": "fcc8a88a5df765af5dc12da1d45f4c5f5f7f290c93605c491cc366ac4b9843c7"
+      },
+      "R54_Raised_Same_Camera": {
+        "file": "R54_Raised_Same_Camera.png",
+        "native_resolution_px": [
+          736,
+          754
+        ],
+        "actual_camera": [
+          [
+            0.0,
+            -0.029,
+            1.315
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          0.52,
+          800,
+          820,
+          false
+        ],
+        "sha256": "e1c831cd53d14d72bac562a6f7f96cfce04e4d79848a560ac104014095346229"
+      },
+      "R54_Rest_Same_Camera": {
+        "file": "R54_Rest_Same_Camera.png",
+        "native_resolution_px": [
+          736,
+          754
+        ],
+        "actual_camera": [
+          [
+            0.0,
+            -0.029,
+            1.315
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          0.52,
+          800,
+          820,
+          false
+        ],
+        "sha256": "0e58620f010fefa2a37330b0521a336b8dab0e2492252f45ad6f6eb2e9d61d66"
+      },
+      "R54_Stand_Shoulder_Oblique": {
+        "file": "R54_Stand_Shoulder_Oblique.png",
+        "native_resolution_px": [
+          736,
+          754
+        ],
+        "actual_camera": [
+          [
+            0.0,
+            -0.029,
+            1.315
+          ],
+          [
+            0.56,
+            0.828,
+            0.0
+          ],
+          0.52,
+          800,
+          820,
+          false
+        ],
+        "sha256": "e40eec01a40ec71142016aa57efe11f6f0d277a9e4886b629e9c08420a0c4a7c"
+      },
+      "R54_Stand_Shoulder_True_Side": {
+        "file": "R54_Stand_Shoulder_True_Side.png",
+        "native_resolution_px": [
+          736,
+          754
+        ],
+        "actual_camera": [
+          [
+            0.0,
+            -0.029,
+            1.315
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          0.52,
+          800,
+          820,
+          false
+        ],
+        "sha256": "d04d901beeb96bba77220dbc32986c71840a32be8875b63d34ac32109a903faf"
+      },
+      "R54_Stand_Shoulder_Back": {
+        "file": "R54_Stand_Shoulder_Back.png",
+        "native_resolution_px": [
+          736,
+          754
+        ],
+        "actual_camera": [
+          [
+            0.0,
+            -0.029,
+            1.315
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          0.52,
+          800,
+          820,
+          false
+        ],
+        "sha256": "e14e22d3e29496b059830ee31c64639bff6ea1efa7b2d68de3d81493922a5d4e"
+      }
+    },
+    "03_肩腋连续四边面": {
+      "R54_True_Cage_Front": {
+        "file": "R54_True_Cage_Front.png",
+        "native_resolution_px": [
+          800,
+          820
+        ],
+        "actual_camera": [
+          [
+            0.0,
+            -0.029,
+            1.315
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          0.52,
+          800,
+          820,
+          false
+        ],
+        "sha256": "f8dbdd9b227c19e49d6dbea3ead510f10c6a9f35efa4a43e1e193a3fc38149de"
+      },
+      "R54_True_Cage_Side": {
+        "file": "R54_True_Cage_Side.png",
+        "native_resolution_px": [
+          800,
+          820
+        ],
+        "actual_camera": [
+          [
+            0.0,
+            -0.029,
+            1.315
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          0.52,
+          800,
+          820,
+          false
+        ],
+        "sha256": "b0bcde351f886f006a2bb01fbc6cf875a56dba0209c555da1619665573ac6148"
+      },
+      "R54_True_Cage_Back": {
+        "file": "R54_True_Cage_Back.png",
+        "native_resolution_px": [
+          800,
+          820
+        ],
+        "actual_camera": [
+          [
+            0.0,
+            -0.029,
+            1.315
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          0.52,
+          800,
+          820,
+          false
+        ],
+        "sha256": "c8324a1b7fed166a3cedde0510770a153b7b2aa125b77aa27f9e7bb43c0e6a62"
+      }
+    },
+    "04_腿足实拍": {
+      "R54_A1_Leg_Front": {
+        "file": "R54_A1_Leg_Front.png",
+        "native_resolution_px": [
+          713,
+          975
+        ],
+        "actual_camera": [
+          [
+            0.0,
+            0.016,
+            0.33
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          0.74,
+          775,
+          1060,
+          false
+        ],
+        "sha256": "5ff86a542e36ec1345e81b32d01e80e4383bc992178f4a53da8b5c4dbbf904bc"
+      },
+      "R54_A1_Leg_Side": {
+        "file": "R54_A1_Leg_Side.png",
+        "native_resolution_px": [
+          713,
+          975
+        ],
+        "actual_camera": [
+          [
+            0.0,
+            0.016,
+            0.33
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          0.74,
+          775,
+          1060,
+          false
+        ],
+        "sha256": "1a4b6f7e6100e10d43f2bec86a0056e6c22b273f3f8cc2754cc1c58b93b107af"
+      },
+      "R54_A1_Leg_34": {
+        "file": "R54_A1_Leg_34.png",
+        "native_resolution_px": [
+          713,
+          975
+        ],
+        "actual_camera": [
+          [
+            0.0,
+            0.016,
+            0.33
+          ],
+          [
+            0.58,
+            0.81,
+            0.08
+          ],
+          0.75,
+          775,
+          1060,
+          false
+        ],
+        "sha256": "88f8acc17127601dbde689af39a31b81201259d8a9c8573067e9dfd30aabe06e"
+      },
+      "R54_A1_Foot_True_Side": {
+        "file": "R54_A1_Foot_True_Side.png",
+        "native_resolution_px": [
+          657,
+          611
+        ],
+        "actual_camera": [
+          [
+            0.059,
+            0.031,
+            0.053
+          ],
+          [
+            1.0,
+            0.0,
+            0.1
+          ],
+          0.23,
+          715,
+          665,
+          false
+        ],
+        "sha256": "ef6de3dc3a403d7c803e192679a8cfa85b6fa14d464e7098f17249717521c7b6"
+      },
+      "R54_A1_Foot_Oblique": {
+        "file": "R54_A1_Foot_Oblique.png",
+        "native_resolution_px": [
+          713,
+          634
+        ],
+        "actual_camera": [
+          [
+            0.031,
+            0.071,
+            0.058
+          ],
+          [
+            0.615,
+            0.78,
+            0.13
+          ],
+          0.245,
+          775,
+          690,
+          false
+        ],
+        "sha256": "f0d7d0d8d2d50faf02b499eaecf30e0b22a9d312f32eb92bfde2e8450ddc4c35"
+      }
+    },
+    "05_全身四边面未细分": {
+      "R54_Whole_Cage_Front": {
+        "file": "R54_Whole_Cage_Front.png",
+        "native_resolution_px": [
+          708,
+          994
+        ],
+        "actual_camera": [
+          [
+            0.0,
+            -0.021,
+            0.841
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          1.842,
+          805,
+          1130,
+          true
+        ],
+        "sha256": "411d57a6540dc184814d47aba097f708452c8f084c3416f9b5b9f9fd8608760b"
+      },
+      "R54_Whole_Cage_Right": {
+        "file": "R54_Whole_Cage_Right.png",
+        "native_resolution_px": [
+          708,
+          994
+        ],
+        "actual_camera": [
+          [
+            0.0,
+            -0.021,
+            0.841
+          ],
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          1.842,
+          805,
+          1130,
+          true
+        ],
+        "sha256": "5f10e70f77252b9b02d0100964336aab0abe6d4bc94d3367a4e0544fc8965f36"
+      },
+      "R54_Whole_Cage_Back": {
+        "file": "R54_Whole_Cage_Back.png",
+        "native_resolution_px": [
+          708,
+          994
+        ],
+        "actual_camera": [
+          [
+            0.0,
+            -0.021,
+            0.841
+          ],
+          [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          1.842,
+          805,
+          1130,
+          true
+        ],
+        "sha256": "6d91bf7253c8838ec05ff808ad129299072ac3097cb73c828bb13e295a1be26e"
+      },
+      "R54_Whole_Cage_Left": {
+        "file": "R54_Whole_Cage_Left.png",
+        "native_resolution_px": [
+          708,
+          994
+        ],
+        "actual_camera": [
+          [
+            0.0,
+            -0.021,
+            0.841
+          ],
+          [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          1.842,
+          805,
+          1130,
+          true
+        ],
+        "sha256": "e2536d9cfba2720fdcbc347d9e4059dff9244b0c903a418d0360aff483802388"
+      }
+    }
+  }
+}
