@@ -1,0 +1,188 @@
+{
+  "same_full_scale_real_ortho_silhouette": {
+    "earlier": [],
+    "now": []
+  },
+  "feet": {
+    "earlier": {
+      "most_posterior_mm": -71.95506989955902,
+      "most_anterior_mm": 135.7831209897995,
+      "foot_length_mm": 207.73819088935852,
+      "minimum_height_mm": 0.008979722224466968
+    },
+    "now": {
+      "most_posterior_mm": -62.70316243171692,
+      "most_anterior_mm": 135.7830911874771,
+      "foot_length_mm": 198.48625361919403,
+      "minimum_height_mm": 0.007226149591588182
+    },
+    "heel_retracted_mm": 9.251907467842102
+  },
+  "changed_pelvis_outline": {
+    "earlier": {
+      "0.69": {
+        "true_right_inward_x_mm": 10.104718808772887,
+        "true_right_outer_x_mm": 124.06717181454732,
+        "true_rear_y_mm": -73.92697620991594
+      },
+      "0.72": {
+        "true_right_inward_x_mm": 9.049341458901162,
+        "true_right_outer_x_mm": 130.46107897941718,
+        "true_rear_y_mm": -84.04622522761723
+      },
+      "0.75": {
+        "true_right_inward_x_mm": 7.302262080158166,
+        "true_right_outer_x_mm": 138.00824575642287,
+        "true_rear_y_mm": -94.07384969294358
+      },
+      "0.767": {
+        "true_right_inward_x_mm": 6.58822229571779,
+        "true_right_outer_x_mm": 141.30955604339505,
+        "true_rear_y_mm": -99.29746375826456
+      },
+      "0.79": {
+        "true_right_inward_x_mm": 9.339921146135792,
+        "true_right_outer_x_mm": 142.51352512208607,
+        "true_rear_y_mm": -100.71249985770103
+      },
+      "0.806": {
+        "true_right_inward_x_mm": 14.11891793014185,
+        "true_right_outer_x_mm": 142.12799662505034,
+        "true_rear_y_mm": -101.54729765444645
+      },
+      "0.823": {
+        "true_right_inward_x_mm": 15.133096423601632,
+        "true_right_outer_x_mm": 143.53732875978892,
+        "true_rear_y_mm": -107.32181319061989
+      },
+      "0.835": {
+        "true_right_inward_x_mm": 11.739183058066873,
+        "true_right_outer_x_mm": 144.11580477053522,
+        "true_rear_y_mm": -112.77543595532335
+      },
+      "0.847": {
+        "true_right_inward_x_mm": 0.00211581486572179,
+        "true_right_outer_x_mm": 143.92563800315705,
+        "true_rear_y_mm": -118.21498138911576
+      },
+      "0.87": {
+        "true_right_inward_x_mm": 0.4134767281882447,
+        "true_right_outer_x_mm": 137.7425309629233,
+        "true_rear_y_mm": -122.55390042617825
+      },
+      "0.89": {
+        "true_right_inward_x_mm": 0.8718488169544993,
+        "true_right_outer_x_mm": 128.55922650118603,
+        "true_rear_y_mm": -121.0136634284508
+      },
+      "0.919": {
+        "true_right_inward_x_mm": 0.42935625242133413,
+        "true_right_outer_x_mm": 116.49559673750342,
+        "true_rear_y_mm": -118.19042746059723
+      },
+      "0.94": {
+        "true_right_inward_x_mm": 1.2099985332498574e-07,
+        "true_right_outer_x_mm": 107.5180241943898,
+        "true_rear_y_mm": -114.21032100089911
+      },
+      "0.98": {
+        "true_right_inward_x_mm": 4.4502842059106655e-08,
+        "true_right_outer_x_mm": 94.16314278562928,
+        "true_rear_y_mm": -103.757580996982
+      },
+      "1.02": {
+        "true_right_inward_x_mm": 7.61815557512689e-08,
+        "true_right_outer_x_mm": 82.95954483827978,
+        "true_rear_y_mm": -92.4433050046444
+      }
+    },
+    "now": {
+      "0.69": {
+        "true_right_inward_x_mm": 10.12155708102291,
+        "true_right_outer_x_mm": 123.9864995432044,
+        "true_rear_y_mm": -74.25064979579516
+      },
+      "0.72": {
+        "true_right_inward_x_mm": 8.95776673661587,
+        "true_right_outer_x_mm": 130.76546133266913,
+        "true_rear_y_mm": -84.23247169346621
+      },
+      "0.75": {
+        "true_right_inward_x_mm": 7.647984076610667,
+        "true_right_outer_x_mm": 136.92119320411325,
+        "true_rear_y_mm": -94.27680963387054
+      },
+      "0.767": {
+        "true_right_inward_x_mm": 6.726326382144155,
+        "true_right_outer_x_mm": 139.56078637832914,
+        "true_rear_y_mm": -100.61179629454038
+      },
+      "0.79": {
+        "true_right_inward_x_mm": 5.597255919282151,
+        "true_right_outer_x_mm": 141.68602617299052,
+        "true_rear_y_mm": -106.9234994348743
+      },
+      "0.806": {
+        "true_right_inward_x_mm": 4.548049096559587,
+        "true_right_outer_x_mm": 142.16057667765978,
+        "true_rear_y_mm": -110.51931309364238
+      },
+      "0.823": {
+        "true_right_inward_x_mm": 2.767204287256335,
+        "true_right_outer_x_mm": 141.60605147686948,
+        "true_rear_y_mm": -114.36183890447299
+      },
+      "0.835": {
+        "true_right_inward_x_mm": 2.7490184574452643,
+        "true_right_outer_x_mm": 140.40031768933858,
+        "true_rear_y_mm": -116.73858975806617
+      },
+      "0.847": {
+        "true_right_inward_x_mm": 0.0008597190874442932,
+        "true_right_outer_x_mm": 139.21151372690474,
+        "true_rear_y_mm": -118.84662272379208
+      },
+      "0.87": {
+        "true_right_inward_x_mm": 0.4116321058086677,
+        "true_right_outer_x_mm": 134.25205755067807,
+        "true_rear_y_mm": -120.53103085767634
+      },
+      "0.89": {
+        "true_right_inward_x_mm": 0.868844740027068,
+        "true_right_outer_x_mm": 127.35648431442092,
+        "true_rear_y_mm": -119.75835445539862
+      },
+      "0.919": {
+        "true_right_inward_x_mm": 9.48070284672748e-08,
+        "true_right_outer_x_mm": 115.75959732065986,
+        "true_rear_y_mm": -117.7710520224676
+      },
+      "0.94": {
+        "true_right_inward_x_mm": 5.9071517937879735e-08,
+        "true_right_outer_x_mm": 107.31993755502974,
+        "true_rear_y_mm": -114.55990551214965
+      },
+      "0.98": {
+        "true_right_inward_x_mm": 7.736193711571956e-08,
+        "true_right_outer_x_mm": 94.12791382708672,
+        "true_rear_y_mm": -103.75855046853971
+      },
+      "1.02": {
+        "true_right_inward_x_mm": 0.8292692348821785,
+        "true_right_outer_x_mm": 82.9516497059807,
+        "true_rear_y_mm": -92.43101754908263
+      }
+    }
+  },
+  "hand": {
+    "measurement": "Actual standing control surface in unchanged skin rig; wrist-ring centre to closest physical middle-root bridge",
+    "palm_mm": 65.48828844078999,
+    "middle_along_centerline_mm": 58.31765454289524,
+    "middle_over_palm_centerline_ratio": 0.8905050953594864,
+    "rounded_pad_final_ring_radius_range_mm": [
+      4.197729136330541,
+      4.202457342159327
+    ]
+  },
+  "mirrored_visible_surface_max_mm": 0.0006109731629961706
+}
