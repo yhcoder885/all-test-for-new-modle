@@ -1,0 +1,3244 @@
+{
+  "r533_review_commit": "0ac24f30ba5f9b51fdb31ef40c8e4b27a9fe3561",
+  "original_signed_R52_source_sha256": "82539704fe3106ff245cae4addea9b9a4a728444c7d43d7a4c1164c5d3821415",
+  "original_append_sha256": "47426bb69ebc864f141addc89e52f3c3b3402f034062423bf6b7b31e699aec79",
+  "external_actor_z_mm": 6.5,
+  "unchanged_original_body_rig_weights_and_pose": {
+    "native_cage": "89b069433dc77679bbe24cd6e6ff4a7a324e083887fc772fda294fba9b9b4d4a",
+    "body_all_quads": "c1f842eb321ce3537b459b74d3d759243baef3ce0da3ddc5f9634f1c3ddd7993",
+    "body_all_weights": "24d9f0dbca7f4160a6a7fa96132e3c91149a877cb6ffb33f15f34dcbbd3914fa",
+    "all_496_pose_bases": "316783a1240353f5ac1e058709021fa2cfe868969ebb503972fe2f372609cdc9",
+    "body_hide_state": [
+      false,
+      false,
+      false
+    ],
+    "skin_is_still_present": true,
+    "basis_local_unchanged_under_external_rise": true
+  },
+  "real_from_cold_native_source_geometry": {
+    "stage_native_locks": {
+      "native_cage": "89b069433dc77679bbe24cd6e6ff4a7a324e083887fc772fda294fba9b9b4d4a",
+      "body_all_quads": "c1f842eb321ce3537b459b74d3d759243baef3ce0da3ddc5f9634f1c3ddd7993",
+      "body_all_weights": "24d9f0dbca7f4160a6a7fa96132e3c91149a877cb6ffb33f15f34dcbbd3914fa",
+      "all_496_pose_bases": "316783a1240353f5ac1e058709021fa2cfe868969ebb503972fe2f372609cdc9",
+      "body_hide_state": [
+        false,
+        false,
+        false
+      ],
+      "skin_is_still_present": true,
+      "basis_local_unchanged_under_external_rise": true
+    },
+    "technical_body_preserved": true,
+    "clothed_objects": {
+      "R53 Lowerwear | L | Moonweave | exact knotted stocking": {
+        "role": "sock",
+        "side": "L",
+        "points": 82202,
+        "triangles": 164400,
+        "max_min_xyz_m": [
+          [
+            -0.11155018210411072,
+            -0.0635993704199791,
+            0.005578101146966219
+          ],
+          [
+            -0.006034404505044222,
+            0.13650859892368317,
+            0.643173098564148
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          0.19098611664958298,
+          0.3890028325258754,
+          0.8677315199747682,
+          1.382490899413824,
+          1.3946403050795197
+        ],
+        "unclipped_original_quad_cage": true,
+        "actual_intersection_region_center_m": [],
+        "same_signed_R52_skin_exact_point_ids": 2581,
+        "clipped_at_authored_top_only": true,
+        "no_source_skin_hiding": true
+      },
+      "R53 Lowerwear | R | Moonweave | exact knotted stocking": {
+        "role": "sock",
+        "side": "R",
+        "points": 82202,
+        "triangles": 164400,
+        "max_min_xyz_m": [
+          [
+            0.006034402176737785,
+            -0.0635993704199791,
+            0.005578108597546816
+          ],
+          [
+            0.11155018955469131,
+            0.13650855422019958,
+            0.643173098564148
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          0.20682952890638262,
+          0.38900502695469186,
+          0.8663828775752336,
+          1.382450881646946,
+          1.3836445286870003
+        ],
+        "unclipped_original_quad_cage": true,
+        "actual_intersection_region_center_m": [],
+        "same_signed_R52_skin_exact_point_ids": 2581,
+        "clipped_at_authored_top_only": true,
+        "no_source_skin_hiding": true
+      },
+      "R53 Lowerwear | L | Bluebound | softly rolled cuff": {
+        "role": "sock_binding",
+        "side": "L",
+        "points": 768,
+        "triangles": 1536,
+        "max_min_xyz_m": [
+          [
+            -0.11224818974733353,
+            -0.05545090138912201,
+            0.6071410775184631
+          ],
+          [
+            -0.0065938448533415794,
+            0.06630226224660873,
+            0.6464810967445374
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          0.8561988361179829,
+          0.8867813041433692,
+          1.5024691820144653,
+          2.0748028764501214,
+          2.1080151200294495
+        ],
+        "unclipped_original_quad_cage": true,
+        "actual_intersection_region_center_m": []
+      },
+      "R53 Lowerwear | L | Gold piping | round metallic thread 1": {
+        "role": "sock_gold",
+        "side": "L",
+        "points": 1152,
+        "triangles": 2304,
+        "max_min_xyz_m": [
+          [
+            -0.1103932112455368,
+            -0.052666064351797104,
+            0.611918568611145
+          ],
+          [
+            -0.005875210743397474,
+            0.06656336039304733,
+            0.6281641721725464
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          1.268879510462284,
+          1.3094095571432263,
+          2.066248911432922,
+          2.822124061640352,
+          2.881091320887208
+        ],
+        "unclipped_original_quad_cage": true,
+        "actual_intersection_region_center_m": []
+      },
+      "R53 Lowerwear | L | Gold piping | round metallic thread 2": {
+        "role": "sock_gold",
+        "side": "L",
+        "points": 1152,
+        "triangles": 2304,
+        "max_min_xyz_m": [
+          [
+            -0.1123107299208641,
+            -0.05510541424155235,
+            0.6226134896278381
+          ],
+          [
+            -0.006160133518278599,
+            0.06526236981153488,
+            0.6398758292198181
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          1.2299936497583985,
+          1.316302560735494,
+          2.0692647667601705,
+          2.8151128790341318,
+          2.896562684327364
+        ],
+        "unclipped_original_quad_cage": true,
+        "actual_intersection_region_center_m": []
+      },
+      "R53 Lowerwear | R | Bluebound | softly rolled cuff": {
+        "role": "sock_binding",
+        "side": "R",
+        "points": 768,
+        "triangles": 1536,
+        "max_min_xyz_m": [
+          [
+            0.006593829952180386,
+            -0.055450908839702606,
+            0.6071410775184631
+          ],
+          [
+            0.11224821209907532,
+            0.06630228459835052,
+            0.6464810967445374
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          0.856211525388062,
+          0.8866195945302024,
+          1.5018818085081875,
+          2.07494858186692,
+          2.107843989506364
+        ],
+        "unclipped_original_quad_cage": true,
+        "actual_intersection_region_center_m": []
+      },
+      "R53 Lowerwear | R | Gold piping | round metallic thread 1": {
+        "role": "sock_gold",
+        "side": "R",
+        "points": 1152,
+        "triangles": 2304,
+        "max_min_xyz_m": [
+          [
+            0.005875203292816877,
+            -0.052666064351797104,
+            0.611918568611145
+          ],
+          [
+            0.11039319634437561,
+            0.06656336784362793,
+            0.6281641721725464
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          1.2686558766290545,
+          1.3098660507239401,
+          2.0668664947152138,
+          2.822659583762288,
+          2.880775835365057
+        ],
+        "unclipped_original_quad_cage": true,
+        "actual_intersection_region_center_m": []
+      },
+      "R53 Lowerwear | R | Gold piping | round metallic thread 2": {
+        "role": "sock_gold",
+        "side": "R",
+        "points": 1152,
+        "triangles": 2304,
+        "max_min_xyz_m": [
+          [
+            0.006160133518278599,
+            -0.05510541424155235,
+            0.6226134896278381
+          ],
+          [
+            0.1123107373714447,
+            0.06526236981153488,
+            0.6398758292198181
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          1.2299374211579561,
+          1.3164580683223903,
+          2.0692984107881784,
+          2.815253147855401,
+          2.8964432422071695
+        ],
+        "unclipped_original_quad_cage": true,
+        "actual_intersection_region_center_m": []
+      },
+      "R53 Lowerwear | R | Garter | sapphire satin, shaped and bound": {
+        "role": "garter_band",
+        "side": "R",
+        "points": 768,
+        "triangles": 1536,
+        "max_min_xyz_m": [
+          [
+            0.00901459064334631,
+            -0.06597909331321716,
+            0.6530298590660095
+          ],
+          [
+            0.11878722906112671,
+            0.06108579412102699,
+            0.6833699345588684
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          0.4506547120399773,
+          0.47802646877244115,
+          1.028130267513916,
+          1.7785025644116104,
+          1.8127333605661988
+        ],
+        "unclipped_original_quad_cage": true,
+        "actual_intersection_region_center_m": []
+      },
+      "R53 Lowerwear | R | Garter | hand-rolled 96 station gilt edge 1": {
+        "role": "band_gold",
+        "side": "R",
+        "points": 1152,
+        "triangles": 2304,
+        "max_min_xyz_m": [
+          [
+            0.0084200045093894,
+            -0.06399619579315186,
+            0.6541998982429504
+          ],
+          [
+            0.11744071543216705,
+            0.06167171150445938,
+            0.673323929309845
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          0.9244456305168569,
+          0.9744667855557054,
+          1.6572697786614299,
+          2.3446144070476294,
+          2.4113806430250406
+        ],
+        "unclipped_original_quad_cage": true,
+        "actual_intersection_region_center_m": []
+      },
+      "R53 Lowerwear | R | Garter | hand-rolled 96 station gilt edge 2": {
+        "role": "band_gold",
+        "side": "R",
+        "points": 1152,
+        "triangles": 2304,
+        "max_min_xyz_m": [
+          [
+            0.008569224737584591,
+            -0.06655235588550568,
+            0.6627739071846008
+          ],
+          [
+            0.11936295032501221,
+            0.06084828823804855,
+            0.6821594834327698
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          0.9292184840887785,
+          0.9671644889749587,
+          1.655102299991995,
+          2.3411132278852165,
+          2.395590068772435
+        ],
+        "unclipped_original_quad_cage": true,
+        "actual_intersection_region_center_m": []
+      },
+      "R53 Lowerwear | R | Garter | curved attached vertical woven rib": {
+        "role": "garter_link",
+        "side": "R",
+        "points": 326,
+        "triangles": 648,
+        "max_min_xyz_m": [
+          [
+            0.07688485085964203,
+            0.055756695568561554,
+            0.6368820667266846
+          ],
+          [
+            0.08804575353860855,
+            0.06213473901152611,
+            0.6743796467781067
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          1.9157995702698827,
+          1.9274837104603648,
+          2.433988149277866,
+          2.9357659514062107,
+          2.9511137399822474
+        ],
+        "unclipped_original_quad_cage": false,
+        "actual_intersection_region_center_m": []
+      },
+      "R53 Lowerwear | R | Garter | bevelled real five-point star": {
+        "role": "star",
+        "side": "R",
+        "points": 42,
+        "triangles": 80,
+        "max_min_xyz_m": [
+          [
+            0.07944480329751968,
+            0.05444763973355293,
+            0.6681554317474365
+          ],
+          [
+            0.09183607250452042,
+            0.060270994901657104,
+            0.680726170539856
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          1.8146740039810538,
+          1.953508355654776,
+          3.9144736947491765,
+          4.840940888971089,
+          5.05392299965024
+        ],
+        "unclipped_original_quad_cage": false,
+        "actual_intersection_region_center_m": []
+      },
+      "R53 Lowerwear | L | Mary Jane | Round toe | open U-throat": {
+        "role": "shoe_upper",
+        "side": "L",
+        "points": 4480,
+        "triangles": 8704,
+        "max_min_xyz_m": [
+          [
+            -0.09878218173980713,
+            -0.06592917442321777,
+            0.004381271079182625
+          ],
+          [
+            -0.014627069234848022,
+            0.1404411792755127,
+            0.0688040629029274
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          1.565649639815092,
+          2.1743663819506764,
+          6.565840449184179,
+          17.736024223268025,
+          20.513173192739487
+        ],
+        "unclipped_original_quad_cage": true,
+        "actual_intersection_region_center_m": []
+      },
+      "R53 Lowerwear | L | Mary Jane | Rolled outsole and carved waist": {
+        "role": "shoe_sole",
+        "side": "L",
+        "points": 2818,
+        "triangles": 5632,
+        "max_min_xyz_m": [
+          [
+            -0.09947970509529114,
+            -0.0674000084400177,
+            3.371387720108032e-07
+          ],
+          [
+            -0.01609838753938675,
+            0.14069999754428864,
+            0.012069031596183777
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          1.7555459635332227,
+          2.1678751334547997,
+          10.16748882830143,
+          21.64109945297241,
+          27.09178999066353
+        ],
+        "unclipped_original_quad_cage": true,
+        "actual_intersection_region_center_m": [],
+        "contact_support_vertex_count": 217
+      },
+      "R53 Lowerwear | L | Mary Jane | Soft-block heel": {
+        "role": "shoe_heel",
+        "side": "L",
+        "points": 2818,
+        "triangles": 5632,
+        "max_min_xyz_m": [
+          [
+            -0.07864067703485489,
+            -0.06608574092388153,
+            5.587935447692871e-09
+          ],
+          [
+            -0.025127612054347992,
+            -0.020387373864650726,
+            0.018000006675720215
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          2.0134528167545795,
+          3.392864065244794,
+          9.81005746871233,
+          19.33961734175682,
+          21.57377265393734
+        ],
+        "unclipped_original_quad_cage": true,
+        "actual_intersection_region_center_m": [],
+        "contact_support_vertex_count": 1143
+      },
+      "R53 Lowerwear | L | Mary Jane | Instep strap": {
+        "role": "shoe_strap",
+        "side": "L",
+        "points": 912,
+        "triangles": 1820,
+        "max_min_xyz_m": [
+          [
+            -0.09522636979818344,
+            0.051799993962049484,
+            0.021773600950837135
+          ],
+          [
+            -0.020166393369436264,
+            0.062199998646974564,
+            0.07907801866531372
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          1.8401079578325152,
+          1.8602314521558583,
+          2.998939831741154,
+          5.582823767326772,
+          9.258072823286057
+        ],
+        "unclipped_original_quad_cage": true,
+        "actual_intersection_region_center_m": []
+      },
+      "R53 Lowerwear | L | Mary Jane | machined rails and pin": {
+        "role": "shoe_buckle",
+        "side": "L",
+        "points": 297,
+        "triangles": 594,
+        "max_min_xyz_m": [
+          [
+            -0.08199108392000198,
+            0.05008809268474579,
+            0.06795916706323624
+          ],
+          [
+            -0.0700158029794693,
+            0.06151190027594566,
+            0.07741225510835648
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          3.0922815203666687,
+          3.3304468728601933,
+          4.307582508772612,
+          5.229338910430669,
+          5.417228676378727
+        ],
+        "unclipped_original_quad_cage": true,
+        "actual_intersection_region_center_m": []
+      },
+      "R53 Lowerwear | L | Mary Jane | quiet welt stitching": {
+        "role": "shoe_welt",
+        "side": "L",
+        "points": 128,
+        "triangles": 64,
+        "max_min_xyz_m": [
+          [
+            -0.0986274927854538,
+            -0.06715001165866852,
+            0.00478028692305088
+          ],
+          [
+            -0.016303669661283493,
+            0.14045000076293945,
+            0.013272017240524292
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          7.255841046571732,
+          8.342426642775536,
+          14.078626409173012,
+          18.933489546179768,
+          19.83863301575184
+        ],
+        "unclipped_original_quad_cage": true,
+        "actual_intersection_region_center_m": []
+      },
+      "R53 Lowerwear | R | Mary Jane | Round toe | open U-throat": {
+        "role": "shoe_upper",
+        "side": "R",
+        "points": 4480,
+        "triangles": 8704,
+        "max_min_xyz_m": [
+          [
+            0.014627061784267426,
+            -0.06592917442321777,
+            0.004381263628602028
+          ],
+          [
+            0.09878218173980713,
+            0.1404411941766739,
+            0.0688040554523468
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          1.5465628821402788,
+          2.1456843824125826,
+          6.5658423118293285,
+          17.710949294269085,
+          20.513206720352173
+        ],
+        "unclipped_original_quad_cage": true,
+        "actual_intersection_region_center_m": []
+      },
+      "R53 Lowerwear | R | Mary Jane | Rolled outsole and carved waist": {
+        "role": "shoe_sole",
+        "side": "R",
+        "points": 2818,
+        "triangles": 5632,
+        "max_min_xyz_m": [
+          [
+            0.01609838381409645,
+            -0.0674000084400177,
+            3.296881914138794e-07
+          ],
+          [
+            0.09947970509529114,
+            0.14070001244544983,
+            0.01206902414560318
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          1.7543520079925656,
+          2.1674628369510174,
+          10.167356580495834,
+          21.640294045209885,
+          27.091821655631065
+        ],
+        "unclipped_original_quad_cage": true,
+        "actual_intersection_region_center_m": [],
+        "contact_support_vertex_count": 217
+      },
+      "R53 Lowerwear | R | Mary Jane | Soft-block heel": {
+        "role": "shoe_heel",
+        "side": "R",
+        "points": 2818,
+        "triangles": 5632,
+        "max_min_xyz_m": [
+          [
+            0.025127608329057693,
+            -0.06608574092388153,
+            -1.862645149230957e-09
+          ],
+          [
+            0.07864066958427429,
+            -0.020387370139360428,
+            0.017999999225139618
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          2.013036049902439,
+          3.3930149395018816,
+          9.810729883611202,
+          19.339626282453533,
+          21.573828533291817
+        ],
+        "unclipped_original_quad_cage": true,
+        "actual_intersection_region_center_m": [],
+        "contact_support_vertex_count": 1143
+      },
+      "R53 Lowerwear | R | Mary Jane | Instep strap": {
+        "role": "shoe_strap",
+        "side": "R",
+        "points": 912,
+        "triangles": 1820,
+        "max_min_xyz_m": [
+          [
+            0.020166385918855667,
+            0.05180000513792038,
+            0.02177359350025654
+          ],
+          [
+            0.09522636234760284,
+            0.06220000982284546,
+            0.07907801121473312
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          1.8392481142655015,
+          1.860192371532321,
+          2.9991831397637725,
+          5.582631938159466,
+          9.258703328669071
+        ],
+        "unclipped_original_quad_cage": true,
+        "actual_intersection_region_center_m": []
+      },
+      "R53 Lowerwear | R | Mary Jane | machined rails and pin": {
+        "role": "shoe_buckle",
+        "side": "R",
+        "points": 297,
+        "triangles": 594,
+        "max_min_xyz_m": [
+          [
+            0.0700158029794693,
+            0.050088100135326385,
+            0.06795915961265564
+          ],
+          [
+            0.08199107646942139,
+            0.06151191145181656,
+            0.07741224765777588
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          3.096029395237565,
+          3.333298023790121,
+          4.31774603202939,
+          5.232005659490824,
+          5.417515989392996
+        ],
+        "unclipped_original_quad_cage": true,
+        "actual_intersection_region_center_m": []
+      },
+      "R53 Lowerwear | R | Mary Jane | quiet welt stitching": {
+        "role": "shoe_welt",
+        "side": "R",
+        "points": 128,
+        "triangles": 64,
+        "max_min_xyz_m": [
+          [
+            0.016303662210702896,
+            -0.06715001165866852,
+            0.0047802794724702835
+          ],
+          [
+            0.0986274927854538,
+            0.14045003056526184,
+            0.013272009789943695
+          ]
+        ],
+        "actual_body_triangle_intersection_pair_count": 0,
+        "native_sampled_body_gap_mm": [
+          7.255841977894306,
+          8.34245691075921,
+          14.077908359467983,
+          18.93359124660492,
+          19.838688895106316
+        ],
+        "unclipped_original_quad_cage": true,
+        "actual_intersection_region_center_m": []
+      }
+    },
+    "stand_z_and_length": {
+      "L": {
+        "sole_min_world_m": 5.587935447692871e-09,
+        "broad_length_y_mm": 208.10000610351562,
+        "sole_z_nearly_zero_count": 1360,
+        "body_floor_contact_still_present": 0.006507218815386295
+      },
+      "R": {
+        "sole_min_world_m": -1.862645149230957e-09,
+        "broad_length_y_mm": 208.1000213623047,
+        "sole_z_nearly_zero_count": 1360,
+        "body_floor_contact_still_present": 0.006507226265966892
+      }
+    },
+    "shoe_vs_sock_triangle_pairs": {
+      "L": {
+        "shoe_sole": 0,
+        "shoe_heel": 0,
+        "shoe_upper": 0,
+        "shoe_strap": 0,
+        "shoe_buckle": 0,
+        "shoe_welt": 0
+      },
+      "R": {
+        "shoe_sole": 0,
+        "shoe_heel": 0,
+        "shoe_upper": 0,
+        "shoe_strap": 0,
+        "shoe_buckle": 0,
+        "shoe_welt": 0
+      }
+    },
+    "new_static_mesh_layers_only": true
+  },
+  "zero_collisions_confirmed": true,
+  "shell_topology_checks": {
+    "R53 Lowerwear | L | Mary Jane | Round toe | open U-throat": {
+      "nonadjacent_native_self_crossings": 0,
+      "regions_with_nonadjacent_hits": [],
+      "vertex_count": 4480,
+      "quads": 4352,
+      "original_native_shell": "shoe_upper"
+    },
+    "R53 Lowerwear | L | Mary Jane | Rolled outsole and carved waist": {
+      "nonadjacent_native_self_crossings": 0,
+      "regions_with_nonadjacent_hits": [],
+      "vertex_count": 2818,
+      "quads": 2816,
+      "original_native_shell": "shoe_sole"
+    },
+    "R53 Lowerwear | L | Mary Jane | Soft-block heel": {
+      "nonadjacent_native_self_crossings": 0,
+      "regions_with_nonadjacent_hits": [],
+      "vertex_count": 2818,
+      "quads": 2816,
+      "original_native_shell": "shoe_heel"
+    },
+    "R53 Lowerwear | L | Mary Jane | Instep strap": {
+      "nonadjacent_native_self_crossings": 0,
+      "regions_with_nonadjacent_hits": [],
+      "vertex_count": 912,
+      "quads": 910,
+      "original_native_shell": "shoe_strap"
+    },
+    "R53 Lowerwear | R | Mary Jane | Round toe | open U-throat": {
+      "nonadjacent_native_self_crossings": 0,
+      "regions_with_nonadjacent_hits": [],
+      "vertex_count": 4480,
+      "quads": 4352,
+      "original_native_shell": "shoe_upper"
+    },
+    "R53 Lowerwear | R | Mary Jane | Rolled outsole and carved waist": {
+      "nonadjacent_native_self_crossings": 0,
+      "regions_with_nonadjacent_hits": [],
+      "vertex_count": 2818,
+      "quads": 2816,
+      "original_native_shell": "shoe_sole"
+    },
+    "R53 Lowerwear | R | Mary Jane | Soft-block heel": {
+      "nonadjacent_native_self_crossings": 0,
+      "regions_with_nonadjacent_hits": [],
+      "vertex_count": 2818,
+      "quads": 2816,
+      "original_native_shell": "shoe_heel"
+    },
+    "R53 Lowerwear | R | Mary Jane | Instep strap": {
+      "nonadjacent_native_self_crossings": 0,
+      "regions_with_nonadjacent_hits": [],
+      "vertex_count": 912,
+      "quads": 910,
+      "original_native_shell": "shoe_strap"
+    }
+  },
+  "stocking_clearances": {
+    "L": {
+      "shoe_sole": {
+        "shoe_vertex_to_actual_stocking_distance_mm": [
+          0.8177232230082154,
+          1.2826566235162318,
+          9.215215221047401,
+          26.26051753759384
+        ],
+        "stocking_intersection_triangle_pairs": 0,
+        "median_crossing_centres_xyz_m_witness": [],
+        "actual_floor_patch_count": 217,
+        "absolute_world_min_z_m": 3.371387720108032e-07,
+        "world_ground_support_centroid_xyz_m": [
+          -0.05912867933511734,
+          0.1051863506436348,
+          4.8494293878320605e-05
+        ]
+      },
+      "shoe_upper": {
+        "shoe_vertex_to_actual_stocking_distance_mm": [
+          0.6320181419141591,
+          1.2975562654901296,
+          5.71010634303093,
+          19.70280334353447
+        ],
+        "stocking_intersection_triangle_pairs": 0,
+        "median_crossing_centres_xyz_m_witness": []
+      },
+      "shoe_heel": {
+        "shoe_vertex_to_actual_stocking_distance_mm": [
+          1.02175900246948,
+          2.48283538967371,
+          8.938623126596212,
+          20.657850429415703
+        ],
+        "stocking_intersection_triangle_pairs": 0,
+        "median_crossing_centres_xyz_m_witness": [],
+        "actual_floor_patch_count": 1143,
+        "absolute_world_min_z_m": 5.587935447692871e-09,
+        "world_ground_support_centroid_xyz_m": [
+          -0.05208803713321686,
+          -0.04154692590236664,
+          1.7789827325032093e-05
+        ]
+      },
+      "shoe_buckle": {
+        "shoe_vertex_to_actual_stocking_distance_mm": [
+          2.186207566410303,
+          2.4245796725153923,
+          3.4103349316865206,
+          4.509410820901394
+        ],
+        "stocking_intersection_triangle_pairs": 0,
+        "median_crossing_centres_xyz_m_witness": []
+      },
+      "shoe_strap": {
+        "shoe_vertex_to_actual_stocking_distance_mm": [
+          0.9236111654900014,
+          0.9467775496887043,
+          2.0858128555119038,
+          8.349237963557243
+        ],
+        "stocking_intersection_triangle_pairs": 0,
+        "median_crossing_centres_xyz_m_witness": []
+      }
+    },
+    "R": {
+      "shoe_sole": {
+        "shoe_vertex_to_actual_stocking_distance_mm": [
+          0.8177161798812449,
+          1.2826175487134606,
+          9.214737918227911,
+          26.260560378432274
+        ],
+        "stocking_intersection_triangle_pairs": 0,
+        "median_crossing_centres_xyz_m_witness": [],
+        "actual_floor_patch_count": 217,
+        "absolute_world_min_z_m": 3.296881914138794e-07,
+        "world_ground_support_centroid_xyz_m": [
+          0.05912867933511734,
+          0.1051863580942154,
+          4.848684329772368e-05
+        ]
+      },
+      "shoe_upper": {
+        "shoe_vertex_to_actual_stocking_distance_mm": [
+          0.6341252010315657,
+          1.2991303054150194,
+          5.709830904379487,
+          19.70284804701805
+        ],
+        "stocking_intersection_triangle_pairs": 0,
+        "median_crossing_centres_xyz_m_witness": []
+      },
+      "shoe_heel": {
+        "shoe_vertex_to_actual_stocking_distance_mm": [
+          1.0217501549050212,
+          2.4830756126902997,
+          8.938703685998917,
+          20.657986402511597
+        ],
+        "stocking_intersection_triangle_pairs": 0,
+        "median_crossing_centres_xyz_m_witness": [],
+        "actual_floor_patch_count": 1143,
+        "absolute_world_min_z_m": -1.862645149230957e-09,
+        "world_ground_support_centroid_xyz_m": [
+          0.05208802968263626,
+          -0.04154692217707634,
+          1.7782242139219306e-05
+        ]
+      },
+      "shoe_buckle": {
+        "shoe_vertex_to_actual_stocking_distance_mm": [
+          2.1896441467106342,
+          2.4284549057483673,
+          3.4205701667815447,
+          4.510233178734779
+        ],
+        "stocking_intersection_triangle_pairs": 0,
+        "median_crossing_centres_xyz_m_witness": []
+      },
+      "shoe_strap": {
+        "shoe_vertex_to_actual_stocking_distance_mm": [
+          0.9232904994860291,
+          0.9482280787779018,
+          2.085271175019443,
+          8.350543677806854
+        ],
+        "stocking_intersection_triangle_pairs": 0,
+        "median_crossing_centres_xyz_m_witness": []
+      }
+    }
+  },
+  "dimensions": {
+    "L": {
+      "same_longitudinal_24_to_28_requirement_end_to_end": {
+        "one_millimetre_whole_length_without_clipping": [
+          [
+            0.0,
+            null,
+            null
+          ],
+          [
+            1.0,
+            19.698581599497544,
+            null
+          ],
+          [
+            2.0,
+            57.68033117055893,
+            null
+          ],
+          [
+            3.0,
+            57.54436570229499,
+            null
+          ],
+          [
+            4.0,
+            55.96888894256668,
+            null
+          ],
+          [
+            5.0,
+            55.54328821790351,
+            54.09775178206079
+          ],
+          [
+            6.0,
+            55.23712666799031,
+            57.19481034112012
+          ],
+          [
+            7.0,
+            54.99482940472392,
+            59.51525652358584
+          ],
+          [
+            8.0,
+            54.76403804572169,
+            61.50226360278096
+          ],
+          [
+            9.0,
+            54.520821847570325,
+            63.29514761384837
+          ],
+          [
+            10.0,
+            54.274702482213044,
+            64.96452673163061
+          ],
+          [
+            11.0,
+            53.91465460110433,
+            66.54751005853572
+          ],
+          [
+            12.0,
+            53.03445610692226,
+            68.07618361861671
+          ],
+          [
+            13.0,
+            52.154257612740196,
+            69.57186883954131
+          ],
+          [
+            14.0,
+            51.27405911855813,
+            71.05404551889447
+          ],
+          [
+            15.0,
+            50.34488799786561,
+            72.53776839888438
+          ],
+          [
+            16.0,
+            49.411113994852535,
+            74.03557497292113
+          ],
+          [
+            17.0,
+            48.47733999183945,
+            75.56227731448482
+          ],
+          [
+            18.0,
+            47.55238861950157,
+            77.16954772016311
+          ],
+          [
+            19.0,
+            46.6523083780129,
+            78.94332908394452
+          ],
+          [
+            20.0,
+            45.752228136524224,
+            81.02144629197018
+          ],
+          [
+            21.0,
+            44.85214789503556,
+            141.22194574372523
+          ],
+          [
+            22.0,
+            43.95197755171479,
+            141.25112858883983
+          ],
+          [
+            23.0,
+            43.138138272584314,
+            141.26531547239054
+          ],
+          [
+            24.0,
+            42.32429899345384,
+            141.2731973372447
+          ],
+          [
+            25.0,
+            41.487439613442056,
+            141.27627338637643
+          ],
+          [
+            26.0,
+            40.63117787446011,
+            141.27659797668457
+          ],
+          [
+            27.0,
+            39.77491613547814,
+            141.27618878078616
+          ],
+          [
+            28.0,
+            38.91865439649619,
+            141.27375336508985
+          ],
+          [
+            29.0,
+            38.114729484836495,
+            141.26942819028855
+          ],
+          [
+            30.0,
+            37.34349735961249,
+            141.26349334943794
+          ],
+          [
+            31.0,
+            36.57226523438848,
+            141.25602942038296
+          ],
+          [
+            32.0,
+            35.80103310916448,
+            141.2473059839022
+          ],
+          [
+            33.0,
+            35.09745242237659,
+            141.23757582429667
+          ],
+          [
+            34.0,
+            34.45124872952337,
+            141.22696082986906
+          ],
+          [
+            35.0,
+            33.80504503667014,
+            141.2154984746567
+          ],
+          [
+            36.0,
+            33.158841343816924,
+            141.20297801943715
+          ],
+          [
+            37.0,
+            32.58174868897628,
+            141.18983818722674
+          ],
+          [
+            38.0,
+            32.119044764467056,
+            141.17613389060517
+          ],
+          [
+            39.0,
+            31.656340839957824,
+            141.1615097351315
+          ],
+          [
+            40.0,
+            31.193636915448593,
+            141.8822612275519
+          ],
+          [
+            41.0,
+            30.740798457391133,
+            141.9893205165863
+          ],
+          [
+            42.0,
+            30.45137507535469,
+            141.9637738908661
+          ],
+          [
+            43.0,
+            30.161951693318255,
+            141.9360260835696
+          ],
+          [
+            44.0,
+            29.872528311281812,
+            141.90883659931143
+          ],
+          [
+            45.0,
+            29.583104929245373,
+            141.88225859171806
+          ],
+          [
+            46.0,
+            29.362463685484187,
+            141.85598957625174
+          ],
+          [
+            47.0,
+            29.1820488324597,
+            141.83046632476828
+          ],
+          [
+            48.0,
+            29.001633979435216,
+            141.80529445795372
+          ],
+          [
+            49.0,
+            28.82121912641073,
+            141.7805555369723
+          ],
+          [
+            50.0,
+            28.658300095942742,
+            141.75642290244576
+          ],
+          [
+            51.0,
+            28.563071577036975,
+            141.73254223081815
+          ],
+          [
+            52.0,
+            28.467843058131212,
+            141.70936901367548
+          ],
+          [
+            53.0,
+            28.372614539225445,
+            141.686519279319
+          ],
+          [
+            54.0,
+            28.27738602031968,
+            141.6641136717277
+          ],
+          [
+            55.0,
+            28.22923450102818,
+            141.64227383369877
+          ],
+          [
+            56.0,
+            28.197535242904586,
+            141.62067891943107
+          ],
+          [
+            57.0,
+            28.165835984780994,
+            141.59982678642976
+          ],
+          [
+            58.0,
+            28.18970222478715,
+            141.57927037811524
+          ],
+          [
+            59.0,
+            28.270785016266718,
+            141.55919927803527
+          ],
+          [
+            60.0,
+            28.35186780774628,
+            141.5397021797589
+          ],
+          [
+            61.0,
+            28.432950599225848,
+            141.52048950148685
+          ],
+          [
+            62.0,
+            28.55800039338239,
+            141.50203415676847
+          ],
+          [
+            63.0,
+            28.799102077934457,
+            141.48395675504275
+          ],
+          [
+            64.0,
+            29.040203762486527,
+            141.46635286612013
+          ],
+          [
+            65.0,
+            29.281305447038594,
+            141.44947509408885
+          ],
+          [
+            66.0,
+            29.52240713159066,
+            141.43298276776477
+          ],
+          [
+            67.0,
+            29.828364465604743,
+            141.417155724428
+          ],
+          [
+            68.0,
+            30.17104145239236,
+            141.402028421088
+          ],
+          [
+            69.0,
+            30.513718439179975,
+            141.38739505655747
+          ],
+          [
+            70.0,
+            30.85639542596759,
+            141.37353551842764
+          ],
+          [
+            71.0,
+            31.204045772709375,
+            141.36050616516715
+          ],
+          [
+            72.0,
+            31.6112867903353,
+            141.34813236616085
+          ],
+          [
+            73.0,
+            32.01852780796122,
+            141.33649120973126
+          ],
+          [
+            74.0,
+            32.42576882558714,
+            141.32606605160709
+          ],
+          [
+            75.0,
+            32.833009843213055,
+            141.3166249661589
+          ],
+          [
+            76.0,
+            33.240250860838984,
+            141.96141064167023
+          ],
+          [
+            77.0,
+            33.76286738356826,
+            141.94047352241196
+          ],
+          [
+            78.0,
+            34.292742368921246,
+            141.90107969832434
+          ],
+          [
+            79.0,
+            34.822617354274236,
+            141.85991675667975
+          ],
+          [
+            80.0,
+            35.35249233962722,
+            141.81659189168917
+          ],
+          [
+            81.0,
+            35.905450784974846,
+            141.7705373719415
+          ],
+          [
+            82.0,
+            36.546368317401516,
+            141.72100012514818
+          ],
+          [
+            83.0,
+            37.187285849828186,
+            141.66628370529844
+          ],
+          [
+            84.0,
+            37.828203382254856,
+            141.60283557844846
+          ],
+          [
+            85.0,
+            38.469120914681525,
+            141.5168614085394
+          ],
+          [
+            86.0,
+            39.17723206105291,
+            135.72333510088473
+          ],
+          [
+            87.0,
+            39.92151152376533,
+            94.8695629874524
+          ],
+          [
+            88.0,
+            40.665790986477745,
+            92.49332803992858
+          ],
+          [
+            89.0,
+            41.410070449190165,
+            90.85951986063115
+          ],
+          [
+            90.0,
+            42.154349911902585,
+            89.63192977392448
+          ],
+          [
+            91.0,
+            42.957407101195514,
+            88.62053722451913
+          ],
+          [
+            92.0,
+            43.780538952764,
+            87.76814262237387
+          ],
+          [
+            93.0,
+            44.60367080433249,
+            87.03035852480839
+          ],
+          [
+            94.0,
+            45.42680265590097,
+            86.3729690647766
+          ],
+          [
+            95.0,
+            46.255550891082194,
+            85.77094165164878
+          ],
+          [
+            96.0,
+            47.13074071182058,
+            85.2238660301446
+          ],
+          [
+            97.0,
+            48.00593053255897,
+            84.71035333940554
+          ],
+          [
+            98.0,
+            48.881120353297355,
+            84.21455190130592
+          ],
+          [
+            99.0,
+            49.75936815263326,
+            83.75020277515803
+          ],
+          [
+            100.0,
+            50.64850461893271,
+            83.29680625310243
+          ],
+          [
+            101.0,
+            51.53764108523217,
+            82.85953408943226
+          ],
+          [
+            102.0,
+            52.42677755153161,
+            82.43526110565666
+          ],
+          [
+            103.0,
+            53.315914017831055,
+            82.01958832700625
+          ],
+          [
+            104.0,
+            54.19847417195542,
+            81.61633958066245
+          ],
+          [
+            105.0,
+            55.08033230946031,
+            81.21806769978657
+          ],
+          [
+            106.0,
+            55.96551038584308,
+            80.83024490312845
+          ],
+          [
+            107.0,
+            56.85068846222586,
+            80.44589427725994
+          ],
+          [
+            108.0,
+            57.717726767081466,
+            80.06959541268998
+          ],
+          [
+            109.0,
+            58.542826382224106,
+            79.69640941952737
+          ],
+          [
+            110.0,
+            59.36792599736674,
+            79.32926646845375
+          ],
+          [
+            111.0,
+            60.20092201170295,
+            78.96560540758409
+          ],
+          [
+            112.0,
+            60.99292057843441,
+            78.60603731658212
+          ],
+          [
+            113.0,
+            61.72347647536612,
+            78.25064016790594
+          ],
+          [
+            114.0,
+            62.52818770326789,
+            77.89743488393844
+          ],
+          [
+            115.0,
+            63.22886851056822,
+            77.54916209506578
+          ],
+          [
+            116.0,
+            63.918918859451125,
+            77.20135079811229
+          ],
+          [
+            117.0,
+            64.51090461216359,
+            76.85918557556114
+          ],
+          [
+            118.0,
+            65.16732934931147,
+            76.51702035301
+          ],
+          [
+            119.0,
+            65.67074891305415,
+            76.17908926782498
+          ],
+          [
+            120.0,
+            66.03174465644682,
+            75.84219758301168
+          ],
+          [
+            121.0,
+            66.49388744604572,
+            75.50753500705353
+          ],
+          [
+            122.0,
+            66.81486448610833,
+            75.17516109395476
+          ],
+          [
+            123.0,
+            67.13584152617095,
+            74.843363117799
+          ],
+          [
+            124.0,
+            67.37929265970146,
+            74.51480961443123
+          ],
+          [
+            125.0,
+            67.59622427900229,
+            74.18625611106347
+          ],
+          [
+            126.0,
+            67.873268674384,
+            73.86016663854855
+          ],
+          [
+            127.0,
+            67.98948493072096,
+            73.53477787652838
+          ],
+          [
+            128.0,
+            68.09834646698108,
+            73.21035938422696
+          ],
+          [
+            129.0,
+            68.2072080032412,
+            72.88752006047338
+          ],
+          [
+            130.0,
+            68.31606953950133,
+            72.5646807367198
+          ],
+          [
+            131.0,
+            68.42493107576145,
+            72.2436981226715
+          ],
+          [
+            132.0,
+            68.49086108423305,
+            71.92279237653517
+          ],
+          [
+            133.0,
+            68.52038987514803,
+            71.60260158378823
+          ],
+          [
+            134.0,
+            68.54991866606301,
+            71.28306784369171
+          ],
+          [
+            135.0,
+            68.60061639603973,
+            70.96358785991823
+          ],
+          [
+            136.0,
+            68.65445617425574,
+            70.64486059378247
+          ],
+          [
+            137.0,
+            68.70829595247176,
+            70.32613332764672
+          ],
+          [
+            138.0,
+            68.76213573068776,
+            70.00758556472567
+          ],
+          [
+            139.0,
+            68.8040629029274,
+            69.68915722947013
+          ],
+          [
+            140.0,
+            68.75948333580864,
+            69.37070071683223
+          ],
+          [
+            141.0,
+            68.5580031549482,
+            69.05204926111986
+          ],
+          [
+            142.0,
+            68.35652297408774,
+            68.73339780540749
+          ],
+          [
+            143.0,
+            68.1550427932273,
+            68.41426822756006
+          ],
+          [
+            144.0,
+            67.90006649734939,
+            68.0948787181887
+          ],
+          [
+            145.0,
+            67.60174350342477,
+            67.77528089139686
+          ],
+          [
+            146.0,
+            67.18976539589927,
+            67.45465791344185
+          ],
+          [
+            147.0,
+            66.77778728837377,
+            67.13403493548685
+          ],
+          [
+            148.0,
+            66.36580918084827,
+            66.81221382960142
+          ],
+          [
+            149.0,
+            65.9540703798146,
+            66.48986256438991
+          ],
+          [
+            150.0,
+            65.55736088394518,
+            66.16701275653958
+          ],
+          [
+            151.0,
+            65.16065138807573,
+            65.84244239158095
+          ],
+          [
+            152.0,
+            64.79302972463698,
+            65.5178720266223
+          ],
+          [
+            153.0,
+            64.50288939110524,
+            65.19120655839255
+          ],
+          [
+            154.0,
+            64.21749018842493,
+            64.86390433309361
+          ],
+          [
+            155.0,
+            63.93741647591275,
+            64.53556560112767
+          ],
+          [
+            156.0,
+            63.65734276340057,
+            64.20506217819589
+          ],
+          [
+            157.0,
+            63.43854634665223,
+            63.87455875526408
+          ],
+          [
+            158.0,
+            63.25959763275213,
+            63.54090551000943
+          ],
+          [
+            159.0,
+            63.08657311525029,
+            63.20689831665709
+          ],
+          [
+            160.0,
+            62.964980565761124,
+            62.87101976206816
+          ],
+          [
+            161.0,
+            62.84338801627196,
+            62.53323981164215
+          ],
+          [
+            162.0,
+            62.72179546678279,
+            62.194979834654816
+          ],
+          [
+            163.0,
+            62.61486100697156,
+            61.853145527515906
+          ],
+          [
+            164.0,
+            62.515704177955364,
+            61.51131122037699
+          ],
+          [
+            165.0,
+            62.37998209992217,
+            61.16607745119855
+          ],
+          [
+            166.0,
+            62.24426002188897,
+            60.81982563403423
+          ],
+          [
+            167.0,
+            62.10853794385578,
+            60.47134450702259
+          ],
+          [
+            168.0,
+            61.972815865822575,
+            60.12017123980907
+          ],
+          [
+            169.0,
+            61.75330892627096,
+            59.768042796564416
+          ],
+          [
+            170.0,
+            61.51339147390137,
+            59.41132499923864
+          ],
+          [
+            171.0,
+            61.22000640161627,
+            59.054607201912866
+          ],
+          [
+            172.0,
+            60.89632149808265,
+            58.69213295006732
+          ],
+          [
+            173.0,
+            60.537842455330015,
+            58.32923308667424
+          ],
+          [
+            174.0,
+            60.18822933103783,
+            57.96124255363691
+          ],
+          [
+            175.0,
+            59.87533730900373,
+            57.59139942004935
+          ],
+          [
+            176.0,
+            59.525099778173214,
+            57.2170201571096
+          ],
+          [
+            177.0,
+            59.17527081130348,
+            56.839383939217726
+          ],
+          [
+            178.0,
+            58.81293379113108,
+            56.457522988353475
+          ],
+          [
+            179.0,
+            58.42211515282314,
+            56.07111210366289
+          ],
+          [
+            180.0,
+            57.99082681582693,
+            55.680403988109774
+          ],
+          [
+            181.0,
+            57.585732555916145,
+            55.284116351162986
+          ],
+          [
+            182.0,
+            57.198515064074094,
+            54.882851279044075
+          ],
+          [
+            183.0,
+            56.82924559281031,
+            54.47541809418884
+          ],
+          [
+            184.0,
+            56.4988571522562,
+            54.06144104862969
+          ],
+          [
+            185.0,
+            56.18570684187778,
+            53.641415915158156
+          ],
+          [
+            186.0,
+            55.89448444275265,
+            53.21198894283599
+          ],
+          [
+            187.0,
+            55.55707601006631,
+            52.77767615450632
+          ],
+          [
+            188.0,
+            55.231053187972904,
+            52.32926564067119
+          ],
+          [
+            189.0,
+            54.90095944769217,
+            51.875954915879234
+          ],
+          [
+            190.0,
+            54.45052057724936,
+            51.40672543673665
+          ],
+          [
+            191.0,
+            54.00734005994331,
+            50.926712483515544
+          ],
+          [
+            192.0,
+            53.51603077581312,
+            50.43598471352022
+          ],
+          [
+            193.0,
+            52.99615074752963,
+            49.92185724236357
+          ],
+          [
+            194.0,
+            52.4213801914984,
+            49.39279260670211
+          ],
+          [
+            195.0,
+            51.827974665553825,
+            48.84561602059166
+          ],
+          [
+            196.0,
+            51.222821919807664,
+            48.26604740840565
+          ],
+          [
+            197.0,
+            50.57760498441746,
+            47.65470909952216
+          ],
+          [
+            198.0,
+            49.86735113502258,
+            47.00525383652838
+          ],
+          [
+            199.0,
+            49.17246482798236,
+            46.30494000116036
+          ],
+          [
+            200.0,
+            48.4631582624582,
+            45.53407579007664
+          ],
+          [
+            201.0,
+            47.417790395222774,
+            44.66041680539183
+          ],
+          [
+            202.0,
+            46.38660284148097,
+            43.61194229476004
+          ],
+          [
+            203.0,
+            45.391117504026795,
+            42.11921720455088
+          ],
+          [
+            204.0,
+            43.922124501431384,
+            null
+          ],
+          [
+            205.0,
+            41.88906507281403,
+            null
+          ],
+          [
+            206.0,
+            32.57469500454009,
+            null
+          ],
+          [
+            207.0,
+            23.1204254377239,
+            null
+          ],
+          [
+            208.0,
+            19.349086458268577,
+            null
+          ]
+        ],
+        "stocking_and_skin_within_world_toe_ranges": {
+          "30": {
+            "full_max_native_shoe_upper_height_mm": 58.57843780517578,
+            "full_max_bare_skin_height_mm": 56.22567460577568,
+            "full_max_knit_height_mm": 57.18610763549805
+          },
+          "25": {
+            "full_max_native_shoe_upper_height_mm": 56.62897872924805,
+            "full_max_bare_skin_height_mm": 54.22944796257302,
+            "full_max_knit_height_mm": 55.19096374511719
+          },
+          "20.81": {
+            "full_max_native_shoe_upper_height_mm": 55.29589080810547,
+            "full_max_bare_skin_height_mm": 52.42389006392908,
+            "full_max_knit_height_mm": 53.389625549316406
+          },
+          "15": {
+            "full_max_native_shoe_upper_height_mm": 52.65874099731445,
+            "full_max_bare_skin_height_mm": 49.61075515201682,
+            "full_max_knit_height_mm": 50.582008361816406
+          },
+          "10.405": {
+            "full_max_native_shoe_upper_height_mm": 49.72972106933594,
+            "full_max_bare_skin_height_mm": 46.874220059244074,
+            "full_max_knit_height_mm": 47.87681198120117
+          },
+          "10": {
+            "full_max_native_shoe_upper_height_mm": 49.44911575317383,
+            "full_max_bare_skin_height_mm": 46.59900876014295,
+            "full_max_knit_height_mm": 47.60024642944336
+          },
+          "7.5": {
+            "full_max_native_shoe_upper_height_mm": 47.31324005126953,
+            "full_max_bare_skin_height_mm": 44.568151403856035,
+            "full_max_knit_height_mm": 45.6508903503418
+          },
+          "5": {
+            "full_max_native_shoe_upper_height_mm": 44.735328674316406,
+            "full_max_bare_skin_height_mm": 40.25128508080861,
+            "full_max_knit_height_mm": 42.57745361328125
+          },
+          "3": {
+            "full_max_native_shoe_upper_height_mm": 36.381324768066406,
+            "full_max_bare_skin_height_mm": null,
+            "full_max_knit_height_mm": null
+          },
+          "2": {
+            "full_max_native_shoe_upper_height_mm": 26.864728927612305,
+            "full_max_bare_skin_height_mm": null,
+            "full_max_knit_height_mm": null
+          },
+          "1": {
+            "full_max_native_shoe_upper_height_mm": 20.59067726135254,
+            "full_max_bare_skin_height_mm": null,
+            "full_max_knit_height_mm": null
+          }
+        },
+        "furthest_signed_skin_y_mm": 135.7831358909607,
+        "highest_nearest_signed_tip_z_mm": 39.33517634868622,
+        "total_grounded_outsole_length_mm": 208.10000610351562,
+        "toe_target_24_to_28_met_across_last_20p81mm": false,
+        "signed_body_limits_28_across_last_20p81mm": true
+      },
+      "actual_structural_heel": {
+        "structural_rear_block_total_height_mm": 18.000001907348633,
+        "rear_block_height_17mm_surface_count": 139,
+        "genuine_rear_y_and_x_extents_above_17_mm": [
+          42.83652114868164,
+          9.117159843444824
+        ],
+        "ground_support_heel_count": 1143,
+        "ground_support_forefoot_count": 217,
+        "floor_contact_m": 5.587935447692871e-09,
+        "internal_real_block_outsole_mating_triangle_pairs": 552,
+        "internal_real_upper_outsole_mating_triangle_pairs": 579
+      },
+      "stocking": {
+        "Roughness": 0.7440000176429749,
+        "Coat Weight": 0.0,
+        "Specular IOR Level": 0.10499999672174454,
+        "base_srgb": "#080F21",
+        "true_packed_knit_normal": true
+      }
+    },
+    "R": {
+      "same_longitudinal_24_to_28_requirement_end_to_end": {
+        "one_millimetre_whole_length_without_clipping": [
+          [
+            0.0,
+            null,
+            null
+          ],
+          [
+            1.0,
+            19.698574148916947,
+            null
+          ],
+          [
+            2.0,
+            57.68032371997833,
+            null
+          ],
+          [
+            3.0,
+            57.544353042578386,
+            null
+          ],
+          [
+            4.0,
+            55.96888488365885,
+            null
+          ],
+          [
+            5.0,
+            55.54328257868795,
+            54.097730447733476
+          ],
+          [
+            6.0,
+            55.23812403193553,
+            57.194817791700714
+          ],
+          [
+            7.0,
+            55.00188248651195,
+            59.515252575963835
+          ],
+          [
+            8.0,
+            54.76564094108837,
+            61.502266969462326
+          ],
+          [
+            9.0,
+            54.52081531385581,
+            63.29515546003412
+          ],
+          [
+            10.0,
+            54.274695948498525,
+            64.96453370276274
+          ],
+          [
+            11.0,
+            53.914650429518645,
+            66.54750595847325
+          ],
+          [
+            12.0,
+            53.03445193533658,
+            68.07618397903242
+          ],
+          [
+            13.0,
+            52.154253441154516,
+            69.57186785731949
+          ],
+          [
+            14.0,
+            51.27405494697244,
+            71.05404879127939
+          ],
+          [
+            15.0,
+            50.34538284133705,
+            72.53776060351396
+          ],
+          [
+            16.0,
+            49.41215453912838,
+            74.03556145680476
+          ],
+          [
+            17.0,
+            48.47892623691972,
+            75.56226149461183
+          ],
+          [
+            18.0,
+            47.55238452198116,
+            77.16952544466662
+          ],
+          [
+            19.0,
+            46.65230428049249,
+            78.94326497411498
+          ],
+          [
+            20.0,
+            45.75222403900382,
+            81.02137609665559
+          ],
+          [
+            21.0,
+            44.85214379751515,
+            141.2218588819684
+          ],
+          [
+            22.0,
+            43.95196944617874,
+            141.25103982678837
+          ],
+          [
+            23.0,
+            43.138131667331756,
+            141.26524719173932
+          ],
+          [
+            24.0,
+            42.32429388848476,
+            141.2731087636635
+          ],
+          [
+            25.0,
+            41.48743535268501,
+            141.27619887408483
+          ],
+          [
+            26.0,
+            40.63117361370306,
+            141.2765234708786
+          ],
+          [
+            27.0,
+            39.7749118747211,
+            141.27612055981095
+          ],
+          [
+            28.0,
+            38.91865013573914,
+            141.2737024092758
+          ],
+          [
+            29.0,
+            38.114725341342826,
+            141.26935598520663
+          ],
+          [
+            30.0,
+            37.34349392126403,
+            141.26343265151982
+          ],
+          [
+            31.0,
+            36.572262501185236,
+            141.2559435678645
+          ],
+          [
+            32.0,
+            35.80103108110644,
+            141.24722695451794
+          ],
+          [
+            33.0,
+            35.0974494736127,
+            141.23750848233112
+          ],
+          [
+            34.0,
+            34.45124520270184,
+            141.22689803411717
+          ],
+          [
+            35.0,
+            33.80504093179098,
+            141.2154246786817
+          ],
+          [
+            36.0,
+            33.15883666088012,
+            141.2028936115326
+          ],
+          [
+            37.0,
+            32.5817431123878,
+            141.18974341106411
+          ],
+          [
+            38.0,
+            32.11903958691262,
+            141.1760306909837
+          ],
+          [
+            39.0,
+            31.656336061437433,
+            141.16141650208857
+          ],
+          [
+            40.0,
+            31.19363253596225,
+            141.1462575658587
+          ],
+          [
+            41.0,
+            30.74079314931527,
+            141.98924601078033
+          ],
+          [
+            42.0,
+            30.451369523673268,
+            141.96369134637595
+          ],
+          [
+            43.0,
+            30.16194589803127,
+            141.93593724424258
+          ],
+          [
+            44.0,
+            29.872522272389265,
+            141.90874779152313
+          ],
+          [
+            45.0,
+            29.583098646747267,
+            141.8821697298489
+          ],
+          [
+            46.0,
+            29.362457002824975,
+            141.855898866715
+          ],
+          [
+            47.0,
+            29.182042301666378,
+            141.83035755845648
+          ],
+          [
+            48.0,
+            29.00162760050778,
+            141.80517971623075
+          ],
+          [
+            49.0,
+            28.82121289934918,
+            141.78044973918313
+          ],
+          [
+            50.0,
+            28.65829333855,
+            141.7563259882742
+          ],
+          [
+            51.0,
+            28.56306474018052,
+            141.7324532554858
+          ],
+          [
+            52.0,
+            28.46783614181104,
+            141.70928003834314
+          ],
+          [
+            53.0,
+            28.372607543441564,
+            141.68643027403567
+          ],
+          [
+            54.0,
+            28.277378945072083,
+            141.66402462929867
+          ],
+          [
+            55.0,
+            28.22922716853652,
+            141.64219131544328
+          ],
+          [
+            56.0,
+            28.19752791041293,
+            141.62060384665187
+          ],
+          [
+            57.0,
+            28.165828652289335,
+            141.5997339101246
+          ],
+          [
+            58.0,
+            28.18031938882947,
+            141.57916981765732
+          ],
+          [
+            59.0,
+            28.252092589480554,
+            141.55910767788987
+          ],
+          [
+            60.0,
+            28.323865790131638,
+            141.53961311765894
+          ],
+          [
+            61.0,
+            28.41546134502687,
+            141.52040042968335
+          ],
+          [
+            62.0,
+            28.553678143378573,
+            141.50194508496494
+          ],
+          [
+            63.0,
+            28.786716291608382,
+            141.4838676620903
+          ],
+          [
+            64.0,
+            29.0197544398382,
+            141.46626376035778
+          ],
+          [
+            65.0,
+            29.25279258806801,
+            141.4493859675149
+          ],
+          [
+            66.0,
+            29.502882016161895,
+            141.43289362407876
+          ],
+          [
+            67.0,
+            29.824082933984567,
+            141.41706658674136
+          ],
+          [
+            68.0,
+            30.162481799223638,
+            141.40194662125492
+          ],
+          [
+            69.0,
+            30.500880664462706,
+            141.3873158470813
+          ],
+          [
+            70.0,
+            30.839279529701773,
+            141.3734358273833
+          ],
+          [
+            71.0,
+            31.197340950536315,
+            141.36040208492813
+          ],
+          [
+            72.0,
+            31.58709540206416,
+            141.3480365787522
+          ],
+          [
+            73.0,
+            31.98353405878908,
+            141.33641690280794
+          ],
+          [
+            74.0,
+            32.400663828508236,
+            141.32599173723557
+          ],
+          [
+            75.0,
+            32.817793598227404,
+            141.316542048241
+          ],
+          [
+            76.0,
+            33.234923367946564,
+            141.96132123470306
+          ],
+          [
+            77.0,
+            33.74275429008036,
+            141.94037768949323
+          ],
+          [
+            78.0,
+            34.26022016471328,
+            141.90098178608275
+          ],
+          [
+            79.0,
+            34.792899664620585,
+            141.85982311293705
+          ],
+          [
+            80.0,
+            35.33454486687049,
+            141.8164938802002
+          ],
+          [
+            81.0,
+            35.903149991653805,
+            141.77045608227644
+          ],
+          [
+            82.0,
+            36.54102295415022,
+            141.72091572319746
+          ],
+          [
+            83.0,
+            37.17889591664665,
+            141.66620799876256
+          ],
+          [
+            84.0,
+            37.81676887914307,
+            141.60274741253738
+          ],
+          [
+            85.0,
+            38.45464184163949,
+            141.5167669828977
+          ],
+          [
+            86.0,
+            39.17722023298086,
+            135.72341322401616
+          ],
+          [
+            87.0,
+            39.9214994212081,
+            94.86953277761917
+          ],
+          [
+            88.0,
+            40.665778609435336,
+            92.49328389209144
+          ],
+          [
+            89.0,
+            41.41005779766257,
+            90.85945789351827
+          ],
+          [
+            90.0,
+            42.154336985889806,
+            89.6318693465695
+          ],
+          [
+            91.0,
+            42.957393740919855,
+            88.62046449028456
+          ],
+          [
+            92.0,
+            43.78052589180814,
+            87.76807430932561
+          ],
+          [
+            93.0,
+            44.60365804269643,
+            87.03029818241329
+          ],
+          [
+            94.0,
+            45.42679019358472,
+            86.37291028441653
+          ],
+          [
+            95.0,
+            46.255536919829304,
+            85.77136943617191
+          ],
+          [
+            96.0,
+            47.13072674056769,
+            85.22397195408064
+          ],
+          [
+            97.0,
+            48.00591656130607,
+            84.71028646054465
+          ],
+          [
+            98.0,
+            48.88110638204446,
+            84.21449716356653
+          ],
+          [
+            99.0,
+            49.75935407746976,
+            83.75015290932194
+          ],
+          [
+            100.0,
+            50.64849054376921,
+            83.29675935144675
+          ],
+          [
+            101.0,
+            51.53762701006866,
+            82.85948809141628
+          ],
+          [
+            102.0,
+            52.42676347636811,
+            82.43521890860333
+          ],
+          [
+            103.0,
+            53.315899942667556,
+            82.01955238269964
+          ],
+          [
+            104.0,
+            54.20278284180966,
+            81.6163009554714
+          ],
+          [
+            105.0,
+            55.08031826378911,
+            81.21802299649605
+          ],
+          [
+            106.0,
+            55.96549634017189,
+            80.83020451704643
+          ],
+          [
+            107.0,
+            56.85067441655466,
+            80.44586193934305
+          ],
+          [
+            108.0,
+            57.71069839974158,
+            80.06956366954627
+          ],
+          [
+            109.0,
+            58.51484978194174,
+            79.6963756777155
+          ],
+          [
+            110.0,
+            59.357879031003364,
+            79.32923353219557
+          ],
+          [
+            111.0,
+            60.200908280064986,
+            78.96557500452987
+          ],
+          [
+            112.0,
+            61.00746258514096,
+            78.60601018200624
+          ],
+          [
+            113.0,
+            61.77009850218275,
+            78.2506174241184
+          ],
+          [
+            114.0,
+            62.53273441922454,
+            77.89741512703115
+          ],
+          [
+            115.0,
+            63.22885474650151,
+            77.54914233815846
+          ],
+          [
+            116.0,
+            63.91890381617972,
+            77.20133099570008
+          ],
+          [
+            117.0,
+            64.55281261868679,
+            76.85916577314892
+          ],
+          [
+            118.0,
+            65.18095133179492,
+            76.51700055059777
+          ],
+          [
+            119.0,
+            65.69385729899274,
+            76.1790720163152
+          ],
+          [
+            120.0,
+            66.09949485059715,
+            75.84218355756853
+          ],
+          [
+            121.0,
+            66.49387754425001,
+            75.50752127384251
+          ],
+          [
+            122.0,
+            66.81485413486442,
+            75.17514470889013
+          ],
+          [
+            123.0,
+            67.13583072547883,
+            74.84334475582904
+          ],
+          [
+            124.0,
+            67.41410202281862,
+            74.51479336137169
+          ],
+          [
+            125.0,
+            67.6446959850392,
+            74.18624196691434
+          ],
+          [
+            126.0,
+            67.87528994725977,
+            73.86015334312084
+          ],
+          [
+            127.0,
+            67.98947647836253,
+            73.53476508658959
+          ],
+          [
+            128.0,
+            68.09833823929485,
+            73.21034571687478
+          ],
+          [
+            129.0,
+            68.20720000022715,
+            72.88750331479629
+          ],
+          [
+            130.0,
+            68.31606176115945,
+            72.56466091271781
+          ],
+          [
+            131.0,
+            68.42492352209176,
+            72.24368308688304
+          ],
+          [
+            132.0,
+            68.49085361167472,
+            71.92278246970186
+          ],
+          [
+            133.0,
+            68.52038236197731,
+            71.60259204592924
+          ],
+          [
+            134.0,
+            68.54991111227989,
+            71.28305430031486
+          ],
+          [
+            135.0,
+            68.60060872464304,
+            70.96357118824695
+          ],
+          [
+            136.0,
+            68.65444834898318,
+            70.64485298544578
+          ],
+          [
+            137.0,
+            68.70828797332334,
+            70.3261347826446
+          ],
+          [
+            138.0,
+            68.76212759766348,
+            70.00758932952515
+          ],
+          [
+            139.0,
+            68.8040554523468,
+            69.68915880721912
+          ],
+          [
+            140.0,
+            68.75947878613144,
+            69.37070004252848
+          ],
+          [
+            141.0,
+            68.55799814702301,
+            69.05204584546192
+          ],
+          [
+            142.0,
+            68.35651750791457,
+            68.73339164839534
+          ],
+          [
+            143.0,
+            68.15503686880614,
+            68.41426427952472
+          ],
+          [
+            144.0,
+            67.91398419801628,
+            68.09487969558276
+          ],
+          [
+            145.0,
+            67.60174190630305,
+            67.77528544485143
+          ],
+          [
+            146.0,
+            67.18976310004533,
+            67.45465945734108
+          ],
+          [
+            147.0,
+            66.77778429378762,
+            67.13403346983074
+          ],
+          [
+            148.0,
+            66.36580548752991,
+            66.81220866107076
+          ],
+          [
+            149.0,
+            65.95406589666362,
+            66.48985340478316
+          ],
+          [
+            150.0,
+            65.55735714851545,
+            66.16700024841982
+          ],
+          [
+            151.0,
+            65.16064840036726,
+            65.84242889953299
+          ],
+          [
+            152.0,
+            64.79302443577032,
+            65.51785755064614
+          ],
+          [
+            153.0,
+            64.50288410223858,
+            65.19119566189623
+          ],
+          [
+            154.0,
+            64.21748512208003,
+            64.86389848246144
+          ],
+          [
+            155.0,
+            63.93741204129644,
+            64.53556248104066
+          ],
+          [
+            156.0,
+            63.657338960512845,
+            64.20505702705387
+          ],
+          [
+            157.0,
+            63.39677132217328,
+            63.87455157306708
+          ],
+          [
+            158.0,
+            63.23294717340269,
+            63.540897113341074
+          ],
+          [
+            159.0,
+            63.069123024632106,
+            63.20688888436851
+          ],
+          [
+            160.0,
+            62.93760975280667,
+            62.871010724821595
+          ],
+          [
+            161.0,
+            62.82812767101075,
+            62.533232849552896
+          ],
+          [
+            162.0,
+            62.7186455892148,
+            62.194974303658654
+          ],
+          [
+            163.0,
+            62.614854264312264,
+            61.85313790882139
+          ],
+          [
+            164.0,
+            62.5139860826934,
+            61.51130151398413
+          ],
+          [
+            165.0,
+            62.36143798250484,
+            61.16606960720436
+          ],
+          [
+            166.0,
+            62.218166938341106,
+            60.819821006260085
+          ],
+          [
+            167.0,
+            62.09499865109369,
+            60.47133897253639
+          ],
+          [
+            168.0,
+            61.97183036384627,
+            60.12016014407986
+          ],
+          [
+            169.0,
+            61.753304067600375,
+            59.76802783160628
+          ],
+          [
+            170.0,
+            61.51338839509903,
+            59.411315730542455
+          ],
+          [
+            171.0,
+            61.22000332281392,
+            59.05460362947863
+          ],
+          [
+            172.0,
+            60.89631916688572,
+            58.69212642890939
+          ],
+          [
+            173.0,
+            60.53562477968132,
+            58.329223175766245
+          ],
+          [
+            174.0,
+            60.18740676900524,
+            57.96123153145261
+          ],
+          [
+            175.0,
+            59.880279777123405,
+            57.59138839786505
+          ],
+          [
+            176.0,
+            59.528463366019544,
+            57.21700890267329
+          ],
+          [
+            177.0,
+            59.176646954915675,
+            56.83937268478142
+          ],
+          [
+            178.0,
+            58.80141432197368,
+            56.45750971934471
+          ],
+          [
+            179.0,
+            58.379425721859945,
+            56.071095193802314
+          ],
+          [
+            180.0,
+            58.00273698713143,
+            55.68038571147591
+          ],
+          [
+            181.0,
+            57.58430045492434,
+            55.28410033654756
+          ],
+          [
+            182.0,
+            57.203419823711464,
+            54.882836804575945
+          ],
+          [
+            183.0,
+            56.84636904363797,
+            54.475405195102766
+          ],
+          [
+            184.0,
+            56.50994077049615,
+            54.06142853090525
+          ],
+          [
+            185.0,
+            56.18153865057644,
+            53.64140339743371
+          ],
+          [
+            186.0,
+            55.89432023873656,
+            53.211970888566725
+          ],
+          [
+            187.0,
+            55.5570719398936,
+            52.7776503339717
+          ],
+          [
+            188.0,
+            55.22268527058764,
+            52.32924348424194
+          ],
+          [
+            189.0,
+            54.90124256795773,
+            51.87593681738718
+          ],
+          [
+            190.0,
+            54.45522776676718,
+            51.406703084413444
+          ],
+          [
+            191.0,
+            54.00921296557662,
+            50.92669162617457
+          ],
+          [
+            192.0,
+            53.51602854033321,
+            50.435973297256545
+          ],
+          [
+            193.0,
+            52.99615053182488,
+            49.92184791741652
+          ],
+          [
+            194.0,
+            52.421381583349195,
+            49.39278136755713
+          ],
+          [
+            195.0,
+            51.827976057404626,
+            48.845599122058665
+          ],
+          [
+            196.0,
+            51.21670574043009,
+            48.26603623423323
+          ],
+          [
+            197.0,
+            50.58090876942741,
+            47.6546874644396
+          ],
+          [
+            198.0,
+            49.86880607994086,
+            47.00521876588906
+          ],
+          [
+            199.0,
+            49.16409480146285,
+            46.30489774365328
+          ],
+          [
+            200.0,
+            48.463384474185986,
+            45.53402589537658
+          ],
+          [
+            201.0,
+            47.42238231030054,
+            44.66036888656574
+          ],
+          [
+            202.0,
+            46.378196639809865,
+            43.61190402693872
+          ],
+          [
+            203.0,
+            45.38816173484902,
+            42.119127085529136
+          ],
+          [
+            204.0,
+            43.922156665603346,
+            null
+          ],
+          [
+            205.0,
+            41.88911765968666,
+            null
+          ],
+          [
+            206.0,
+            32.57497033444016,
+            null
+          ],
+          [
+            207.0,
+            23.05839133101836,
+            null
+          ],
+          [
+            208.0,
+            19.279850337565836,
+            null
+          ]
+        ],
+        "stocking_and_skin_within_world_toe_ranges": {
+          "30": {
+            "full_max_native_shoe_upper_height_mm": 58.544273376464844,
+            "full_max_bare_skin_height_mm": 56.22565339421325,
+            "full_max_knit_height_mm": 57.186092376708984
+          },
+          "25": {
+            "full_max_native_shoe_upper_height_mm": 56.64229965209961,
+            "full_max_bare_skin_height_mm": 54.22942918598636,
+            "full_max_knit_height_mm": 55.19094467163086
+          },
+          "20.81": {
+            "full_max_native_shoe_upper_height_mm": 55.290069580078125,
+            "full_max_bare_skin_height_mm": 52.423859873573086,
+            "full_max_knit_height_mm": 53.38959503173828
+          },
+          "15": {
+            "full_max_native_shoe_upper_height_mm": 52.65873336791992,
+            "full_max_bare_skin_height_mm": 49.61073793293797,
+            "full_max_knit_height_mm": 50.581974029541016
+          },
+          "10.405": {
+            "full_max_native_shoe_upper_height_mm": 49.72993469238281,
+            "full_max_bare_skin_height_mm": 46.874173213833075,
+            "full_max_knit_height_mm": 47.87675857543945
+          },
+          "10": {
+            "full_max_native_shoe_upper_height_mm": 49.44508361816406,
+            "full_max_bare_skin_height_mm": 46.59895415475911,
+            "full_max_knit_height_mm": 47.60020446777344
+          },
+          "7.5": {
+            "full_max_native_shoe_upper_height_mm": 47.31825256347656,
+            "full_max_bare_skin_height_mm": 44.56809241854602,
+            "full_max_knit_height_mm": 45.65085220336914
+          },
+          "5": {
+            "full_max_native_shoe_upper_height_mm": 44.735321044921875,
+            "full_max_bare_skin_height_mm": 40.25116792347453,
+            "full_max_knit_height_mm": 42.57729721069336
+          },
+          "3": {
+            "full_max_native_shoe_upper_height_mm": 36.38146209716797,
+            "full_max_bare_skin_height_mm": null,
+            "full_max_knit_height_mm": null
+          },
+          "2": {
+            "full_max_native_shoe_upper_height_mm": 26.864864349365234,
+            "full_max_bare_skin_height_mm": null,
+            "full_max_knit_height_mm": null
+          },
+          "1": {
+            "full_max_native_shoe_upper_height_mm": 20.66873550415039,
+            "full_max_bare_skin_height_mm": null,
+            "full_max_knit_height_mm": null
+          }
+        },
+        "furthest_signed_skin_y_mm": 135.7830911874771,
+        "highest_nearest_signed_tip_z_mm": 39.33517634868622,
+        "total_grounded_outsole_length_mm": 208.1000213623047,
+        "toe_target_24_to_28_met_across_last_20p81mm": false,
+        "signed_body_limits_28_across_last_20p81mm": true
+      },
+      "actual_structural_heel": {
+        "structural_rear_block_total_height_mm": 18.000001907348633,
+        "rear_block_height_17mm_surface_count": 139,
+        "genuine_rear_y_and_x_extents_above_17_mm": [
+          42.83652114868164,
+          9.117171287536621
+        ],
+        "ground_support_heel_count": 1143,
+        "ground_support_forefoot_count": 217,
+        "floor_contact_m": -1.862645149230957e-09,
+        "internal_real_block_outsole_mating_triangle_pairs": 575,
+        "internal_real_upper_outsole_mating_triangle_pairs": 593
+      },
+      "stocking": {
+        "Roughness": 0.7440000176429749,
+        "Coat Weight": 0.0,
+        "Specular IOR Level": 0.10499999672174454,
+        "base_srgb": "#080F21",
+        "true_packed_knit_normal": true
+      }
+    }
+  },
+  "body_and_stocking_spatially_present": true,
+  "no_animation": true,
+  "strict_toe_target_met": false
+}
