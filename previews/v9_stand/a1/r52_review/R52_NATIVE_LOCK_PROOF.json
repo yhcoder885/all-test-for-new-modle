@@ -1,0 +1,713 @@
+{
+  "same_source_sha256": "82539704fe3106ff245cae4addea9b9a4a728444c7d43d7a4c1164c5d3821415",
+  "r51_source": "98266575057b95e63ef7e45b1db76877207181c315c9f059ae7ff3e4e2138859",
+  "cold_reopened": true,
+  "topology_all_quads_unchanged": true,
+  "rest_shoulder_vertices_changed": 738,
+  "frozen_basis_vertices_byte_identical": 12522,
+  "rest_weight_array_bit_exact": true,
+  "locked_rig": "90075b1b10770ae6b27b9075a8ac96776d69ac77181f44037edbef8e25f458f4",
+  "locked_stand_bone_basis": "31d061acc0b4bd26b2796136cbcf9e1e6ca5567530d110141171ed2929833224",
+  "face_hair_and_drivers": {
+    "face_digest_58_shapes": "8bb9f4804ba514554b4619a30446b2e52cc6426fa80cc78db11efa56b2adb79e",
+    "objects": {
+      "Face": {
+        "raw_mesh_sha256": "7fdce1c27b3088e354865ea6d1b307226fd318a5ad1b221211592b56cca51ec2",
+        "connectivity_sha256": "70f51b8180832299498a6b43501e8a3e38cd5f3deb611775e69b8a75e6438dc1",
+        "shape_values_and_data_sha256": "1145b46991d9a77a269ce5d942796e7f5229f2c0bfc42be7f052bf582dd671c7",
+        "images": {
+          "N00_000_00_FaceMouth_00_FACE (Instance)": {
+            "_01": "c269010c9bb6057e65198cc667117ec5bd551aafcc286aabc5aabc9d0031c2d5"
+          },
+          "N00_000_00_EyeIris_00_EYE (Instance)": {
+            "V7_night_iris_RGBA_2K.png": "597141b651adeac0367e0376bbaa08dcd47cb1bccbca06c98881340c8834a4a1"
+          },
+          "N00_000_00_EyeHighlight_00_EYE (Instance)": {
+            "V7_no_duplicated_glints.png": "a901afae7bdb66678f08a39b32f8a46da9864c8a64fabc0e77a7f12b93df12ba"
+          },
+          "N00_000_00_Face_00_SKIN (Instance)": {
+            "V7_high_blush_and_rose_lips.png": "7007004290a6fe0af4e126da079bdfa74cf71eeb6f02a388b0f6ce0cd4c7b0fd"
+          },
+          "N00_000_00_EyeWhite_00_EYE (Instance)": {
+            "V7_sclera_top_lid_shadow.png": "b69085e2ee4e743ff9e9701cbe57490aa270fa4e4e32970ce1a8aa05a29a5085"
+          },
+          "N00_000_00_FaceBrow_00_FACE (Instance)": {
+            "V7_soft_silver_brow.png": "e825063dd2e2de0d933e1355424371acb3f996827d1a659309b6e5faf4269387"
+          },
+          "N00_000_00_FaceEyelash_00_FACE (Instance)": {
+            "V7_warm_small_lash.png": "e5a608dc7ce642f8c328f8be186d19f28142bf1481762450c559e6edd45b9f08"
+          },
+          "N00_000_00_FaceEyeline_00_FACE (Instance)": {
+            "V7_warm_upper_lash.png": "58172cbf08f2a2d9a92e207a48581e276f31486e7c2caa51a92607bfe7ec40d6"
+          }
+        },
+        "stand_evaluated_sha256": "04a5b8c427174a53b5b705ff88307d2004c1be09dafc600c0224f300320c1817"
+      },
+      "V5 faceted sapphire with solid gilt seat": {
+        "raw_mesh_sha256": "2e9ffa84ad39f4189c2b0acef692f7f2b275de6ce70d5c77cc596aac727e328c",
+        "connectivity_sha256": "ea9e2aa20dd1954f380e2f07164f0a24ca80bf013da8ad5c74375bbf74a12f6f",
+        "shape_values_and_data_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "images": {
+          "V5 cast moon • pale gold": {
+            "trim_normal.png": "2775a2260db7b10f736e760ffd314d92418fdfe32006d17ddfa2ad4c721a3ff3",
+            "trim_orm.png": "51bc051290f777e592b874b074b38bd602e74e546a553d7411e391942ecd8935",
+            "trim_detail.png": "9c100d7b024ee24aa58e189a8478bd18f3d02f13adc1fe63acd673a7074e7686"
+          },
+          "V5 sapphire cut • navy": {},
+          "V5 sapphire cut • royal blue": {}
+        },
+        "stand_evaluated_sha256": "10040303f55865c54ce816c17e147cd021cec5fa8ffed9e081ced1696e8067f6"
+      },
+      "V5 warm lower face silhouette": {
+        "raw_mesh_sha256": "8d8483bc0522078e9eed81786454f417fb68f0da82512f258a28a646aab1bcdd",
+        "connectivity_sha256": "3a62e725bd1a98f2576387af58d38550e36b08752fa29d3c498702dabbb1eebd",
+        "shape_values_and_data_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "images": {
+          "V5 · warm jaw-boundary lines": {}
+        },
+        "stand_evaluated_sha256": "7ea1e65ccedabc6e2d0562f9c85796002bd1b0d3de961155f78953487782f502"
+      },
+      "V6 Crown | fitted directional scalp with ear coverage": {
+        "raw_mesh_sha256": "d0fb45f5f14823b7379b6316897d40fab1eb789223697b1736674dce491b9c58",
+        "connectivity_sha256": "967e14d6abe8ee302083da43e5b5365c8250ff5430230ef05e52bd4413c67ca5",
+        "shape_values_and_data_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "images": {
+          "V6 | cool violet underfur": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "db048ddf0d8dda0bb6275c4bdfab798a1469507d8802131e798677260577fdeb"
+      },
+      "V6 I | deep cool underwash 1": {
+        "raw_mesh_sha256": "796f7c9a109197d2c66c5ddaca4937bde3feec3eef38e2427895f7eabc3b1d98",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "834ccfd0d2cf8b36669883a0e12723af21cba334701ee7f1bfe60fa1b1e23947",
+        "images": {
+          "V6 | cool violet underfur": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "c9aaa970b2f6a93f0310c3313dfbbbb8070e4ffb2ef60ea4e6ffd0a41e9de124"
+      },
+      "V6 I | deep cool underwash 2": {
+        "raw_mesh_sha256": "1b15055eff9acd21f973975917faf800e9b5ea41352e6442e0acc65b419a3aaa",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "37acb15aece00d77512b3535ec25219a2062136299bb9a84e24463e5fef05e05",
+        "images": {
+          "V6 | cool violet underfur": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "facb1be9831165a50bceb0250bc967bfe85425325ebdb0452a157242f4b98baa"
+      },
+      "V6 I | deep cool underwash 3": {
+        "raw_mesh_sha256": "672305c3251d8b2b146d1f31ec24f65120b9e83c554f485de0f9bbf3bc710111",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "1a53446966972c147c774fcb11334b754f67dde791e77dbf8127a35288d02cba",
+        "images": {
+          "V6 | cool violet underfur": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "fcc565c124204da36481f24f76128699f63a9d166acbaa634c6fe094dbc968f2"
+      },
+      "V6 I | deep cool underwash 4": {
+        "raw_mesh_sha256": "8896bdd551003a33971195bf93ce3aa54d8c388464c08e22c6eec12875f8fcf2",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "1317816f79b8d9cd2fc11e94c69a8a0676586517e1567670f61993898c00c664",
+        "images": {
+          "V6 | cool violet underfur": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "7e45b6f88293ea3d1edac54a21037b65a76bc17569dde88c0a9f297a10ff390f"
+      },
+      "V6 I | deep cool underwash 5": {
+        "raw_mesh_sha256": "1de93de4333c1dc7c810c6fdb21e6742cddd2c621d6929c5f75b7fd84cfb2696",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "e5bfeb3d5ae164d68bb094d0815e45196c90e51b014a3313a554cf67d3ce7c45",
+        "images": {
+          "V6 | cool violet underfur": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "6a5c6002361f1b939b2f1ca26523f978ae60319075298931191ecfdec90aca63"
+      },
+      "V6 II | close left pinna wisp 1": {
+        "raw_mesh_sha256": "30b51cc33ee1188d2feb14b1068c004c0118816cf7552db0beb07bdc051f63bb",
+        "connectivity_sha256": "bdeb4b27345cf680733e703dcdb0a0be2b21d66908992bda60864a9ebdcf1c2c",
+        "shape_values_and_data_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "c52b7b20a888f4a9702ca3999fc11f4b37124e95b407ce7013422585aca5a096"
+      },
+      "V6 II | close left pinna wisp 2": {
+        "raw_mesh_sha256": "7d9af4cf1b11b645e8cd4c0f43c62ed469f2a88fef908ede6320a137ee07d992",
+        "connectivity_sha256": "bdeb4b27345cf680733e703dcdb0a0be2b21d66908992bda60864a9ebdcf1c2c",
+        "shape_values_and_data_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "d326c7de23d31d1d0de286f2b6b8fbbca7c03281e12aafe686938b4464f6558f"
+      },
+      "V6 II | fringe petal 01": {
+        "raw_mesh_sha256": "8070a691a8edbd852c3265d8490ac847f351c76bf9020336c48f4df0e2d759ac",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "4d4166fe7a7f7cdef07146b0a5d1f3c57d57522c9286fb38782e47baac9cd9c9"
+      },
+      "V6 II | fringe petal 02": {
+        "raw_mesh_sha256": "c22e1cc43bda2cd3fe0fe6b636dc472d88b3111d9e05949b4a3fad400d3ede95",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "53462f35204372290fc564713afe4681d1281fce10418445868a1d502ab29f87"
+      },
+      "V6 II | fringe petal 03": {
+        "raw_mesh_sha256": "b5442be3a7696c2f467bb533a6294539a42972d20e67ee84e7850a71901bf277",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "c3b8928284a7569068dfca2e620832e21ebf8b8421f9fab7c7727d5eb383733a"
+      },
+      "V6 II | fringe petal 04": {
+        "raw_mesh_sha256": "8ac43c31286aa7141039e15256e15053a7da70735974cf17ac6f6e5b0aa261bf",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "dd41c5eb11d262e1de99b0926c51317a22152a276e7c42ae83da79e4c94a36cb"
+      },
+      "V6 II | fringe petal 05": {
+        "raw_mesh_sha256": "a66742e4609b02f7b920d18357227a26138c41cb493e756da373e17eea2d3750",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "4875ae21aac845273efcbdec35c76a84d61b83a917db89b52ea9dbde81c7e8da"
+      },
+      "V6 II | fringe petal 06": {
+        "raw_mesh_sha256": "d1a8d27055c38a7553b4ab1ddd4ec4c2d588de859df6be7ba2c2224ed7b03e09",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "1d8bb7e0d23ab86ec83eaa567d8029b59ecf39f4087b6e9dacb254480f595c05"
+      },
+      "V6 II | raised wave crest 1": {
+        "raw_mesh_sha256": "950effe5efafb345a9aff7d63e738a8c309adc3adbaa6c20dce680132023782f",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "3dbee9af093a448b254a8816b81ea644a5d2b117af5204a17a2f6bf935820e32",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "f3d825e5a063a0bd95af1a736230c956f65ccf4be3cb1f96539009946a252d61"
+      },
+      "V6 II | raised wave crest 2": {
+        "raw_mesh_sha256": "7731943d1af9e8e1606c3bd183eeccac485232511fe8024d0b1d628e9764b86f",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "3cde4a61ccf7ed7b446978a120757c023fd8fedc1c46146eb0f80db561b13c83",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "65c27317e78ebe286aa24741e7405eea13cf6750c47f08f054e1299fbb2ea4be"
+      },
+      "V6 II | raised wave crest 3": {
+        "raw_mesh_sha256": "ac679eda71ff628598518753c5b83dfefd284e85f895e80facd23c0144998aef",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "d5792d0c276186210b3e41e8b4d8a71ce3d39dcb6319c5f056ad366fe22ddc80",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "527002e5ad4d1eecc4ec22d3fb1eb51266a56d7362c4a99aa4a0d8d6b6bfdf6c"
+      },
+      "V6 II | sculpted temple cheek 1": {
+        "raw_mesh_sha256": "3a73876960b0aed1b39e7fbbc7a3221568d24dbe49ebbb451218813a3dedc28b",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "710919ca4724545b8690c75eaacbcabd1b38df579468dae4697e874e5bda4ada"
+      },
+      "V6 II | sculpted temple cheek 2": {
+        "raw_mesh_sha256": "d56777ebb3fc6d7bd6d99d4bfc8ef29764f597dc734712f24aec04a57ec901ee",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "39d4ad2da29d67acaa30e512d45a0bd036009c22faf36ffed77eda871a2c57e6"
+      },
+      "V6 II | waterfall main 01": {
+        "raw_mesh_sha256": "66ea4eaa4849868fc5bd2822210e021a0aee608e23aae7f5de67c94abfbfc365",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "6dc0a5d51bbf0465c4d9c30b6f517890c9c276d1993dacacac0385977bcd55f5",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "ffa803558b8bc658ebaae110433deaf2ace2cf64c36cc62248bd1cfc46e05989"
+      },
+      "V6 II | waterfall main 02": {
+        "raw_mesh_sha256": "ce8d80474b9614dce8a6c690dc686466e778cad1e40aa3b2640f8bb8d61fc00c",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "62d93b990ec127b7f2a185b56703ea78971aaa427590257492c5df799ff7b81e",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "2dd43fbaf9bfa0dca128e8042765aadfb16a7d4d9ce120c909284ad75d0906a2"
+      },
+      "V6 II | waterfall main 03": {
+        "raw_mesh_sha256": "003ab3a60cc83879b72c3a4678188e0f98d019b733afbcb6b72dc4837ee1adbb",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "4c639a9a8e6a29b3843c18ae66a06d8a014454596eb99a26fef332cdc1aff12c",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "4240ef785378a92454c1bf0dd411762e4a904b5d5c85209082b04d595cb6c269"
+      },
+      "V6 II | waterfall main 04": {
+        "raw_mesh_sha256": "4121ea3af5e225f6286c552d586e5c9d83b37528e1002aeb898e109d5cbd92b9",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "9a04e592e5fe2dd38ac82948754b9bf25981214b72b4479e0078f4823c5b0e79",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "57cc337d82acd65138c64a23b293117412be7998b769a26f67b80d49ff713b7f"
+      },
+      "V6 II | waterfall main 05": {
+        "raw_mesh_sha256": "10b0c914ff81069b2e0c11f2b420f1a8e9aa2b728692a692c8f15d1dcf4c0d2a",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "ed200f47576a9d75978fe8d278095be7ea49d83338df56d711eda0eee3dbe5e6",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "7dae9c6f2e4988528e4598f0a167789eb5682ea9328c66288a7794b6f227cb16"
+      },
+      "V6 II | waterfall main 06": {
+        "raw_mesh_sha256": "acaf4a0e9682b8612f2912e4c40e059969ce0cd5d4b7d7f1b9e86415b2010246",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "b2c44309bc8638dade289a74a5af1cf5c1544099a85e088a8791ce5355925966",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "3c1661aaaeddb59f9067870ad30b2f4d96b25b9e48c9af8d4d0dc16a5594b268"
+      },
+      "V6 II | waterfall main 07": {
+        "raw_mesh_sha256": "98156b6cffbe8684f915e4a208b3beaaef46206c271719d5b5c41d5d51434ff2",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "77e8a6dc0e98c782333cba29afa714b7c0e73535fb59f07dbdade8b529b46699",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "c4afaecbb7231ee3fca23335952c6afb19fec8e18ad8a305b5e76e97d0855f46"
+      },
+      "V6 II | waterfall main 08": {
+        "raw_mesh_sha256": "437b7e67c5b42a7e7f3551f7e6e59a02325667c4653524f7619711bea4ed9987",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "bb1473a2ce298f653ddd5cc3248c5dc60ede2004a98f086ed3537d4d66eb6162",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "5d87a65f2820c34597d2c22740248f49cf1b379733cd756758cdc279841831bc"
+      },
+      "V6 II | waterfall main 09": {
+        "raw_mesh_sha256": "f464a003b8b1ede479c330a500c1d6fad158b126bb8ba78b7a91978f4e0e9113",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "f491175eb65c92c58789bfe0384f79d46cef061726889fda263dd89b845f0126",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "df8284831bb7c8767f5f5d530514a65f012bf667576ab2d27b0bc152164bf9bb"
+      },
+      "V6 II | waterfall main 10": {
+        "raw_mesh_sha256": "d72d0f83e6779809bef70fe6dc7bf6d9d11d54f22bb52273f55cb1e632149b19",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "e80c5c9387646ebbc69688950d986c72922a5a0d06f344d6175e8bb3081791bb",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "71134fd3664c9da9a7a5f4c66ef415db6aae02c6cb0fe5d1a1ca8a50c26ebb51"
+      },
+      "V6 II | waterfall main 11": {
+        "raw_mesh_sha256": "8e9568d5caf9488e11332fa0866b3bafe5439e075cd39976fb96b69b737c748d",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "5197af3bda11ced6d383c936416965aec1e645ef64ec354aae935899c79d9982",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "5c871a9654fb0c08fcabdc0f812a6e38d42d0e31c8916976284199d6c508eec7"
+      },
+      "V6 III | free filigree 1": {
+        "raw_mesh_sha256": "a6368c8137d10e4f50d85997915e63d802bd5813a13db32fc5620a9b65de1a8c",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "1c8f0142e25cad58d28e2019d5bbd5a4b72c46f04066ace84fdcf0b8a4c7906b",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "57edd408497a1b70099d39005d34abd320377e2222f58bdbafc7b89b1172b8e8"
+      },
+      "V6 III | free filigree 2": {
+        "raw_mesh_sha256": "4a991acf4f6924df16d784457fe6216d87206b26bf8fb3d497dd323f2933c763",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "f82f68b000681d3142f605f47b1e233d20889b2b75c3014e28c78430825ae724",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "8e9df5e7ac211cf0e35dcb70957a6f6aa4085b16a71820f59e604aee851ddff9"
+      },
+      "V6 III | free filigree 3": {
+        "raw_mesh_sha256": "7c5d5698f47bc52c395e8bf1960167e0c2f75aeb6da36a9f2a6bd75342267323",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "8159860786a6ccb6ce82148b91a931d4fc4d2d902bbb904324ffef38b2f8300f",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "6a3408b603183597572c0c4f71fd4bc93093e089e7637ad41a1a2d0a2df6eb73"
+      },
+      "V6 III | free filigree 4": {
+        "raw_mesh_sha256": "d388ab13aa7515518aade22eee6f455c21180d6f03447638a09513c8c245b7e1",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "a2960c3f915459acad7db992b5a483f021d5b9484fe6025676b4ea94f9c34d03",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "4f3b8a4ca02ee60e2152cc7d8fad14f2db9d0342201efcf8a0e3ceb72a797d6a"
+      },
+      "V6 III | free filigree 5": {
+        "raw_mesh_sha256": "b72d17084dc43621a6ef4000c72ca331ff3d5e5bc563b2f6e9b536f0edef2221",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "4b25a6a61efaa889c40dc78259d3321480ab943bbb2c00ad77b5d6e0ae1d1fe4",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "050cd8d7e8165d15f5e5fc6f64fa1c4249566615714cdf4ab448f6f40f98a7f0"
+      },
+      "V6 III | free filigree 6": {
+        "raw_mesh_sha256": "361f57fdca7383da74d27f5e0c91cdbd90011ea3ce137eaf4bfec978d22014f6",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "342b76f63c7a268b9326a2a7201783415169933f79aa5d6fd9b114564f4d6014",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "e6e6a122a74bc13b46afb15572bc34db0d2bce15c5cef1af32591b6294a4ac06"
+      },
+      "V6 III | high pony overpass 01": {
+        "raw_mesh_sha256": "acfb14cf1a7d5288728d33d29e33618676f656b0e59244a721914c6c1ff7f47b",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "b6153154aed710ed7578f26ee8e750e10ad7f39b831d806a2e3422ab37552e59",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "dd6417a81b3c03c5ca0c3c7e58785a0b46000a7959db034f2d2ab67aa022edd2"
+      },
+      "V6 III | high pony overpass 02": {
+        "raw_mesh_sha256": "8a50ad21b7fc729827e2daf8afa087e74455d8eb53dbcc4ace59e6cb2955da97",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "18650b7b169f6fc1e2f37d715d9b189dd29f2e59f12f13cc84c49ac8cebe1cec",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "04b6b169c44e6519ee6124377f5230b923848e10f19f86ae3f98a13557a045cc"
+      },
+      "V6 III | high pony overpass 03": {
+        "raw_mesh_sha256": "bed28230f7defe2718a7ea086a62b323218e10290e1217702bad92dcabbb3394",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "27dbf00fae134fa6bd8ff243e098f8479d0e5866cf953062b2c7395d96786a9a",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "0c9020b0e18c2d2fdb7a108f6680aa403009a7de59798cb8a8f62467eeef77c5"
+      },
+      "V6 III | high pony overpass 04": {
+        "raw_mesh_sha256": "e53450032e66dbd32025a9c5c2ac9fda529b0512ced259cefec61a2791e86820",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "0dd1d72aa7d931efe81e4add542ccb49ae305c4326c23e5100188d6b3a055a25",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "4864133e90f6d7e6dcd34d5731c1bd88d8a18ceeff34c1a64b218c7d808f4e4a"
+      },
+      "V6 III | high pony overpass 05": {
+        "raw_mesh_sha256": "05578784a31b36797d5e04d810e60a1245c9819c922eec1de8bd964265134baf",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "484095c05cd3299e3ec8873688382882712764450de642342efb00789d4e7e55",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "4a8195210ece2bec9c3f8ecf9bdb9b449511a9c5a1082538e2e732eb09660135"
+      },
+      "V6 III | high pony overpass 06": {
+        "raw_mesh_sha256": "76ab16c4cf213f3cab66d86e69b27c63392ce1dcee1b83759f07961223b7cf01",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "09425281868facd21a20331ef45ff6e6e4ece971354ddcb102c909842ced7c7e",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "a2aa665a9e089f7d8bd5f7fde82b2d895dd08bfd34c24f3e175f47304fd4fad6"
+      },
+      "V6 III | high pony overpass 07": {
+        "raw_mesh_sha256": "e97d859d3ca0bc82955cc2ddeb2018bb47566757c965f4e42c7567899379f031",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "e859fd7e86e78dc7d71812b68e5f2809ebb5be4a2ada39b86bb243ebbe8b47d5",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "9898bf5c0cc1657d5150752386a2bcb17d5f8d4f06a455dd39cea23dd0ac5787"
+      },
+      "V6 III | high pony overpass 08": {
+        "raw_mesh_sha256": "b67e50574294b039699c4348575f9bd14241ea3d4deeaf16a46922bf10a07404",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "f94d6cde5c892fdbf3f6057b3fa3dbcb9ef0bfacb763f8948e10e5835dcdb1ef",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "673ff16971a3795894ce8e457852af7d6fd788f83824978944b420e89caab727"
+      },
+      "V6 III | rounded pinna bridge 1": {
+        "raw_mesh_sha256": "c372cc76e08e013e330630613dd438d39338ee499f0c7618124395725c6c5c3e",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "a39db39dbb5efbac51136d72c8dc1e7b630e7ad3c2fed0e167c6b3c22aa3de7d",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "eaa04bd7d650d2a16e01a47afd5548744dc49bbf9dc2f9a106060e9cbfb4891c"
+      },
+      "V6 III | rounded pinna bridge 2": {
+        "raw_mesh_sha256": "824c07bd65dc2b9fd42191116b556db4d7a046692971486dfbb08756d97d9257",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "086e954c9c94d0f647f00ce086fc05d6502798331bd23fe957cfede478a51796"
+      },
+      "V6 III | signature crown curl": {
+        "raw_mesh_sha256": "f0a5cd452dbe5b1449d4358d7ad48b64db27d6b0b0f491716549bf956b2ffeb5",
+        "connectivity_sha256": "d9a56f2122efccb6295169ed30feb075cc232870087f39255b0686ef6462884d",
+        "shape_values_and_data_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "images": {
+          "V6 | silver lavender to mist blue": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "eb7afdadb7734705064fc36d67556efcc13792d0346984636e5c6314e7788feb"
+      },
+      "V6 Ink | Crown | fitted directional scalp with ear coverage": {
+        "raw_mesh_sha256": "b90518c3ff11d05c77fea673eb3d25fb60c9e4e7fff8fb95ff985ff9d892ea5d",
+        "connectivity_sha256": "681f9a6b348c412719a188324b42d8e7e2d2ac0e994e110c7236ec1e59c250cb",
+        "shape_values_and_data_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "images": {
+          "V6 | culled cool indigo hair rim": {}
+        },
+        "stand_evaluated_sha256": "b2ce54041454982a4bc2e801946150561285388784b63368d0f7171c08efa40c"
+      },
+      "V6 root | pony tied bundle": {
+        "raw_mesh_sha256": "2326724b09e90b14717ff71e2e7598fd8ee4dec6ca2cabf67aa3c4a79a78ab24",
+        "connectivity_sha256": "5f3de7541782f5074f55ec64eaede23709fb9d93f85452ea1d5035aff26c8eec",
+        "shape_values_and_data_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "images": {
+          "V6 | cool violet underfur": {
+            "hair_normal.png": "5d64f368a15e7ad1a30205815a2ac7ad79c6c40c0a02f7a79bd7882280100f03",
+            "hair_orm.png": "c4654538ad721cb41d5bca4e9d1824ee882cb34345bb0a5f5aadf02c36457d4f",
+            "hair_detail.png": "f81ad5856f4bb51e0e8376ceeed97ef247edbc1b91cc808d00e2b4446c53df0c"
+          }
+        },
+        "stand_evaluated_sha256": "627233a7788f53aba2c41c59badda3deead799a4fbb85cad3d60e398ba672224"
+      }
+    }
+  },
+  "mesh_hash": "89b069433dc77679bbe24cd6e6ff4a7a324e083887fc772fda294fba9b9b4d4a",
+  "weight_hash": "24d9f0dbca7f4160a6a7fa96132e3c91149a877cb6ffb33f15f34dcbbd3914fa",
+  "preserve_volume": true,
+  "only_local_pose_corrective_keys": [
+    "Basis",
+    "Shoulder_Down_L",
+    "Shoulder_Down_R"
+  ]
+}
