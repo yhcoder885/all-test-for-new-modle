@@ -1,0 +1,47 @@
+{
+  "native_name": "Suzu_V9_A1_R50_Standing.blend",
+  "bytes": 32344199,
+  "sha256": "da9b47239ca0a1d7ca0893f7e821290d4123d73537810e5a9ba1b961207a7c1f",
+  "parts": [
+    {
+      "name": "Suzu_V9_A1_R50_Standing.part01",
+      "bytes": 4194304,
+      "sha256": "37a10da8fa67f50aab3253f59a6ad4a6ce596187c8812cf12d87f01819409f5f"
+    },
+    {
+      "name": "Suzu_V9_A1_R50_Standing.part02",
+      "bytes": 4194304,
+      "sha256": "3c7684e89715f1ceb2e4f2d64ebac882c9a63ee821efc84dbc94b0e398b7294c"
+    },
+    {
+      "name": "Suzu_V9_A1_R50_Standing.part03",
+      "bytes": 4194304,
+      "sha256": "112b8a6d22a81e654eeda0278b657f92007c66f55c37170d3379797e9baa70b0"
+    },
+    {
+      "name": "Suzu_V9_A1_R50_Standing.part04",
+      "bytes": 4194304,
+      "sha256": "d6d90887c471d140fd03d98f17c562f771b67eabf4bb1e0e43c1e6f49f6f24ab"
+    },
+    {
+      "name": "Suzu_V9_A1_R50_Standing.part05",
+      "bytes": 4194304,
+      "sha256": "5bb1714ace97809e90486655ad31e59a3278d3c985b8d867f170cc1e0d1b351c"
+    },
+    {
+      "name": "Suzu_V9_A1_R50_Standing.part06",
+      "bytes": 4194304,
+      "sha256": "7b627b19c9b175157767524ea49707713423616f55f2e927b403e4c153ee904e"
+    },
+    {
+      "name": "Suzu_V9_A1_R50_Standing.part07",
+      "bytes": 4194304,
+      "sha256": "7aa26f11b6e2164aa067800dae53e3779d4867776a6303adb9a954ed890eb767"
+    },
+    {
+      "name": "Suzu_V9_A1_R50_Standing.part08",
+      "bytes": 2984071,
+      "sha256": "abf0e00cc3854d9d301ba8cef5ed93f2771ccd8cbc8c760850d13c048569b6ee"
+    }
+  ]
+}
