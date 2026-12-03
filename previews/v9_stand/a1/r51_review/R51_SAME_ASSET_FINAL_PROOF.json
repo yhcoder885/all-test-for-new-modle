@@ -1,0 +1,1017 @@
+{
+  "physical_project_source_sha256": "98266575057b95e63ef7e45b1db76877207181c315c9f059ae7ff3e4e2138859",
+  "full_stage_artifact_bytes": 32343042,
+  "weight_edits_only": {
+    "R51_scene_file_sha256": "98266575057b95e63ef7e45b1db76877207181c315c9f059ae7ff3e4e2138859",
+    "R50_source_file_hash": "da9b47239ca0a1d7ca0893f7e821290d4123d73537810e5a9ba1b961207a7c1f",
+    "cold_reopened": true,
+    "clocked_pose_basis_still_same_hash": "31d061acc0b4bd26b2796136cbcf9e1e6ca5567530d110141171ed2929833224",
+    "rest_unchanged_vertex_count": 13260,
+    "rest_mesh_is_bit_exact": true,
+    "only_three_region_weight_groups_edited": true,
+    "orig_other_weights_byte_id": "77fb23194e5165e5cfddeb0fa1988729ea5d6580077a9abd6965c470b9b4a2de",
+    "changed_weights": 1788,
+    "changed_vertices": 624,
+    "vert_group_names": [
+      "J_Bip_C_Chest",
+      "J_Bip_C_Head",
+      "J_Bip_C_Hips",
+      "J_Bip_C_Neck",
+      "J_Bip_C_Spine",
+      "J_Bip_C_UpperChest",
+      "J_Bip_L_Foot",
+      "J_Bip_L_Hand",
+      "J_Bip_L_Index1",
+      "J_Bip_L_Index2",
+      "J_Bip_L_Index3",
+      "J_Bip_L_Little1",
+      "J_Bip_L_Little2",
+      "J_Bip_L_Little3",
+      "J_Bip_L_LowerArm",
+      "J_Bip_L_LowerLeg",
+      "J_Bip_L_Middle1",
+      "J_Bip_L_Middle2",
+      "J_Bip_L_Middle3",
+      "J_Bip_L_Ring1",
+      "J_Bip_L_Ring2",
+      "J_Bip_L_Ring3",
+      "J_Bip_L_Thumb1",
+      "J_Bip_L_Thumb2",
+      "J_Bip_L_Thumb3",
+      "J_Bip_L_ToeBase",
+      "J_Bip_L_UpperArm",
+      "J_Bip_L_UpperLeg",
+      "J_Bip_R_Foot",
+      "J_Bip_R_Hand",
+      "J_Bip_R_Index1",
+      "J_Bip_R_Index2",
+      "J_Bip_R_Index3",
+      "J_Bip_R_Little1",
+      "J_Bip_R_Little2",
+      "J_Bip_R_Little3",
+      "J_Bip_R_LowerArm",
+      "J_Bip_R_LowerLeg",
+      "J_Bip_R_Middle1",
+      "J_Bip_R_Middle2",
+      "J_Bip_R_Middle3",
+      "J_Bip_R_Ring1",
+      "J_Bip_R_Ring2",
+      "J_Bip_R_Ring3",
+      "J_Bip_R_Thumb1",
+      "J_Bip_R_Thumb2",
+      "J_Bip_R_Thumb3",
+      "J_Bip_R_ToeBase",
+      "J_Bip_R_UpperArm",
+      "J_Bip_R_UpperLeg",
+      "R41_L_ankle_01",
+      "R41_L_ankle_02",
+      "R41_L_ankle_03",
+      "R41_L_ankle_04",
+      "R41_L_ankle_05",
+      "R41_L_ankle_06",
+      "R41_L_ankle_07",
+      "R41_L_ankle_08",
+      "R41_L_ankle_09",
+      "R41_L_ankle_10",
+      "R41_L_elbow_01",
+      "R41_L_elbow_03",
+      "R41_L_elbow_04",
+      "R41_L_elbow_07",
+      "R41_L_elbow_08",
+      "R41_L_elbow_10",
+      "R41_L_elbow_11",
+      "R41_L_elbow_13",
+      "R41_L_elbow_14",
+      "R41_L_elbow_16",
+      "R41_L_elbow_17",
+      "R41_L_elbow_18",
+      "R41_L_elbow_19",
+      "R41_L_elbow_22",
+      "R41_L_elbow_23",
+      "R41_L_elbow_26",
+      "R41_L_elbow_27",
+      "R41_L_hip_24",
+      "R41_L_hip_25",
+      "R41_L_hip_26",
+      "R41_L_hip_27",
+      "R41_L_knee_01",
+      "R41_L_knee_02",
+      "R41_L_knee_03",
+      "R41_L_knee_04",
+      "R41_L_knee_05",
+      "R41_L_knee_06",
+      "R41_L_knee_07",
+      "R41_L_knee_08",
+      "R41_L_knee_09",
+      "R41_L_knee_10",
+      "R41_L_knee_11",
+      "R41_L_knee_12",
+      "R41_L_knee_13",
+      "R41_L_knee_14",
+      "R41_L_knee_15",
+      "R41_L_knee_16",
+      "R41_L_knee_17",
+      "R41_L_knee_18",
+      "R41_L_knee_19",
+      "R41_L_knee_20",
+      "R41_L_knee_21",
+      "R41_L_knee_22",
+      "R41_L_knee_23",
+      "R41_L_knee_24",
+      "R41_L_knee_25",
+      "R41_L_knee_26",
+      "R41_L_knee_27",
+      "R41_L_knee_28",
+      "R41_L_knee_29",
+      "R41_L_knee_30",
+      "R41_L_knee_31",
+      "R41_L_shoulder_13",
+      "R41_L_shoulder_14",
+      "R41_L_shoulder_15",
+      "R41_L_shoulder_16",
+      "R41_L_shoulder_17",
+      "R41_L_wrist_01",
+      "R41_L_wrist_03",
+      "R41_L_wrist_04",
+      "R41_L_wrist_06",
+      "R41_L_wrist_07",
+      "R41_L_wrist_08",
+      "R41_L_wrist_09",
+      "R41_L_wrist_10",
+      "R41_L_wrist_11",
+      "R41_L_wrist_12",
+      "R41_L_wrist_13",
+      "R41_R_ankle_01",
+      "R41_R_ankle_02",
+      "R41_R_ankle_03",
+      "R41_R_ankle_04",
+      "R41_R_ankle_05",
+      "R41_R_ankle_06",
+      "R41_R_ankle_07",
+      "R41_R_ankle_08",
+      "R41_R_ankle_09",
+      "R41_R_ankle_10",
+      "R41_R_elbow_01",
+      "R41_R_elbow_03",
+      "R41_R_elbow_04",
+      "R41_R_elbow_07",
+      "R41_R_elbow_08",
+      "R41_R_elbow_10",
+      "R41_R_elbow_11",
+      "R41_R_elbow_13",
+      "R41_R_elbow_14",
+      "R41_R_elbow_16",
+      "R41_R_elbow_17",
+      "R41_R_elbow_18",
+      "R41_R_elbow_19",
+      "R41_R_elbow_22",
+      "R41_R_elbow_23",
+      "R41_R_elbow_26",
+      "R41_R_elbow_27",
+      "R41_R_hip_24",
+      "R41_R_hip_25",
+      "R41_R_hip_26",
+      "R41_R_hip_27",
+      "R41_R_knee_01",
+      "R41_R_knee_02",
+      "R41_R_knee_03",
+      "R41_R_knee_04",
+      "R41_R_knee_05",
+      "R41_R_knee_06",
+      "R41_R_knee_07",
+      "R41_R_knee_08",
+      "R41_R_knee_09",
+      "R41_R_knee_10",
+      "R41_R_knee_11",
+      "R41_R_knee_12",
+      "R41_R_knee_13",
+      "R41_R_knee_14",
+      "R41_R_knee_15",
+      "R41_R_knee_16",
+      "R41_R_knee_17",
+      "R41_R_knee_18",
+      "R41_R_knee_19",
+      "R41_R_knee_20",
+      "R41_R_knee_21",
+      "R41_R_knee_22",
+      "R41_R_knee_23",
+      "R41_R_knee_24",
+      "R41_R_knee_25",
+      "R41_R_knee_26",
+      "R41_R_knee_27",
+      "R41_R_knee_28",
+      "R41_R_knee_29",
+      "R41_R_knee_30",
+      "R41_R_knee_31",
+      "R41_R_shoulder_13",
+      "R41_R_shoulder_14",
+      "R41_R_shoulder_15",
+      "R41_R_shoulder_16",
+      "R41_R_shoulder_17",
+      "R41_R_wrist_01",
+      "R41_R_wrist_03",
+      "R41_R_wrist_04",
+      "R41_R_wrist_06",
+      "R41_R_wrist_07",
+      "R41_R_wrist_08",
+      "R41_R_wrist_09",
+      "R41_R_wrist_10",
+      "R41_R_wrist_11",
+      "R41_R_wrist_12",
+      "R41_R_wrist_13",
+      "J_Bip_R_Shoulder",
+      "J_Bip_L_Shoulder"
+    ],
+    "armature_data_untouched": true,
+    "preserve_volume": true,
+    "same_original_optics": true,
+    "base_self": {
+      "strict_pairs": 0,
+      "examples": []
+    },
+    "smooth_self": {
+      "strict_pairs": 0,
+      "examples": []
+    }
+  },
+  "existing_pivot_x_mm": [
+    -108.55589061975479,
+    108.55589061975479
+  ],
+  "native_actual_surface_50_50_each_side": {
+    "L": {
+      "samples": 10,
+      "x_crossings_mm": [
+        110.03254597515877,
+        109.96592925318981,
+        109.59286379728894,
+        109.3166695353478,
+        108.4900944938223,
+        108.29781228372148,
+        109.0713467046518,
+        109.60880288513053,
+        109.95838885572206,
+        109.76918571266592
+      ],
+      "xyz_locus_mm": [
+        [
+          110.03254597515877,
+          16.221001637469424,
+          1262.0332704114148
+        ],
+        [
+          109.96592925318981,
+          10.236555275409815,
+          1274.526413753655
+        ],
+        [
+          109.59286379728894,
+          4.548581099397985,
+          1284.7153578349548
+        ],
+        [
+          109.3166695353478,
+          -1.61143611386564,
+          1293.6657374132778
+        ],
+        [
+          108.4900944938223,
+          -55.423721479350704,
+          1295.8977784787464
+        ],
+        [
+          108.29781228372148,
+          -58.025711477349695,
+          1289.8547945461019
+        ],
+        [
+          109.0713467046518,
+          -58.696604153319676,
+          1280.9206920835834
+        ],
+        [
+          109.60880288513053,
+          -58.08658608543027,
+          1272.7881352087422
+        ],
+        [
+          109.95838885572206,
+          -56.25488738944551,
+          1264.0004305412801
+        ],
+        [
+          109.76918571266592,
+          -53.081011365922805,
+          1253.4110083521775
+        ]
+      ],
+      "median_mm": 109.60083334120974,
+      "mean_mm": 109.41036394966994,
+      "min_max_mm": [
+        108.29781228372148,
+        110.03254597515877
+      ]
+    },
+    "R": {
+      "samples": 10,
+      "x_crossings_mm": [
+        110.03254597515877,
+        109.96592925318981,
+        109.59286379728894,
+        109.3166695353478,
+        108.4900944938223,
+        108.29781228372148,
+        109.0713467046518,
+        109.60880288513053,
+        109.95838885572206,
+        109.76918571266592
+      ],
+      "xyz_locus_mm": [
+        [
+          110.03254597515877,
+          16.221001637469424,
+          1262.0332704114148
+        ],
+        [
+          109.96592925318981,
+          10.236555275409815,
+          1274.526413753655
+        ],
+        [
+          109.59286379728894,
+          4.548581099397985,
+          1284.7153578349548
+        ],
+        [
+          109.3166695353478,
+          -1.61143611386564,
+          1293.6657374132778
+        ],
+        [
+          108.4900944938223,
+          -55.423721479350704,
+          1295.8977784787464
+        ],
+        [
+          108.29781228372148,
+          -58.025711477349695,
+          1289.8547945461019
+        ],
+        [
+          109.0713467046518,
+          -58.696604153319676,
+          1280.9206920835834
+        ],
+        [
+          109.60880288513053,
+          -58.08658608543027,
+          1272.7881352087422
+        ],
+        [
+          109.95838885572206,
+          -56.25488738944551,
+          1264.0004305412801
+        ],
+        [
+          109.76918571266592,
+          -53.081011365922805,
+          1253.4110083521775
+        ]
+      ],
+      "median_mm": 109.60083334120974,
+      "mean_mm": 109.41036394966994,
+      "min_max_mm": [
+        108.29781228372148,
+        110.03254597515877
+      ]
+    }
+  },
+  "chest_wall_peak_upperchest_weight_change_in_2mm_sample_windows_old_and_new": [
+    0.12249423323660852,
+    0.050622437386330876
+  ],
+  "independent_native_pose_release_checks": {
+    "rest": {
+      "mode": "rest",
+      "same_production_source_sha256": "98266575057b95e63ef7e45b1db76877207181c315c9f059ae7ff3e4e2138859",
+      "actual_new_mesh_npz_sha256": "40f6cb8f330f0fc11e081137deebde1cc8357ab243277acf4d867aeb9d4b23c7",
+      "preserve_volume_dual_quaternion": true,
+      "diagnostic_only": true,
+      "only_single_standing_action_frame_in_original": true,
+      "geometry_original_bone_rest_unchanged": true,
+      "evaluated_protected_lower_surface_max_delta_mm": 8.940696716308594e-05,
+      "intersections_without_secondary_clothes": {
+        "base": {
+          "strict_pairs": 0,
+          "examples": []
+        },
+        "subdiv2": {
+          "strict_pairs": 0,
+          "examples": []
+        }
+      },
+      "native_pose": {
+        "static_rest_is_Blend_native_toggle": true
+      },
+      "real_rendered_hand_radii": {
+        "finger_Little_R": {
+          "root_mm": 4.349977314715521,
+          "mid_mm": 3.933765327130592,
+          "end_mm": 3.450007981624408,
+          "r_by_real_ring_mm": [
+            4.349977314715521,
+            4.318849315902617,
+            4.276213523385234,
+            4.221575319972361,
+            4.149378627821419,
+            4.074416753754029,
+            4.004324151658939,
+            3.933765327130592,
+            3.8632924061885077,
+            3.7955691985850195,
+            3.729343699622239,
+            3.654181630103339,
+            3.560289874160114,
+            3.450007981624408
+          ],
+          "largest_flare_between_rings_mm": -0.031127998812904067,
+          "monotone_within_6_micrometers": true
+        },
+        "finger_Ring_R": {
+          "root_mm": 4.549994736320318,
+          "mid_mm": 4.13927809226966,
+          "end_mm": 3.5700073595337725,
+          "r_by_real_ring_mm": [
+            4.549994736320318,
+            4.518854098201083,
+            4.476286453644561,
+            4.421737489916352,
+            4.349638473251457,
+            4.274713811987143,
+            4.206789168409932,
+            4.13927809226966,
+            4.065336228748786,
+            3.9776400596949943,
+            3.8776614957459157,
+            3.775026951594364,
+            3.6735616990077595,
+            3.5700073595337725
+          ],
+          "largest_flare_between_rings_mm": -0.031140638119235398,
+          "monotone_within_6_micrometers": true
+        },
+        "finger_Middle_R": {
+          "root_mm": 4.649990037492123,
+          "mid_mm": 4.2398385554228,
+          "end_mm": 3.660003388717186,
+          "r_by_real_ring_mm": [
+            4.649990037492123,
+            4.618844511929942,
+            4.576258196246754,
+            4.521712138562545,
+            4.449607313166956,
+            4.374675199231732,
+            4.30700912786851,
+            4.2398385554228,
+            4.165532408013716,
+            4.0754509126009495,
+            3.971121617861711,
+            3.8651125550462324,
+            3.7628076593034776,
+            3.660003388717186
+          ],
+          "largest_flare_between_rings_mm": -0.031145525562180865,
+          "monotone_within_6_micrometers": true
+        },
+        "finger_Index_R": {
+          "root_mm": 4.549987688667412,
+          "mid_mm": 4.136714761435655,
+          "end_mm": 3.610007632284036,
+          "r_by_real_ring_mm": [
+            4.549987688667412,
+            4.518867776251709,
+            4.476340618453992,
+            4.4218481442968764,
+            4.349814190169908,
+            4.274884856682321,
+            4.205657588865257,
+            4.136714761435655,
+            4.064363061014462,
+            3.9863404838668877,
+            3.903486274006223,
+            3.814592964499352,
+            3.7167509321617147,
+            3.610007632284036
+          ],
+          "largest_flare_between_rings_mm": -0.031119912415702444,
+          "monotone_within_6_micrometers": true
+        },
+        "thumb_R": {
+          "root_mm": 4.679954001943491,
+          "mid_mm": 4.131069150402879,
+          "end_mm": 3.6299904747532783,
+          "r_by_real_ring_mm": [
+            4.679954001943491,
+            4.669782834154494,
+            4.644433897260892,
+            4.555324353119391,
+            4.380281587850265,
+            4.2407923380697445,
+            4.131069150402879,
+            4.035266876670612,
+            3.9599312938050755,
+            3.9052153406130423,
+            3.8451641051152827,
+            3.752849847544328,
+            3.6299904747532783
+          ],
+          "largest_flare_between_rings_mm": -0.010171167788997515,
+          "monotone_within_6_micrometers": true
+        }
+      },
+      "body_mesh_native_max_mirror_distance_mm": 0.0005092623081992584,
+      "hands_evaluated_match_r50_exactly": true,
+      "lower_including_waist_evaluated_matches_r50_exactly": true,
+      "hyperscope_surface_max_delta_mm": 2.9816870751943667e-05
+    },
+    "stand": {
+      "mode": "stand",
+      "same_production_source_sha256": "98266575057b95e63ef7e45b1db76877207181c315c9f059ae7ff3e4e2138859",
+      "actual_new_mesh_npz_sha256": "f9138d9e7f918f8bf2124064c750a9118ae616f8a95b61b3524bfac87dc98664",
+      "preserve_volume_dual_quaternion": true,
+      "diagnostic_only": true,
+      "only_single_standing_action_frame_in_original": true,
+      "geometry_original_bone_rest_unchanged": true,
+      "evaluated_protected_lower_surface_max_delta_mm": 0.0,
+      "intersections_without_secondary_clothes": {
+        "base": {
+          "strict_pairs": 0,
+          "examples": []
+        },
+        "subdiv2": {
+          "strict_pairs": 0,
+          "examples": []
+        }
+      },
+      "native_pose": {
+        "normal_standing": true
+      },
+      "real_rendered_hand_radii": {
+        "finger_Little_R": {
+          "root_mm": 4.3499722568446995,
+          "mid_mm": 3.933769742271208,
+          "end_mm": 3.44997525260703,
+          "r_by_real_ring_mm": [
+            4.3499722568446995,
+            4.318864921774966,
+            4.276218204914687,
+            4.221557776221723,
+            4.149390283767873,
+            4.074405019116299,
+            4.004325448827041,
+            3.933769742271208,
+            3.8632933606340942,
+            3.795559674601417,
+            3.7293403448585685,
+            3.6541830536000894,
+            3.560299532716929,
+            3.44997525260703
+          ],
+          "largest_flare_between_rings_mm": -0.03110733506973329,
+          "monotone_within_6_micrometers": true
+        },
+        "finger_Ring_R": {
+          "root_mm": 4.549980461683636,
+          "mid_mm": 4.139271072915844,
+          "end_mm": 3.5700182452533458,
+          "r_by_real_ring_mm": [
+            4.549980461683636,
+            4.518861158386657,
+            4.476281652109189,
+            4.421729650250676,
+            4.34963342632804,
+            4.274714410853348,
+            4.206783357812349,
+            4.139271072915844,
+            4.065335152215317,
+            3.9776368148311128,
+            3.877668894545844,
+            3.7750321249428533,
+            3.6735642494167196,
+            3.5700182452533458
+          ],
+          "largest_flare_between_rings_mm": -0.031119303296978984,
+          "monotone_within_6_micrometers": true
+        },
+        "finger_Middle_R": {
+          "root_mm": 4.6499884109998915,
+          "mid_mm": 4.239857641037168,
+          "end_mm": 3.6599926782108896,
+          "r_by_real_ring_mm": [
+            4.6499884109998915,
+            4.618855247384037,
+            4.576243023662472,
+            4.5217271235039345,
+            4.449602760850071,
+            4.374657279938692,
+            4.307001030509904,
+            4.239857641037168,
+            4.1655375689984995,
+            4.075438926895262,
+            3.971107874600559,
+            3.865114887578598,
+            3.7627998828901883,
+            3.6599926782108896
+          ],
+          "largest_flare_between_rings_mm": -0.03113316361585472,
+          "monotone_within_6_micrometers": true
+        },
+        "finger_Index_R": {
+          "root_mm": 4.54998898199574,
+          "mid_mm": 4.136694542319765,
+          "end_mm": 3.610004187569295,
+          "r_by_real_ring_mm": [
+            4.54998898199574,
+            4.518869903343275,
+            4.476363022514133,
+            4.421849773820056,
+            4.349815650288849,
+            4.274891706003062,
+            4.205665553426055,
+            4.136694542319765,
+            4.064369588198347,
+            3.986331595836282,
+            3.903480684257778,
+            3.8145993368238003,
+            3.716755061249881,
+            3.610004187569295
+          ],
+          "largest_flare_between_rings_mm": -0.031119078652464438,
+          "monotone_within_6_micrometers": true
+        },
+        "thumb_R": {
+          "root_mm": 4.679974124804174,
+          "mid_mm": 4.131077734848261,
+          "end_mm": 3.6299953986189304,
+          "r_by_real_ring_mm": [
+            4.679974124804174,
+            4.669759951363787,
+            4.644427279108801,
+            4.555328383936095,
+            4.380279318430332,
+            4.240800854279452,
+            4.131077734848261,
+            4.035276780977224,
+            3.95992981407734,
+            3.9052217798582145,
+            3.845174816014147,
+            3.752853494432639,
+            3.6299953986189304
+          ],
+          "largest_flare_between_rings_mm": -0.010214173440386887,
+          "monotone_within_6_micrometers": true
+        }
+      },
+      "body_mesh_native_max_mirror_distance_mm": 0.0008367237532953296,
+      "hands_evaluated_match_r50_exactly": true,
+      "lower_including_waist_evaluated_matches_r50_exactly": true,
+      "hyperscope_surface_max_delta_mm": 35.10985585250781
+    },
+    "raise65": {
+      "mode": "raise65",
+      "same_production_source_sha256": "98266575057b95e63ef7e45b1db76877207181c315c9f059ae7ff3e4e2138859",
+      "actual_new_mesh_npz_sha256": "64f076fdd53ede456bfd13a7cd816221c352df1247f269e90066a9c3c099b78f",
+      "preserve_volume_dual_quaternion": true,
+      "diagnostic_only": true,
+      "only_single_standing_action_frame_in_original": true,
+      "geometry_original_bone_rest_unchanged": true,
+      "evaluated_protected_lower_surface_max_delta_mm": 0.0,
+      "intersections_without_secondary_clothes": {
+        "base": {
+          "strict_pairs": 0,
+          "examples": []
+        },
+        "subdiv2": {
+          "strict_pairs": 0,
+          "examples": []
+        }
+      },
+      "native_pose": {
+        "L": {
+          "elevation_deg_from_horizontal": 65.00002329370216,
+          "exact_rotation_from_stand_degrees": 132.23724346386587,
+          "measured_rest_axis_rotation_degrees": 65.00002116099243,
+          "upper_arm_axis_world": [
+            -0.4226178824901581,
+            0.0,
+            0.9063079357147217
+          ]
+        },
+        "R": {
+          "elevation_deg_from_horizontal": 65.00002783210962,
+          "exact_rotation_from_stand_degrees": 132.23722980348754,
+          "measured_rest_axis_rotation_degrees": 65.00002799118161,
+          "upper_arm_axis_world": [
+            0.4226178228855133,
+            0.0,
+            0.9063079953193665
+          ]
+        }
+      },
+      "real_rendered_hand_radii": {
+        "finger_Little_R": {
+          "root_mm": 4.349982060510155,
+          "mid_mm": 3.933732539715004,
+          "end_mm": 3.4499979677590833,
+          "r_by_real_ring_mm": [
+            4.349982060510155,
+            4.31885859605488,
+            4.27621001742771,
+            4.221590964137181,
+            4.149396254786605,
+            4.074416918841867,
+            4.004319463186963,
+            3.933732539715004,
+            3.8633112832012855,
+            3.7955576350221416,
+            3.7293613233286425,
+            3.654166867073167,
+            3.560289659112516,
+            3.4499979677590833
+          ],
+          "largest_flare_between_rings_mm": -0.03112346445527514,
+          "monotone_within_6_micrometers": true
+        },
+        "finger_Ring_R": {
+          "root_mm": 4.54998067696902,
+          "mid_mm": 4.139289117023683,
+          "end_mm": 3.570017009599205,
+          "r_by_real_ring_mm": [
+            4.54998067696902,
+            4.518838546731753,
+            4.476274191660249,
+            4.421734678416742,
+            4.349637444479963,
+            4.274717245505571,
+            4.206805868170492,
+            4.139289117023683,
+            4.065336303803396,
+            3.977642182201666,
+            3.8776631264093258,
+            3.77501547080903,
+            3.6735641312210316,
+            3.570017009599205
+          ],
+          "largest_flare_between_rings_mm": -0.031142130237267196,
+          "monotone_within_6_micrometers": true
+        },
+        "finger_Middle_R": {
+          "root_mm": 4.650008319585604,
+          "mid_mm": 4.2398596815613985,
+          "end_mm": 3.660013547827305,
+          "r_by_real_ring_mm": [
+            4.650008319585604,
+            4.618841559762505,
+            4.576249616006294,
+            4.5216875198564965,
+            4.4495978350404295,
+            4.374678973955784,
+            4.307020266508524,
+            4.2398596815613985,
+            4.165518879792358,
+            4.075438425119255,
+            3.97112580310468,
+            3.8651153337903974,
+            3.7628161414275403,
+            3.660013547827305
+          ],
+          "largest_flare_between_rings_mm": -0.031166759823098467,
+          "monotone_within_6_micrometers": true
+        },
+        "finger_Index_R": {
+          "root_mm": 4.549987364062446,
+          "mid_mm": 4.136704811270722,
+          "end_mm": 3.610018241638095,
+          "r_by_real_ring_mm": [
+            4.549987364062446,
+            4.518854705998565,
+            4.476341686900497,
+            4.421854758031238,
+            4.349820628549121,
+            4.274878384614315,
+            4.2056453896411465,
+            4.136704811270722,
+            4.064340770544605,
+            3.9863549209025444,
+            3.903489308381134,
+            3.814583022556073,
+            3.7167368016038993,
+            3.610018241638095
+          ],
+          "largest_flare_between_rings_mm": -0.031132658063881102,
+          "monotone_within_6_micrometers": true
+        },
+        "thumb_R": {
+          "root_mm": 4.67994060802318,
+          "mid_mm": 4.131073875657839,
+          "end_mm": 3.629990406210213,
+          "r_by_real_ring_mm": [
+            4.67994060802318,
+            4.669790701864535,
+            4.644425704545685,
+            4.555326369927653,
+            4.380279809135488,
+            4.240763306325062,
+            4.131073875657839,
+            4.035258845033621,
+            3.9599338655298517,
+            3.9051987770793914,
+            3.845160902587306,
+            3.752843123228106,
+            3.629990406210213
+          ],
+          "largest_flare_between_rings_mm": -0.010149906158644306,
+          "monotone_within_6_micrometers": true
+        }
+      },
+      "body_mesh_native_max_mirror_distance_mm": 0.001359235405824254,
+      "hands_evaluated_match_r50_exactly": true,
+      "lower_including_waist_evaluated_matches_r50_exactly": true,
+      "hyperscope_surface_max_delta_mm": 39.358217766473615
+    },
+    "raise65_from_stand": {
+      "mode": "raise65_from_stand",
+      "same_production_source_sha256": "98266575057b95e63ef7e45b1db76877207181c315c9f059ae7ff3e4e2138859",
+      "actual_new_mesh_npz_sha256": "d6fd78a326be6231f9306a8f5df55a041023079d83ec58555850f87ac49cac05",
+      "preserve_volume_dual_quaternion": true,
+      "diagnostic_only": true,
+      "only_single_standing_action_frame_in_original": true,
+      "geometry_original_bone_rest_unchanged": true,
+      "evaluated_protected_lower_surface_max_delta_mm": 0.0,
+      "intersections_without_secondary_clothes": {
+        "base": {
+          "strict_pairs": 0,
+          "examples": []
+        },
+        "subdiv2": {
+          "strict_pairs": 0,
+          "examples": []
+        }
+      },
+      "native_pose": {
+        "L": {
+          "elevation_deg_from_horizontal": -2.446437775660358,
+          "exact_rotation_from_stand_degrees": 65.00002116099243,
+          "measured_rest_axis_rotation_degrees": 2.4546333839191825,
+          "upper_arm_axis_world": [
+            -0.9990825057029724,
+            0.0035033593885600567,
+            -0.04268516227602959
+          ]
+        },
+        "R": {
+          "elevation_deg_from_horizontal": -2.4464393467127943,
+          "exact_rotation_from_stand_degrees": 65.00000750061409,
+          "measured_rest_axis_rotation_degrees": 2.4546333839191825,
+          "upper_arm_axis_world": [
+            0.9990823864936829,
+            0.003503344254568219,
+            -0.04268518462777138
+          ]
+        }
+      },
+      "real_rendered_hand_radii": {
+        "finger_Little_R": {
+          "root_mm": 4.349976782032292,
+          "mid_mm": 3.9337671922903925,
+          "end_mm": 3.449990048890477,
+          "r_by_real_ring_mm": [
+            4.349976782032292,
+            4.3188600110630615,
+            4.276218574840864,
+            4.221597834578748,
+            4.1493754047895,
+            4.074394195492333,
+            4.004311898656535,
+            3.9337671922903925,
+            3.863290920442386,
+            3.7955667352879607,
+            3.729331338929626,
+            3.654189390835024,
+            3.5602801452133215,
+            3.449990048890477
+          ],
+          "largest_flare_between_rings_mm": -0.0311167709692306,
+          "monotone_within_6_micrometers": true
+        },
+        "finger_Ring_R": {
+          "root_mm": 4.549980456594668,
+          "mid_mm": 4.139275465939353,
+          "end_mm": 3.569985408640109,
+          "r_by_real_ring_mm": [
+            4.549980456594668,
+            4.518853193596679,
+            4.476286447759314,
+            4.421748325600066,
+            4.349649021374028,
+            4.274704776919701,
+            4.206775430296658,
+            4.139275465939353,
+            4.065347707005013,
+            3.9776363440552167,
+            3.877658132074689,
+            3.7750144104656154,
+            3.6735480403403713,
+            3.569985408640109
+          ],
+          "largest_flare_between_rings_mm": -0.03112726299798929,
+          "monotone_within_6_micrometers": true
+        },
+        "finger_Middle_R": {
+          "root_mm": 4.649991082455645,
+          "mid_mm": 4.2398530349365045,
+          "end_mm": 3.6600026180982907,
+          "r_by_real_ring_mm": [
+            4.649991082455645,
+            4.6188458522289775,
+            4.576261325690019,
+            4.521720648029632,
+            4.4495998712297045,
+            4.374667629105677,
+            4.307016755213623,
+            4.2398530349365045,
+            4.1655225817598085,
+            4.0754463978925655,
+            3.9711256242141335,
+            3.8650904532210504,
+            3.7628150813294865,
+            3.6600026180982907
+          ],
+          "largest_flare_between_rings_mm": -0.031145230226667486,
+          "monotone_within_6_micrometers": true
+        },
+        "finger_Index_R": {
+          "root_mm": 4.549990705913564,
+          "mid_mm": 4.136719781863999,
+          "end_mm": 3.610009820807002,
+          "r_by_real_ring_mm": [
+            4.549990705913564,
+            4.518842769285383,
+            4.4763370582118585,
+            4.421828225755297,
+            4.3498204054549765,
+            4.274886124210106,
+            4.205659757744398,
+            4.136719781863999,
+            4.064366411577287,
+            3.9863442439212826,
+            3.903480632973205,
+            3.814583568077421,
+            3.716740477578424,
+            3.610009820807002
+          ],
+          "largest_flare_between_rings_mm": -0.03114793662818105,
+          "monotone_within_6_micrometers": true
+        },
+        "thumb_R": {
+          "root_mm": 4.679938706481411,
+          "mid_mm": 4.131044200259081,
+          "end_mm": 3.6300011140837913,
+          "r_by_real_ring_mm": [
+            4.679938706481411,
+            4.669779783001064,
+            4.644438274043596,
+            4.555343381183729,
+            4.380279886863265,
+            4.240785686315647,
+            4.131044200259081,
+            4.035267214302026,
+            3.9599449932990978,
+            3.905228252233797,
+            3.845178215556922,
+            3.752869330217644,
+            3.6300011140837913
+          ],
+          "largest_flare_between_rings_mm": -0.01015892348034697,
+          "monotone_within_6_micrometers": true
+        }
+      },
+      "body_mesh_native_max_mirror_distance_mm": 0.0007152654385157162,
+      "hands_evaluated_match_r50_exactly": true,
+      "lower_including_waist_evaluated_matches_r50_exactly": true,
+      "hyperscope_surface_max_delta_mm": 13.445828852226777
+    }
+  },
+  "images_all_from_same_source_or_pre_post_with_known_remote_previous": {
+    "Suzu_R51_raise65.png": "bd73ce3b7b0275ef443407d0218e297051b0c5200dcfa5e5006d22f1fc566503",
+    "Suzu_R51_raise65_from_stand.png": "2253d3937589f7af857d64e378ce745f75221050e82290539214c19c19ff724c",
+    "Suzu_R51_rest.png": "25a445ba113918732fe6341e227bba7bfa97c16596a4260e16d40bbf8f33646d",
+    "Suzu_R51_stand.png": "091af6695c419b6ca60a5d6ac7f19ce9d284211665ef944ad4b8f6059c31c1f7",
+    "Suzu_R51_实际剖面权重.png": "b55c6cf6cd6356aa978d7d0ef28312f67ec6634b6dd8055a2620724b4a36b041",
+    "Suzu_R51_对照_raise65.png": "3909c2d5ccdb3c0f534424fb85f2375fcc07805d32b481ad07d715d5b81fdebe",
+    "Suzu_R51_对照_rest.png": "6124ff2e43c072e9b82ec30aa9c17a600c639c066e6b9f79c2502abacc0d892a",
+    "Suzu_R51_对照_stand.png": "450cf38e001785270ff0684661a16919f21689a980fbc565cf425436cbac3cc3"
+  },
+  "A2_not_started": true,
+  "no_action_created": true
+}
