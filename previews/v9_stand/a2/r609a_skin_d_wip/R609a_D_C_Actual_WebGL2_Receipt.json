@@ -1,0 +1,85 @@
+{
+  "source_sha": [
+    "b0bc8aae4330f3d0787c0b7865fceda601585667d487c1af9e54dd6200b8575f",
+    "7fc01123d03eaa46f7a1b4485fd3fd4319341c69ea2d11117578438c02a07c77"
+  ],
+  "true_both_browser_receipts": [
+    "242d9544885fb32875566b5b10e1650f8021758c7db7abdbac7a948dad6ca225",
+    "e90448d1de70890d6d3800a34eb040cd07877576bcf2b5196e52dbc5f7b394ba"
+  ],
+  "actual_physical_scene_fixed_hash": [
+    "7d6f2c373187c17abd98084099e304bddcc1ee0d702208c35a862e206d17d68a",
+    "7d6f2c373187c17abd98084099e304bddcc1ee0d702208c35a862e206d17d68a"
+  ],
+  "contact_source_chart": {
+    "Neutral indoor white": {
+      "file": "01_R609a_C_D_WebGL2_neutral_indoor.jpg",
+      "sha": "3a5d34cdb3eaae740d4eda5b04a8863e84aaebec2ae5874d702f8bd37326d79f",
+      "identical_actual_gray_control_sha256": "fe949691a45d47e37591292872093dac2d1c800d57316e8062d6489e5e771891",
+      "actual_reference_gray_rgb": [
+        86,
+        86,
+        87
+      ],
+      "render_c": [
+        "bec0ac89dc26ddfda9a30e8c287fd71ae65960827d5ad2ba3774e2380b1406db",
+        "a4192a94a7674b9bd6844756f1097f56c2866df416dd1d6fecc2116cc8fb3f8b",
+        "8c02e3a05e810d4151bed4ec7df173bf82e9fe5594b1a3d6136b01a071b8c1fa",
+        "fe949691a45d47e37591292872093dac2d1c800d57316e8062d6489e5e771891"
+      ],
+      "render_d": [
+        "24e789c5d8f7da1bcd23bab080bd77398f98e7e693c6c62db0719cc9b16c9978",
+        "cbd8ed22dc47d4e7e1d3289e631f2ada93950183eb4f82e027c320f9338717ea",
+        "e1052e1c6199d31963c751f71ae24df87e30ad471f72808ffe007a57b7c487ae",
+        "fe949691a45d47e37591292872093dac2d1c800d57316e8062d6489e5e771891"
+      ]
+    },
+    "Overcast outdoor daylight": {
+      "file": "02_R609a_C_D_WebGL2_overcast_outdoor.jpg",
+      "sha": "3e511b8622678b91287b38a7e18d543f00fc88ac3f506f4e520179c6a04bbf4c",
+      "identical_actual_gray_control_sha256": "adc10bcfc62b230415b6ba375ca382700f0f1c99852316cc9e13c89d39e47f8c",
+      "actual_reference_gray_rgb": [
+        66,
+        69,
+        70
+      ],
+      "render_c": [
+        "3b14c6f56bd20b0346d4a0951b8dae7f8efdb0279ca94f7e0db7b2a7f946801e",
+        "d915c292a4bea74b64621dbfc58faacbc4bf24120a354639204dc5a6ba7bd7c9",
+        "ddb499d4a95e37588cfeeef04ef3acdf8660048374d34e21c89baba3ffcc8162",
+        "adc10bcfc62b230415b6ba375ca382700f0f1c99852316cc9e13c89d39e47f8c"
+      ],
+      "render_d": [
+        "0e8a4acbff098849756ab3fc137e1db37c9fbe988bea0a5615e5a38d9544cc8a",
+        "06791dd425929ff3342eb98f657c075ee730f30d8abdf4749e5bce437fe6043e",
+        "c69ec94fdb520ca81fe0bf6f76ba979032a7bbcd7bbc6fba2dfc1891f68f27e0",
+        "adc10bcfc62b230415b6ba375ca382700f0f1c99852316cc9e13c89d39e47f8c"
+      ]
+    },
+    "Ordinary warm interior": {
+      "file": "03_R609a_C_D_WebGL2_ordinary_warm_indoor.jpg",
+      "sha": "48996ed0c5078e1d231c10acf3a54e902d701c650d0a01fbac398f08bbb9d2ef",
+      "identical_actual_gray_control_sha256": "f123dad4694d673590ca06322f675628d58a305b71558dd2aed06937d556e8ae",
+      "actual_reference_gray_rgb": [
+        96,
+        90,
+        83
+      ],
+      "render_c": [
+        "6b69d77a57d520207662e41aea5d6c9acef990c04e546e15471d86976f1c0e96",
+        "4318b8013c7e78b2a813affe74ea1ed7b76b064adb0aa3da0189af58686f7984",
+        "c3d5e0b416db8536e746fc4ad78ea459b1f7166bc3fb963e9b2c2fef9e440457",
+        "f123dad4694d673590ca06322f675628d58a305b71558dd2aed06937d556e8ae"
+      ],
+      "render_d": [
+        "210f5dde1af306a587a671efbc4d53d47243bd97dbacb2075cfe4eccbf6ec593",
+        "0877ca3d2aef3f72a3688279694d6f1a094981dba4d74c80a25db46b994f517a",
+        "d938e35ec9f1f963e5070632c423561aa53114d23f6db11a75eb448ea04d4c79",
+        "f123dad4694d673590ca06322f675628d58a305b71558dd2aed06937d556e8ae"
+      ]
+    }
+  },
+  "actual_tested_36_cold_webgl_frames": true,
+  "alternate_head_or_body_anatomy_not_changed": true,
+  "earlier_hair_for_isolated_test": true
+}
