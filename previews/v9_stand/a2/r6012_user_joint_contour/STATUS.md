@@ -1,0 +1,4 @@
+## A‑2 用户拒绝项：大角度关节尖折（修复中）
+真侧跑停旧片 9758e9ce…59081：用户圈出后摆腿膝后轮廓突角/台阶，与鞋底拉弯、停步前掌悬空分开验收。主工程已有分腿接地候选，仍需实跑。
+同一姿态及相邻帧拆两腿、人体和袜子，先关衣发物理，对照骨骼弯曲轴与扭转、关节权重、关节网格、袜体与皮肤相对位差；再做连续扫角，保留自然膝窝、正常站姿和原动作。若骨轴和权重修正后仍有压扁，用局部姿态修形，验证 .blend 和 WebGL，勿用改动作或改镜头遮掩。肩、肘、髋、踝另做大角度回归。
+参考：[Blender Studio 课程与工具](https://studio.blender.org/tools/addons/pose_shape_keys)，[libigl 可跑的 LBS/DQS 示例](https://github.com/libigl/libigl/blob/main/tutorial/404_DualQuaternionSkinning/main.cpp)，[Disney 制作中的 DQS](https://www.disneyanimation.com/publications/enhanced-dual-quaternion-skinning-for-production-use/)，[glTF skinning](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html#skins)。待实物比较，未签收。
