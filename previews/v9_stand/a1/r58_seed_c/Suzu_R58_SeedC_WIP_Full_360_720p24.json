@@ -1,0 +1,21 @@
+{
+  "sha256_native": "92e218be1f02431510bb47b6c4b82a388033258e72a98347897c94a0f2c150dd",
+  "video_sha256": "cde66e029cfc31fe8ef99ea82c50919800f89f6be4b05843514d1c3272f7c739",
+  "rgb24_stream_sha256": "42456f0b4b71d46c2ae9f767d5f0cb805b0a98b80d74c9788d373314e40d96c0",
+  "vertices": 64802,
+  "native_triangles": 129600,
+  "channel": "full",
+  "resolution": [
+    1280,
+    720
+  ],
+  "frame_rate": 24,
+  "frames": 132,
+  "renderer": {
+    "GL_VENDOR": "Mesa",
+    "GL_RENDERER": "llvmpipe (LLVM 19.1.7, 256 bits)",
+    "GL_VERSION": "4.5 (Core Profile) Mesa 25.0.7-2+deb13u1"
+  },
+  "msaa": 4,
+  "seconds_elapsed": 16.885499954223633
+}
