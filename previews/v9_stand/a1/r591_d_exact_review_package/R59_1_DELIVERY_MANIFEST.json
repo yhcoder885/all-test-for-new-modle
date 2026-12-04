@@ -1,0 +1,92 @@
+{
+  "status": "R59.1 physical inspection candidate; not A-1 accepted; no A-2, clothing work or motion clip",
+  "review_model": {
+    "filename": "Suzu_R59_A1_Review.blend",
+    "bytes": 5810064,
+    "sha256": "c66e9676ce533baa1558e525b2ff17b5701f97755100328aebb515b7a7c963d9"
+  },
+  "independent_closed_quad_body": {
+    "filename": "Suzu_R59_A1_ClosedBody.blend",
+    "bytes": 1639476,
+    "sha256": "b6fba72c5d961876867a2a2b64021c1e830a0847217a565f5ba41f4930b7abcd"
+  },
+  "media_and_proof_archive": {
+    "filename": "Suzu_R59_1_exact_media_and_proofs.zip",
+    "bytes": 8662243,
+    "sha256": "9132b7783c39ff0a2b42ed44d88f3e70dea0553fb918bfb38ff9e0cec19b7f30"
+  },
+  "native_archive": {
+    "filename": "Suzu_R59_1_exact_native_blends.zip",
+    "bytes": 7449818,
+    "sha256": "027c3b9a7ecfb59218db1144b0791fba3c104a8f970c32f00b727fcb7c1773b5"
+  },
+  "source_archive": {
+    "filename": "Suzu_R59_1_native_reproduction_source.zip",
+    "bytes": 2583599,
+    "sha256": "3c968617056adc947e41f53e55b26b4d303a6ea050e69aa557b51f9a7e841b53"
+  },
+  "individual_actual_clips": [
+    {
+      "filename": "A1_full_720p24.mp4",
+      "bytes": 436335,
+      "sha256": "c42519eadd7001f2f3d2c46f17caebdeb5c865b1ae7936d8f584d20125afecbc"
+    },
+    {
+      "filename": "A1_torso_720p24.mp4",
+      "bytes": 674822,
+      "sha256": "6400bcddfdde9c69e1aa454cb05d9a00f1d89f2e7ac0bfeab8b7e6c6a99b2404"
+    },
+    {
+      "filename": "A1_legs_720p24.mp4",
+      "bytes": 505657,
+      "sha256": "d4cfe76b3efe14212b27158fe1b1274fbcecf5884263150aab4f10cd7d79d15f"
+    },
+    {
+      "filename": "A1_handL_720p24.mp4",
+      "bytes": 477320,
+      "sha256": "f738e64da276f549b66107dc9e12a6c223d89b43d848372405fda0fbc6eda215"
+    },
+    {
+      "filename": "A1_handR_720p24.mp4",
+      "bytes": 475479,
+      "sha256": "fbc3eee6246aac4b42098967a63fd5eb4fb8b3c2807e0b1bc060c748b8a70592"
+    },
+    {
+      "filename": "A1_raise_front_720p24.mp4",
+      "bytes": 248235,
+      "sha256": "0e37cbd19da0a4e6bef802fafcc52c417c52df7e3242a02e7738d389c5b33ab4"
+    },
+    {
+      "filename": "A1_raise_quarter_720p24.mp4",
+      "bytes": 217996,
+      "sha256": "dd21c814a5dbe1d9ecd3ccef1fcf58248d8fb4cc9b18530ebd56e4c34d704025"
+    },
+    {
+      "filename": "A1_raise_back_720p24.mp4",
+      "bytes": 246050,
+      "sha256": "c037762ef3ac610c1189375c0e2ac01029807b3cc4653a15c61f1a9aaae5f69c"
+    },
+    {
+      "filename": "A1_raise_side_720p24.mp4",
+      "bytes": 95072,
+      "sha256": "b8f7c5bf7e26a3a0a79808918e7acc3ef478145fa29333f6c3283d772189a6ed"
+    },
+    {
+      "filename": "A1_raise_orbit_720p24.mp4",
+      "bytes": 380426,
+      "sha256": "05641d87bdd9f9fa979c319beb3954d0d6062d5c9c1e8e697923b00efeb5dad3"
+    },
+    {
+      "filename": "A1_raise_front_whole_720p24.mp4",
+      "bytes": 161423,
+      "sha256": "c740285aeb1078e048d5da09356ee5bd653be3b35aacfee04c1b862ef7a0c223"
+    },
+    {
+      "filename": "A1_raise_side_whole_720p24.mp4",
+      "bytes": 62983,
+      "sha256": "8ead68c788e485182e45fad6391204f6ccaf12cbff830085291b453537bd2745"
+    }
+  ],
+  "same_asset_reused_without_camera_shape_changes": "c66e9676ce533baa1558e525b2ff17b5701f97755100328aebb515b7a7c963d9",
+  "actual_body_pose_samples": 289
+}
