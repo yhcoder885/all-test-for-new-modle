@@ -1,0 +1,34 @@
+[
+  {
+    "view": "Front",
+    "angle": 0.0,
+    "native_sha": "92e218be1f02431510bb47b6c4b82a388033258e72a98347897c94a0f2c150dd",
+    "single_pose": "Reference",
+    "shared_vertex_value_sha256": "4ecdb4c971c888f17764bbede4506f191dfd36b9f8c045a028944edacf348a04",
+    "shared_tessellation_sha256": "58d1f2aa81c1cea984654ad3f6f51427194c8a3b567d028d4ba072e9bae5183f"
+  },
+  {
+    "view": "Quarter",
+    "angle": 42.199999999999996,
+    "native_sha": "92e218be1f02431510bb47b6c4b82a388033258e72a98347897c94a0f2c150dd",
+    "single_pose": "Reference",
+    "shared_vertex_value_sha256": "4ecdb4c971c888f17764bbede4506f191dfd36b9f8c045a028944edacf348a04",
+    "shared_tessellation_sha256": "58d1f2aa81c1cea984654ad3f6f51427194c8a3b567d028d4ba072e9bae5183f"
+  },
+  {
+    "view": "TrueSide",
+    "angle": 90.0,
+    "native_sha": "92e218be1f02431510bb47b6c4b82a388033258e72a98347897c94a0f2c150dd",
+    "single_pose": "Reference",
+    "shared_vertex_value_sha256": "4ecdb4c971c888f17764bbede4506f191dfd36b9f8c045a028944edacf348a04",
+    "shared_tessellation_sha256": "58d1f2aa81c1cea984654ad3f6f51427194c8a3b567d028d4ba072e9bae5183f"
+  },
+  {
+    "view": "Back",
+    "angle": 180.0,
+    "native_sha": "92e218be1f02431510bb47b6c4b82a388033258e72a98347897c94a0f2c150dd",
+    "single_pose": "Reference",
+    "shared_vertex_value_sha256": "4ecdb4c971c888f17764bbede4506f191dfd36b9f8c045a028944edacf348a04",
+    "shared_tessellation_sha256": "58d1f2aa81c1cea984654ad3f6f51427194c8a3b567d028d4ba072e9bae5183f"
+  }
+]
