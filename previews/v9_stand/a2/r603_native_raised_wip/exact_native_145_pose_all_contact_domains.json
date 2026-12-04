@@ -1,0 +1,1947 @@
+{
+  "native_sha256": "ad49cd0e96036fe19f5a0041f9a779364fce841422bd27d2bfaaab1104120cee",
+  "no_changes": true,
+  "explicit_angle_small_preflight": false,
+  "actual_results": [
+    {
+      "frame": 0,
+      "intended_world_deg": -71.96242141557482,
+      "actual_humerus_world_deg": -71.96242141557482,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -71.96242141557482,
+        "L": -71.96242141557482
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 1,
+      "intended_world_deg": -71.8867613767188,
+      "actual_humerus_world_deg": -71.88691951050194,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -71.88691951050194,
+        "L": -71.88691951050194
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 2,
+      "intended_world_deg": -71.66260967281825,
+      "actual_humerus_world_deg": -71.66322684899698,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -71.66322684899698,
+        "L": -71.66322684899698
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 3,
+      "intended_world_deg": -71.29420892287443,
+      "actual_humerus_world_deg": -71.2956036992899,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -71.2956036992899,
+        "L": -71.2956036992899
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 4,
+      "intended_world_deg": -70.78580174588863,
+      "actual_humerus_world_deg": -70.78826140029489,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -70.78826140029489,
+        "L": -70.78826140029489
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 5,
+      "intended_world_deg": -70.14163076086211,
+      "actual_humerus_world_deg": -70.14544666053057,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -70.14544666053057,
+        "L": -70.14544666053057
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 6,
+      "intended_world_deg": -69.36593858679615,
+      "actual_humerus_world_deg": -69.37138729581419,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -69.37138729581419,
+        "L": -69.37138729581419
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 7,
+      "intended_world_deg": -68.46296784269202,
+      "actual_humerus_world_deg": -68.47026307183822,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -68.47026307183822,
+        "L": -68.47026307183822
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 8,
+      "intended_world_deg": -67.436961147551,
+      "actual_humerus_world_deg": -67.44628798694859,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -67.44628798694859,
+        "L": -67.44628798694859
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 9,
+      "intended_world_deg": -66.29216112037435,
+      "actual_humerus_world_deg": -66.30358609372315,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -66.30358609372315,
+        "L": -66.30358609372315
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 10,
+      "intended_world_deg": -65.03281038016334,
+      "actual_humerus_world_deg": -65.04629264004369,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -65.04629264004369,
+        "L": -65.04629264004369
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 11,
+      "intended_world_deg": -63.66315154591925,
+      "actual_humerus_world_deg": -63.67850241315464,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -63.67850241315464,
+        "L": -63.67850241315464
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 12,
+      "intended_world_deg": -62.18742723664336,
+      "actual_humerus_world_deg": -62.20427579515229,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -62.20427579515229,
+        "L": -62.20427579515229
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 13,
+      "intended_world_deg": -60.609880071336924,
+      "actual_humerus_world_deg": -60.62764190257149,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -60.62764190257149,
+        "L": -60.62764190257149
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 14,
+      "intended_world_deg": -58.93475266900123,
+      "actual_humerus_world_deg": -58.95268334715429,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -58.95268334715429,
+        "L": -58.95268334715429
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 15,
+      "intended_world_deg": -57.166287648637535,
+      "actual_humerus_world_deg": -57.18344773264515,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -57.18344773264515,
+        "L": -57.18344773264515
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 16,
+      "intended_world_deg": -55.30872762924714,
+      "actual_humerus_world_deg": -55.32407867850531,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -55.32407867850531,
+        "L": -55.32407867850531
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 17,
+      "intended_world_deg": -53.36631522983129,
+      "actual_humerus_world_deg": -53.37884129543399,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -53.37884129543399,
+        "L": -53.37884129543399
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 18,
+      "intended_world_deg": -51.34329306939126,
+      "actual_humerus_world_deg": -51.352131739690414,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -51.352131739690414,
+        "L": -51.352131739690414
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 19,
+      "intended_world_deg": -49.24390376692833,
+      "actual_humerus_world_deg": -49.248759783569106,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -49.248759783569106,
+        "L": -49.248759783569106
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 20,
+      "intended_world_deg": -47.07238994144376,
+      "actual_humerus_world_deg": -47.07381507691488,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -47.07381507691488,
+        "L": -47.07381507691488
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 21,
+      "intended_world_deg": -44.832994211938846,
+      "actual_humerus_world_deg": -44.83299051248624,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -44.83299051248624,
+        "L": -44.83299051248624
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 22,
+      "intended_world_deg": -42.52995919741485,
+      "actual_humerus_world_deg": -42.52994920058286,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -42.52994920058286,
+        "L": -42.52994920058286
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 23,
+      "intended_world_deg": -40.167527516873044,
+      "actual_humerus_world_deg": -40.16753005777839,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -40.16753005777839,
+        "L": -40.16753005777839
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 24,
+      "intended_world_deg": -37.74994178931468,
+      "actual_humerus_world_deg": -37.74995665391189,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -37.74995665391189,
+        "L": -37.74995665391189
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 25,
+      "intended_world_deg": -35.28144463374107,
+      "actual_humerus_world_deg": -35.281441960661695,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -35.281441960661695,
+        "L": -35.281441960661695
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 26,
+      "intended_world_deg": -32.766278669153444,
+      "actual_humerus_world_deg": -32.766264878061016,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -32.766264878061016,
+        "L": -32.766264878061016
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 27,
+      "intended_world_deg": -30.2086865145531,
+      "actual_humerus_world_deg": -30.208696069959423,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -30.208696069959423,
+        "L": -30.208696069959423
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 28,
+      "intended_world_deg": -27.612910788941306,
+      "actual_humerus_world_deg": -27.61289800277068,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -27.61289800277068,
+        "L": -27.61289800277068
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 29,
+      "intended_world_deg": -24.983194111319328,
+      "actual_humerus_world_deg": -24.98320511349085,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -24.98320511349085,
+        "L": -24.98320511349085
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 30,
+      "intended_world_deg": -22.323779100688455,
+      "actual_humerus_world_deg": -22.32377174691932,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -22.32377174691932,
+        "L": -22.32377174691932
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 31,
+      "intended_world_deg": -19.63890837604994,
+      "actual_humerus_world_deg": -19.63892254968939,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -19.63892254968939,
+        "L": -19.63892254968939
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 32,
+      "intended_world_deg": -16.932824556405073,
+      "actual_humerus_world_deg": -16.932826067773103,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -16.932826067773103,
+        "L": -16.932826067773103
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 33,
+      "intended_world_deg": -14.209770260755114,
+      "actual_humerus_world_deg": -14.209748749607662,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -14.209748749607662,
+        "L": -14.209748749607662
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 34,
+      "intended_world_deg": -11.473988108101345,
+      "actual_humerus_world_deg": -11.473979665185322,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -11.473979665185322,
+        "L": -11.473979665185322
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 35,
+      "intended_world_deg": -8.729720717445012,
+      "actual_humerus_world_deg": -8.729716918283088,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -8.729716918283088,
+        "L": -8.729716918283088
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 36,
+      "intended_world_deg": -5.981210707787412,
+      "actual_humerus_world_deg": -5.9811871598097115,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -5.9811871598097115,
+        "L": -5.9811871598097115
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 37,
+      "intended_world_deg": -3.2327006981298325,
+      "actual_humerus_world_deg": -3.2326760869970737,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -3.2326760869970737,
+        "L": -3.2326760869970737
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 38,
+      "intended_world_deg": -0.48843330747349967,
+      "actual_humerus_world_deg": -0.4884164912412788,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -0.4884164912412788,
+        "L": -0.4884164912412788
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 39,
+      "intended_world_deg": 2.2473488451802694,
+      "actual_humerus_world_deg": 2.2473604220756247,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 2.2473604220756247,
+        "L": 2.2473604220756247
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 40,
+      "intended_world_deg": 4.970403140830257,
+      "actual_humerus_world_deg": 4.970389013291871,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 4.970389013291871,
+        "L": 4.970389013291871
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 41,
+      "intended_world_deg": 7.676486960475131,
+      "actual_humerus_world_deg": 7.676490297348454,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 7.676490297348454,
+        "L": 7.676490297348454
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 42,
+      "intended_world_deg": 10.361357685113646,
+      "actual_humerus_world_deg": 10.361375409767513,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 10.361375409767513,
+        "L": 10.361375409767513
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 43,
+      "intended_world_deg": 13.020772695744512,
+      "actual_humerus_world_deg": 13.020782815835531,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 13.020782815835531,
+        "L": 13.020782815835531
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 44,
+      "intended_world_deg": 15.650489373366497,
+      "actual_humerus_world_deg": 15.650481775622223,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 15.650481775622223,
+        "L": 15.650481775622223
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 45,
+      "intended_world_deg": 18.246265098978284,
+      "actual_humerus_world_deg": 18.246266270724135,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 18.246266270724135,
+        "L": 18.246266270724135
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 46,
+      "intended_world_deg": 20.803857253578613,
+      "actual_humerus_world_deg": 20.803845614966,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 20.803845614966,
+        "L": 20.803845614966
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 47,
+      "intended_world_deg": 23.319023218166237,
+      "actual_humerus_world_deg": 23.319026339190028,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 23.319026339190028,
+        "L": 23.319026339190028
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 48,
+      "intended_world_deg": 25.787520373739852,
+      "actual_humerus_world_deg": 25.787516805879438,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 25.787516805879438,
+        "L": 25.787516805879438
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 49,
+      "intended_world_deg": 28.205106101298227,
+      "actual_humerus_world_deg": 28.2051198746231,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 28.2051198746231,
+        "L": 28.2051198746231
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 50,
+      "intended_world_deg": 30.56753778184003,
+      "actual_humerus_world_deg": 30.567525427103647,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 30.567525427103647,
+        "L": 30.567525427103647
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 51,
+      "intended_world_deg": 32.87057279636403,
+      "actual_humerus_world_deg": 32.87059201946194,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 32.87059201946194,
+        "L": 32.87059201946194
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 52,
+      "intended_world_deg": 35.109968525868936,
+      "actual_humerus_world_deg": 35.10997231539633,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 35.10997231539633,
+        "L": 35.10997231539633
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 53,
+      "intended_world_deg": 37.28148235135353,
+      "actual_humerus_world_deg": 37.28149069983403,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 37.28149069983403,
+        "L": 37.28149069983403
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 54,
+      "intended_world_deg": 39.38087165381643,
+      "actual_humerus_world_deg": 39.38088064504611,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 39.38088064504611,
+        "L": 39.38088064504611
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 55,
+      "intended_world_deg": 41.40389381425646,
+      "actual_humerus_world_deg": 41.40389120078226,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 41.40389120078226,
+        "L": 41.40389120078226
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 56,
+      "intended_world_deg": 43.34630621367231,
+      "actual_humerus_world_deg": 43.346316296438864,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 43.346316296438864,
+        "L": 43.346316296438864
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 57,
+      "intended_world_deg": 45.20386623306271,
+      "actual_humerus_world_deg": 45.20384996921391,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 45.20384996921391,
+        "L": 45.20384996921391
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 58,
+      "intended_world_deg": 46.972331253426404,
+      "actual_humerus_world_deg": 46.97234480575419,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 46.97234480575419,
+        "L": 46.97234480575419
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 59,
+      "intended_world_deg": 48.64745865576208,
+      "actual_humerus_world_deg": 48.64747653277676,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 48.64747653277676,
+        "L": 48.64747653277676
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 60,
+      "intended_world_deg": 50.22500582106855,
+      "actual_humerus_world_deg": 50.22500282314022,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 50.22500282314022,
+        "L": 50.22500282314022
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 61,
+      "intended_world_deg": 51.70073013034444,
+      "actual_humerus_world_deg": 51.70073992135851,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 51.70073992135851,
+        "L": 51.70073992135851
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 62,
+      "intended_world_deg": 53.07038896458853,
+      "actual_humerus_world_deg": 53.07040044722891,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 53.07040044722891,
+        "L": 53.07040044722891
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 63,
+      "intended_world_deg": 54.32973970479952,
+      "actual_humerus_world_deg": 54.32974577952756,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 54.32974577952756,
+        "L": 54.32974577952756
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 64,
+      "intended_world_deg": 55.474539731976165,
+      "actual_humerus_world_deg": 55.47454520121462,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 55.47454520121462,
+        "L": 55.47454520121462
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 65,
+      "intended_world_deg": 56.5005464271172,
+      "actual_humerus_world_deg": 56.5005472561257,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 56.5005472561257,
+        "L": 56.5005472561257
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 66,
+      "intended_world_deg": 57.403517171221324,
+      "actual_humerus_world_deg": 57.403539443099795,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 57.403539443099795,
+        "L": 57.403539443099795
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 67,
+      "intended_world_deg": 58.17920934528729,
+      "actual_humerus_world_deg": 58.17923576137796,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 58.17923576137796,
+        "L": 58.17923576137796
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 68,
+      "intended_world_deg": 58.823380330313825,
+      "actual_humerus_world_deg": 58.82341399638378,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 58.82341399638378,
+        "L": 58.82341399638378
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 69,
+      "intended_world_deg": 59.33178750729962,
+      "actual_humerus_world_deg": 59.33178934849092,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 59.33178934849092,
+        "L": 59.33178934849092
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 70,
+      "intended_world_deg": 59.70018825724341,
+      "actual_humerus_world_deg": 59.70019415188043,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 59.70019415188043,
+        "L": 59.70019415188043
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 71,
+      "intended_world_deg": 59.92433996114397,
+      "actual_humerus_world_deg": 59.92435121751936,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 59.92435121751936,
+        "L": 59.92435121751936
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 72,
+      "intended_world_deg": 60.0,
+      "actual_humerus_world_deg": 60.00001314397639,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 60.00001314397639,
+        "L": 60.00001314397639
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 73,
+      "intended_world_deg": 59.92433996114397,
+      "actual_humerus_world_deg": 59.92435121751936,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 59.92435121751936,
+        "L": 59.92435121751936
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 74,
+      "intended_world_deg": 59.70018825724341,
+      "actual_humerus_world_deg": 59.70019415188043,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 59.70019415188043,
+        "L": 59.70019415188043
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 75,
+      "intended_world_deg": 59.33178750729962,
+      "actual_humerus_world_deg": 59.33178934849092,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 59.33178934849092,
+        "L": 59.33178934849092
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 76,
+      "intended_world_deg": 58.823380330313825,
+      "actual_humerus_world_deg": 58.82341399638378,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 58.82341399638378,
+        "L": 58.82341399638378
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 77,
+      "intended_world_deg": 58.17920934528729,
+      "actual_humerus_world_deg": 58.17923576137796,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 58.17923576137796,
+        "L": 58.17923576137796
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 78,
+      "intended_world_deg": 57.403517171221324,
+      "actual_humerus_world_deg": 57.403539443099795,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 57.403539443099795,
+        "L": 57.403539443099795
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 79,
+      "intended_world_deg": 56.5005464271172,
+      "actual_humerus_world_deg": 56.5005472561257,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 56.5005472561257,
+        "L": 56.5005472561257
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 80,
+      "intended_world_deg": 55.474539731976165,
+      "actual_humerus_world_deg": 55.47454520121462,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 55.47454520121462,
+        "L": 55.47454520121462
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 81,
+      "intended_world_deg": 54.32973970479952,
+      "actual_humerus_world_deg": 54.32974577952756,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 54.32974577952756,
+        "L": 54.32974577952756
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 82,
+      "intended_world_deg": 53.07038896458853,
+      "actual_humerus_world_deg": 53.07040044722891,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 53.07040044722891,
+        "L": 53.07040044722891
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 83,
+      "intended_world_deg": 51.700730130344425,
+      "actual_humerus_world_deg": 51.70073992135851,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 51.70073992135851,
+        "L": 51.70073992135851
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 84,
+      "intended_world_deg": 50.22500582106852,
+      "actual_humerus_world_deg": 50.22500282314022,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 50.22500282314022,
+        "L": 50.22500282314022
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 85,
+      "intended_world_deg": 48.64745865576208,
+      "actual_humerus_world_deg": 48.64747653277676,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 48.64747653277676,
+        "L": 48.64747653277676
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 86,
+      "intended_world_deg": 46.972331253426404,
+      "actual_humerus_world_deg": 46.97234480575419,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 46.97234480575419,
+        "L": 46.97234480575419
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 87,
+      "intended_world_deg": 45.20386623306274,
+      "actual_humerus_world_deg": 45.20384996921391,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 45.20384996921391,
+        "L": 45.20384996921391
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 88,
+      "intended_world_deg": 43.34630621367229,
+      "actual_humerus_world_deg": 43.346316296438864,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 43.346316296438864,
+        "L": 43.346316296438864
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 89,
+      "intended_world_deg": 41.40389381425646,
+      "actual_humerus_world_deg": 41.40389120078226,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 41.40389120078226,
+        "L": 41.40389120078226
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 90,
+      "intended_world_deg": 39.38087165381643,
+      "actual_humerus_world_deg": 39.38088064504611,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 39.38088064504611,
+        "L": 39.38088064504611
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 91,
+      "intended_world_deg": 37.28148235135353,
+      "actual_humerus_world_deg": 37.28149069983403,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 37.28149069983403,
+        "L": 37.28149069983403
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 92,
+      "intended_world_deg": 35.10996852586895,
+      "actual_humerus_world_deg": 35.10997231539633,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 35.10997231539633,
+        "L": 35.10997231539633
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 93,
+      "intended_world_deg": 32.870572796364016,
+      "actual_humerus_world_deg": 32.87059201946194,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 32.87059201946194,
+        "L": 32.87059201946194
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 94,
+      "intended_world_deg": 30.56753778184003,
+      "actual_humerus_world_deg": 30.567525427103647,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 30.567525427103647,
+        "L": 30.567525427103647
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 95,
+      "intended_world_deg": 28.205106101298227,
+      "actual_humerus_world_deg": 28.2051198746231,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 28.2051198746231,
+        "L": 28.2051198746231
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 96,
+      "intended_world_deg": 25.787520373739866,
+      "actual_humerus_world_deg": 25.787516805879438,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 25.787516805879438,
+        "L": 25.787516805879438
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 97,
+      "intended_world_deg": 23.319023218166222,
+      "actual_humerus_world_deg": 23.319026339190028,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 23.319026339190028,
+        "L": 23.319026339190028
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 98,
+      "intended_world_deg": 20.803857253578613,
+      "actual_humerus_world_deg": 20.803845614966,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 20.803845614966,
+        "L": 20.803845614966
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 99,
+      "intended_world_deg": 18.246265098978284,
+      "actual_humerus_world_deg": 18.246266270724135,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 18.246266270724135,
+        "L": 18.246266270724135
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 100,
+      "intended_world_deg": 15.650489373366497,
+      "actual_humerus_world_deg": 15.650481775622223,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 15.650481775622223,
+        "L": 15.650481775622223
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 101,
+      "intended_world_deg": 13.02077269574454,
+      "actual_humerus_world_deg": 13.020782815835531,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 13.020782815835531,
+        "L": 13.020782815835531
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 102,
+      "intended_world_deg": 10.361357685113617,
+      "actual_humerus_world_deg": 10.361375409767513,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 10.361375409767513,
+        "L": 10.361375409767513
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 103,
+      "intended_world_deg": 7.676486960475131,
+      "actual_humerus_world_deg": 7.676490297348454,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 7.676490297348454,
+        "L": 7.676490297348454
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 104,
+      "intended_world_deg": 4.970403140830257,
+      "actual_humerus_world_deg": 4.970389013291871,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 4.970389013291871,
+        "L": 4.970389013291871
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 105,
+      "intended_world_deg": 2.247348845180298,
+      "actual_humerus_world_deg": 2.2473604220756247,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": 2.2473604220756247,
+        "L": 2.2473604220756247
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 106,
+      "intended_world_deg": -0.4884333074735139,
+      "actual_humerus_world_deg": -0.4884164912412788,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -0.4884164912412788,
+        "L": -0.4884164912412788
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 107,
+      "intended_world_deg": -3.2327006981298325,
+      "actual_humerus_world_deg": -3.2326760869970737,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -3.2326760869970737,
+        "L": -3.2326760869970737
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 108,
+      "intended_world_deg": -5.981210707787412,
+      "actual_humerus_world_deg": -5.9811871598097115,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -5.9811871598097115,
+        "L": -5.9811871598097115
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 109,
+      "intended_world_deg": -8.729720717444998,
+      "actual_humerus_world_deg": -8.729716918283088,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -8.729716918283088,
+        "L": -8.729716918283088
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 110,
+      "intended_world_deg": -11.47398810810131,
+      "actual_humerus_world_deg": -11.473979665185322,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -11.473979665185322,
+        "L": -11.473979665185322
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 111,
+      "intended_world_deg": -14.209770260755135,
+      "actual_humerus_world_deg": -14.209748749607662,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -14.209748749607662,
+        "L": -14.209748749607662
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 112,
+      "intended_world_deg": -16.932824556405073,
+      "actual_humerus_world_deg": -16.932826067773103,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -16.932826067773103,
+        "L": -16.932826067773103
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 113,
+      "intended_world_deg": -19.63890837604994,
+      "actual_humerus_world_deg": -19.63892254968939,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -19.63892254968939,
+        "L": -19.63892254968939
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 114,
+      "intended_world_deg": -22.323779100688448,
+      "actual_humerus_world_deg": -22.32377174691932,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -22.32377174691932,
+        "L": -22.32377174691932
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 115,
+      "intended_world_deg": -24.983194111319357,
+      "actual_humerus_world_deg": -24.98320511349085,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -24.98320511349085,
+        "L": -24.98320511349085
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 116,
+      "intended_world_deg": -27.61291078894132,
+      "actual_humerus_world_deg": -27.61289800277068,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -27.61289800277068,
+        "L": -27.61289800277068
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 117,
+      "intended_world_deg": -30.2086865145531,
+      "actual_humerus_world_deg": -30.208696069959423,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -30.208696069959423,
+        "L": -30.208696069959423
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 118,
+      "intended_world_deg": -32.76627866915344,
+      "actual_humerus_world_deg": -32.766264878061016,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -32.766264878061016,
+        "L": -32.766264878061016
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 119,
+      "intended_world_deg": -35.281444633741046,
+      "actual_humerus_world_deg": -35.281441960661695,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -35.281441960661695,
+        "L": -35.281441960661695
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 120,
+      "intended_world_deg": -37.74994178931469,
+      "actual_humerus_world_deg": -37.74995665391189,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -37.74995665391189,
+        "L": -37.74995665391189
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 121,
+      "intended_world_deg": -40.167527516873044,
+      "actual_humerus_world_deg": -40.16753005777839,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -40.16753005777839,
+        "L": -40.16753005777839
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 122,
+      "intended_world_deg": -42.52995919741485,
+      "actual_humerus_world_deg": -42.52994920058286,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -42.52994920058286,
+        "L": -42.52994920058286
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 123,
+      "intended_world_deg": -44.83299421193884,
+      "actual_humerus_world_deg": -44.83299051248624,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -44.83299051248624,
+        "L": -44.83299051248624
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 124,
+      "intended_world_deg": -47.07238994144379,
+      "actual_humerus_world_deg": -47.07381507691488,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -47.07381507691488,
+        "L": -47.07381507691488
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 125,
+      "intended_world_deg": -49.243903766928334,
+      "actual_humerus_world_deg": -49.248759783569106,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -49.248759783569106,
+        "L": -49.248759783569106
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 126,
+      "intended_world_deg": -51.34329306939126,
+      "actual_humerus_world_deg": -51.352131739690414,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -51.352131739690414,
+        "L": -51.352131739690414
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 127,
+      "intended_world_deg": -53.36631522983127,
+      "actual_humerus_world_deg": -53.37884129543399,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -53.37884129543399,
+        "L": -53.37884129543399
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 128,
+      "intended_world_deg": -55.30872762924712,
+      "actual_humerus_world_deg": -55.32407867850531,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -55.32407867850531,
+        "L": -55.32407867850531
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 129,
+      "intended_world_deg": -57.16628764863755,
+      "actual_humerus_world_deg": -57.18344773264515,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -57.18344773264515,
+        "L": -57.18344773264515
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 130,
+      "intended_world_deg": -58.934752669001234,
+      "actual_humerus_world_deg": -58.95268334715429,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -58.95268334715429,
+        "L": -58.95268334715429
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 131,
+      "intended_world_deg": -60.609880071336924,
+      "actual_humerus_world_deg": -60.62764190257149,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -60.62764190257149,
+        "L": -60.62764190257149
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 132,
+      "intended_world_deg": -62.187427236643344,
+      "actual_humerus_world_deg": -62.20427579515229,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -62.20427579515229,
+        "L": -62.20427579515229
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 133,
+      "intended_world_deg": -63.66315154591926,
+      "actual_humerus_world_deg": -63.67850241315464,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -63.67850241315464,
+        "L": -63.67850241315464
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 134,
+      "intended_world_deg": -65.03281038016334,
+      "actual_humerus_world_deg": -65.04629264004369,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -65.04629264004369,
+        "L": -65.04629264004369
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 135,
+      "intended_world_deg": -66.29216112037435,
+      "actual_humerus_world_deg": -66.30358609372315,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -66.30358609372315,
+        "L": -66.30358609372315
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 136,
+      "intended_world_deg": -67.43696114755099,
+      "actual_humerus_world_deg": -67.44628798694859,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -67.44628798694859,
+        "L": -67.44628798694859
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 137,
+      "intended_world_deg": -68.46296784269201,
+      "actual_humerus_world_deg": -68.47026307183822,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -68.47026307183822,
+        "L": -68.47026307183822
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 138,
+      "intended_world_deg": -69.36593858679616,
+      "actual_humerus_world_deg": -69.37138729581419,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -69.37138729581419,
+        "L": -69.37138729581419
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 139,
+      "intended_world_deg": -70.14163076086211,
+      "actual_humerus_world_deg": -70.14544666053057,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -70.14544666053057,
+        "L": -70.14544666053057
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 140,
+      "intended_world_deg": -70.78580174588863,
+      "actual_humerus_world_deg": -70.78826140029489,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -70.78826140029489,
+        "L": -70.78826140029489
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 141,
+      "intended_world_deg": -71.29420892287443,
+      "actual_humerus_world_deg": -71.2956036992899,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -71.2956036992899,
+        "L": -71.2956036992899
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 142,
+      "intended_world_deg": -71.66260967281825,
+      "actual_humerus_world_deg": -71.66322684899698,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -71.66322684899698,
+        "L": -71.66322684899698
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 143,
+      "intended_world_deg": -71.8867613767188,
+      "actual_humerus_world_deg": -71.88691951050194,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -71.88691951050194,
+        "L": -71.88691951050194
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    },
+    {
+      "frame": 144,
+      "intended_world_deg": -71.96242141557482,
+      "actual_humerus_world_deg": -71.96242141557482,
+      "actual_true_both_humeri_angle_deg_above_horizontal": {
+        "R": -71.96242141557482,
+        "L": -71.96242141557482
+      },
+      "unintended_body_to_tops": [],
+      "unintended_body_to_lower": [],
+      "unintended_hair_to_clothes": [],
+      "unintended_lower_hair_to_torso_or_arms": []
+    }
+  ],
+  "direct_true_tessellation_ivory_vs_outer_and_gold": [
+    [
+      "A2 22 | Ivory carrier and lower rolled ruffle",
+      "A2 21 | Navy 16 knife pleats and high-waist belt",
+      null
+    ],
+    [
+      "A2 23 | Ivory separate upper flounce",
+      "A2 21 | Navy 16 knife pleats and high-waist belt",
+      null
+    ],
+    [
+      "A2 25 | Ivory detached middle flounce",
+      "A2 21 | Navy 16 knife pleats and high-waist belt",
+      null
+    ]
+  ],
+  "split_only_direct_gold_test": [
+    {
+      "native_object": "A2 21 | Navy 16 knife pleats and high-waist belt",
+      "gold_triangle_count": 768,
+      "connected_actual_gold_triangle_bands": [
+        768
+      ],
+      "true_liner_to_gold_pairs": [
+        [
+          "A2 22 | Ivory carrier and lower rolled ruffle",
+          null
+        ],
+        [
+          "A2 23 | Ivory separate upper flounce",
+          null
+        ],
+        [
+          "A2 25 | Ivory detached middle flounce",
+          null
+        ]
+      ]
+    }
+  ],
+  "actual_ivory_layers": [
+    "A2 22 | Ivory carrier and lower rolled ruffle",
+    "A2 23 | Ivory separate upper flounce",
+    "A2 25 | Ivory detached middle flounce"
+  ],
+  "actual_outer_skirt_and_gold": [
+    "A2 21 | Navy 16 knife pleats and high-waist belt"
+  ],
+  "actual_hair_objects": 60,
+  "actual_lower_objects": 28,
+  "hair_torso_scope": "Optional wearer comparison includes lower locks below z=1.353m, excludes intended attached-head/scalp.",
+  "exact_range": {
+    "min_deg": -71.96242141557482,
+    "max_deg": 60.00001314397639
+  }
+}
