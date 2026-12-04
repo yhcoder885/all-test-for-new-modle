@@ -1,0 +1,118 @@
+{
+  "asset_shas_original_then_C": [
+    "7b0cbe584d200b464b969e77a7f8211b3e2aad59cba9ca7b1c895bf1e41d7303",
+    "b0bc8aae4330f3d0787c0b7865fceda601585667d487c1af9e54dd6200b8575f"
+  ],
+  "test_actual_true_gl_profile_matrix_sha": "7d6f2c373187c17abd98084099e304bddcc1ee0d702208c35a862e206d17d68a",
+  "chromium_for_testing_pinned_version": "136.0.7103.94",
+  "source_limits": "Genuine standard WebGL2 cold opens, same old hair/outfit/body and protected eye/lip. Each time same browser light and optics; Blender and WebGL use separate rendering, comparable material direction rather than identical absolute pixel brightness.",
+  "real_normal_light_groups_original_pairs": {
+    "neutral_indoor": {
+      "picture": "01_WebGL2_neutral_indoor_Actual_Original_C.jpg",
+      "jpeg_sha256": "f392d918316395cca215e8856720c1bedb56fb265b36c0e4851594b7130b0ada",
+      "original_binary_pixel_sources": [
+        "6f85a6a4b52d6a6263bc1bb6780bc88bb6fb5684739faa112b22acc9578b5fe6",
+        "bec0ac89dc26ddfda9a30e8c287fd71ae65960827d5ad2ba3774e2380b1406db"
+      ],
+      "original_file_pose_notes": "same baseline old hair and fit; yaw35; no filters, only uniform resize and panel labels",
+      "gray_same_lit_reference_sha256": "fe949691a45d47e37591292872093dac2d1c800d57316e8062d6489e5e771891",
+      "gray_reference_center_rgb24": [
+        86,
+        86,
+        87
+      ]
+    },
+    "overcast_outdoor": {
+      "picture": "02_WebGL2_overcast_outdoor_Actual_Original_C.jpg",
+      "jpeg_sha256": "387f103b9c28a7857e93fc4d20ea18f0a99f69df8f6558be7e2900c64419b801",
+      "original_binary_pixel_sources": [
+        "2d7759ce369b1f5969b4e94ee080a46481acaad2da05538064124dc2c2472fdb",
+        "3b14c6f56bd20b0346d4a0951b8dae7f8efdb0279ca94f7e0db7b2a7f946801e"
+      ],
+      "original_file_pose_notes": "same baseline old hair and fit; yaw35; no filters, only uniform resize and panel labels",
+      "gray_same_lit_reference_sha256": "adc10bcfc62b230415b6ba375ca382700f0f1c99852316cc9e13c89d39e47f8c",
+      "gray_reference_center_rgb24": [
+        66,
+        69,
+        70
+      ]
+    },
+    "ordinary_warm_indoor": {
+      "picture": "03_WebGL2_ordinary_warm_indoor_Actual_Original_C.jpg",
+      "jpeg_sha256": "e93de57e96cfdfcc384ab2cb0d26514b925fe63475f21a66eeed0c88b81d9aad",
+      "original_binary_pixel_sources": [
+        "d35a030bb300baa69bb661001d22b2896a3acc2442ce75b724a281b1af78160a",
+        "6b69d77a57d520207662e41aea5d6c9acef990c04e546e15471d86976f1c0e96"
+      ],
+      "original_file_pose_notes": "same baseline old hair and fit; yaw35; no filters, only uniform resize and panel labels",
+      "gray_same_lit_reference_sha256": "f123dad4694d673590ca06322f675628d58a305b71558dd2aed06937d556e8ae",
+      "gray_reference_center_rgb24": [
+        96,
+        90,
+        83
+      ]
+    }
+  },
+  "same_mesh_cameras_and_lighting": true,
+  "unlit_actual_standard_gltf_linear_accessor_data": {
+    "108": {
+      "count": 10043,
+      "untinted_linear_input_median_before": [
+        0.8879231214523315,
+        0.5149176716804504,
+        0.40724021196365356
+      ],
+      "untinted_linear_input_median_candidate_C": [
+        0.8240000009536743,
+        0.5740000009536743,
+        0.5109999775886536
+      ]
+    },
+    "480": {
+      "count": 2266,
+      "untinted_linear_input_median_before": [
+        0.8867750763893127,
+        0.511038064956665,
+        0.4043627083301544
+      ],
+      "untinted_linear_input_median_candidate_C": [
+        0.8233891129493713,
+        0.5700938701629639,
+        0.5082703828811646
+      ]
+    },
+    "1085": {
+      "count": 641,
+      "untinted_linear_input_median_before": [
+        0.8879231214523315,
+        0.5149007439613342,
+        0.40722933411598206
+      ],
+      "untinted_linear_input_median_candidate_C": [
+        0.8240000009536743,
+        0.5739846229553223,
+        0.5109893679618835
+      ]
+    },
+    "1091": {
+      "count": 1205,
+      "untinted_linear_input_median_before": [
+        0.8882576823234558,
+        0.5143923759460449,
+        0.40659084916114807
+      ],
+      "untinted_linear_input_median_candidate_C": [
+        0.8242443203926086,
+        0.5735313892364502,
+        0.5104401111602783
+      ]
+    }
+  },
+  "all_renderer_captures": 36,
+  "actual_zero_GL_console_network_errors": true,
+  "no_hair_or_dynamics_signoff": true,
+  "receipts_original_then_C": [
+    "e2717487916dacdc7a5ee58ebfdf0f96d2b3db91dfe540d37c58e45693d46873",
+    "242d9544885fb32875566b5b10e1650f8021758c7db7abdbac7a948dad6ca225"
+  ]
+}
