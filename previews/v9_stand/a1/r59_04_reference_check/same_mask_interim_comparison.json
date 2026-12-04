@@ -1,0 +1,138 @@
+{
+  "Front": [
+    {
+      "candidate": "WIP07 original",
+      "exact": "065041646a775796e5cdae5c02882e8ce266970ef6c79418658135eca2a41442",
+      "whole_iou": 0.9492894241196279,
+      "whole_diff": 3554,
+      "distal_arm_diff": 1503,
+      "lower_foot_diff": 833
+    },
+    {
+      "candidate": "R59 common early",
+      "exact": "06a93d5aca742c146124a2c908edfb174a0904796bc602c812aebdeb93c03012",
+      "whole_iou": 0.9367856839000596,
+      "whole_diff": 4458,
+      "distal_arm_diff": 2615,
+      "lower_foot_diff": 830
+    },
+    {
+      "candidate": "R59 hand correct",
+      "exact": "7dd3e73fe5520ddb25bbb829b2bc58b566692d66658b3877ecd4a34f4c8da341",
+      "whole_iou": 0.945321283711663,
+      "whole_diff": 3842,
+      "distal_arm_diff": 1999,
+      "lower_foot_diff": 830
+    },
+    {
+      "candidate": "R59 hand + legs F",
+      "exact": "74a3beb37a75134234e3eabd606464be585fa247d97a28650176cdc811befd9a",
+      "whole_iou": 0.952060182205632,
+      "whole_diff": 3352,
+      "distal_arm_diff": 1999,
+      "lower_foot_diff": 338
+    }
+  ],
+  "Quarter": [
+    {
+      "candidate": "WIP07 original",
+      "exact": "065041646a775796e5cdae5c02882e8ce266970ef6c79418658135eca2a41442",
+      "whole_iou": 0.884072062561638,
+      "whole_diff": 8346,
+      "distal_arm_diff": 2961,
+      "lower_foot_diff": 2412
+    },
+    {
+      "candidate": "R59 common early",
+      "exact": "06a93d5aca742c146124a2c908edfb174a0904796bc602c812aebdeb93c03012",
+      "whole_iou": 0.9002821805112943,
+      "whole_diff": 7103,
+      "distal_arm_diff": 2355,
+      "lower_foot_diff": 2412
+    },
+    {
+      "candidate": "R59 hand correct",
+      "exact": "7dd3e73fe5520ddb25bbb829b2bc58b566692d66658b3877ecd4a34f4c8da341",
+      "whole_iou": 0.9035270293075323,
+      "whole_diff": 6860,
+      "distal_arm_diff": 2112,
+      "lower_foot_diff": 2412
+    },
+    {
+      "candidate": "R59 hand + legs F",
+      "exact": "74a3beb37a75134234e3eabd606464be585fa247d97a28650176cdc811befd9a",
+      "whole_iou": 0.9061838801591108,
+      "whole_diff": 6651,
+      "distal_arm_diff": 2112,
+      "lower_foot_diff": 2258
+    }
+  ],
+  "TrueSide": [
+    {
+      "candidate": "WIP07 original",
+      "exact": "065041646a775796e5cdae5c02882e8ce266970ef6c79418658135eca2a41442",
+      "whole_iou": 0.9672027825112631,
+      "whole_diff": 1405,
+      "distal_arm_diff": null,
+      "lower_foot_diff": 596
+    },
+    {
+      "candidate": "R59 common early",
+      "exact": "06a93d5aca742c146124a2c908edfb174a0904796bc602c812aebdeb93c03012",
+      "whole_iou": 0.969135225999253,
+      "whole_diff": 1322,
+      "distal_arm_diff": null,
+      "lower_foot_diff": 596
+    },
+    {
+      "candidate": "R59 hand correct",
+      "exact": "7dd3e73fe5520ddb25bbb829b2bc58b566692d66658b3877ecd4a34f4c8da341",
+      "whole_iou": 0.969135225999253,
+      "whole_diff": 1322,
+      "distal_arm_diff": null,
+      "lower_foot_diff": 596
+    },
+    {
+      "candidate": "R59 hand + legs F",
+      "exact": "74a3beb37a75134234e3eabd606464be585fa247d97a28650176cdc811befd9a",
+      "whole_iou": 0.9742826331582896,
+      "whole_diff": 1097,
+      "distal_arm_diff": null,
+      "lower_foot_diff": 362
+    }
+  ],
+  "Back": [
+    {
+      "candidate": "WIP07 original",
+      "exact": "065041646a775796e5cdae5c02882e8ce266970ef6c79418658135eca2a41442",
+      "whole_iou": 0.9047314400155767,
+      "whole_diff": 6850,
+      "distal_arm_diff": 4130,
+      "lower_foot_diff": 808
+    },
+    {
+      "candidate": "R59 common early",
+      "exact": "06a93d5aca742c146124a2c908edfb174a0904796bc602c812aebdeb93c03012",
+      "whole_iou": 0.924644729629057,
+      "whole_diff": 5361,
+      "distal_arm_diff": 3024,
+      "lower_foot_diff": 805
+    },
+    {
+      "candidate": "R59 hand correct",
+      "exact": "7dd3e73fe5520ddb25bbb829b2bc58b566692d66658b3877ecd4a34f4c8da341",
+      "whole_iou": 0.9164731880612045,
+      "whole_diff": 5972,
+      "distal_arm_diff": 3635,
+      "lower_foot_diff": 805
+    },
+    {
+      "candidate": "R59 hand + legs F",
+      "exact": "74a3beb37a75134234e3eabd606464be585fa247d97a28650176cdc811befd9a",
+      "whole_iou": 0.9195028197862013,
+      "whole_diff": 5738,
+      "distal_arm_diff": 3635,
+      "lower_foot_diff": 567
+    }
+  ]
+}
