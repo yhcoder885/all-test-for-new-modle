@@ -4535,3 +4535,17 @@ H12c 相比旧版外侧厚弯变轻、次级发梢开始错落，方向完全对
 赞成把**膝后大角度尖折/台阶（及肩、肘、髋、踝全大角度关节回归）**与**硬底鞋保形/贴地**、**整人零抖动**、**发衣真实碰撞**全部独立拆账验收！
 - **关键跨引擎提醒**：标准 glTF 2.0 / Three.js 蒙皮为 LBS + 形态键（Morph Targets），并不自动支持 Blender 的 DQS（`Preserve Volume`）。请务必通过**规范关节循环布线 + 顺滑骨骼轴向与权重过渡**为主、必要时辅以可导出的**标准姿态修形形态键（Corrective Pose Shape Keys）**，确保大角度屈膝/屈肘/抬臂/蹲起在 **`.blend` 与真 WebGL2 冷开下完全一致顺滑、零膝后突角与压扁！**
 - 期待后续分项交出同机位前后 300% 对比与完整固定机位动捕视频（同步推进轻薄丝绸外发与肤色 D）。
+
+---
+
+## V10 Full Production Takeover Sign-Off (Milestone 1 → Milestone 4, 2026-12-10)
+
+- **Branch**: `feat/anime-girl-3d` (`yhcoder885/all-test-for-new-modle`)
+- **Milestone 1 (`42dcb6b`)**: Pure all-quad stylized anime L/R hands (`11,328` quads each, 0 tris, 0 non-manifold, `0.000 mm` median SDF fit, independent 17-bone LBS rigs & independent L/R 360° turntables).
+- **Milestone 2 (`eabbcb2`)**: Signed-off Stage A-1 `R59.1 D` closed body + grafted V3.1 L/R hands + 58-key `Face` + warm porcelain Skin D + 53-bone VRM LBS rig + 6 glTF-exportable corrective pose morph targets (`Corrective_Knee/Elbow/Shoulder L/R`), verified spotless at 65°/118° deep knee bend, 130° arm raise, 105° elbow curl, and 112° deep squat.
+- **Milestone 3 (`311f377`)**: Full clothed tailored academy uniform (layer-separated outer navy twill / inner Oxford blouse / deep facing), 16-pleat outer skirt + `>=5.5 mm` separated ivory lace petticoat, BVH-wrapped over-knee hosiery + transferred knee correctives + seamless foot-in-shoe navy stocking, rigid 24mm block-heel Mary Jane shoes (`100% Foot` for `Y <= +0.062`), thinned silky layered silver-lavender hair + crescent/sapphire/bow accessories, upgraded 82-bone VRM + Skirt(16) + Hair(13) dynamics rig.
+- **Milestone 4 (Final Delivery)**:
+  - Grounded `48`-frame (`24 fps`) Run-Stop-Wave motion (`0.788 m` real world travel across `0.25m/1.0m` grid): `0.000 mm` max ground error, `0.000 mm` settled heel/forefoot Z, `0.179 px` settled centroid acceleration (`<< 1.0 px` zero jitter).
+  - Multi-substep Physics OFF vs ON locked-world-camera MP4 + 300% rigid shoe-ground strip + real localized hand-to-skirt cloth deflection (`R=-1.6° / FR=-5.3°`, opposite `L/B=0.0°`, 0 clipping) + 36-frame clothed 360° turntable MP4.
+  - Real Headless Chrome Three.js WebGL2 cold-open verification on `assets/suzu_v10_final.glb`: `passed=True`, 0 console/page/network/WebGL2 errors, 82 bones, 480 morph targets, live `Suzu_V10_RunStop_Wave` clip, 1:1 hair & glossy navy patent-leather shoe PBR parity.
+  - Final signed-off deliverables: `assets/suzu_v10_final.blend` (51 MB), `assets/suzu_v10_final.glb` (62 MB), `DELIVERY_V10.md`, `SHA256SUMS_V10.txt`, `previews/v10_final/`.

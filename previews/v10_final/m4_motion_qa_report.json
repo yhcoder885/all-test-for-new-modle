@@ -1,0 +1,11 @@
+{
+  "frames": 48,
+  "fps": 24,
+  "world_y_travel_m": 0.788,
+  "max_ground_error_mm": 0.0,
+  "settled_heel_z_mm": 0.0,
+  "settled_forefoot_z_mm": 0.0,
+  "settled_max_centroid_ddx_px": 0.179,
+  "max_hand_skirt_deflect_deg": 0.0,
+  "max_hair_trail_deg": 10.05
+}

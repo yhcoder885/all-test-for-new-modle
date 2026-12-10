@@ -1,0 +1,56 @@
+[
+  {
+    "stage": "01_approach",
+    "r_hand_m": 0.3258,
+    "pen_mm": 0.0,
+    "defl_R_deg": 0.0,
+    "defl_FR_deg": 0.0,
+    "defl_L_deg": 0.0,
+    "defl_B_deg": 0.0
+  },
+  {
+    "stage": "02_contact",
+    "r_hand_m": 0.2724,
+    "pen_mm": 0.0,
+    "defl_R_deg": 0.0,
+    "defl_FR_deg": 0.0,
+    "defl_L_deg": 0.0,
+    "defl_B_deg": 0.0
+  },
+  {
+    "stage": "03_deflect",
+    "r_hand_m": 0.2395,
+    "pen_mm": 10.45,
+    "defl_R_deg": -1.72,
+    "defl_FR_deg": -2.28,
+    "defl_L_deg": 0.0,
+    "defl_B_deg": 0.0
+  },
+  {
+    "stage": "04_peak",
+    "r_hand_m": 0.2287,
+    "pen_mm": 21.3,
+    "defl_R_deg": -1.65,
+    "defl_FR_deg": -5.26,
+    "defl_L_deg": 0.0,
+    "defl_B_deg": 0.0
+  },
+  {
+    "stage": "05_release",
+    "r_hand_m": 0.2676,
+    "pen_mm": 0.0,
+    "defl_R_deg": 0.0,
+    "defl_FR_deg": 0.0,
+    "defl_L_deg": 0.0,
+    "defl_B_deg": 0.0
+  },
+  {
+    "stage": "06_rebound",
+    "r_hand_m": 0.3258,
+    "pen_mm": 0.0,
+    "defl_R_deg": 0.0,
+    "defl_FR_deg": 0.0,
+    "defl_L_deg": 0.0,
+    "defl_B_deg": 0.0
+  }
+]

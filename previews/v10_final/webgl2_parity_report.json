@@ -1,0 +1,27 @@
+{
+  "glb": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/41f5394e-f04f-47ce-a482-467c4aff7996/scratch/v10_motion_m4_v2/Suzu_V10_Final.glb",
+  "info": {
+    "boneCount": 82,
+    "morphCount": 480,
+    "meshCount": 61,
+    "clipNames": [
+      "Suzu_V10_RunStop_Wave"
+    ],
+    "clipDurations": [
+      1.9583333730697632
+    ],
+    "gl": {
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "errs": []
+    }
+  },
+  "gl_final": {
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "errs": []
+  },
+  "console_errors": [],
+  "page_errors": [],
+  "net_errors": [],
+  "sheet": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/41f5394e-f04f-47ce-a482-467c4aff7996/scratch/webgl2_v10_final_centered/webgl2_parity_sheet.jpg",
+  "passed": true
+}
