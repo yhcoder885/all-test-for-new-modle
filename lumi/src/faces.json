@@ -1,0 +1,10 @@
+[
+ ["平静","Neutral",{}],
+ ["微笑","Smile",{"Smile":0.7,"Squint.L":0.23,"Squint.R":0.16,"Blush":0.31}],
+ ["开口笑","Speak",{"Smile":0.9,"Voice":0.83,"Squint.L":0.54,"Squint.R":0.37,"Blush":0.42,"Curious":0.29}],
+ ["半眨眼","Half blink",{"Blink.R":0.52,"Blink.L":0.5}],
+ ["闭眼","Close",{"Blink.R":1.0,"Blink.L":1.0}],
+ ["眨单眼","Wink",{"Blink.R":1.0,"Joy.R":0.95,"Gaze":0.39,"Smile":0.84,"Squint.L":0.28,"Curious":0.39,"Blush":0.52}],
+ ["弯眼笑","Joy",{"Blink.R":1.0,"Blink.L":1.0,"Joy.R":1.0,"Joy.L":1.0,"Smile":0.87,"Voice":0.93,"Blush":0.48}],
+ ["好奇","Curious",{"Curious":0.86,"Brow lift":0.27,"Gaze":-0.76,"Voice":0.27}]
+]

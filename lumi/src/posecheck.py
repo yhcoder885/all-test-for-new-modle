@@ -71,7 +71,7 @@ def expression_test():
  skull=next(p.obj for p in model if p.obj.name.startswith('Face •'))
  b=bv(skull)
  facts={}
- for i,vals in enumerate([{}, {'Smile':.7,'Squint.L':.23,'Squint.R':.16,'Blush':.31},{'Smile':.9,'Voice':.83,'Squint.L':.54,'Squint.R':.37,'Blush':.42,'Curious':.29},{'Blink.R':.52,'Blink.L':.5},{'Blink.R':1.,'Blink.L':1.},{'Blink.R':1.,'Joy.R':.95,'Gaze':.39,'Smile':.84,'Squint.L':.28,'Curious':.39,'Blush':.52},{'Blink.R':1.,'Blink.L':1.,'Joy.R':1.,'Joy.L':1.,'Smile':.87,'Voice':.93,'Blush':.48},{'Curious':.86,'Brow lift':.27,'Gaze':-.76,'Voice':.27}]):
+ for i,(_,_,vals) in enumerate(json.loads((base/'src/faces.json').read_text())):
   for key in props:face[key]=float(vals.get(key,0))
   tick()
   faults={};hits={}

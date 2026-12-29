@@ -218,5 +218,6 @@ def animate_dragon():
  return action
 dragon_action=animate_dragon()
 if __name__=='__main__' and Path(__file__).name=='motion.py':
+ exec((Path(__file__).parent/'finish.py').read_text(),globals())
  bpy.context.preferences.filepaths.save_version=0
  bpy.ops.wm.save_as_mainfile(filepath=os.path.abspath(os.getenv('MOTION_FILE','cache/Motion.blend')),compress=True)

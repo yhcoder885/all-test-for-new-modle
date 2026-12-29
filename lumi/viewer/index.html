@@ -24,7 +24,7 @@ h1,h2,h3,p{margin:0}
 .mark span{display:flex;gap:6px;align-items:center;color:var(--muted);font-size:13px;white-space:nowrap}
 .mark span:before{content:"";width:1px;height:13px;background:#dcd8e9;margin-right:7px}
 .toolrow{margin-left:auto;display:flex;align-items:center;gap:7px}
-.btn,.seg button{display:inline-flex;align-items:center;justify-content:center;gap:7px;border-radius:10px;height:38px;font-size:14px;line-height:1;padding:0 14px;transition:background .16s}
+.btn,.seg button{display:inline-flex;align-items:center;justify-content:center;gap:7px;border-radius:10px;height:38px;font-size:14px;line-height:1;padding:0 14px;}
 .btn{background:var(--faint)}
 .btn.plain{background:transparent}
 .btn[aria-pressed="true"],.seg button[aria-pressed="true"]{color:#fff;background:var(--purple)}
@@ -53,7 +53,7 @@ h1,h2,h3,p{margin:0}
 .mono{font-family:ui-monospace,"SFMono-Regular",Consolas,monospace;font-variant-numeric:tabular-nums}
 #stats{bottom:21px;left:clamp(14px,2.9vw,46px);display:flex;gap:16px;pointer-events:none}
 #stats b{font-weight:500;color:var(--ink)}
-#note{left:50%;bottom:19px;transform:translateX(-50%);text-align:center;pointer-events:none;color:#88829c;font-size:12px;white-space:nowrap}
+#note{left:50%;bottom:7px;transform:translateX(-50%);text-align:center;pointer-events:none;color:#88829c;font-size:12px;white-space:nowrap}
 #feet{right:26px;top:20px;display:flex;gap:5px}
 #tools{right:clamp(14px,2.8vw,44px);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:8px}
 .square{display:grid;place-items:center;width:39px;height:39px;padding:0;background:rgba(255,255,255,.88);border:1px solid var(--border);border-radius:12px;color:var(--ink)}
@@ -96,7 +96,7 @@ dialog .btn{font-size:13px}
 @media(hover:hover){button:hover,.seg button:hover,.btn:hover{filter:brightness(.96)}.square:hover{background:#f0edf7}}
 @media(max-width:860px){
  #top{height:60px;padding:0 16px;gap:7px}
- #note{bottom:11px}
+ #note{bottom:5px}
  #stats{display:none}
  #footer{padding:13px 16px max(14px,env(safe-area-inset-bottom))}
  #footer .row{gap:10px}
@@ -204,7 +204,7 @@ dialog .btn{font-size:13px}
   <div class="seg" id="slices" aria-label="动作段落"><button data-slice="0" aria-pressed="true">静候</button><button data-slice="1">招手</button><button data-slice="2">全段</button></div>
   <div id="track"><input aria-label="动作进度" type="range" min="1" max="168" value="1" step="1" id="scrub"><span class="mono" id="headtime">1 / 168</span></div>
   <div id="faces"><select id="pickFace" aria-label="表情">
-   <option value="">随动作</option><option value="neutral">平静</option><option value="soft">微笑</option><option value="wink">眨单眼</option><option value="joy">弯眼笑</option><option value="curious">好奇</option><option value="close">闭眼</option>
+   <option value="">随动作</option><option value="neutral">平静</option><option value="soft">微笑</option><option value="open">开口笑</option><option value="half">半眨眼</option><option value="wink">眨单眼</option><option value="joy">弯眼笑</option><option value="curious">好奇</option><option value="close">闭眼</option>
   </select></div>
   <button id="orbit" class="btn" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M5 7C-3 11 3 17 12 17s15-6 7-10M8 13l4 4-4 4M12 3v9"/></svg>旋转</button>
  </div>

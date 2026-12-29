@@ -1,0 +1,4 @@
+set -eu
+export XDG_CACHE_HOME=$PWD/cache
+blender -b -t 2 --factory-startup --python-exit-code 1 -P src/reopen.py >cache/reopen.log 2>&1 || { tail -24 cache/reopen.log;exit 1; }
+tail -18 cache/reopen.log

@@ -1,0 +1,8 @@
+set -eu
+export XDG_CACHE_HOME=$PWD/cache
+for kind in Pearl Rig;do
+ file=output/Pearl.blend
+ if [ "$kind" = Rig ];then file=cache/Rig.blend;fi
+ OUTPUT=cache/${kind}Plus.blend blender -b "$file" -t 2 --python-exit-code 1 -P src/finish.py >cache/$kind.finish.log 2>&1 || { tail -25 cache/$kind.finish.log;exit 1; }
+ tail -8 cache/$kind.finish.log
+done

@@ -4,7 +4,9 @@ const $=id=>document.getElementById(id),all=sel=>[...document.querySelectorAll(s
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),wrap=a=>(a%360+360)%360;
 const rad=Math.PI/180;
 const FACE={
- neutral:{},soft:{Smile:.72,'Squint.L':.24,'Squint.R':.16,Blush:.31},
+ neutral:{},soft:{Smile:.7,'Squint.L':.23,'Squint.R':.16,Blush:.31},
+ open:{Smile:.9,Voice:.83,'Squint.L':.54,'Squint.R':.37,Blush:.42,Curious:.29},
+ half:{'Blink.R':.52,'Blink.L':.5},
  wink:{'Blink.R':1,'Joy.R':.95,Gaze:.39,Smile:.84,'Squint.L':.28,Curious:.39,Blush:.52},
  joy:{'Blink.R':1,'Blink.L':1,'Joy.R':1,'Joy.L':1,Smile:.87,Voice:.93,Blush:.48},
  curious:{Curious:.86,'Brow lift':.27,Gaze:-.76,Voice:.27},
@@ -95,7 +97,7 @@ function createModel(gl,meta,a,atlas){
   if(lastFrame!==frame){
    current=animation.subarray((frame-1)*nb*8,frame*nb*8);
    gl.activeTexture(gl.TEXTURE1);gl.texSubImage2D(gl.TEXTURE_2D,0,0,0,2,nb,gl.RGBA,gl.FLOAT,current);
-   gl.uniform1i(U.deform,frame!==1);
+   gl.uniform1i(U.deform,1);
   }
   lastFrame=frame;lastMood=mood;
   const values={};
@@ -222,7 +224,7 @@ function viewer(gl,meta,paint){
  function comparison(view){
   const {w,h,scale,ox,oy,z0}=view;
   const side=s.yaw===90,back=s.yaw===180;
-  const center=side?833:back?1453:295;
+  const center=side?833+view.y0:back?1453:295;
   const top=h/2+oy-(801-z0)*scale;
   Object.assign(ref.style,{width:(1774*scale)+'px',height:(887*scale)+'px',
    left:(w/2+ox-center*scale)+'px',top:top+'px',
@@ -242,8 +244,12 @@ function viewer(gl,meta,paint){
   const turn=[c,sn,b,d];
   const tall=w<655;
   const pad=tall?1:Math.max(.71,Math.min(1,(w-178)/w));
-  const z0=s.portrait?527:376,y0=s.portrait?-18:0;
-  const scale=s.zoom*(s.portrait?Math.min(w*pad/374,h/414):Math.min(w*pad/700,h/(tall?816:851)));
+  const z0=s.portrait?527:374-155*d*d,y0=s.portrait?-18:76;
+  // On a narrow phone allow enough room for the curl as it passes the edges.
+  const span=2*Math.max(350,Math.abs(297*c+258*sn)+52);
+  const rise=Math.min(1,Math.abs(d)*2.65);
+  const smooth=rise*rise*(3-2*rise);
+  const scale=s.zoom*(s.portrait?Math.min(w*pad/374,h/414):Math.min(w*pad/span,h/((tall?828:871)+smooth*(tall?100:62))));
   const ox=s.x,oy=s.y;
   const view={w,h,scale,turn,ox,oy,y0,z0};
   const pose=paint(s,view);
@@ -387,7 +393,8 @@ function viewer(gl,meta,paint){
   e.preventDefault();const r=surface.getBoundingClientRect();
   zoom(Math.exp(-clamp(e.deltaY*(e.deltaMode?16:1),-230,230)*.0017),e.clientX-r.left-r.width/2,e.clientY-r.top-r.height/2);
  },{passive:false});
- let observer=new ResizeObserver(invalidate);observer.observe(surface);
+ let sizeKey=surface.clientWidth+"x"+surface.clientHeight;
+ const observer=new ResizeObserver(()=>{const k=surface.clientWidth+"x"+surface.clientHeight;if(k!==sizeKey){sizeKey=k;invalidate()}});observer.observe(surface);
  document.addEventListener('visibilitychange',()=>{if(document.hidden){stop();invalidate()}});
  draw();
  if(gl.getError()!==gl.NO_ERROR)throw new Error('WebGL 状态异常，建议使用轻量版。');

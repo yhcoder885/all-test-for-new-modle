@@ -8,6 +8,10 @@ kind=os.getenv('KIND','orbit')
 ss=int(os.getenv('SS','3'));n=int(os.getenv('SIZE','912'))
 dest=base/'cache'
 dest.mkdir(exist_ok=True)
+def aim(yaw,tilt):
+ # Fixed horizontal orbit centre. Compensate the projected height of
+ # the tail with one continuous function of pitch. Never re-pose parts.
+ return 374.-155.*math.sin(math.radians(tilt))**2,76.*math.sin(math.radians(yaw))
 def make_film():
  log=time.perf_counter()
  stamps=[]
@@ -17,7 +21,8 @@ def make_film():
   for j,(number,pitch,phase) in enumerate([(144,2,0),(36,26,0),(36,-20,5),(36,55,15),(36,-53,15)]):
    for i in range(number):
     a=(i*360./number+phase)%360.
-    stamps.append((a,pitch,374,914,n,ss,24*math.sin(math.radians(a)),1))
+    z,x=aim(a,pitch)
+    stamps.append((a,pitch,z,926,n,ss,x,1))
   # The three cameras below match the recording exactly, including 277.5 deg.
   (dest/'angles.json').write_text(json.dumps([[row[0],row[1]] for row in stamps]))
   proc=subprocess.Popen(['python3',str(base/'src'/'storeviews.py'),str(n),str(count)],stdin=subprocess.PIPE)
@@ -36,7 +41,8 @@ def make_film():
     if f<.33334:p=2.
     elif f<.66667:p=2.+37.*math.sin((f-1/3)*3*math.pi)**2
     else:p=2.-55.*math.sin((f-2/3)*3*math.pi)**2
-    stamps.append((a,p,374,896,n,ss,24*math.sin(math.radians(a)),1))
+    z,x=aim(a,p)
+    stamps.append((a,p,z,922,n,ss,x,1))
   elif kind=='orbit-full':
    for i in range(576):
     f=i/576;a=f*720

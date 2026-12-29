@@ -1,0 +1,71 @@
+{
+ "Rig": {
+  "objects": 741,
+  "key_frames": {
+   "1": "7726b053eb432f97b7f87740810c6a851b0f0bc62fe56d9b65812f52ebaebb4e"
+  },
+  "poses": [
+   "Face 01  •  平静  /  Neutral",
+   "Face 02  •  微笑  /  Smile",
+   "Face 03  •  开口笑  /  Speak",
+   "Face 04  •  半眨眼  /  Half blink",
+   "Face 05  •  闭眼  /  Close",
+   "Face 06  •  眨单眼  /  Wink",
+   "Face 07  •  弯眼笑  /  Joy",
+   "Face 08  •  好奇  /  Curious"
+  ],
+  "main": null,
+  "clips": [],
+  "match_before_asset_library": true
+ },
+ "Pearl": {
+  "objects": 741,
+  "key_frames": {
+   "1": "c3bcbef8ff6fd796dcbf1633fff5629935988c5e3e42834452b518365b2e2b64",
+   "52": "1a4fa7479b03b45d883c5d722c5c78c11a8bcff87c73e915260d168aa24d7aff",
+   "85": "7254054dce2b485a7ae343629614fba35f47fe03a359db275f4b57d2eff1c540",
+   "168": "2d6a8805b57a294d6ada385becc44186ea5c4a09b1afb9449b18db46df877a31",
+   "169": "08277feffe07733f285378c7184cbfd65ef92e5a02a7f6695792bda880437b9c",
+   "212": "bc93983d02f09163298b3a2cd815c93c8b8dc78fff5281ec065d4a17d54808d9",
+   "243": "3171dd6c68b9938965cfb1a8abe2bfbf5c7682614c4589c2f2d2008baa8e58dc",
+   "294": "16a861dbc41aecab8c0c3b60456bff401c5e4111086821f6fd9ddf13993c61c7",
+   "336": "115d50fb3d39027083c381bdec6f2df3507b257cd4ed4963cf4805b4fd5c9b87",
+   "337": "f102f93b7a642eae33be47c0c45f7c669c9091ab3ed2525102b72a720ee7f97b"
+  },
+  "poses": [
+   "Face 01  •  平静  /  Neutral",
+   "Face 02  •  微笑  /  Smile",
+   "Face 03  •  开口笑  /  Speak",
+   "Face 04  •  半眨眼  /  Half blink",
+   "Face 05  •  闭眼  /  Close",
+   "Face 06  •  眨单眼  /  Wink",
+   "Face 07  •  弯眼笑  /  Joy",
+   "Face 08  •  好奇  /  Curious"
+  ],
+  "main": "Pearl • 01 Breathe  |  02 Greeting",
+  "clips": [
+   {
+    "name": "Pearl 01  •  静候  /  Breathe",
+    "channels": 361,
+    "max_curve_error": 0.0,
+    "exact_vertex_hashes": {
+     "1": true,
+     "168": true,
+     "169": true
+    }
+   },
+   {
+    "name": "Pearl 02  •  招手  /  Greeting",
+    "channels": 361,
+    "max_curve_error": 0.0,
+    "exact_vertex_hashes": {
+     "1": true,
+     "75": true,
+     "168": true,
+     "169": true
+    }
+   }
+  ],
+  "match_before_asset_library": true
+ }
+}
