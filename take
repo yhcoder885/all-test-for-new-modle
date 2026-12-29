@@ -7,6 +7,20 @@ export WIDTH=${WIDTH:-2160}
 export FPS=${FPS:-30}
 from="$1"; to="$2"; file="$3"
 h=$((WIDTH/2))
+# Two resumptions can meet on the same unfinished interval. A follower waits
+# for the atomic rename, then reuses only footage matching the requested gate.
+if command -v flock >/dev/null && [[ "$file" == picture/p* ]]; then
+  exec 8>"out/$file.lock"
+  if ! flock -xn 8; then
+    echo "Waiting for the current owner of $file" >&2
+    flock -x 8
+    if [[ -s "out/$file.mp4" ]]; then
+      format=$(ffprobe -v error -select_streams v:0 -show_entries stream=width,height,pix_fmt,r_frame_rate,nb_frames \
+         -of csv=p=0 "out/$file.mp4" || true)
+      if [[ "$format" == "$WIDTH,$h,yuv420p,$FPS/1,$((to-from))" ]]; then exit 0; fi
+    fi
+  fi
+fi
 ${CAMERA:-out/camera} --stream "$from" "$to" | ffmpeg -v error -xerror -nostdin -y -f rawvideo -pixel_format rgb24 \
  -video_size "${WIDTH}x$h" -framerate "$FPS" -i - -filter_threads 1 \
  -vf "scale=out_color_matrix=bt709:out_range=tv:flags=lanczos+accurate_rnd,format=yuv420p" \
