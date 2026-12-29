@@ -13,7 +13,7 @@ inline C breathe(C c,V p,V d,F dist){
 inline C openAir(V o,V d){
  F u=sat(d.y);
  F h=ss(-.08f,.37f,d.y);
- return mix(C(.021f,.078f,.103f),C(.073f,.241f,.326f),h);
+ return mix(C(.021f,.078f,.103f),C(.036f,.17f,.237f),h);
 }
 inline C lampsGloss(V o,V n,V r,F rough){
  auto &near=nearby(o);
@@ -43,18 +43,21 @@ inline C surfaceShade(const Hit& h,V d,F spread,bool cheap,bool underwater=false
  F sun=sat(dot(n,beamDir))*visibility;
  F wave=swell::lens(o);
  F foc=clamp(wave,0.f,5.f);
- F caust=1+(foc-1)*(.36f+.23f*ss(1.2f,-.2f,o.y));
- F haze=.12f+.17f*irr.open;
+ F caust=1+(foc-1)*(.23f+.19f*ss(1.2f,-.2f,o.y));
+ 
  F f=tail(1-sat(-dot(d,n)));
  C dif=irr.amb*(.68f+.32f*caust*ss(4,.33f,o.y)+.32f*ss(.33f,4,o.y));
  C beam=sunlight(o);
  dif+=beam*(sun*caust);
  if(underwater){
-  dif*=C(.51f,.84f,.9f)*(.55f+.41f*foc);
+  dif*=C(.472f,.617f,.68f)*(.78f+.24f*foc)*mix(.72f,1.f,h0);
  }
  if(m.type==K::paper){
-  dif+=C(.31f,.26f,.14f)*(.63f+.37f*n.y)+vapor*(.21f*h0);
-  dif+=C(1,.33f,.068f)*(h0*.46f*sat(-dot(n,beamDir)));
+  dif+=C( .31f,.262f,.178f)*(.77f+.29f*n.y)+vapor*(.21f*h0);
+  dif+=C(1,.34f,.068f)*((.274f+.39f*h0)*sat(-dot(n,beamDir)));
+  V a=ship.local(o);
+  dif*=.814f+.421f*ss(.02f,.091f,a.y);
+  dif+=C(.302f,.117f,.031f)*ss(-.078f,.087f,a.x);
  }
  F reflect=col.spec+(1-col.spec)*f;
  C spec=irr.amb*(.4f+.14f*n.y);
@@ -67,18 +70,34 @@ inline C surfaceShade(const Hit& h,V d,F spread,bool cheap,bool underwater=false
  return col.color*dif*(1-.88f*reflect)+spec*reflect;
 }
 inline C upperSea(V p,V d,F len,bool cheap){
- V wave=swell::upper(p);
+ V wave=swell::upper(p)*(.358f+.618f*ss(19,43,len));
  V n=norm({wave.x,-1,wave.z});
  V q=refract(d,n,.75188f);
  F spec=sat(dot(q,beamDir));
  F ripple=noise(p.x*.27f+t*.36f,p.z*.21f-t*.24f);
- F fleck=ss(.63f,.981f,spec);
+ F fleck=ss(.58f,.994f,spec);
  F pool=.63f*noise(3*q.x+p.x*.08f+11,3*q.z+p.z*.09f-t*.024f)+.371f*ripple;
- C c=mix(C(.021f,.149f,.217f),C(.136f,.67f,.84f),sq(sat(q.y)));
- c*=.571f+.817f*pool;
- c+=C(.857f,1.61f,1.81f)*sq(fleck);
- c+=C(6.7f,6.88f,5.726f)*(sq(bell((1-spec)*112))+.327f*bell((1-spec)*26));
- return c;
+ F optical=sat(-dot(d,n));
+ F broad=sat(.55f+.68f*wave.x+.39f*wave.z);
+ F well=ss(.249f,.921f,sq(q.y));
+ C c=mix(C(.018f,.054f,.102f),C(.127f,.492f,.731f),well);
+ F scattering=swell::lens(p+q*4.1f);
+ c*=.354f+.819f*pool+.26f*broad+.085f*min(scattering,3.47f);
+ c+=C(.287f,.72f,.837f)*sq(fleck);
+ c+=C(4.69f,5.43f,4.86f)*(sq(bell((1-spec)*83))+.171f*bell((1-spec)*19));
+ c+=C(.25f,.313f,.224f)*tail(sat(dot(q,beamDir)))*ss(.61f,1.f,pool);
+ if(t>=28.8f&&t<45&&p.z>20&&p.z<60&&abs(p.x)<23){
+  Hit h;
+  if(rt::trace(p+q*.015f,q,h,17.f)){
+   C body=migration::animal(h,q,optical);
+   V tr=exponent(C(-.224f,-.075f,-.069f)*h.dist);
+   C deep=C(.011f,.082f,.157f)+C(.074f,.124f,.181f)*(.71f*sq(fleck)+.29f*pool);
+   c=tr*body+(white-tr)*deep;
+  }
+ }
+ F fresnel=.021f+.979f*tail(1-optical);
+ c=mix(c,C(.061f,.184f,.191f),fresnel);
+ return mix(c,C(.023f,.085f,.102f),ss(43,77,len));
 }
 inline C dryRay(V o,V d,F footprint,bool cheap,F *depth=nullptr){
  F high=d.y>.0001f?(overhead-o.y)/d.y:far;
@@ -98,7 +117,27 @@ inline C dryRay(V o,V d,F footprint,bool cheap,F *depth=nullptr){
  if(high<far)return breathe(upperSea(p,d,high,cheap),o,d,high);
  return openAir(o,d);
 }
-struct Sample{C c;F depth;};
+struct Sample{C c;F depth;V normal=V{};int layer=0;};
+inline C bead(V o,V d,V n,F angular,F size){
+ V r=reflection(d,n);
+ V through=refract(d,n,.476f);
+ auto background=[&](V v){
+  if(v.y<-.002f){
+   F len=-o.y/v.y;
+   if(len>0){
+    V q=o+v*len;
+    V w=swell::lower(q,false);
+    V bounced=reflection(v,norm({-w.x,1,-w.z}));
+    F m=.033f+.95f*tail(1+v.y);
+    return mix(waterTint*.27f,dryRay(q+.001f*Y,bounced,.0024f,true),m);
+   }
+  }
+  return dryRay(o+v*size,v,angular,true);
+ };
+ C c=mix(background(through),background(r),.034f+.964f*tail(1-sat(-dot(d,n))));
+ F rim=ss(.45f,.012f,-dot(d,n));
+ return c+lampsGloss(o,n,r,.112f)*.72f+vapor*(.24f*rim+4.87f*bell((1-dot(r,beamDir))/.027f)+.79f*bell((1-dot(r,-beamDir))/.031f));
+}
 inline Sample shade(V o,V d,F angular){
  F ground=d.y<-.0001f?-o.y/d.y:far,sky=d.y>.0001f?(overhead-o.y)/d.y:far;
  F limit=min(ground,sky);
@@ -106,12 +145,12 @@ inline Sample shade(V o,V d,F angular){
  if(rt::trace(o,d,h,min(limit+.195f,far)))limit=min(h.dist,limit);else h.dist=far;
  if(ground<far&&ground<=h.dist+.144f){
   V p=o+d*ground;
-  V w=swell::lower(p,ground<9);
+  V w=adhesion(p,swell::lower(p,ground<9));
   F adjust=clamp(w.y/min(d.y,-.085f),-.23f,.23f);
   F dist=ground+adjust;
   p=o+d*dist;
   if(dist<h.dist){
-   V wave=swell::lower(p,ground<9);
+   V wave=adhesion(p,swell::lower(p,ground<9));
    V normal=norm({-wave.x,1,-wave.z});
    F mu=sat(-dot(normal,d));
    F fresnel=.022f+.978f*tail(1-mu);
@@ -127,17 +166,20 @@ inline Sample shade(V o,V d,F angular){
     below=dry*k+waterTint*(white-k)*(.288f+.338f*hall(p.z));
    }
    C color=mix(below,reflectionColor,fresnel);
-   return {color,dist};
+   F edge=hull(p);
+   if(edge<.17f)color*=.456f+.544f*ss(-.012f,.086f,edge);
+   return {color,dist,Y,2};
   }
  }
  if(h.dist<far){
+  if(h.tri->mat.type==K::drop)return {bead(h.p,d,h.n,angular,t>29?.104f:.012f),h.dist,h.n,4};
   C c=surfaceShade(h,d,angular,false);
   F metallic=h.tri->mat.type==K::chrome?.76f:0;
   if(metallic>0){
    V r=reflection(d,h.n);
    c=mix(c,dryRay(h.p+h.n*.001f,r,angular*2,true),metallic);
   }
-  return {c,h.dist};
+  return {c,h.dist,h.n,h.dyn?3:1};
  }
  if(sky>0&&sky<far){
   V p=o+d*sky;

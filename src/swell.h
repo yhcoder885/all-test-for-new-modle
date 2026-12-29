@@ -124,7 +124,7 @@ inline V lower(V p,bool fine){
  V v=wide.sample(p)*(.304f+.674f*g);
  v+=small.sample(p)*(.568f+.521f*g);
  if(fine)v+=ripple.sample(p)*(.458f+.41f*g);
- if(p.z<6||t>20)v+=disturbance(p);
+ if(fine)v+=disturbance(p);
  return v;
 }
 inline V upper(V p){

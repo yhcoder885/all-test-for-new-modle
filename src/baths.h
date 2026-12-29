@@ -58,9 +58,9 @@ void wallBulb(V p,V front,F strength){
  lamp(p+front*.169f,Y*.047f,C(1,.423f,.127f)*strength,.192f,6.85f,false);
 }
 void clockFace(V p,V axis,F radius,F hour=5.8f){
- V a=cross(Y,axis);
+ V a=cross(axis,Y);
  pipe(p-axis*.071f,p,radius,blackGrip,65);
- pipe(p,p+axis*.015f,.95f*radius,ivoryTile,60);
+ pipe(p,p+axis*.015f,.95f*radius,whitePaint,60);
  ring(p+axis*.016f,a*(.96f*radius),Y*(.96f*radius),.024f,metal);
  p+=axis*.02f;
  auto at=[&](F angle){return a*sinf(angle)+Y*cosf(angle);};
@@ -202,9 +202,9 @@ void lockers(){
   for(int s:{1,-1})box({1.34f*s,3.1f,z},{.089f,.13f,.303f},rusty,false);
  }
  for(int j=0;j<2;j++)ceilingPipe((j?1:-1)*1.312f,3.04f,-5,13.48f,.047f,rusty);
- for(F z:{-2.31f,1.654f,5.62f,9.34f,12.1f}){
+ for(F z:{-2.31f,1.654f,5.62f,9.34f}){
   for(int s:{-1,1})pipe({0,2.99f,z+.593f*s},{0,3.57f,z+.593f*s},.009f,blackGrip,6);
-  fluorescent({0,2.961f,z},Z,1.344f,z<0?1.31f:z<2?1.89f:z<7?.0f:z<10?1.29f:0,z<2?C(1,.602f,.312f):C(.54f,.87f,.836f));
+  fluorescent({0,2.961f,z},Z,1.344f,z<0?1.31f:z<2?1.89f:z<7?.0f:z<10?1.29f:0,z<2?C(1,.635f,.357f):C(.54f,.87f,.836f));
  }
  bench(-1.431f,1.894f,3.32f);bench(1.546f,6.329f,2.444f);
  bench(-1.463f,9.123f,2.052f);
@@ -215,6 +215,7 @@ void lockers(){
   pipe({1.661f*s,-.13f,13.19f},{1.661f*s,3.46f,13.19f},.024f,metal);
  }
  arch({0,0,13.63f},1.226f,1.61f,3.66f,.136f,.556f,ivoryTile);
- clockFace({.0f,3.161f,13.21f},-Z,.283f,4.316f);
+ clockFace({.0f,3.162f,13.315f},-Z,.279f,4.316f);
+ lamp({-.25f,3.065f,12.844f},X*.081f,C(.226f,.188f,.127f),.193f,1.835f,false);
 }
 }

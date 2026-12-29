@@ -90,6 +90,52 @@ void depthLines(V a,F length){
   plane(p+V(-.74f,.012f,.83f),X*1.48f,-Z*.194f,ink);
  }
 }
+void oculus(){
+ // Open up one bay. Four shafts from the old pin-jointed steel truss
+ // sit on the existing springers around the perimeter of a large oculus.
+ V p={0,10.836f,38.81f};
+ F a=11.42f,b=7.939f;
+ for(int n=0;n<3;n++){
+  F radius=n==0?.172f:n==1?.052f:.103f;
+  V o=p-Y*(n==0?.0f:n==1?.288f:.447f);
+  ring(o,X*(a+.061f*n),Z*(b+.061f*n),radius,n==2?grayPaint.tint(.464f):copper.tint(.52f),137,10);
+ }
+ for(int j=0;j<72;j++){
+  F th=j*tau/72;
+  V q=p+V{a*cosf(th),0,b*sinf(th)};
+  V dir=norm(V(cosf(th)/a,0,sinf(th)/b));
+  V tangent=cross(dir,Y);
+  F half=j%6?.036f:.116f;
+  obox(q-Y*.226f,dir*.093f,Y*.313f,tangent*half,j%6?rusty:copper.tint(.45f));
+  if(j%6==0)pipe(q-Y*.536f,q-Y*.578f,.071f,copper,8);
+  if(j%2==0){
+   V u=V{cosf(th)*a,0,sinf(th)*b};
+   F edge=min(12.09f/(abs(u.x)+.001f),8.78f/(abs(u.z)+.001f));
+   beam(q,p+u*edge,.108f,.289f,slab);
+  }
+ }
+ for(auto sign:{-1,1}){
+  V o={12.09f*sign,6.72f,38.81f};
+  for(auto s:{-1,1}){
+   V e={sign*8.074f,10.65f,38.81f+s*5.639f};
+   beam(o,e,.331f,.55f,slab);
+  }
+ }
+}
+void pennants(V a,V b,int count,F sag){
+ Rng random{key(int(a.x*100),int(b.z*30))};
+ auto at=[&](F t){return mix(a,b,t)-Y*(sag*4*t*(1-t));};
+ tube(at,.011f,copper.tint(.492f),42,6);
+ Mat fabric[]={redPaint.tint(.57f),ink,whitePaint.tint(.773f)};
+ for(int i=1;i<count;i++){
+  if(random()<.127f)continue;
+  F t=i/F(count),r=.143f/length(b-a);
+  V w=at(t)-Y*(.275f+.021f*random())+X*(.072f*random())+Z*(.06f*random());
+  Mat m=fabric[i%3];
+  V c=at(t)+Z*.027f;
+  triangle(at(t-r),c,w,m);triangle(at(t+r),c,w,m.tint(.91f));
+ }
+}
 void bathingHall(){
  texel=.261f;
  // A joint between the low interior and the high, open nave.
@@ -137,9 +183,10 @@ void bathingHall(){
   F z=21.25f+8.78f*j;
   for(int i=-4;i<4;i++){
    F x=8.06f*(i+.5f);
+   if(j==2&&abs(x)<6.f)continue;
    pillar(x,z,j*8+i+5);
-   if(i<3)arch({x+4.03f,0,z},3.53f,6.61f,10.92f,.183f,1.064f,limestone,32);
-   if(j<6){
+   if(i<3&&(j!=2||abs(x+4.03f)>8.5f))arch({x+4.03f,0,z},3.53f,6.61f,10.92f,.183f,1.064f,limestone,32);
+   if(j<6&&(!(j==1||j==2)||abs(x)>6.f)){
     box({x,10.66f,z+4.39f},{.95f,1.22f,7.76f},slab);
     for(int s:{-1,1}){
      V p={x,6.73f,z+(s<0?8.24f:.55f)};
@@ -152,6 +199,11 @@ void bathingHall(){
    lifeRing(p+V(-4.04f,1.087f,.121f),X,1.17f);
   }
  }
+ oculus();
+ for(int s:{-1,1}){
+  pennants({4.03f*s,4.34f,21.25f},{15.12f*s,4.51f,21.34f},28,.41f);
+  pennants({4.03f*s,4.27f,47.59f},{15.12f*s,4.26f,47.49f},31,.6f);
+ }
  diving({7.71f,0,26.57f},-X);
  diving({-9.789f,0,48.77f},X);
  for(F x:{-12.1f,12.1f})for(F z:{24.f,35.f,41.f,54.f,61.f}){
@@ -159,7 +211,8 @@ void bathingHall(){
  }
  // Suspended maintenance conduit and hanging net cables
  for(F x:{-4.84f,4.84f}){
-  ceilingPipe(x,7.35f,14.2f,74.f,.102f,rusty);
+  ceilingPipe(x,7.35f,14.2f,30.13f,.102f,rusty);
+  ceilingPipe(x,7.35f,47.32f,74.f,.102f,rusty);
  }
 }
 }

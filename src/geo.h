@@ -3,7 +3,7 @@
 namespace film {
 enum class Kind : uint8_t{
  plain,terracotta,ceramic,concrete,enamel,plaster,chrome,iron,grip,glass,light,rubber,wood,
- paper,whale,fin,fish,plastic,bronze,brass,foam
+ paper,drop,whale,fin,fish,plastic,bronze,brass,foam
 };
 struct Mat{
  Kind type; C base; F rough;

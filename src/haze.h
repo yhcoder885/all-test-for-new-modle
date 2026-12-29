@@ -95,7 +95,7 @@ void march(){
    F dist=sq(k/F(levels-1))*maxd;
    V p=eye.pos+d*((dist+prev)*.5f);
    if(p.y>overhead+.29f||p.y<-.19f||p.z>78.8f)break;
-   F extinction=density(p)*(dist-prev);
+   F extinction=density(p)*(dist-prev)*(1.f-.545f*ss(.237f,.97f,d.y));
    F trans=expf(-extinction);
    sum.color+=source(p,lobe)*((1-trans)*sum.T);sum.T*=trans;
    u[k]=sum;prev=dist;
@@ -111,7 +111,10 @@ inline Medium read(int i,int j,F length){
  auto at=[&](int f){return mix(q[levels*f],q[levels*f+1],n);};
  return mix(mix(at(0),at(1),h),mix(at(nx),at(nx+1),h),m);
 }
-inline F eclipse(V p){return 1;}
+inline F eclipse(V p){
+ if(t<28.9f||t>=45||p.z<24||p.z>50||abs(p.x)>24)return 1;
+ return rt::blocked(p+Y*.036f,beamDir,16.4f)?.043f:1.f;
+}
 }
 }
 

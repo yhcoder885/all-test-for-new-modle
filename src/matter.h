@@ -147,9 +147,18 @@ Relief material(const Hit& h,V view,F footprint,bool simple=false){
   du*=.13f;dv*=.093f;rough-=.18f*wet;break;
  }
  case Kind::paper:{
-  F stain=ss(.027f,.003f,p.y+.011f*tex.y)*ss(57.8f,55,t);
-  color*=1-.47f*stain+.17f*tex.y+.12f*b.z;
-  du*=.045f;dv*=.045f;rough+=.23f-.28f*stain;
+  V r=ship.local(p);
+  F x=r.x,y=r.y+.35f*abs(r.z);
+  C fibre=wear::lookup(wear::stone,7.26f*x+2.f*y,4.28f*y-1.82f*x,pixel*5.3f);
+  F pulp=.61f*fibre.x+.94f*fibre.y+.76f*fibre.z;
+  F stain=ss(.023f,.004f,r.y+.008f*pulp+.005f*sin(89*x));
+  F thread=ss(.00028f+pixel,.0f,abs(tile(y+.23f*x,.0097f)))*ss(.0028f,.0004f,pixel);
+  F fold=bell((y-.047f-.493f*x)/(.00054f+pixel))+.67f*bell((y-.048f+.484f*x)/(.00073f+pixel));
+  F emboss=abs(sqrtf(sq(x-.081f)+sq(y-.061f))-.0314f);
+  F seal=(.34f*ss(.00133f+pixel,.0004f,emboss)+.24f*ss(.00072f+pixel,.00021f,abs(emboss-.00307f)))*ss(.004f,.00046f,pixel);
+  color*=max(.41f,.96f-.39f*stain+.193f*pulp+.132f*fold);
+  color=mix(color,C(.16f,.071f,.023f),.136f*thread+seal);
+  du=pulp*.043f+.061f*fold;dv=fibre.y*.083f;rough+=.054f-.38f*stain;
   break;
  }
  default:du*=.04f;dv*=.04f;break;
