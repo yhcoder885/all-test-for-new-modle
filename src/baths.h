@@ -145,16 +145,45 @@ void arch(V o,F radius,F spring,F height,F band,F depth,Mat m,int seg=32){
   V f=o-Z*(depth*.5f);
   V g=o+Z*(depth*.5f);
   V u=a+Y*(height-a.y),v=b+Y*(height-b.y);
-  surface(f+a,f+b,f+v,f+u,m);
-  surface(g+a,g+b,g+v,g+u,m);
+  panel(f+a,f+b,f+v,f+u,m);
+  panel(g+b,g+a,g+u,g+v,m);
   plane(f+a,Z*depth,b-a,m);
   if(band>0){
    Mat frame=m.type==K::ceramic?ink.tint(1.24f):limestone.tint(.88f);
    V l=a+(a-Y*spring)*(band/radius);
    V r=b+(b-Y*spring)*(band/radius);
    V p=f-Z*.008f;
-   surface(p+a,p+b,p+r,p+l,frame);
+   panel(p+a,p+b,p+r,p+l,frame);
   }
+ }
+}
+void ceramics(V o,V across,V out,int steps){
+ // A narrow frieze of individually cut tesserae, laid into the upper
+ // border of the glazed tiles. Sparse chipped pieces expose the old bed.
+ Rng r{key(int(o.x*157),int(o.z*197))};
+ for(int k=0;k<steps;k++){
+  F slit=.004f+.003f*sq(r());
+  V p=o+across*(k*.082f);
+  V center=p+out*(.0011f+r()*.0011f);
+  Mat m=(k%4==2?ivoryTile:grayPaint).tint(.76f+.28f*r());
+  if(r()<.016f)continue;
+  V a=across*(.037f-slit),b=Y*(.038f-slit);
+  surface(center+a,center+b,center-a,center-b,m);
+ }
+}
+void fusebox(V p,V n){
+ V a=cross(n,Y);
+ obox(p,n*.037f,a*.147f,Y*.212f,grayPaint);
+ obox(p+n*.043f,n*.009f,a*.151f,Y*.201f,rusty);
+ obox(p+n*.061f,n*.011f,a*.144f,Y*.191f,grayPaint);
+ V dot=p+n*.081f+Y*.098f;
+ for(int i:{-1,1}){
+  V q=dot+a*(i*.047f);
+  pipe(q,q+n*.014f,.026f,blackGrip,14);
+  pipe(q+n*.012f,q+n*.021f,.019f,i>0?glow(C(1.51f,.119f,.028f)):lowerWall,14);
+  obox(q-Y*.104f,n*.009f,a*.034f,Y*.042f,blackGrip);
+  obox(q-Y*.132f+n*.019f,n*.029f,a*.023f,Y*.041f,whitePaint.tint(.72f));
+  pipe(p+a*(i*.086f)+Y*.208f,p+a*(i*.086f)+Y*1.04f,.015f,rusty,9);
  }
 }
 void lockers(){
@@ -196,6 +225,7 @@ void lockers(){
   }
   for(int k=0;k<3;k++)ceilingPipe(side*(2.36f-.295f*k),2.672f+.169f*k,-5,13.62f,.102f-.018f*k,k==1?redPaint.tint(.68f):grayPaint.tint(.48f));
   wallBulb({side*1.948f,2.12f,10.98f},n,.18f+1.27f*(side==1));
+  ceramics({side*2.79f,1.705f,11.14f},Z,n,28);
  }
  for(F z:{-4.18f,-.43f,3.6f,7.46f,11.03f,13.47f}){
   box({0,3.382f,z},{5.53f,.351f,.282f},limestone.tint(.76f));
@@ -215,7 +245,8 @@ void lockers(){
   pipe({1.661f*s,-.13f,13.19f},{1.661f*s,3.46f,13.19f},.024f,metal);
  }
  arch({0,0,13.63f},1.226f,1.61f,3.66f,.136f,.556f,ivoryTile);
- clockFace({.0f,3.162f,13.315f},-Z,.279f,4.316f);
+ clockFace({.0f,3.162f,13.315f},-Z,.279f,4.112f);
+ fusebox({1.982f,1.226f,13.272f},-Z);
  lamp({-.25f,3.065f,12.844f},X*.081f,C(.226f,.188f,.127f),.193f,1.835f,false);
 }
 }

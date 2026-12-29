@@ -73,6 +73,7 @@ struct Spectrum{
  inline V sample(V p)const{return img.uv(p.x/span,p.z/span);}
 } wide,small,ripple,ceiling,chop;
 Img<F> caustic;
+Img<F> causticMip[5];
 constexpr int canvas=512;
 void init(){
  wide.init(13.35f,.295f,3.09f,.0098f,.8f,10036);
@@ -81,6 +82,7 @@ void init(){
  ceiling.init(24.33f,.41f,4.76f,.071f,.73f,8832);
  chop.init(5.51f,.103f,.84f,.0065f,.76f,34374);
  caustic.resize(canvas,canvas);
+ for(int i=0;i<5;i++)causticMip[i].resize(canvas>>(i+1),canvas>>(i+1));
 }
 void photons(){
  // Refracted flux splatted on the receiving plane. Folds form naturally as the surface rolls.
@@ -93,6 +95,12 @@ void photons(){
   caustic((l+1)&511,k&511)+=.25f*x*(1-y);
   caustic(l&511,(k+1)&511)+=.25f*(1-x)*y;
   caustic((l+1)&511,(k+1)&511)+=.25f*x*y;
+ }
+ for(int i=0;i<5;i++){
+  auto &src=i?causticMip[i-1]:caustic;
+  auto &dst=causticMip[i];
+  for(int j=0;j<dst.h;j++)for(int k=0;k<dst.w;k++)
+   dst(k,j)=(src(2*k,2*j)+src(2*k+1,2*j)+src(2*k,2*j+1)+src(2*k+1,2*j+1))*.25f;
  }
 }
 void move(F s){
@@ -131,8 +139,12 @@ inline V upper(V p){
  V a=ceiling.sample(p),b=chop.sample(p);
  return a+b*.61f;
 }
-inline F lens(V p){
- return caustic.uv(.172f*(p.x-.55f*p.y+.24f*p.z),.19f*(p.z-.412f*p.y));
+inline F lens(V p,F footprint=0){
+ F x=.172f*(p.x-.55f*p.y+.24f*p.z),y=.19f*(p.z-.412f*p.y);
+ if(footprint<.0074f)return caustic.uv(x,y);
+ F level=clamp(log2f(footprint*133.f),0.f,4.995f);
+ int k=int(level);
+ return mix((k?causticMip[k-1]:caustic).uv(x,y),causticMip[k].uv(x,y),level-k);
 }
 }
 }

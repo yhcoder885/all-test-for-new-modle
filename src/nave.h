@@ -67,6 +67,13 @@ void pillar(F x,F z,int id){
  face(3.41f,.24f,1.089f,ivoryTile);
  face(.212f,1.943f,1.131f,ink);
  face(.125f,2.102f,1.152f,ivoryTile,false);
+ if(abs(x)<6){
+  for(auto d:{X,Z,-X,-Z}){
+   V side=cross(Y,d);
+   ceramics(p+d*.568f-side*(.082f*6)+Y*1.952f,side,d,13);
+   pipe(p+d*.566f+Y*1.857f-side*.556f,p+d*.566f+Y*1.857f+side*.556f,.013f,copper,6);
+  }
+ }
  face(.413f,6.29f,1.265f,limestone);
  face(.103f,6.559f,1.478f,slab,false);
  face(.243f,6.671f,1.703f,limestone);
@@ -195,8 +202,20 @@ void bathingHall(){
    }
   }
   if(j==0||j==4){
-   V p={0,0,z-.79f};
-   lifeRing(p+V(-4.04f,1.087f,.121f),X,1.17f);
+   V p={-4.04f,1.087f,z-.677f};
+   // A loop of coir, backed by a corroded two-prong hook.
+   lifeRing(p,X,1.17f);
+   for(int s:{1,-1}){
+    V q=p+Y*.381f+X*(s*.277f);
+    pipe(q+Z*.166f,q-Z*.091f,.018f,copper);
+    pipe(q-Z*.089f,q-Z*.074f+Y*.093f,.018f,copper);
+    pipe(q+Z*.126f,q+Z*.14f,.061f,rusty);
+   }
+   for(int k=0;k<4;k++){
+    ring(p+V{.279f,.018f*k-.422f,.04f-.016f*k},V(.112f+.009f*k,.007f,.004f),V(.003f*k,.277f+.023f*k,.021f),.008f,whitePaint.tint(.65f+.041f*k),31,6);
+   }
+   tube([&](F f){return p+V{.365f+.076f*sinf(f*9.11f),.303f-1.591f*f,-.029f+.013f*sinf(f*14)};},
+        .008f,whitePaint,28,6);
   }
  }
  oculus();

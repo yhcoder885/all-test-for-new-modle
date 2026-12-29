@@ -137,13 +137,20 @@ void glass(){
  gate.resize(W,H);
  for(int j=0;j<H;j++)for(int i=0;i<W;i++){
   C d=levels[0].sample((i+.5f)*.5f-.5f,(j+.5f)*.5f-.5f);
-  gate(i,j)=formed(i,j)*.902f+d;
+  C c=formed(i,j);
+  F daylight=ss(10.f,17.f,t)*ss(40.f,32.f,t);
+  C halo=levels[4].sample(i*.03125f,j*.03125f);
+  // Local adaptation against diffuse light, with a bounded toe near lamps.
+  F ref=luma(halo)*12.36f;
+  F gain=clamp((luma(c)-ref)/(.087f+ref),-.96f,.63f);
+  c*=1.f+(.081f+.036f*daylight)*gain;
+  gate(i,j)=c*(.902f-.051f*daylight)+d*(1.f-.127f*daylight);
  }
 }
 inline C negative(C c){
  F m=luma(c);
  // Mild cross talk and progressively lower chroma in highlights.
- c=mix(c,C(m),.085f+.16f*ss(.26f,1.24f,m));
+ c=mix(c,C(m),.083f+.186f*ss(.26f,1.24f,m));
  c*=C(.991f,.982f,.959f);
  V a=c*(c*2.51f+C(.034f)),b=c*(c*2.43f+C(.61f))+C(.14f);
  C r=a/b;
@@ -160,7 +167,7 @@ void develop(){
   F x=i+.5f-W*.5f,y=j+.5f-H*.5f;
   F r=(x*x+y*y)*inv*inv;
   F aperture=1.f+max(.0f,1.1f-eye.fl*inv)*.284f;
-  F vig=1.f-aperture*(.657f*r+.692f*sq(r));
+  F vig=1.f-aperture*(.714f*r+.738f*sq(r));
   F warp=.9943f+.0207f*r;
   F u=x*warp+.5f*W-.5f,v=y*warp+.5f*H-.5f;
   C c=gate.sample(u,v);

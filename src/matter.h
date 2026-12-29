@@ -100,7 +100,21 @@ Relief material(const Hit& h,V view,F footprint,bool simple=false){
   dirt=.089f*drip+.159f*colorStain+wet*.112f+.171f*chip;
   color*=((.94f+.13f*random+.083f*grayNoise)*(1-dirt));
   color+=C(.103f,.097f,.086f)*salt*(.613f+.65f*tex.z);
-  color=mix(color,C(.154f,.165f,.142f)*(.77f+.48f*grayNoise-.3f*drip),joint);
+  color=mix(color,C(.107f,.114f,.11f)*(.74f+.42f*grayNoise-.35f*drip),joint);
+  if(uv.z!=1){
+   F damp=.64f*ss(1.05f,.117f,p.y-.27f*drip-.16f*tex.x);
+   F old=ss(.393f,.691f,weather+.33f*grayNoise);
+   F mineral=bell((p.y-.278f-.049f*grayNoise-.034f*old)*49);
+   color*=1.f-.28f*damp-.139f*drip*old;
+   color=mix(color,C(.425f,.427f,.362f),min(.471f,mineral*old*.45f));
+   F cracked=ss(.82f,.97f,random)*ss(.83f,.38f,p.y);
+   F loose=cracked*ss(.311f,.482f,dx*.72f+dz*.537f+.173f*tex.y+.041f*tex.z);
+   color=mix(color,C(.076f,.073f,.051f)*(.76f+.393f*grayNoise),loose);
+   if(p.y>-.011f){
+    F film=ss(.142f,.0f,p.y+.028f*tex.x);
+    color=mix(color,C(.031f,.059f,.037f),.43f*film*(.6f+.39f*old));
+   }
+  }
   rough=mix(.179f+.13f*random+.083f*tex.x-.091f*wet,.581f,joint);
   break;
  }
@@ -119,18 +133,23 @@ Relief material(const Hit& h,V view,F footprint,bool simple=false){
   F mildew=ss(.48f,1,weather*.92f+aggregate*.23f+drip*.24f);
   color*=max(.155f,1+.25f*aggregate-.23f*drip-.31f*mildew-.32f*wet-mark);
   color=mix(color,C(.116f,.113f,.068f),mildew*.16f);
-  F amt=cast?.391f:.196f;
+  F amt=cast?.416f:.237f;
+  color*=1.f-.119f*ss(.4f,.79f,drip+aggregate*.46f);
   du*=amt;dv*=amt;rough-=.36f*wet;
   break;
  }
  case Kind::enamel:case Kind::iron:{
   F r=max(.6f*wet,ss(1.513f,2.41f,p.y)*.14f);
   F corrosion=ss(.62f,.86f,.47f*grayNoise+.27f*weather+.37f*drip+.42f*r+.19f*tex.z);
-  color*=.94f+.20f*grayNoise-.26f*drip;
+  color*=.937f+.21f*grayNoise-.32f*drip;
+  F scuff=ss(.074f,.212f,tex.z*.53f+tex.y*.37f)*ss(.591f,.837f,weather+.21f*tex.x);
+  F streak=ss(.674f,.81f,noise(u*71.f,v*.793f)*.62f+.31f*weather+.214f*tex.y);
+  color=mix(color,C(.223f,.157f,.092f),.163f*scuff);
+  color*=1.f-.136f*streak;
   color=mix(color,C(.215f,.086f,.023f)*(1+.66f*tex.z),corrosion);
   rough+=.27f*corrosion+.12f*tex.x-.104f*wet;
   du*=.108f+.28f*corrosion;dv*=.108f+.28f*corrosion;
-  if(m.type==Kind::iron)spec=.24f;
+  if(m.type==Kind::iron)spec=.185f;
   break;
  }
  case Kind::brass:case Kind::bronze:case Kind::chrome:{

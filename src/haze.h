@@ -49,7 +49,7 @@ inline F density(V p){
  F whorl=vol(p*V(.242f,.41f,.217f)-V(t*.086f,0,t*.027f));
  F floor=ss(2.79f,.06f,p.y);
  F low=ss(.5f,.02f,p.y);
- return mix(.0156f,.039f,high)*(.654f+.427f*whorl+.413f*floor+low*.24f);
+ return mix(.0156f,.0349f,high)*(.654f+.427f*whorl+.413f*floor+low*.24f);
 }
 struct Medium{
  C color;F T;
@@ -59,9 +59,9 @@ struct Medium{
 };
 inline C source(V p,F lobe){
  F h=ss(12.8f,14.6f,p.z);
- C a=mix(C(.027f,.057f,.068f),C(.019f,.075f,.102f),h);
+ C a=mix(C(.027f,.057f,.068f),C(.015f,.063f,.091f),h);
  if(h>0){
-  a+=C(.149f,.372f,.381f)*(scatter(p)*h*lobe);
+  a+=C(.163f,.365f,.343f)*(scatter(p)*h*lobe);
   a+=C(.016f,.072f,.085f)*ss(2.1f,11.3f,p.y);
  }
  const auto &l=nearby(p);

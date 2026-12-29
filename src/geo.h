@@ -11,7 +11,7 @@ struct Mat{
  Mat tint(F s)const{return {type,base*s,rough};}
 };
 struct Patch{
- V p,u,v,n;int w,h,index;
+ V p,u,v,n;int w,h,index;V warp;
 };
 struct I3{U a,b,c;};
 struct Tri {
@@ -53,6 +53,21 @@ void plane(V a,V u,V v,Mat m,bool bake=true){
  }
  mesh->tri(a,a+u,a+u+v,n,n,n,m,id,false);
  mesh->tri(a,a+u+v,a+v,n,n,n,m,id,true);
+}
+// Quads on the extrados are planar trapezoids. Include their bilinear
+// position correction when evaluating the bounce probes at the haunches.
+void panel(V a,V b,V c,V d,Mat m){
+ V u=b-a,v=d-a,warp=c-b-v;
+ V n=norm(cross(u,v));int id=-1;
+ if(texel>0&&mesh==&building){
+  F sx=.5f*(length(u)+length(c-d)),sy=.5f*(length(v)+length(c-b));
+  if(sx*sy>.024f){
+   int w=int(ceilf(sx/texel))+1,h=int(ceilf(sy/texel))+1;
+   id=patches.size();patches.push_back({a,u,v,n,w,h,countSamples,warp});countSamples+=w*h;
+  }
+ }
+ mesh->tri(a,b,c,n,n,n,m,id,false);
+ mesh->tri(a,c,d,n,n,n,m,id,true);
 }
 // Basis vectors describe half dimensions.
 void obox(V p,V u,V v,V w,Mat m,bool bake=true){

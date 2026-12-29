@@ -110,7 +110,7 @@ void bake(const char *file,bool draft=false){
  for(auto &q:patches)for(int j=0;j<q.h;j++)for(int i=0;i<q.w;i++){
   int k=q.index+q.w*j+i;Rng r{hash32(k+438)};
   F u=clamp(i/F(q.w-1),.002f,.998f),v=clamp(j/F(q.h-1),.002f,.998f);
-  V p=q.p+q.u*u+q.v*v+q.n*.003f;
+  V p=q.p+q.u*u+q.v*v+q.warp*(u*v)+q.n*.003f;
   coords[k]=p;
   F sun=0;
   C a;
@@ -143,7 +143,7 @@ void bake(const char *file,bool draft=false){
       if(h.tri->mat.type==Kind::light)continue;
       C albedo=clip(h.tri->mat.base,0,.78f);
       Irr amb=h.tri->patch>=0?interp(h,lighting):approximate(h.p,h.n);
-      C c=amb.amb+sunlight(h.p)*(sat(dot(h.n,beamDir))*amb.direct);
+      C c=amb.amb+sunlight(h.p)*(sat(dot(h.n,beamDir))*amb.direct*.46f);
       c=albedo*c*(h.p.y<-.03f?.48f:.74f);
       F fade=ss(6,28,h.dist);
       accum+=mix(c,skyBounce(p,d),fade*.64f);

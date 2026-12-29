@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# Frame boundaries are [first, last). The RGB pipe never stores raw frames on disk.
+set -euo pipefail
+cd "$(dirname "$0")"
+mkdir -p out
+export WIDTH=${WIDTH:-2160}
+export FPS=${FPS:-30}
+from="$1"; to="$2"; file="$3"
+h=$((WIDTH/2))
+${CAMERA:-out/camera} --stream "$from" "$to" | ffmpeg -v error -xerror -nostdin -y -f rawvideo -pixel_format rgb24 \
+ -video_size "${WIDTH}x$h" -framerate "$FPS" -i - -filter_threads 1 \
+ -vf "scale=out_color_matrix=bt709:out_range=tv:flags=lanczos+accurate_rnd,format=yuv420p" \
+ -c:v libx264 -preset ${PRESET:-fast} -crf ${CRF:-13.5} -threads 2 -g "$((FPS*2))" \
+ -color_primaries bt709 -color_trc bt709 -colorspace bt709 -movflags faststart "out/$file.part.mp4"
+n=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 "out/$file.part.mp4")
+[[ "$n" -eq "$((to-from))" ]]
+mv "out/$file.part.mp4" "out/$file.mp4"
+

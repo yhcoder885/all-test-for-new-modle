@@ -42,7 +42,7 @@ template<class Func>void loft(Func surf,int nu,int nv,Mat m){
 }
 V body(F s,F v){
  static const Knot profile[]={
- {0,{.051f,.052f,.076f}},{.023f,{.516f,.294f,.086f}},{.07f,{.812f,.476f,.059f}},
+ {0,{.051f,.052f,.076f}},{.023f,{.573f,.307f,.086f}},{.07f,{.851f,.494f,.059f}},
  {.147f,{1.083f,.766f,.016f}},{.23f,{1.208f,1.048f,0}},{.32f,{1.213f,1.262f,-.083f}},
  {.396f,{1.139f,1.218f,-.104f}},{.557f,{.894f,1.087f,.0f}},
  {.68f,{.63f,.859f,.028f}},{.765f,{.436f,.601f,.054f}},
@@ -59,8 +59,8 @@ void leviathan(F s){
  if(s<28.81f||s>=45.f)return;
  F f=s-39.13f;
  center={3.07f*f+.35f*sinf(f*.69f),14.556f+.303f*sinf(f*.76f+.23f)+.064f*f,38.324f+.403f*f};
- F roll=.433f*sinf(f*.519f-.219f)+.097f;
- front=norm({1,.042f*cosf(f*.724f),.149f+.035f*sinf(f*.613f)});
+ F roll=.559f*sinf(f*.438f-.412f)-.096f;
+ front=norm({1,.042f*cosf(f*.724f),.084f+.095f*sinf(f*.613f)});
  lateral=turn(norm(cross(front,Y)),front,roll);up=cross(lateral,front);
  loft(body,86,62,dorsal);
  // Rostral tubercles. Throat-stripes tighten from chin to chest.
@@ -82,7 +82,7 @@ void leviathan(F s){
    F b=.119f*sq(sinf((u+.019f)*pi*9))*ss(.89f,.67f,u)*ss(.04f,.13f,u);
    F a=cosf(v*tau),l=sinf(v*tau);
    F x=-2.02f*u-.841f*u*u+w*(a-.39f*u)+b*ss(.1f,.8f,a);
-   F y=-.25f-.681f*sinf(u*2.77f)+.49f*u*sinf(.96f*t-2.36f*u+.971f*sign)+w*(.196f*l-.229f*a);
+   F y=-.25f-.673f*sinf(u*3.27f)+.55f*u*sinf(.812f*t-2.051f*u+.971f*sign)+w*(.196f*l-.229f*a);
    F z=(.82f+4.14f*u+.213f*w*a)*sign;
    return coord(spine(.294f)+V{x,y,z});
   };
@@ -90,8 +90,8 @@ void leviathan(F s){
   // Crescent fluke. Spanwise flex lags the vertical drive of the peduncle.
   auto lobe=[&](F u,F v){
    F a=cosf(tau*v),b=sinf(tau*v);
-   F sweep=1.051f*u+.676f*u*u;
-   F width=.703f*(1-.31f*u)*sqrtf(max(0.f,1-u*u));
+   F sweep=1.651f*u+.29f*u*u;
+   F width=.695f*(1-.278f*u)*sqrtf(max(0.f,1-u*u));
    F phase=pump(1.f+.173f*u);
    F notch=.264f*bell(u/.09f);
    F serr=.039f*sinf(47.73f*u)*ss(-.19f,-.93f,a);
@@ -129,24 +129,28 @@ inline C animal(const Hit& h,V d,F mu){
  V p={dot(q,front),dot(q,up),dot(q,lateral)};
  F u=.487f-p.x/L;
  V v=p-spine(u);
- F a=atan2f(v.z,-v.y);
+ F a=atan2f(v.z,-v.y)+.014f*sinf(27.f*u+v.z*9.75f)+.031f*sinf(18.f*u);
  F throat=ss(.019f,.152f,u)*ss(.668f,.416f,u)*ss(1.39f,.592f,abs(a));
- F pleat=ss(.021f,.385f,abs(tile(a,.194f))/.194f);
+ F pleat=ss(.012f,.228f,abs(tile(a,.113f))/.113f);
  F salt=fbm(p.x*3.41f,p.z*4.46f,4);
  F freckle=ss(.66f,.81f,salt+.116f*noise(p.x*44.f,p.z*44.f));
  F rim=sq(1-sat(-dot(d,h.n)));
  C skin=h.tri->mat.base;
  if(h.tri->mat.type!=Kind::fin){
-  skin=mix(skin,C(.61f,.647f,.587f),throat*(.331f+.669f*pleat));
+  skin=mix(skin,C(.492f,.541f,.536f),throat*(.51f+.455f*pleat));
   skin+=C(.514f,.499f,.482f)*(freckle*(.26f+.74f*ss(.61f,.871f,u)));
-  skin+=C(.364f,.353f,.301f)*ss(.856f,.977f,u)*ss(.37f,.66f,salt);
+  skin+=C(.237f,.231f,.215f)*ss(.856f,.977f,u)*ss(.37f,.66f,salt);
+ }else{
+  F root=ss(.916f,3.7f,abs(v.z)+salt*.37f);
+  skin*=.044f+.748f*root+.095f*freckle;
  }
  F ripple=clamp(swell::lens(h.p),.43f,2.f);
- C band=C(.042f,.265f,.415f)*(1.566f*rim);
+ C band=C(.048f,.23f,.347f)*(1.234f*rim);
  C bounce=C(.002f,.018f,.03f)*(.59f+salt*.48f);
  F direct=sat(dot(h.n,beamDir));
  C c=skin*(C(.157f,.402f,.433f)*(.26f+.74f*sat(-h.n.y))+C(.737f,1.38f,1.41f)*(direct*(.361f+.73f*ripple)));
- c*=.376f+.907f*salt+.193f*min(1.6f,ripple);
+ c*=.412f+.843f*salt+.182f*min(1.6f,ripple);
+ c*=.179f+.74f*sat(dot(h.n,V{-.173f,-.693f,.713f}));
  return c+band+bounce;
 }
 }

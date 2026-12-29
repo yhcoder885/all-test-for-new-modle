@@ -6,8 +6,8 @@ namespace film{
 const Knot voyage[]={
  {-1,{.224f,0,.11f}},{0,{.215f,0,.361f}},{2.55f,{.167f,0,1.073f}},{4.65f,{-.23f,0,2.18f}},
  {6.41f,{-.512f,0,3.326f}},{8.23f,{-.884f,0,5.412f}},{11.f,{-.63f,0,9.056f}},
- {13.83f,{-.146f,0,13.84f}},{16.9f,{.651f,0,17.78f}},
- {20,{1.192f,0,21.194f}},{24.6f,{.683f,0,27.59f}},{27.32f,{.255f,0,29.59f}},
+ {13.83f,{-.146f,0,13.59f}},{16.9f,{.647f,0,16.982f}},
+ {20,{1.192f,0,20.276f}},{24.6f,{.683f,0,27.59f}},{27.32f,{.255f,0,29.59f}},
  {30.25f,{.016f,0,31.384f}},{34.f,{-1.511f,0,32.87f}},{43,{-.69f,0,47.f}},
  {45,{1.325f,0,76.81f}},{49,{-.215f,0,78.62f}},{53,{-.46f,0,80.33f}},{55,{-.28f,.174f,81.83f}},{60,{.083f,2.52f,84.92f}}};
 V vessel(F s){
@@ -136,16 +136,29 @@ void drip(F x,F z,F impact,F force,U seed){
   V d=circle(a);
   F vy=.56f*rng()+.272f;
   F y=u*(vy-4.9f*u);
+  F radius=mix(.00084f,.00243f,rng())*force;
+  F velocity=.121f+.262f*rng();
+  F petal=.51f+.73f*rng();
   if(y>0){
-   F radius=mix(.00084f,.00243f,rng())*force;
-   V m=Y*y+d*(rad+u*(.121f+.262f*rng()));
+   V m=Y*y+d*(rad+u*velocity);
    oval(p+m,X*radius,Y*radius*1.4f,Z*radius,water,6,4);
   }
-  if(crown>.00024f)pipe2(p+d*rad,p+d*(rad+.003f)+Y*(crown*(.51f+.73f*rng())),.0037f,.0013f,water,6);
+  if(crown>.00024f)pipe2(p+d*rad,p+d*(rad+.003f)+Y*(crown*petal),.0037f,.0013f,water,6);
  }
- if(jet>.001f){
-  pipe2(p,Y*jet+p,.0057f,.00281f,water,9);
-  oval(p+Y*jet,X*.00347f,Y*.0045f,Z*.00347f,water,8,5);
+ if(jet>.0002f||u<.21f){
+  V tilt=Y+X*.047f+Z*.018f;
+  F fold=ss(.102f,.055f,u);
+  V prev=p-Y*.001f;
+  F r=.0134f;
+  for(int k=1;k<=10;k++){
+   F t=k*.1f;
+   F radius=(.00119f+.0146f*powf(1-t,3.61f)+.0016f*t*t*t)*(.327f+.673f*fold);
+   V pos=p+tilt*(jet*t);
+   pipe2(prev,pos,r,radius,water,12,false);prev=pos;r=radius;
+  }
+  F ride=max(jet,.041f*force-4.87f*sq(u-.097f));
+  F size=.00304f+.0011f*fold;
+  oval(p+tilt*ride,X*size,Y*size*(.92f+.49f*fold),Z*size,water,12,7);
  }
 }
 const Knot ascending[]={
