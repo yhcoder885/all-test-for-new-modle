@@ -77,6 +77,7 @@ drive(skinmat.node_tree.nodes['Blush'].inputs[1],'default_value','x',{'x':'Blush
 for s,a in pair():
  pb=PC['Hand'+a]
  prop(pb,'Curl',0,-.3,1,'Combined grip / 握力')
+ prop(pb,'Clearance',0.,0.,1.,'Retract scalloped cuff along the forearm / 袖口提起')
  prop(pb,'Fan',0,-.65,1,'Finger spread / 分指')
  for j,dname in enumerate(('Index','Middle','Ring','Little','Thumb')):
   prop(pb,dname,0,-.35,1.,'Additional curl / 独立屈曲')
@@ -175,6 +176,8 @@ for s,a in pair():
 # Armature deformation before the non-destructive limit surface and ink.
 # Per-object bind stacks never reference the turntable camera.
 for ob0 in parts:
+ if ob0.get('Cuff hand'):
+  drive(ob0.data.shape_keys.key_blocks['Cuff • wrist clearance'],'value','u',{'u':'Clearance'},ob0['Cuff hand'])
  for g in ob0.vertex_groups:
   assert g.name in PC,(ob0.name,g.name)
  mod=ob0.modifiers.new('Pearl • DQ skin','ARMATURE')

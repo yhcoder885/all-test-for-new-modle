@@ -1,0 +1,6 @@
+set -eu
+export XDG_CACHE_HOME=$PWD/cache
+blender -b "${BLEND:-cache/Motion.blend}" -t 2 --python-exit-code 1 -P src/export.py >cache/export.log 2>&1 || { tail -17 cache/export.log;exit 1; }
+tail -11 cache/export.log
+gzip -6 -c cache/pearl.bin >cache/pearl.gz
+ls -lh cache/pearl.{bin,gz}

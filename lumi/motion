@@ -1,0 +1,4 @@
+set -eu
+export XDG_CACHE_HOME=$PWD/cache
+blender -b "${RIG:-cache/Rig.blend}" -t 2 --python-exit-code 1 -P src/motion.py >cache/motion.log 2>&1 || { tail -19 cache/motion.log;exit 1; }
+tail -9 cache/motion.log

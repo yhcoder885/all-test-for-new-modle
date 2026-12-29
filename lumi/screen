@@ -1,0 +1,7 @@
+set -eu
+export BLEND=${BLEND:-cache/Motion.blend} XDG_CACHE_HOME=$PWD/cache REPORT=${REPORT:-bvh}
+if [ ! -s cache/bounds.so ] || [ src/bounds.cpp -nt cache/bounds.so ]; then
+ g++ -std=c++17 -O3 -ffast-math -march=native -fPIC -shared src/bounds.cpp -o cache/bounds.so
+fi
+blender -b "$BLEND" -t 2 --python-exit-code 1 -P src/screen.py >cache/"$REPORT".log 2>&1 || { tail -17 cache/"$REPORT".log;exit 1; }
+tail -24 cache/"$REPORT".log

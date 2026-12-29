@@ -1,0 +1,10 @@
+set -eu
+export BLEND=${BLEND:-cache/Motion.blend}
+export XDG_CACHE_HOME=$PWD/cache
+shots=$(python3 - <<'PY'
+import os,json
+print(json.dumps([dict(name="act"+str(i),a=float(os.getenv("YAW",0)),p=float(os.getenv("PITCH",0)),z=float(os.getenv("HEIGHT",374)),scale=float(os.getenv("SCALE",854)),n=int(os.getenv("SIZE",486)),ss=int(os.getenv("AA",2)),fr=i) for i in map(int,os.getenv("KEYS","1 52 121 182 209 219 229 242 248 257 275 295").split())]))
+PY
+)
+bash look "$shots" read
+montage $(python3 -c "import os; print(*['qa/act'+i+'.png' for i in os.getenv('KEYS','1 52 121 182 209 219 229 242 248 257 275 295').split()])") -geometry ${TILE:-338}x${TILE:-338}+1+1 -tile ${COLS:-4}x cache/act.jpg

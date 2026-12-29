@@ -1,0 +1,55 @@
+"""Reproducible motion and inspection prints. All frames are rasterized from
+the actual evaluated Blender meshes, never substituted from the drawings."""
+import os,bpy,time,subprocess,json,numpy as np,math
+from pathlib import Path
+root=Path(__file__).resolve().parents[1];os.environ.pop('SHOTS',None)
+exec((root/'src/draw.py').read_text())
+kind=os.getenv('KIND','orbit')
+ss=int(os.getenv('SS','3'));n=int(os.getenv('SIZE','912'))
+dest=base/'cache'
+dest.mkdir(exist_ok=True)
+def make_film():
+ log=time.perf_counter()
+ stamps=[]
+ if kind=='light':
+  count=288
+  # One group on the original level circle plus four full tilt rings.
+  for j,(number,pitch,phase) in enumerate([(144,2,0),(36,26,0),(36,-20,5),(36,55,15),(36,-53,15)]):
+   for i in range(number):
+    a=(i*360./number+phase)%360.
+    stamps.append((a,pitch,374,914,n,ss,24*math.sin(math.radians(a)),1))
+  # The three cameras below match the recording exactly, including 277.5 deg.
+  (dest/'angles.json').write_text(json.dumps([[row[0],row[1]] for row in stamps]))
+  proc=subprocess.Popen(['python3',str(base/'src'/'storeviews.py'),str(n),str(count)],stdin=subprocess.PIPE)
+ else:
+  if kind in ('demo','expression','gesture','motion'):
+   start=int(os.getenv('FIRST','1'));stop=int(os.getenv('LAST','336'))
+   for f in range(start,stop+1):
+    if kind in ('motion','demo'):stamps.append((0.,0,375,823,n,ss,0,f))
+    if kind=='expression':stamps.append((0.,.0,487.,431.,n,ss,0,f))
+    if kind=='gesture':stamps.append((-48.,3.,408.,786,n,ss,-11.,f))
+  elif kind=='orbit':
+   # 18 s: stationary A face for three complete sweeps, followed by a
+   # deliberate return from the recorded low-angle view to the front.
+   for i in range(432):
+    f=i/432;a=f*1080
+    if f<.33334:p=2.
+    elif f<.66667:p=2.+37.*math.sin((f-1/3)*3*math.pi)**2
+    else:p=2.-55.*math.sin((f-2/3)*3*math.pi)**2
+    stamps.append((a,p,374,896,n,ss,24*math.sin(math.radians(a)),1))
+  elif kind=='orbit-full':
+   for i in range(576):
+    f=i/576;a=f*720
+    stamps.append((a,6+13*math.sin(f*math.pi*4),374,914,n,ss,32*math.sin(math.radians(a)),i%336+1))
+  else:raise ValueError(kind)
+  proc=subprocess.Popen(['ffmpeg','-v','error','-nostdin','-y','-f','rawvideo','-s',f'{n}x{n}','-pix_fmt','rgb24','-framerate','24','-i','pipe:0','-filter_threads','1','-vf','scale=in_range=full:out_range=limited:out_color_matrix=bt709,format=yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-threads','1','-c:v','libx264','-crf','15','-preset','fast','-tune','animation','-movflags','+faststart',str(dest/(kind+'.mp4'))],stdin=subprocess.PIPE)
+ last=None
+ for i,p in enumerate(stamps):
+  a0,p0,z,scale,size,sup,x,f=p
+  out=frame(a0,p0,z,scale,size,sup,x,f if f!=last else None)
+  last=f
+  proc.stdin.write(memoryview(out))
+  if i%24==0:print(kind,i,len(stamps),'elapsed',round(time.perf_counter()-log,2),flush=True)
+ proc.stdin.close();assert proc.wait()==0
+ print('done',kind,len(stamps),round(time.perf_counter()-log,2),flush=True)
+make_film()

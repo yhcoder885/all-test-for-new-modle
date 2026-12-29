@@ -30,7 +30,7 @@ def satin_uv(th,z,drop,extent=0):
  dr=drop
  R=np.interp(dr,xp,[50,50,54,61.1,71,82,96,114,134,150,174])
  fr=np.interp(dr,xp,[55,55,56,59,63.4,70.5,81,94,105,112,117])
- bk=np.interp(dr,xp,[38,38,43,50,55,61,67,75,83,89,99])
+ bk=np.interp(dr,xp,[38,38,43,50.5,56.5,63.2,69.1,75,83,89,99])
  L=sm((dr-4)/88);M=sm((dr-81)/157)
  a=th
  c=np.cos(a);s=np.sin(a)

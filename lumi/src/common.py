@@ -151,11 +151,18 @@ def mesh(name,vs,fs,c='fffaff',bind='Head',uv=None,w=0,ink=0,flip='auto',smooth=
  return ob
 def strip(i,j,n,cycle=True):
  return [(i+k,i+(k+1)%n,j+(k+1)%n,j+k) for k in range(n if cycle else n-1)]
-def grid(name,rows,c='fffaff',bind='Head',loop=False,flip='auto',uv=None,**kw):
+def grid(name,rows,c='fffaff',bind='Head',loop=False,flip='auto',uv=None,cap_strip=False,**kw):
  arr=np.array(rows,dtype=float);L,n=arr.shape[:2]
  fs=[]
  for j in range(L if loop else L-1):fs.extend(strip(j*n,(j+1)%L*n,n))
- if not loop:fs.extend([tuple(reversed(range(n))),tuple(range((L-1)*n,L*n))])
+ if cap_strip:
+  assert n%2==0 and not loop
+  # Narrow, folded ribbons end in two matched rows. Stitch each segment
+  # explicitly, avoiding collinear tessellation inside the end caps.
+  last=(L-1)*n
+  for i in range(n//2-1):
+   fs.extend([(i+1,i,n-1-i,n-2-i),(last+i,last+i+1,last+n-2-i,last+n-1-i)])
+ elif not loop:fs.extend([tuple(reversed(range(n))),tuple(range((L-1)*n,L*n))])
  if uv is None:uv=np.stack(np.meshgrid(np.arange(n)/n,np.arange(L)/(L-int(not loop))),axis=-1)
  o=mesh(name,arr,fs,c,bind,uv,flip=flip,**kw)
  m=o.data

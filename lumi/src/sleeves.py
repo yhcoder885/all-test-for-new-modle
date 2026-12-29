@@ -3,10 +3,10 @@ embroidery, split flutes and independent secondary bones."""
 group('08   Dress  /  cloud sleeves')
 def wrap_sleeve(s,a):
  # u starts on the front of the forearm. v travels from shoulder to wrist.
- b=bone('Sleeve 1'+a,(116*s,-5,266),(148*s,4,198),'Forearm'+a,(0,-1,0))
- b2=bone('Sleeve 2'+a,(148*s,4,198),(185*s,16,128),b,(0,-1,0),True)
+ b=bone('Sleeve 1'+a,(146*s,-1,249),(164*s,3,187),'Forearm'+a,(0,-1,0))
+ b2=bone('Sleeve 2'+a,(164*s,3,187),(190*s,12,122),b,(0,-1,0),True)
  def sw(p):
-  if p.z<270:return chain(p.z,[(135,b2),(196,b),(249,'Forearm'+a)])
+  if p.z<270:return {'Forearm'+a:1}
   # Weight by distance along the hinge, not by global Z across the cuff.
   delta=(p-V((s*89,-6,315))).dot(V((s*.498,-.074,-.864)))
   return between(delta,-21,21,'Upper arm'+a,'Forearm'+a)
@@ -46,8 +46,8 @@ def wrap_sleeve(s,a):
  th,v=swatch(N,39)
  f=np.cos(th);l=np.sin(th)
  scallop=(1-np.cos(10*th+.44))*.5
- low=238+6.4*l+5.9*np.sin(2*th-.81)+2.13*scallop-19.2*sm(-f+.11)
- low+=12.6*sm(f)*sm(.55-l)
+ low=250.+6.1*l+3.1*np.sin(2*th-.81)+2.13*scallop-6.35*sm(-f+.11)
+ low+=4.5*sm(f)*sm(.55-l)
  height=297+(low-297)*v
  # Stop tilting the last cuff edge before the elbow, avoiding creases in relief.
  weights=sm(v);C0=np.array(armsection(s,297)[0])
@@ -91,14 +91,17 @@ def wrap_sleeve(s,a):
  pos=sample_grid(P,.182,.62)
  normal=V((.8*s,-.59,.18)).normalized()
  braid('Knot • bell'+a,pos+normal*4.84,16.25,'Forearm'+a,normal,angle=s*.18,fine=True)
+ def hanging(p):
+  k=p.z+.212*(p.y+8.)
+  return chain(k,[(131.,b2),(206.,b)])
  # A tucked, asymmetric hanging panel. There is an air gap between hand,
  # skirt and outside return even when viewed edge-on.
  u,v=swatch(52,39,us=np.linspace(0,1,52))
  phase=u*pi*4+.7*sin(3.2*s)+np.cos(7*v+1.18)*1.1
  groove=np.sin(phase)-.37*np.cos(2*phase)
- y0=-11+36*u
- x0=156-31*u-3.1*u*u
- z0=245-23*u
+ y0=-9+17*u
+ x0=154-14*u-1.15*u*u
+ z0=251.2-3.25*u
  v0=sm(v)
  x1=207-32.0*u+9.7*np.sin(8*u-.72)
  y1=-66+94*u+8.4*np.sin(4*pi*u+.22)
@@ -109,13 +112,28 @@ def wrap_sleeve(s,a):
  pp=np.stack([s*x,y,z],axis=-1)
  shade=11+22*sm((.07-groove)*1.44)+9*np.cos(u*10+v*3)+15*sm(u*1.02)+21*sm((v-.9)/.063)
  shade+=14*sm((np.cos(v*17+u*2.4)-.38)*.87)+6*sm((np.cos(u*22+v*5)-.49)*2)
- weave('Sleeve • falling silk'+a,pp,pp+[s*-.95,-.54,0],silk(shade),sw,silk(5+25*sm(-groove)+10*u+14*sm(v-.38)+7*np.cos(u*13+v*5)),w=1.65,ink=0,closed=False)
- stitch('Sleeve • falling edge'+a,pp[-1],.88,silver,sw,w=.53,ink=2)
+ weave('Sleeve • falling silk'+a,pp,pp+[s*-.95,-.54,0],silk(shade),hanging,silk(5+25*sm(-groove)+10*u+14*sm(v-.38)+7*np.cos(u*13+v*5)),w=1.65,ink=0,closed=False)
+ stitch('Sleeve • falling edge'+a,pp[-1],.88,silver,hanging,w=.53,ink=2)
  for k in (0,1):
   edge0=[sample_grid(pp,t,.86+.035*k+.013*sin(35*t))+V((-.69*s,-.67,0)) for t in np.linspace(.01,.99,81)]
-  stitch('Sleeve • lattice'+a,edge0,.73,'ddcaee',sw,n=6)
+  stitch('Sleeve • lattice'+a,edge0,.73,'ddcaee',hanging,n=6)
  pp0=sample_grid(pp,.21,.722)
  nrm=V((-s*.68,-.74,.08)).normalized();u0,v0,_=axes(nrm)
- stone('Sleeve • cypress'+a,pp0+nrm*1.1,u0,v0*1.41,nrm,5.85,sw,3)
- stone('Sleeve • stitch'+a,pp0+nrm*3.1,u0,v0*1.35,nrm,2.98,sw,3)
+ stone('Sleeve • cypress'+a,pp0+nrm*1.1,u0,v0*1.41,nrm,5.85,hanging,3)
+ stone('Sleeve • stitch'+a,pp0+nrm*3.1,u0,v0*1.35,nrm,2.98,hanging,3)
 for s,a in pair():wrap_sleeve(s,a)
+
+def eased_bell(s,a):
+ # Pose-space pattern correction. The edge of this split bell is pulled up
+ # the forearm by its bias band as the hand is extended. All leaf inlays
+ # and cords belong to the same cut, so they move with it.
+ for o0 in parts:
+  if not o0.name.endswith(a) and a+'.' not in o0.name:continue
+  if not o0.name.startswith(('Sleeve • open bell','Sleeve • wrist edge','Sleeve • jacquard','Sleeve • leaf')):continue
+  pts=vecs(o0.data).copy()
+  x,y,z=pts.T.copy()
+  f=sm((291.-z)/41)*sm((-y-11.)/31)
+  pts+=np.outer(f,(-s*9.14,2.84,21.9))
+  k0=addkey(o0,'Cuff • wrist clearance',pts)
+  o0['Cuff hand']='Hand'+a
+for s,a in pair():eased_bell(s,a)

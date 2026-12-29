@@ -1,0 +1,14 @@
+set -eu
+export BLEND=${BLEND:-cache/Motion.blend}
+export FRAMES=${FRAMES:-1,28,52,85,124,183,206,211,218,226,239,245,250,260,273,284,294,302}
+export CROSS="${CROSS:-Wing:03|05|06|07|08|11;Tail:03|05|06|07|08|09;03:05|06|07|08;Face:06|08;Foundation:06|07|08|09;Skirt:Train • long|08|09;07:08;Lining:07|08;06:Sleeve;Eye window:Face|Fringe|Temple}"
+export REPORT=${REPORT:-motion-fit}
+bash cross >cache/$REPORT.log
+python3 - <<'PY'
+import os,json,collections
+results=json.load(open("qa/"+os.getenv('REPORT')+".json"))
+categories=collections.defaultdict(list)
+for n,d in results.items():
+ for k,v in d.items():categories[k].append((int(n),v['pairs']))
+for k,v in categories.items():print(k,v[:4],len(v),"MAX",max(v,key=lambda a:a[1]))
+PY

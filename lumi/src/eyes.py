@@ -69,7 +69,7 @@ for s,side in pair():
   lash=typ=='lash'
   rows=surf(typ,0,0,0);arr=np.array(rows).reshape(-1,3)
   col='362941' if lash else 'fffafa'
-  obj=grid(('Lash arch' if lash else 'Eye window')+side,rows,col)
+  obj=grid(('Lash arch' if lash else 'Eye window')+side,rows,col,cap_strip=True)
   pix=np.stack([arr[:,0]+X,Z-arr[:,2]],1)
   x=np.abs(arr[:,0])
   if lash:
@@ -139,7 +139,7 @@ def oral(v,tongue):
   rows.append(row)
  return rows
 for t in [0,1]:
- o=grid('Mouth • '+('tongue' if t else 'velum'),oral(0,t),'ff999c' if t else '9d5060')
+ o=grid('Mouth • '+('tongue' if t else 'velum'),oral(0,t),'ff999c' if t else '9d5060',cap_strip=True)
  addkey(o,'Phoneme',oral(1,t),'v',{'v':'Voice'})
 if os.getenv('FACE'):
  manual(json.loads(os.environ['FACE']))
