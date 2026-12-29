@@ -32,8 +32,8 @@ tables(){
  python3 timeline.py > out/timeline.csv
 }
 verify(){
- python3 verify.py out/Lamplight-V5.mp4
- python3 verify.py out/Lamplight-V5-Web.mp4
+ python3 verify.py out/Lamplight-V6.mp4
+ python3 verify.py out/Lamplight-V6-Web.mp4
 }
 case "${1:-all}" in
  all) tables; audio; rain; snow; garden; ./master; verify ;;

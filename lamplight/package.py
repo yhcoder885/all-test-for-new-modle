@@ -10,7 +10,7 @@ source += [Path(f) for f in ('README.md CREDITS.md .gitignore build make-film '
 assets = [Path('out') / f for f in (
           'events.csv timeline.csv Motion.csv Air.flac bed.wav weather.wav '
           'water.wav steps.wav').split()]
-name = Path('out/Lamplight-V5-Project.zip')
+name = Path('out/Lamplight-V6-Project.zip')
 with ZipFile(name,'w',compression=ZIP_DEFLATED,compresslevel=4) as archive:
     for p in source:
         archive.write(p,'Lamplight/'+str(p))
