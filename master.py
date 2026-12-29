@@ -47,18 +47,30 @@ def conform():
     notice(f'{video.name} ready ({video.stat().st_size} bytes)')
 
 
-def web_copy():
+def web_copy(two_pass=True):
     if video.stat().st_size <= CAP:
         notice('The master is already within the transfer budget. One file suffices.')
         return
     tmp = web.with_suffix('.part.mp4')
     # Preserve the 2:1 gate, 30 native frames per second and the original AAC packets.
-    ff('-threads','2','-i',video,'-map','0:v:0','-map','0:a:0','-c:a','copy',
-       '-c:v','libx264','-preset','slow','-threads:v','2','-g','60','-tune','film',
-       '-crf','14.4','-maxrate','12680k','-bufsize','18500k',
-       '-pix_fmt','yuv420p','-colorspace','bt709','-color_trc','bt709',
-       '-color_primaries','bt709','-video_track_timescale','30000',
-       '-movflags','+faststart',*tags,tmp)
+    base = ['-filter_threads','1','-threads','1','-i',video,'-map','0:v:0',
+            '-c:v','libx264','-preset','slow','-threads:v','2','-g','60','-tune','film',
+            '-pix_fmt','yuv420p','-colorspace','bt709','-color_trc','bt709',
+            '-color_primaries','bt709']
+    sound = ['-map','0:a:0','-c:a','copy','-video_track_timescale','30000',
+             '-movflags','+faststart',*tags,tmp]
+    if two_pass:
+        # Keep the hull, light shafts, moving caustics and complex sea surfaces
+        # in the same bit allocation. The last two seconds need real texture.
+        rate = ['-b:v','13200k','-passlogfile',OUT/'projection',
+                '-x264-params','aq-mode=3:aq-strength=0.76:psy-rd=1.12,0.18:qcomp=0.75:ref=4:bframes=4:rc-lookahead=62']
+        notice('Analysing the entire film for the screening copy')
+        ff(*base,*rate,'-pass','1','-an','-f','null','-')
+        notice('Encoding the screening copy')
+        ff(*base,*rate,'-pass','2',*sound)
+    if not two_pass or tmp.stat().st_size > CAP:
+        notice('Encoding a bitrate-limited screening copy')
+        ff(*base,'-crf','14.4','-maxrate','12680k','-bufsize','18500k',*sound)
     if tmp.stat().st_size > CAP:
         raise RuntimeError('Web file exceeds the target size')
     os.replace(tmp,web)
@@ -69,13 +81,15 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('mode', nargs='?', default='all',
                         choices=['audio','master','web','all'])
-    mode = parser.parse_args().mode
+    parser.add_argument('--one-pass', action='store_true',help='Use a capped CRF encode for the screening copy')
+    args = parser.parse_args()
+    mode = args.mode
     if mode != 'web':
         audio()
     if mode in ('master','all'):
         conform()
     if mode in ('web','all'):
-        web_copy()
+        web_copy(not args.one_pass)
 
 
 if __name__ == '__main__':
