@@ -91,11 +91,11 @@ for s,side in pair():
    for t in np.linspace(0,1,12):
     x=x0+(x1-x0)*(t if k<2 else 1-t)
     u,d,w=eyelid(x,b,j,q)
-    y=(u-w*.64-depth*t*t) if k<2 else (u-3+(4-depth)*t*(1-.57*b))
+    y=(u-w*.64-depth*(.73*t+.27*t*t)) if k<2 else (u-3+(4-depth)*t*(1-.57*b))
     r=(.016+rad*(1-t**1.56))*(1 if k<2 else 1-.33*b)
     row=[]
     for a in np.arange(10)*pi/5:
-     row.append(cheek(X+s*(x+r*cos(a)),y-r*.37*cos(a),3.38+.46*r*sin(a)))
+     row.append(cheek(X+s*(x+r*cos(a)),y+r*.16*cos(a),3.38+.46*r*sin(a)))
     rows.append(row)
    return rows
   o=grid('Lash accent %d'%k+side,eyelash(0,0,0),'35283e' if k<2 else '693e42')

@@ -1,0 +1,5 @@
+set -eu
+export XDG_CACHE_HOME=$PWD/cache
+export LAYERS="${LAYERS:-skull eyes locks ornament}"
+bash look '[["front",0,0,534,458,740],["side",90,0,534,458,700],["quarter",52,0,534,458,610],["low",-49,-25,534,458,610],["high",42,31,534,458,610],["rear",180,4,534,458,610]]' >cache/inspect.log 2>&1 || { tail -16 cache/build.log; exit 1; }
+montage qa/{front,quarter,side,low,high,rear}.png -tile 3x2 -geometry 458x458 cache/face.jpg
