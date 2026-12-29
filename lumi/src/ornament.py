@@ -41,7 +41,7 @@ def braid(name,cen,R,bind,normal=(0,-1,0),angle=0,stretch=1.,fine=False):
    a=n@np.asarray(f)
    b=sm(.8-a)+.24*np.cos(uv[:,1]*pi*2+.45)
    return np.array([255,253,255])-np.outer(b,[22,25,9])
-  sweep(name+' • fold %d'%(i+1),pts,colour,bind,n=12 if fine else 18,axis=f,step=2 if fine else 4,w=R*.046+.22,ink=0)
+  sweep(name+' • fold %d'%(i+1),pts,colour,bind,n=12 if fine else 18,axis=f,step=2 if fine else 4,w=R*.050+.24,ink=0)
  oval(name+' • seed',C+f*(R*.324),(R*.208,R*.218,R*.106),ivory,bind,n=14,res=9,axes=[u,v,f],w=.047*R+.21)
  return seat
 def tassel(name,top,L,r,bind,normal=(0,-1,0),drift=(0,0,0),ink=0):
@@ -125,3 +125,7 @@ p=C+V((4,-3,-34));q=p+V((-3,12,-45))
 chainlinks('Pin',p,q,6,'Head',3.04,F)
 jewel('Pin • opal',q,7.2,'Head',F)
 tassel('Pin',q-V((0,0,6)),49,12,'Head',F,drift=(-.5,4.2,0))
+# Keep this anchor separate from the animated tips of the locks.
+for ob0 in parts:
+ if ob0.name.startswith(('Sixfold • hairpin','Braid •','Pin •')):
+  ob0['Seat']='Head / temple, no camera dependency'

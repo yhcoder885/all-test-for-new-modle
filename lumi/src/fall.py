@@ -10,6 +10,8 @@ def sheetlock(name,guide,side,depth=0,phase=0,w=1.05,tilt=0,ink=2,reverse=False,
   t=j/(len(ctr)-1)
   if reverse and name.startswith(('Silk','Down')):
    z+=S((480-z)/210)*(7*sin((z-230)*.02+phase)+5);x+=S((440-z)/160)*8*sin(t*4+phase);y+=S((440-z)/160)*6*cos(t*7+phase)
+  if not reverse and name.startswith(('Silk • inner waterfall','Silk • long curl')):
+   z+=15.33*S((295-z)/70)
   ww=max(.06,ww);b=max(.04,b)
   k=(tilt(t) if callable(tilt) else tilt)
   f=1 if not reverse else -1

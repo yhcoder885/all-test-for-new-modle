@@ -1,0 +1,6 @@
+set -eu
+export BLEND=cache/part.blend XDG_CACHE_HOME=$PWD/cache LAYERS="${LAYERS:-ornament body dress cloak tail}"
+bash build >/dev/null || { tail -15 cache/build.log;exit 1; }
+CROSS='Tail:06|07|09;Skirt • tail:Skirt • tulip|Train • long;Skirt:05' REPORT=partfit bash cross >cache/partcontact
+head -16 cache/partcontact
+bash audit >cache/partcheck; head -1 cache/partcheck|cut -c1-590

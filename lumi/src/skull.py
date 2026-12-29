@@ -34,7 +34,7 @@ def complexion(p,n,u):
  blush=np.exp(-((abs(x)-76)/23)**2-((z-437)/14)**2)
  shade=.91*sm((z-490)/50)+.82*sm((y+54)/75)+.28*sm((429-z)/30)*sm((y+125)/70)
  return np.array([255,245,239])-np.outer(blush,[1,11,17])-np.outer(shade,[5,25,23])
-head=grid('Face • jaw and orbit',rows,complexion,'Head',w=1.97,ink=1)
+head=grid('Face • jaw and orbit',rows,complexion,'Head',w=2.19,ink=1)
 head.data.materials[0]=skinmat
 x,y,z=vecs(head.data).T
 attr(head.data,'Warmth',np.exp(-((abs(x)-73)/27)**2-((z-439)/17)**2)*.8)

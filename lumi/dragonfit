@@ -1,0 +1,7 @@
+set -eu
+export BLEND=cache/Dragon.blend XDG_CACHE_HOME=$PWD/cache LAYERS="skull eyes locks ornament fall body dress cloak sleeves shoes wings ${EXTRA:-tail}"
+bash look '[["dragon",0,0,377,830,850],["dragonS",90,0,377,830,775],["dragonB",180,0,377,830,775],["dragonQ",-42,4,377,830,775],["dragonL",125,-12,377,856,690],["dragonH",67,24,377,856,690]]' >cache/dlog || { tail -23 cache/build.log;exit 1; }
+montage qa/dragon{,S,B,Q,L,H}.png -tile 3x2 -geometry 388x388 cache/dragon.jpg
+CROSS='10:03|05|06|07|08|11;11:03|05|06|07|08|09;08:07;09:07;06:05|02;09:05' REPORT=dragonfit bash cross >cache/dcontact
+head -33 cache/dcontact
+bash audit >cache/dcheck; head -1 cache/dcheck|cut -c1-590

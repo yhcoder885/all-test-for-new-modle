@@ -1,0 +1,64 @@
+{
+ "1": {
+  "Mount • wing socket.L / Bodice • bias satin": {
+   "pairs": 105,
+   "limits": [
+    13.2,
+    29.1,
+    26.9,
+    34.0,
+    324.2,
+    339.6
+   ],
+   "sample": [
+    241,
+    831
+   ]
+  },
+  "Mount • wing socket.R / Bodice • bias satin": {
+   "pairs": 104,
+   "limits": [
+    -29.1,
+    -13.2,
+    26.9,
+    34.0,
+    324.2,
+    339.6
+   ],
+   "sample": [
+    244,
+    844
+   ]
+  },
+  "Mount • tail seat / Foundation • articulated quad cage": {
+   "pairs": 88,
+   "limits": [
+    -23.6,
+    23.6,
+    37.5,
+    44.3,
+    207.8,
+    244.4
+   ],
+   "sample": [
+    749,
+    2558
+   ]
+  },
+  "Mount • tail seat / Lining • culotte": {
+   "pairs": 198,
+   "limits": [
+    -25.2,
+    25.2,
+    37.5,
+    45.8,
+    204.6,
+    245.6
+   ],
+   "sample": [
+    793,
+    190
+   ]
+  }
+ }
+}

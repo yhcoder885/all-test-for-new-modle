@@ -1,0 +1,5 @@
+set -eu
+export BLEND="${BLEND:-output/Pearl.blend}" XDG_CACHE_HOME=$PWD/cache
+export THREADS=${THREADS:-2} SS=${SS:-5} SIZE=${SIZE:-900} STEM=${STEM:-native} START=${START:-1}
+blender -b "$BLEND" -t "$THREADS" --python-exit-code 1 -P src/native.py >"cache/$STEM.log" 2>&1 || { tail -19 "cache/$STEM.log";exit 1; }
+tail -9 "cache/$STEM.log"

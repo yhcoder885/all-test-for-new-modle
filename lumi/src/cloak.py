@@ -176,7 +176,7 @@ def underskirt():
  # beneath the opening falls in narrow gathered folds, well clear of heels.
  u,v=swatch(125,35,us=np.linspace(-1,1,125))
  A=pi+.680*u
- z0=149+127*sm((np.abs(u)-.25)/.70)
+ z0=157+119*sm((np.abs(u)-.62)/.332)
  z1=47+7.1*np.cos(u*17)+6*np.sin(25*u)+2.8*np.sin(41*u)+12*(u*u)
  z=(1-v)*z0+v*z1
  drop=287-z
@@ -185,13 +185,14 @@ def underskirt():
  q=16*np.cos(u*9*pi+1.8*v)+8.4*np.cos(u*4*pi+.72)
  radius=np.hypot(P[:,:,0],P[:,:,1]+7)+.43*q*sm((194-z)/90)*sm((.92-np.abs(u))/.36)
  center=sm((.74-np.abs(u))/.48)
- radius=radius*(1-center)+center*(62+.201*(220-z)+.46*q*sm((194-z)/90))
+ radius=radius*(1-center)+center*(50.+.114*(185-z)+.40*q*sm((145-z)/95))
+ radius-=10.98*sm((.98-np.abs(u))/.27)*sm((196.-z)/36)*sm((z-60)/42)
  P[:,:,0]=np.sin(A)*radius;P[:,:,1]=-7-np.cos(A)*radius
  rev=silk(43+24*sm((pleat+.68)*.73)+12*sm(-q*.09))
  ob=weave('Skirt • tail opening',P,radial(P,shrink=1.21),silk(15+18*sm(.15-q*.08)+18*sm(-pleat)+6*np.sin(18*u+v)),skirt_weight,rev,w=1.63,ink=2,closed=False)
  stitch('Skirt • channel welting',P[0],1.16,silver,skirt_weight,w=.47,ink=2)
  for j in range(2):
-  stripthread('Skirt • bell edging',P,[(u,.86+.056*j+.016*cos(u*101)) for u in np.linspace(0,1,211)],.81,'decbf2',skirt_weight)
+  stripthread('Skirt • bell edging',P,[(u,.86+.056*j+.016*cos(u*101)) for u in np.linspace(0,1,121)],.60,'decbf2',skirt_weight)
  return ob,P
 rearhem,backpanel=underskirt()
 group('07   Dress  /  sash and châtelaine')

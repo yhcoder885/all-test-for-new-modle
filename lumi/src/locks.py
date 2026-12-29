@@ -32,7 +32,7 @@ def capcolor(p,n,u):
  t=np.arctan2(x,18-y)
  v=7+4*np.cos(t*13+.7*np.sin(2.2*u[:,1]))+8*sm((618-z)/130)+11*sm((575-z)/115)
  return np.array([254.,251.,255.])-v[:,None]*[.8,1,.32]
-cap=grid('Crown • fitted hairline',crown,capcolor,w=2.17)
+cap=grid('Crown • fitted hairline',crown,capcolor,w=2.39)
 def bang(name,guide,r=17,ink=2,width=1.06,pressure=.0034,artwork=False,phase=0.,depth=0):
  rows=[];pigment=[];mix=[];uv=[]
  ctr=spline(guide,5)
@@ -75,7 +75,7 @@ bang('Temple • edge.R',[(242,163,165,-72),(286,143,156,-67),(322,137,147,-53),
 def ahoge(pi_,n,u):
  q=np.cos(2*pi*u[:,0]);d=np.sin(2*pi*u[:,0])
  return pearl(q,d,pi_[:,2],1.8,0,17*sm((pi_[:,1]+80)/54)*sm((744-pi_[:,2])/15),u[:,1])
-sweep('Forelock • question mark',[(-2,-84,655,3,2),(-10,-86,674,7,5),(-19,-84,688,13,8),(-19,-79,704,13.2,9),(-9,-71,724,11.7,9),(9,-59,738,9.8,8),(27,-44,739,8.3,6.7),(40,-35,731,6.1,5),(44,-31,721,3.9,3.1),(42,-30,714,.49,.4)],ahoge,axis=(.48,-1,.12),n=28,step=6,w=2.17)
+sweep('Forelock • question mark',[(-2,-84,655,3,2),(-10,-86,674,7,5),(-19,-84,688,13,8),(-19,-79,704,13.2,9),(-9,-71,724,11.7,9),(9,-59,738,9.8,8),(27,-44,739,8.3,6.7),(40,-35,731,6.1,5),(44,-31,721,3.9,3.1),(42,-30,714,.49,.4)],ahoge,axis=(.48,-1,.12),n=28,step=6,w=2.39)
 # Hair ribbons use a smoothly transported local frame; all tubes are capped at both ends.
 def hairbind(side):return vertical([(98,'Lock.04'+side),(190,'Lock.03'+side),(296,'Lock.02'+side),(391,'Lock.01'+side),(495,'Head')])
 def lock(name,ps,s=1,axis=(0,1,0),bind='Head',phase=0,depth=0,n=40,step=6,ratio=.53,twist=0,ink=2,w=1.3,bow=.16,mirror=True):
