@@ -1,0 +1,6 @@
+set -eu
+export BLEND=cache/Coat.blend XDG_CACHE_HOME=$PWD/cache
+bash coatcheck >cache/outcoat || { tail -16 cache/build.log; exit 1; }
+grep AUDIT cache/outcoat|cut -c1-670
+CROSS="${CROSS:-Foundation:06|07|08|09;Lining:07|08;Skirt • tulip:Train • long|Skirt • tail|Sash • pendant|Sash • ribbon;Train • long:Skirt • tail;07:08;07:09}" bash cross >cache/contact
+head -20 cache/contact

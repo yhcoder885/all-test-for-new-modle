@@ -220,3 +220,25 @@ def manual(vals):
  for m in eyesmat.values():m.node_tree.nodes['Look'].inputs['Scale'].default_value=vals.get('Gaze',0)
  skinmat.node_tree.nodes['Blush'].inputs[1].default_value=vals.get('Blush',0)
  bpy.context.view_layer.update()
+def stitch(name,pts,r,c,bind,step=1,n=6,loop=False,**kw):
+ # Parallel-transported micro-cord with a bend-dependent radius. Narrow
+ # embroidery stitches pull in at the points of small diamond motifs.
+ a=spline(pts,step,loop)
+ b=np.roll(a,1,axis=0);d=np.roll(a,-1,axis=0)
+ if not loop:b[0]=2*a[0]-a[1];d[-1]=2*a[-1]-a[-2]
+ l=np.linalg.norm(a-b,axis=1);q=np.linalg.norm(d-a,axis=1)
+ u=(a-b)/l[:,None];v=(d-a)/q[:,None];T=u+v;T/=np.maximum(.00001,np.linalg.norm(T,axis=1,keepdims=True))
+ cusp=np.sqrt(np.maximum(.0001,.5-.5*(u*v).sum(1)))
+ widths=np.minimum(r,.33*np.minimum(l,q)/cusp)
+ g=V(T[0]).orthogonal().normalized();U=[g];L=len(a)
+ for x,y in zip(T,T[1:]):
+  g=V(x).rotation_difference(V(y))@g
+  U.append(g)
+ if loop:
+  Ue=V(T[-1]).rotation_difference(V(T[0]))@g
+  roll=atan2(Ue.cross(U[0]).dot(V(T[0])),Ue.dot(U[0]))
+  U=[Quaternion(V(t),roll*i/L)@u for i,(t,u) in enumerate(zip(T,U))]
+ U=np.array(U);B=np.cross(T,U)
+ angle=np.arange(n)*2*pi/n
+ rows=a[:,None,:]+(U[:,None,:]*np.cos(angle)[None,:,None]+B[:,None,:]*np.sin(angle)[None,:,None])*widths[:,None,None]
+ return grid(name,rows,c,bind,loop,**kw)

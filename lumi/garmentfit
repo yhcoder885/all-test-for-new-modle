@@ -1,0 +1,6 @@
+set -eu
+export BLEND=cache/Outfit.blend XDG_CACHE_HOME=$PWD/cache LAYERS="skull eyes locks ornament fall body dress cloak ${EXTRA:-}"
+bash look '[["outfit",0,0,375,840,776],["outfitS",90,0,375,840,776],["outfitB",180,0,375,840,776],["outfitQ",38,8,375,840,776]]' >cache/outfitlog || { tail -23 cache/build.log;exit 1; }
+montage qa/outfit{,S,B,Q}.png -tile 2x2 -geometry 440x440 cache/outfit.jpg
+CROSS='Foundation:06|07|08|09;Lining:07|08;Skirt • tulip:Train • long|Skirt • tail|Sash • pendant|Sash • ribbon;Train • long:Skirt • tail;07:08;07:09;03:05|06|07|08|09;Face:06|08;01:05|06|07|08' bash cross >cache/fit2
+head -24 cache/fit2

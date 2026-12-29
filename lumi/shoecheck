@@ -1,0 +1,7 @@
+set -eu
+export BLEND=cache/Shoe.blend LAYERS="ornament body dress shoes" XDG_CACHE_HOME=$PWD/cache
+bash look '[["shoeF",0,1,75,173,535,3],["shoeP",90,0,65,175,535,3,-28],["shoeQ",33,19,61,220,536,3,-10],["shoeB",165,-5,63,188,490]]'
+bash audit >cache/audit_shoe
+head -c 520 qa/geometry.json
+CROSS='Foundation:09' REPORT=shoefit bash cross >cache/fitshoe
+head -22 cache/fitshoe

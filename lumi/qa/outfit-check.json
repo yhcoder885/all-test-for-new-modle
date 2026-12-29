@@ -1,0 +1,16 @@
+{
+ "negative": {},
+ "self_overlap": {},
+ "loose": {},
+ "nonmanifold": {},
+ "degenerate": {},
+ "no_uv": [],
+ "influences": 4,
+ "err": 4.842877388000488e-08,
+ "weights": [],
+ "total": [
+  397366,
+  389766,
+  388964
+ ]
+}

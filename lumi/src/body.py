@@ -140,7 +140,7 @@ class Cage:
   c=np.array([255.,244.,236.])-np.outer(h,[3.4,19.5,18.5])
   # A matte sleeveless unitard colour is built into the torso in addition to
   # the fitted dress and pantalets. This makes edit-mode posing legible.
-  leotard=np.array([bool(l=='torso' and q[2]<376 or l.startswith('leg') and q[2]>179) for l,q in zip(self.sections,p)],bool)
+  leotard=np.array([bool(l=='torso' and q[2]<328 or l.startswith('leg') and q[2]>179) for l,q in zip(self.sections,p)],bool)
   c[leotard]=ivory(p,n,None)[leotard]
   # Rosy knuckles and small nail beds remain fixed on the dorsal side.
   for i,part in enumerate(self.sections):

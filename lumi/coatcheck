@@ -1,0 +1,5 @@
+set -eu
+export BLEND=cache/Coat.blend LAYERS="${LAYERS:-ornament body dress cloak sleeves shoes}" XDG_CACHE_HOME=$PWD/cache
+bash look '[["coatF",0,0,210,483,728],["coatS",90,0,210,483,728],["coatB",180,0,210,483,728],["coatQ",37,9,227,510,648],["bodice",9,3,339,174,536,3]]'
+montage qa/coat{F,S,B,Q}.png -tile 2x2 -geometry 430x430 cache/coat.jpg
+bash audit
