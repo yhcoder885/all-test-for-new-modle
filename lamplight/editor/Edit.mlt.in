@@ -1,0 +1,150 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mlt LC_NUMERIC="C" version="7.30.0" producer="main_bin" title="风过无垠 · 灯还亮着 · 四轨剪辑">
+  <profile description="风过无垠 · 灯还亮着" width="1920" height="804" progressive="1" sample_aspect_num="1" sample_aspect_den="1" display_aspect_num="160" display_aspect_den="67" frame_rate_num="60" frame_rate_den="1" colorspace="709" />
+  <chain id="chain0" in="0" out="2441">
+    <property name="length">2442</property>
+    <property name="eof">pause</property>
+    <property name="resource">media/bed.flac</property>
+    <property name="mlt_service">avformat</property>
+    <property name="video_index">-1</property>
+    <property name="audio_index">0</property>
+    <property name="shotcut:caption">旧版环境底声</property>
+    <property name="seekable">1</property>
+    <property name="set.test_image">1</property>
+  </chain>
+  <chain id="chain1" in="0" out="2441">
+    <property name="length">2442</property>
+    <property name="eof">pause</property>
+    <property name="resource">media/weather.flac</property>
+    <property name="mlt_service">avformat</property>
+    <property name="video_index">-1</property>
+    <property name="audio_index">0</property>
+    <property name="shotcut:caption">风与草叶</property>
+    <property name="seekable">1</property>
+    <property name="set.test_image">1</property>
+  </chain>
+  <chain id="chain2" in="0" out="2441">
+    <property name="length">2442</property>
+    <property name="eof">pause</property>
+    <property name="resource">media/steps.flac</property>
+    <property name="mlt_service">avformat</property>
+    <property name="video_index">-1</property>
+    <property name="audio_index">0</property>
+    <property name="shotcut:caption">脚步</property>
+    <property name="seekable">1</property>
+    <property name="set.test_image">1</property>
+  </chain>
+  <chain id="chain3" in="0" out="2441">
+    <property name="length">2442</property>
+    <property name="eof">pause</property>
+    <property name="resource">media/water.flac</property>
+    <property name="mlt_service">avformat</property>
+    <property name="video_index">-1</property>
+    <property name="audio_index">0</property>
+    <property name="shotcut:caption">镜面水与冰</property>
+    <property name="seekable">1</property>
+    <property name="set.test_image">1</property>
+  </chain>
+  <chain id="chain4" in="0" out="2441">
+    <property name="length">2442</property>
+    <property name="eof">pause</property>
+    <property name="resource">media/clip.mp4</property>
+    <property name="mlt_service">avformat</property>
+    <property name="video_index">0</property>
+    <property name="audio_index">-1</property>
+    <property name="shotcut:caption">画面</property>
+    <property name="seekable">1</property>
+    <property name="set.test_audio">1</property>
+  </chain>
+  <playlist id="main_bin">
+    <property name="xml_retain">1</property>
+    <entry producer="chain0" in="0" out="2441" />
+    <entry producer="chain1" in="0" out="2441" />
+    <entry producer="chain2" in="0" out="2441" />
+    <entry producer="chain3" in="0" out="2441" />
+    <entry producer="chain4" in="0" out="2441" />
+  </playlist>
+  <producer id="black" in="0" out="2441">
+    <property name="length">2442</property>
+    <property name="resource">0x000000ff</property>
+    <property name="mlt_service">color</property>
+    <property name="eof">pause</property>
+    <property name="set.test_audio">0</property>
+  </producer>
+  <playlist id="background">
+    <entry producer="black" in="0" out="2441" />
+  </playlist>
+  <playlist id="playlist0">
+    <property name="shotcut:audio">1</property>
+    <property name="shotcut:name">旧版环境底声</property>
+    <entry producer="chain0" in="0" out="2441" />
+  </playlist>
+  <playlist id="playlist1">
+    <property name="shotcut:audio">1</property>
+    <property name="shotcut:name">风与草叶</property>
+    <entry producer="chain1" in="0" out="2441" />
+  </playlist>
+  <playlist id="playlist2">
+    <property name="shotcut:audio">1</property>
+    <property name="shotcut:name">脚步</property>
+    <entry producer="chain2" in="0" out="2441" />
+  </playlist>
+  <playlist id="playlist3">
+    <property name="shotcut:audio">1</property>
+    <property name="shotcut:name">镜面水与冰</property>
+    <entry producer="chain3" in="0" out="2441" />
+  </playlist>
+  <playlist id="playlist4">
+    <property name="shotcut:video">1</property>
+    <property name="shotcut:name">画面</property>
+    <entry producer="chain4" in="0" out="2441" />
+  </playlist>
+  <tractor id="tractor0" in="0" out="2441">
+    <property name="shotcut">1</property>
+    <property name="shotcut:projectAudioChannels">2</property>
+    <property name="shotcut:projectFolder">0</property>
+    <property name="title">风过无垠 · 灯还亮着 · 四轨剪辑</property>
+    <track producer="background" />
+    <track producer="playlist0" hide="video" />
+    <track producer="playlist1" hide="video" />
+    <track producer="playlist2" hide="video" />
+    <track producer="playlist3" hide="video" />
+    <track producer="playlist4" hide="audio" />
+    <transition id="mix0" in="0" out="2441">
+      <property name="a_track">0</property>
+      <property name="b_track">1</property>
+      <property name="mlt_service">mix</property>
+      <property name="always_active">1</property>
+      <property name="start">1</property>
+      <property name="sum">1</property>
+      <property name="accepts_blanks">1</property>
+    </transition>
+    <transition id="mix1" in="0" out="2441">
+      <property name="a_track">0</property>
+      <property name="b_track">2</property>
+      <property name="mlt_service">mix</property>
+      <property name="always_active">1</property>
+      <property name="start">1</property>
+      <property name="sum">1</property>
+      <property name="accepts_blanks">1</property>
+    </transition>
+    <transition id="mix2" in="0" out="2441">
+      <property name="a_track">0</property>
+      <property name="b_track">3</property>
+      <property name="mlt_service">mix</property>
+      <property name="always_active">1</property>
+      <property name="start">1</property>
+      <property name="sum">1</property>
+      <property name="accepts_blanks">1</property>
+    </transition>
+    <transition id="mix3" in="0" out="2441">
+      <property name="a_track">0</property>
+      <property name="b_track">4</property>
+      <property name="mlt_service">mix</property>
+      <property name="always_active">1</property>
+      <property name="start">1</property>
+      <property name="sum">1</property>
+      <property name="accepts_blanks">1</property>
+    </transition>
+  </tractor>
+</mlt>

@@ -12,6 +12,7 @@ source += [Path(f) for f in ('README.md CREDITS.md .gitignore build make-film '
 assets = [Path('out') / f for f in (
           'events.csv timeline.csv Motion.csv Air.flac bed.wav weather.wav '
           'water.wav steps.wav').split()]
+source += [Path('editor')/name for name in ('assemble.py','Edit.mlt.in','Reference.mlt.in','profile','Cues.csv')]
 name = Path('out/Lamplight-V6-Project.zip')
 files = {str(p): p for p in source}
 files.update({'session/'+p.name: p for p in assets})

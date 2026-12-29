@@ -1,0 +1,11 @@
+description=风过无垠 · 灯还亮着
+width=1920
+height=804
+progressive=1
+sample_aspect_num=1
+sample_aspect_den=1
+display_aspect_num=160
+display_aspect_den=67
+frame_rate_num=60
+frame_rate_den=1
+colorspace=709

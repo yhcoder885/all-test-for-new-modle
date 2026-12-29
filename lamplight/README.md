@@ -77,3 +77,13 @@ chmod +x build sample take master make-film screening
 - `garden.cpp` 的植物、采样与光影分布在 `flowers.h`、`silk_petals.h`、`orchardgrass.h`、`prairie.h`、`petal_raster.h`、`drift.h`、`petzval.h` 等文件。近处花瓣每个像素有四个深度样本，远坡用附着在地形上的简化草叶和花簇。`goldsun.h` 与 `meadow_air.h` 计算云和树冠阴影。
 - `snow.cpp`、`powder.h`、`spindrift.h`、`flurry.h` 与 `rime.h` 将积雪基底、凹陷脚印、移动表层、空气中的雪粒和镜面附着分层计算。
 - 这是基于光栅化与局部动力学近似的渲染器。风雪输运和光散射经过简化，不同 CPU、编译器版本和音视频编码器会产生细微差别。
+
+## 从一份成片重建可编辑的声音时间线
+
+工程 ZIP 已带有 session 目录。直接从 Git 仓库开始时，先用 `./make-film audio` 生成声音。随后把命令中的路径替换为本片的高码率原片或同规格的单文件 MP4。
+
+```bash
+python3 editor/assemble.py "/path/to/Lamplight-V6.mp4"
+```
+
+如果已经完成本地整片渲染，直接执行 `python3 editor/assemble.py` 即可。每次会在 out 下新建一个目录并打印位置，引用输入的画面，另存四条 48 kHz 分轨和无损总混。请保留输入视频的相对位置。生成的 `Edit.mlt` 仅启用四条音效轨，`Reference.mlt` 使用无损总混，画面轨自带的 AAC 均已静音。两者可在 MLT 7 中读取。目录里的 Cues.csv 标明镜头和拟音的帧号。改变场景、几何或机位仍需回到三维源码。
