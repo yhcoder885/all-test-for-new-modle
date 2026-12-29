@@ -12,7 +12,8 @@ inline C scatter(C original,C haze,F w){return rootC(mix(original*original,haze*
 namespace skybank {
 // The cloud bases are horizontal. Rays skimming beneath the layer travel
 // through more density; perspective takes care of the narrowing bands.
-constexpr int SX=2290, SY=715;
+// Includes the overscan above the last rolled, upward frame.
+constexpr int SX=2460, SY=928;
 constexpr F kx=749.f, ky=852.f;
 C vault[SY][SX];
 inline F broad(F x,F z){

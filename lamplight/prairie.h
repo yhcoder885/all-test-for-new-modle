@@ -102,6 +102,7 @@ void chamomile(const Blossom &b,bool gold){
  Rng r{b.seed};
  V n=b.n,e=(X-n*n.x).norm(),v=n.cross(e);
  int petals=gold?5+int(r()*2):15+int(r()*6);
+ if(b.tier<=2)petal_raster::bloom.begin(center,1.59f*radius+1);
  F theta=r()*tau;
  F disk=gold?.238f:.277f;
  C amber=mix(C(113,65,19),C(234,157,44),b.light*.737f);
@@ -126,8 +127,8 @@ void chamomile(const Blossom &b,bool gold){
     V side=(perp+n*twist*u)*(w*len);
     C edge=pigment*(.78f+.34f*u+.071f*sinf(u*4.69f+angle));
     C light=edge*(1.077f+.081f*twist);
-    face(l,m,mid,arc-side,c*.86f,c*1.09f,light,edge*.938f);
-    face(m,p,arc+side,mid,c*1.09f,c*.74f,edge*.74f,light);
+    petal_raster::bloom.face(l,m,mid,arc-side,c*.86f,c*1.09f,light,edge*.938f);
+    petal_raster::bloom.face(m,p,arc+side,mid,c*1.09f,c*.74f,edge*.74f,light);
     p=arc+side;l=arc-side;m=mid;c=edge;
    }
   }else{
@@ -138,6 +139,7 @@ void chamomile(const Blossom &b,bool gold){
    twig(q,tip,len*width,len*width*.57f,pigment,pigment*1.08f);
   }
  }
+ if(b.tier<=2)petal_raster::bloom.resolve();
  V heart=b.p+n*(.071f*b.radius);
  dot(cam.screen(heart),disk*radius,amber*.786f);
  int count=b.tier==1?83:b.tier==2?33:b.tier==3?13:0;
@@ -185,16 +187,18 @@ void lupine(V p,V axis,F h,C tint,U seed,int tier,F light){
     V mid=mix(root,heel,.48f)-axis*(.0084f*w);
     twig(root,mid,.015f*w,.026f*w,col*.46f,col*.76f);
     twig(mid,heel,.026f*w,.034f*w,col*.73f,col);
+    petal_raster::bloom.begin(cam.screen(heel),scale*w*.236f+1);
     for(int sign:{-1,1}){
      V span=along*(.065f*w*sign);
      V upper=mix(heel,flag,.59f)+span*.84f;
      V flange=flag+span*.51f-side*(.009f*w);
      V notch=flag-axis*(.013f*w);
-     face(heel,upper,flange,notch,col*.953f,col*1.312f,rim*1.23f,rim);
+     petal_raster::bloom.face(heel,upper,flange,notch,col*.953f,col*1.312f,rim*1.23f,rim);
      V blade=wing+span*.381f-axis*(w*.019f);
      V bridge=heel+span*.621f;
-     face(heel,bridge,blade,wing,col*.71f,col*.91f,col*.76f,rim);
+     petal_raster::bloom.face(heel,bridge,blade,wing,col*.71f,col*.91f,col*.76f,rim);
     }
+    petal_raster::bloom.resolve();
     V fleck=heel+side*(.021f*w)+axis*(.041f*w);
     twig(fleck,fleck+axis*(.013f*w),.021f*w,.012f*w,C(222,161,111)*light,C(255,218,169)*light);
    }else{

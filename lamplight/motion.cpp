@@ -2,7 +2,7 @@
 #include "path.h"
 int main(){
  struct Shot{const char* name;Camera(*evaluate)(F);int start,size;};
- Shot shots[]={{"rain",rainy,0,990},{"garden",garden,942,840},{"snow",climbCam,1734,708}};
+ Shot shots[]={{"rain",inRain,0,990},{"garden",garden,942,840},{"snow",climbCam,1734,708}};
  puts("shot,source_frame,master_frame,seconds,x,y,z,yaw_deg,pitch_down_deg,roll_deg,focal_pixels,speed_m_s");
  for(const auto &s:shots){
   Camera prior=s.evaluate(-1.f/60);

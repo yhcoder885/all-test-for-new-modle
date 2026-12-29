@@ -84,15 +84,25 @@ void veil(F pulse,F open,F end){
   }
   grid[nz].scatter+=sky*f.tr;grid[nz].tr=0;
  }
- for(int y=0;y<H;y++)for(int x=0;x<W;x++){
-  Pixel& px=field[y*W+x];
+ auto airAt=[](int x,int y,const Pixel& px){
   F r=min(nz-.0001f,plane(px.z));
   int i=x/step,j=y/step,k=r;
   F u=(x-i*step)*(1.f/step),v=(y-j*step)*(1.f/step);
   const Light *a=&air[j][i][k],*b=a+(nz+1),*c=&air[j+1][i][k],*d=c+(nz+1);
   Light q=blend(blend(blend(a[0],a[1],r-k),blend(b[0],b[1],r-k),u),
                 blend(blend(c[0],c[1],r-k),blend(d[0],d[1],r-k),u),v);
-  px.col=px.col*q.tr+q.scatter;
+  return px.col*q.tr+q.scatter;
+ };
+ for(int y=0;y<H;y++)for(int x=0;x<W;x++){
+  int n=y*W+x;
+  Pixel& p=field[n];
+  C a=airAt(x,y,p);
+  if(rush::border[n].z>0){
+   C b=airAt(x,y,rush::border[n]);
+   C m=(a*a+b*b)*.5f;
+   a={sqrtf(m.x),sqrtf(m.y),sqrtf(m.z)};
+  }
+  p.col=a;
  }
 }
 

@@ -2,13 +2,6 @@
 #include "rainlight.h"
 #include "house.h"
 #include "water.h"
-Camera inRain(F t){
- Camera c=rainy(t);
- F aim=6.08f*rad*ss(2.76f,.06f,t)+.391f*rad*bell((t-11.92f)*1.61f);
- V fw=c.fw*cosf(aim)+c.top*sinf(aim),top=c.top*cosf(aim)-c.fw*sinf(aim);
- c.fw=fw;c.top=top;
- return c;
-}
 void render(int f){
  cam=inRain(T);nextCam=inRain(T+1/60.f);
  F g=surge(T),open=ss(8.83f,11.87f,T)*ss(15.18f,13.5f,T);

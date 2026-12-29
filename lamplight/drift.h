@@ -10,8 +10,8 @@ inline void parachute(V joint,V n,F radius,F length,F angle,U id,F brightness,bo
  F scale=cam.focal*radius/max(.087f,a.z);
  if(!inside(a,scale*(2.4f+length/radius)+3)||a.z<.078f)return;
  F opacity=ss(.083f,.157f,a.z);
- C silk=C(333,297,219)*brightness;
- C silver=C(428,394,319)*brightness;
+ C silk=C(341,302,226)*brightness;
+ C silver=C(447,405,327)*brightness;
  F coarse=ss(.86f,2.26f,scale);
  if(coarse<1)dot(a,scale,silk,opacity*(1-coarse)*.76f,1);
  if(coarse<=0)return;
@@ -26,13 +26,13 @@ inline void parachute(V joint,V n,F radius,F length,F angle,U id,F brightness,bo
   V p=cam.screen(from),q=cam.screen(to);
   stroke(p,q,ra,rb,ca,cb,strength*opacity);
  };
- F w=max(.176f,scale*.0147f);
+ F w=max(.197f,scale*.0149f);
  thread(stalk,pivot,w*.83f,w*1.89f,C(103,66,27),C(175,124,54),.93f);
  thread(pivot,waist,w*1.21f,w*.72f,C(212,164,91),silk*.82f,.94f);
  thread(waist,joint,w*.72f,w*.61f,silk*.78f,silk*.93f,.9f);
  Rng r{id};
- int count=rosette?34:62;
- F thickness=clamp(scale*.00562f,.132f,.33f);
+ int count=rosette?33:62;
+ F thickness=clamp(scale*.00623f,.143f,.369f);
  F fluff=ss(4.71f,17.2f,scale);
  for(int j=0;j<count;j++){
   F t=angle+(j+.43f*r())*tau/count;
@@ -52,10 +52,10 @@ inline void parachute(V joint,V n,F radius,F length,F angle,U id,F brightness,bo
   }
  }
 }
-constexpr V plant={.975f,.0f,6.67f};
+constexpr V plant={1.385f,.0f,6.67f};
 V receptacle(F t){
  F force=breeze(plant.x,plant.z,t);
- return plant+V{.074f+.577f*force,earth(plant.x,plant.z)+1.246f-.372f*sq(force),.043f+.019f*force};
+ return plant+V{.074f+.577f*force,earth(plant.x,plant.z)+1.252f-.372f*sq(force),.043f+.019f*force};
 }
 void release(){
  V center=receptacle(T);
@@ -81,8 +81,8 @@ void release(){
   F elapsed=max(0.f,T-launch);
   F phase=tau*r(),spin=.65f+.327f*r.s();
   F angle=phase+spin*elapsed;
-  F shaft=.033f+.013f*r();
-  F radius=.012f+.0074f*r();
+  F shaft=.038f+.014f*r();
+  F radius=.0146f+.0084f*r();
   V attached=center+d*(shaft+.011f);
   F dt=elapsed;
   V joint=attached;
@@ -99,7 +99,7 @@ void release(){
    axis=mix(d,orient,ss(.014f,.347f,dt)).norm();
    joint=mix(attached,start,ss(.0f,.104f,dt))+drift*pull+(axis-d)*(shaft*.44f);
   }
-  parachute(joint,axis,radius,shaft,angle,key(3841,j),.856f+.168f*d.y,true);
+  parachute(joint,axis,radius,shaft,angle,key(3841,j),.927f+.149f*d.y+.432f*ss(.074f,.52f,dt),true);
  }
 }
 struct Sail{F time,z,u,v,span,lean;};
@@ -114,7 +114,7 @@ constexpr Sail crossing[]={
  {11.49f,1.34f,.29f,-.164f,.027f,-.12f},
  {12.31f,1.86f,.38f,-.071f,.017f,.421f},
  {12.88f,2.213f,-.423f,.018f,.019f,-.34f},
- {13.28f,.896f,-.183f,.024f,.031f,.185f}
+ {13.28f,.896f,.138f,.096f,.045f,-.21f}
 };
 V follow(const Sail &s){
  F t=T-s.time,q=s.time*17.38f;
@@ -143,7 +143,7 @@ void unmoored(){
  for(auto &a:crossing){
   F phase=a.time*17.38f;
   V n=V{.391f+.293f*sinf(T*3.19f+phase),.932f,a.lean+.313f*cosf(phase+T*2.36f)}.norm();
-  parachute(follow(a),n,a.span,a.span*1.47f,phase+.618f*T,key(5529,int(151*a.time)),1.066f);
+  parachute(follow(a),n,a.span,a.span*1.47f,phase+.618f*T,key(5529,int(151*a.time)),a.time>13?1.294f:1.108f);
  }
 }
 void dust(){

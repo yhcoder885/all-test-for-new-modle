@@ -16,6 +16,23 @@ struct alignas(16) Flux{C rgb;F w;
 };
 constexpr int PITCH=W+2;
 Flux back[H][PITCH],front[H][PITCH];
+// Pull a little light from behind an opaque foreground silhouette when
+// its out-of-focus disc uncovers background absent from the pinhole view.
+// The levels retain both colour energy and its support, avoiding a sharp
+// stalk etched into an otherwise defocused image.
+constexpr int F4=(H+3)/4,G4=(W+3)/4,F16=(H+15)/16,G16=(W+15)/16;
+Flux under4[F4][G4],under16[F16][G16];
+template<int SIZE,int ROWS,int COLS>
+inline Flux local(Flux (&a)[ROWS][COLS],int x,int y){
+ F u=clamp((x+.5f)/SIZE-.5f,0.f,COLS-1.001f);
+ F v=clamp((y+.5f)/SIZE-.5f,0.f,ROWS-1.001f);
+ int i=u,j=v;u-=i;v-=j;
+ Flux ret=a[j][i].times((1-u)*(1-v));
+ ret.add(a[j][i+1].times(u*(1-v)));
+ ret.add(a[j+1][i].times((1-u)*v));
+ ret.add(a[j+1][i+1].times(u*v));
+ return ret;
+}
 void init(){
  for(int i=1;i<=K;i++){
   F r=i/F(DIV),area=0;
@@ -61,18 +78,35 @@ void resolve(F focus,F stop){
    if(y+i<H)row(dest[y+i],x,strip,e);
   }
  }
+ memset(under4,0,sizeof under4);
+ memset(under16,0,sizeof under16);
  for(int y=0;y<H;y++){
-  Flux a{},b{};
+  Flux b{};
   for(int x=0;x<W;x++){
-   a.add(front[y][x]);b.add(back[y][x]);
+   b.add(back[y][x]);back[y][x]=b;
+   if(b.w>.001f)under4[y>>2][x>>2].add(b);
+  }
+ }
+ for(int y=0;y<F4;y++)for(int x=0;x<G4;x++)under16[y>>2][x>>2].add(under4[y][x]);
+ for(int y=0;y<H;y++){
+  Flux a{};
+  for(int x=0;x<W;x++){
+   a.add(front[y][x]);Flux b=back[y][x];
    C c;
-   if(a.w<.00025f)c=b.rgb/max(.0005f,b.w);
-   else if(b.w<.001f||a.w>=1)c=a.rgb/a.w;
-   else{
-    // Preserve opaque interiors while blending the projected edge into
-    // the background. This also lets very close stems go translucent.
-    F u=sat(a.w+.48f*min(a.w,1-a.w)*sat(1-a.w-b.w));
-    c=mix(b.rgb/b.w,a.rgb/a.w,u);
+   if(a.w>=.998f)c=a.rgb/a.w;
+   else if(a.w<.00025f&&b.w>.001f)c=b.rgb/b.w;
+   else {
+    F need=1-sat(a.w);
+    if(b.w<.64f*need){
+     auto local4=local<4>(under4,x,y);
+     if(local4.w<.91f){
+      auto local16=local<16>(under16,x,y);
+      local4.add(local16.times(.137f));
+     }
+     if(local4.w>.037f)b.add(local4.times((need-b.w)/local4.w));
+    }
+    if(b.w<.001f)c=a.rgb/max(.00041f,a.w);
+    else c=a.rgb+b.rgb*(need/b.w);
    }
    tmp[y*W+x]=rootC(c);
   }

@@ -29,20 +29,28 @@ void build(){
    F curl=noise(p.x*.13f-.175f*T,p.z*.14f+p.y*.277f);
    F wisps=plume(V{p.x*.407f-.295f*T,p.y*.857f,p.z*.318f});
    F mist=sat(.49f+.82f*(curl-.447f)+.5f*(wisps-.46f));
+   // A broad break in the cloud deck casts coherent light through
+   // successive parcels of low fog along the true solar direction.
+   F sx=p.x-p.z*sun.x,sy=p.y-p.z*sun.y;
+   F cloud=noise(sx*.186f-.138f*T,sy*.268f+.027f*T);
+   F edge=noise(.449f*sx-.229f*T,.766f*sy+.087f*sx+.068f*T);
+   F opening=ss(.309f,.742f,.682f*cloud+.318f*edge);
+   F bank=bell(.844f*(h-.4f))*ss(.44f,.77f,mist);
    F depth=ss(2,22,z),distance=ss(49,168,z);
    F density=.00083f+.00337f*depth+.00471f*distance;
-   density+=blanket*mist*(.00297f+.00413f*depth);
+   density+=blanket*mist*(.00271f+.00346f*depth)+.00478f*bank*depth;
    F transmitted=expf(-density*step);
    F lit=longshadow::lit(p);
    F trans=ss(.362f,.85f,curl)*.449f;
-   F beam=(.21f+.79f*lit)*(.821f+trans);
-   C shade=mix(C(71,84,106),C(163,140,154),distance);
+   F beam=(.17f+.83f*lit)*(.767f+trans)*(.896f+.276f*opening);
+   C shade=mix(C(59,77,99),C(151,138,157),distance);
    C direct=mix(C(192,137,83),C(216,149,89),depth);
    direct+=C(82,66,26)*(phase+.91f*glint);
    direct+=C(123,117,71)*(phase*phase*beam+.68f*glint);
    F warmth=.26f+.54f*depth+.14f*distance;
    C fog=mix(shade,direct,warmth*(.213f+.787f*beam));
-   fog=mix(fog,C(192,148,139)+C(113,91,67)*phase,distance*.83f);
+   fog+=C(98,78,31)*(opening*phase*depth*(.17f+.65f*lit)*(.41f+.728f*mist+.423f*bank));
+   fog=mix(fog,C(188,146,142)+C(111,87,66)*phase,distance*.85f);
    accu.light+=(fog*fog)*(accu.pass*(1-transmitted));
    accu.pass*=transmitted;
    dest[k]=accu;

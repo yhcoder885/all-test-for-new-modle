@@ -147,7 +147,7 @@ void shape() {
         if(i==6||i==16||i==19)age*=.103f;
         if(i==11)age*=.336f;
         if(i==4||i==8||i==12||i==17)age*=.43f;
-        shoe[i]={x,z,turn,.084f+.008f*r.s(),.180f+.019f*r.s(),.095f*age,age,side,l()};
+        shoe[i]={x,z,turn,.084f+.008f*r.s(),.180f+.019f*r.s(),.088f*age,age,side,l()};
     }
     for(int j=0;j<NZ;j++) {
         F z=forwardZ(j),center=track(z),floor=climb(z);
@@ -257,7 +257,7 @@ void skylightField(F t,F s) {
     }
 }
 int startRow,stopRow;
-void shift(F t,F s,F gust) {
+void shift(F s,F gust) {
     startRow=max(2,int((cam.pos.z+dz-.26f)/step));
     stopRow=min(NZ-3,startRow+1434);
     for(int j=startRow-2;j<=stopRow+2;j++) {
@@ -293,15 +293,15 @@ void surface(F t,F gust) {
                 F gx=grid[j][i-2].h-grid[j][i+2].h;
                 F gz=grid[j-2][i].h-grid[j+2][i].h;
                 V normal=V{left-right+.262f*gx,3.048f*step,down-front+.262f*gz}.norm();
-                F aperture=(.56f+.44f*normal.y)*(1-.67f*c.occlusion);
+                F aperture=(.58f+.42f*normal.y)*(1-.62f*c.occlusion);
                 F gap=lightLeak(i,j);
-                F albedo=1+.108f*c.raw-.128f*c.pack;
+                F albedo=1+.108f*c.raw-.104f*c.pack;
                 F falloff=sat(.122f+normal.dot(lamp)*.91f);
-                F beam=c.light*falloff*(.38f+.70f*direct)*(1+.78f*gap);
+                F beam=c.light*falloff*(.38f+.69f*direct)*(1+.67f*gap);
                 F rough=clamp((c.h*4-left-right-down-front)*5.4f,-.078f,.073f);
                 F sss=aperture*albedo+rough+.14f*(c.h-c.base)/.034f;
-                color=C(95,122,144)*(sss*(1.f+.197f*gap))+C(143,126,107)*(beam*albedo);
-                color+=C(8,18,28)*sq(sat(c.occlusion));
+                color=C(95,122,144)*(sss*(1.f+.179f*gap))+C(143,126,107)*(beam*albedo);
+                color+=C(9,16,24)*(sq(sat(c.occlusion))+.51f*c.pack);
             }
             Node *a=rows[j&1]+i,*b=rows[(j+1)&1]+i;
             *a={p,color};
@@ -309,6 +309,88 @@ void surface(F t,F gust) {
                 quad(a[-1],*a,*b,b[-1]);
         }
         last=span;
+    }
+}
+
+// Individual chips fall below the scale of the height mesh. Intersect the
+// sensor rays with each raised crystal directly, using offsets relative to the
+// projected centre to preserve precision at millimetre scale.
+inline void chip(F x,F z,F radius,F rise,F brightness,F sun) {
+    if(z<cam.pos.z-.31f||z>cam.pos.z+4.59f)return;
+    V centre={x,at(x,z)+radius*rise,z};
+    V p=cam.screen(centre);
+    if(!inside(p,13)||p.z<.48f||p.z>4.44f)return;
+    F px=p.z/cam.focal;
+    F half=radius/px;
+    F blend=ss(.31f,.98f,half)*ss(4.44f,2.98f,p.z);
+    if(blend<.015f)return;
+    int cx=clamp(int(p.x+.5f),0,W-1),cy=clamp(int(p.y+.5f),0,H-1);
+    auto &base=field[cy*W+cx];
+    if(p.z>base.z+radius+.007f||base.z>p.z+.118f)return;
+    C local=base.col;
+    V light=V{-.58f,.57f,.72f}.norm();
+    V axes={.81f+.42f*brightness,1.24f+.41f*rise,1.13f-.31f*brightness};
+    F extent=1.74f*half+1;
+    int x0=max(0,int(p.x-extent)),x1=min(W-1,int(p.x+extent));
+    int y0=max(0,int(p.y-extent)),y1=min(H-1,int(p.y+extent));
+    for(int j=y0;j<=y1;j++)for(int i=x0;i<=x1;i++) {
+        Pixel &q=field[j*W+i];
+        if(q.z<p.z-radius-.0001f||q.z>p.z+.12f)continue;
+        V ray=cam.ray(i,j);
+        V delta=(cam.rt*(i-p.x)-cam.top*(j-p.y))*px;
+        V dir=ray*axes,basePoint=delta*axes;
+        F a=dir.dot(dir),b=basePoint.dot(dir);
+        F d=(b*b-a*(basePoint.dot(basePoint)-radius*radius));
+        if(d<0){
+            V offset=-(delta+ray*(q.z-p.z));
+            F t=offset.dot(light);
+            F projection=offset.dot(offset)-t*t;
+            F cast=ss(1.74f*sq(radius),.41f*sq(radius),projection)
+                    *ss(-.3f*radius,.88f*radius,t)*ss(3.6f*radius,1.f*radius,t);
+            q.col=q.col*(1.f-.23f*cast*blend);
+            continue;
+        }
+        F hit=(-b-sqrtf(d))/a;
+        F depth=p.z+hit;
+        if(q.z<depth)continue;
+        V n=((basePoint+dir*hit)*axes).norm();
+        F sky=.79f+.23f*n.y;
+        F phase=.091f+.79f*sat(n.dot(light));
+        F spec=ss(.36f,.83f,n.dot(light))*sun*brightness;
+        C c=local*(.48f+.32f*sky)+C(45,49,53)*sky+C(109,102,91)*(phase*sun)+one*(75*spec);
+        F alpha=.81f*blend*ss(0,.37f*sq(radius),d);
+        over(q.col,c,alpha);
+        if(alpha>.4f)q.z=depth;
+    }
+}
+void debris(F t,F gust) {
+    Rng r{832663};
+    F direct=crust::skylight(t)*ss(1.52f,.15f,gust);
+    for(int n=0;n<shoeCount;n++){
+        const Boot &boot=shoe[n];
+        F sun=direct*(.74f+.76f*cloud(boot.x,boot.z));
+        for(int k=0;k<219;k++){
+            F angle=tau*r(),shell=.53f+sq(r())*1.43f;
+            F a=boot.width*(1.04f+shell*.5f)*sinf(angle);
+            F b=boot.length*(1.01f+shell*.25f)*cosf(angle);
+            F x=boot.x+a+b*boot.turn,z=boot.z+b-a*boot.turn;
+            F chance=r(),size=r(),rise=r(),glow=r();
+            if(chance>boot.age*.88f)continue;
+            F radius=.00184f+.0073f*sq(sq(size));
+            chip(x,z,radius,.62f*rise-.18f,glow,sun);
+            if(size>.72f){
+                chip(x+radius*glow,z+radius*1.11f,.73f*radius,.31f*rise,1.f-glow,sun);
+                chip(x-radius*1.13f,z-radius*(.82f-rise),.59f*radius,.17f,glow,sun);
+            }
+        }
+    }
+    for(int k=0;k<33142;k++){
+        F z=r()*12.1f,x=5.82f*r.s();
+        F size=r(),lift=r(),glow=r(),chance=r();
+        if(z<cam.pos.z-.31f||z>cam.pos.z+4.59f)continue;
+        if(chance>noise(3.4f*x,2.9f*z))continue;
+        F sun=direct*(.72f+.73f*cloud(x,z));
+        chip(x,z,.00135f+.00393f*sq(size),.43f*lift-.23f,glow,sun);
     }
 }
 

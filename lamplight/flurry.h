@@ -71,12 +71,12 @@ void saltation(F t,F s,F gust,F speed) {
         F depth=suspension::air(p.x,p.y,p.z);
         F alpha=(.21f+.56f*d)*(.11f+.89f*depth)*(.19f+.85f*ss(.32f,.81f,powder));
         F width=.32f+(.186f+.72f*sq(d))/p.z;
-        C light=c>.097f?C(253,257,262):C(121,139,158);
+        C light=c>.051f?C(253,257,262):C(132,148,163);
         trace(p,travel,width,light,alpha);
     }
 }
 
-void surge(F t,F s,F gust,F speed) {
+void surge(F t,F s,F gust,F speed,F focus) {
     Rng r{125764};
     F swirl=.136f*sinf(3.29f*t)+.103f*cosf(5.147f*t);
     F side=.44744f*cosf(3.29f*t)-.53014f*sinf(5.147f*t);
@@ -115,13 +115,13 @@ void surge(F t,F s,F gust,F speed) {
         F near=ss(1.42f,.193f,p.z);
         F angle=ss(1.f,-.56f,p.x/W-.5f);
         F group=ss(.927f,1.f,type);
-        F coc=max(0.f,3.25f/p.z-1.92f);
+        F coc=max(0.f,3.13f*(1.f/p.z-1.f/focus));
         F width=.174f+(.319f+1.28f*sq(w)+group*2.78f)/p.z+.96f*coc;
         F mass=ss(.188f,.72f,swirl3D);
         F opacity=(.22f+.56f*w)*(.17f+.83f*mass)*(.741f+.413f*gust);
         F weight=ss(.13f,.49f,p.z)*(1-.48f*near)*sqrtf(trans);
         F shade=233+43*flash*angle+14*group+24*mass+28*crust::cloud(world.x,world.z);
-        C light=type<.039f?C(114,139,154):C(shade-3,shade,shade+2);
+        C light=type<.024f?C(130,151,165):C(shade-3,shade,shade+2);
         trace(p,travel,width,light,min(.97f,opacity*weight));
         if(group>.74f&&p.z<4.31f){
             F spin=8.7f*t+type*73.77f;
@@ -131,9 +131,9 @@ void surge(F t,F s,F gust,F speed) {
         }
     }
 }
-void veil(F t,F s,F gust) {
+void veil(F t,F s,F gust,F focus) {
     F speed=(stormFlow(t+.005f)-s)/.005f;
     saltation(t,s,gust,speed);
-    surge(t,s,gust,speed);
+    surge(t,s,gust,speed,focus);
 }
 }

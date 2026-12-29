@@ -46,7 +46,19 @@ inline F powder(F x,F y,F z,F h,F s,F gust) {
     F thick=ss(height,.009f,h);
     F m=.54f*a+.29f*b+.17f*wisp;
     F talus=ss(.431f,.796f,m);
-    return (.074f+1.77f*sq(talus))*thick*thick + thin*(.14f+1.58f*wisp*talus);
+    F fine=0;
+    if(thin>.001f){
+        // The boundary layer lags the free stream. Filaments tear sideways
+        // when the flow spills over a lip before the next crest catches it.
+        F adv=z+s*.304f;
+        F across=w+.019f*s+.076f*b;
+        F lift=h+.083f*a+.056f*wisp;
+        F tube=plume({19.f*across,24.f*lift,2.91f*adv+.72f*wisp});
+        F spray=plume({36.f*across+.63f*tube,39.f*lift,6.63f*adv+.73f*b});
+        F ribbon=ss(.457f,.798f,.53f*tube+.25f*spray+.22f*wisp);
+        fine=sq(ribbon)*(1.24f+2.17f*b);
+    }
+    return (.072f+1.73f*sq(talus))*thick*thick + thin*(.094f+1.31f*wisp*talus+fine);
 }
 void drapery(F t,F s,F gust) {
     F light=crust::skylight(t)*ss(1.6f,.22f,gust);
@@ -55,7 +67,7 @@ void drapery(F t,F s,F gust) {
         F z=min(7.25f,field[y*W+x].z);
         V ray=cam.ray(x,y);
         F mass=0,energy=0;
-        constexpr int n=17;
+        constexpr int n=19;
         F ds=(z-.39f)*ray.len()/n;
         for(int k=0;k<n;k++){
             F f=(k+.5f)/n;

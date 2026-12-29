@@ -93,6 +93,9 @@ struct Vertex { V p; F u,v; };
 struct Ear { V base,axis;F d,scale;U id;Motion flow; };
 struct Splash{V origin,velocity;U id;F age;};
 Surface uv[N];
+struct Layer{F z;Surface uv;};
+Layer subpixel[N];
+Pixel border[N];
 Motion motion[N];
 vector<Strip> strips;
 vector<Joint> joints;
@@ -104,12 +107,14 @@ vector<Splash> spray;
 constexpr int shift=4,tile=1<<shift;
 constexpr int cols=(W+tile-1)/tile,rows=(H+tile-1)/tile;
 F depth[rows][cols];
-inline void reduce(){
+inline void reduce(bool second){
  for(int j=0;j<rows;j++)for(int i=0;i<cols;i++){
   F d=0;
   for(int y=j*tile;y<min(H,(j+1)*tile);y++){
    Pixel* p=&field[y*W+i*tile];
-   for(int x=0;x<tile;x++)d=max(d,p[x].z);
+   auto *q=&subpixel[y*W+i*tile];
+   if(second)for(int x=0;x<tile;x++)d=max(d,max(p[x].z,q[x].z));
+   else for(int x=0;x<tile;x++)d=max(d,p[x].z);
    if(d>=499)break;
   }
   depth[j][i]=d;
@@ -123,29 +128,41 @@ inline bool hidden(F x0,F x1,F y0,F y1,F z){
  }
  return true;
 }
-inline void triangle(Vertex a,Vertex b,Vertex c,int id){
- if(a.p.y>b.p.y)swap(a,b);if(b.p.y>c.p.y)swap(b,c);if(a.p.y>b.p.y)swap(a,b);
- int y0=max(0,int(ceilf(a.p.y))),y1=min(H,int(ceilf(c.p.y)));
- if(y0>=y1)return;
- F u=1/max(.00001f,c.p.y-a.p.y),v=1/max(.00001f,b.p.y-a.p.y),w=1/max(.00001f,c.p.y-b.p.y);
- for(int y=y0;y<y1;y++){
-  F t=(y-a.p.y)*u;V l=mix(a.p,c.p,t);
-  F x0=mix(a.u,c.u,t),r0=mix(a.v,c.v,t);
-  F k=y<b.p.y?(y-a.p.y)*v:(y-b.p.y)*w;
-  Vertex &q=y<b.p.y?a:b,&p=y<b.p.y?b:c;
-  V r=mix(q.p,p.p,k);
-  F x1=mix(q.u,p.u,k),r1=mix(q.v,p.v,k);
-  if(l.x>r.x){swap(l,r);swap(x0,x1);swap(r0,r1);}
-  int start=max(0,int(ceilf(l.x))),end=min(W,int(ceilf(r.x)));
-  if(end<=start)continue;
-  F inv=1/max(1e-6f,r.x-l.x);
-  for(int j=start;j<end;j++){
-   F f=(j-l.x)*inv,z=mix(l.z,r.z,f);
-   int idx=y*W+j;Pixel &s=field[idx];
-   if(z>=s.z)continue;
-   s.z=z;
-   uv[idx]={id,mix(x0,x1,f),mix(r0,r1,f)};
-  }
+// Project the two edges of a twisted strip directly into a pair of
+// interleaved subpixel scanlines. A twist naturally passes through zero
+// projected width, without the diagonal kink from splitting a quad.
+struct End{F x,z,u,v;};
+struct Edge{
+ End a,d;
+ F lo,hi;
+ void init(const Vertex &p,const Vertex &q){
+  lo=p.p.y;hi=q.p.y;
+  F inv=1/max(1.e-6f,hi-lo);
+  a={p.p.x,p.p.z,p.u,p.v};
+  d={(q.p.x-p.p.x)*inv,(q.p.z-p.p.z)*inv,(q.u-p.u)*inv,(q.v-p.v)*inv};
+ }
+ End at(F y)const{
+  F t=y-lo;
+  return {a.x+d.x*t,a.z+d.z*t,a.u+d.u*t,a.v+d.v*t};
+ }
+};
+template<bool second>
+inline void span(End l,End r,int j,int id){
+ if(l.x>r.x)swap(l,r);
+ constexpr F bias=second?.25f:-.25f;
+ int begin=max(0,int(ceilf(l.x+bias)));
+ int end=min(W,int(ceilf(r.x+bias)));
+ if(begin>=end)return;
+ F inv=1.f/max(1.e-6f,r.x-l.x);
+ for(int x=begin;x<end;x++){
+  int n=j*W+x;
+  F t=(x-bias-l.x)*inv;
+  F z=mix(l.z,r.z,t);
+  F &old=second?subpixel[n].z:field[n].z;
+  if(z>=old)continue;
+  old=z;
+  Surface &s=second?subpixel[n].uv:uv[n];
+  s={id,mix(l.u,r.u,t),mix(l.v,r.v,t)};
  }
 }
 inline void ribbon(Vertex l,Vertex r,Vertex a,Vertex b,int id){
@@ -155,9 +172,25 @@ inline void ribbon(Vertex l,Vertex r,Vertex a,Vertex b,int id){
  F v=max(max(l.p.x,r.p.x),max(a.p.x,b.p.x));
  F p=min(min(l.p.y,r.p.y),min(a.p.y,b.p.y));
  F q=max(max(l.p.y,r.p.y),max(a.p.y,b.p.y));
- if(hidden(u,v,p,q,minz))return;
- triangle(l,r,a,id);
- triangle(a,r,b,id);
+ if(hidden(u-.25f,v+.25f,p-.25f,q+.25f,minz))return;
+ const Vertex ring[]={l,r,b,a};
+ int top=p==l.p.y?0:(p==r.p.y?1:(p==b.p.y?2:3));
+ int i=top,k=top;
+ int low=max(0,int(ceilf(p*2-.5f))+1),high=min(2*H,int(ceilf(q*2-.5f))+1);
+ if(low>=high)return;
+ Edge left,right;
+ left.init(ring[top],ring[(top+1)&3]);
+ right.init(ring[top],ring[(top+3)&3]);
+ for(int j=low;j<high;j++){
+  F y=.5f*j-.25f;
+  if(y>=q)break;
+  if(y<p)continue;
+  while(y>=left.hi){i=(i+1)&3;left.init(ring[i],ring[(i+1)&3]);}
+  while(y>=right.hi){k=(k+3)&3;right.init(ring[k],ring[(k+3)&3]);}
+  End p0=left.at(y),p1=right.at(y);
+  if(j&1)span<false>(p0,p1,j>>1,id);
+  else span<true>(p0,p1,j>>1,id);
+ }
 }
 inline bool culled(V a,V b,F r){
  return hidden(min(a.x,b.x)-r,max(a.x,b.x)+r,min(a.y,b.y)-r,max(a.y,b.y)+r,min(a.z,b.z));
@@ -166,11 +199,11 @@ inline F power4(F x){return sq(sq(x));}
 inline F power8(F x){return power4(x*x);}
 inline F power16(F x){return power8(x*x);}
 inline F power32(F x){return power16(x*x);}
-inline C leafShade(int i,int j,int n,const Surface& tex){
+inline C leafShade(int i,int j,int n,const Surface& tex,F z){
  const Strip& b=strips[tex.id];
  F t=tex.u;int u=int(t);
  const Joint &a=joints[b.base+u],&c=joints[b.base+u+1];
- F v=tex.v,z=field[n].z;
+ F v=tex.v;
  F tt=t-u;
  V normal=mix(a.n,c.n,tt),span=mix(a.span,c.span,tt);
  motion[n]={mix(a.mx,c.mx,tt),mix(a.my,c.my,tt)};
@@ -216,9 +249,30 @@ inline C leafShade(int i,int j,int n,const Surface& tex){
 inline void develop(){
  for(int y=0;y<H;y++)for(int x=0;x<W;x++){
   int i=y*W+x;
-  const auto &s=uv[i];
-  if(s.id<0){motion[i]={};continue;}
-  field[i].col=leafShade(x,y,i,s);
+  const auto &a=uv[i],&b=subpixel[i].uv;
+  Pixel &pixel=field[i];
+  border[i].z=0;
+  if(a.id==b.id){
+   if(a.id<0){motion[i]={};continue;}
+   Surface m{a.id,(a.u+b.u)*.5f,(a.v+b.v)*.5f};
+   pixel.z=.5f*(pixel.z+subpixel[i].z);
+   pixel.col=leafShade(x,y,i,m,pixel.z);
+   continue;
+  }
+  // Keep both depths until the air has been integrated. Avoid a pale fringe
+  // where the silhouette of a moving blade crosses another blade or the sky.
+  motion[i]={};
+  Pixel first=pixel,second{pixel.col,subpixel[i].z};
+  if(a.id>=0)first.col=leafShade(x,y,i,a,first.z);
+  Motion va=motion[i];
+  if(b.id>=0)second.col=leafShade(x,y,i,b,second.z);
+  if(a.id>=0&&b.id>=0){
+   Motion vb=motion[i];
+   motion[i]={.5f*(va.dx+vb.dx),.5f*(va.dy+vb.dy)};
+  }
+  if(first.z>second.z)swap(first,second);
+  pixel=first;
+  border[i]=second;
  }
 }
 // Detached seed heads are never culled by the motion of the supporting stalk.
@@ -261,10 +315,11 @@ inline void bendReed(V root,Tilt f,F height,F shadow,U id,F groundDistance,int k
  F flutter=.112f*sinf(pitch)+.235f*spread;
  F waver=.098f*cosf(phase+T*4.26f);
  V p=root+V{.024f*spread,0,.042f*az};
- // Each source stem keeps its own geometry level as the viewer walks.
- int count=root.z<20.f?15:8;
- bool near=groundDistance<8.9f;
- if(!near)count=6;
+ // Stagger mesh refinement over whole clumps. Trapezoidal integration
+ // keeps endpoints aligned as the number of interior joints changes.
+ F band=unit(hash32(id+981));
+ bool near=groundDistance<7.67f+2.47f*band;
+ int count=near?(groundDistance<3.44f+1.61f*band?15:11):7;
  F step=1.f/count;
  int first=joints.size(),index=strips.size();
  if(near)strips.push_back({id,(F)count,lens,tint,tint*tint,frost,shadow*h,first});
@@ -272,7 +327,7 @@ inline void bendReed(V root,Tilt f,F height,F shadow,U id,F groundDistance,int k
  V prev;
  F w0=0;C lastc;
  V dp{};
- V topAxis{};
+ V topAxis{},lastDerivative{};
  Motion flow{};
  int hit=-1;
  F age=0;
@@ -290,7 +345,7 @@ inline void bendReed(V root,Tilt f,F height,F shadow,U id,F groundDistance,int k
   F side=.21f*az*(.51f+u)+f.side*(.87f+u)+.049f*sinf(phase+u*2+T*5.4f)*u;
   F sa=sinf(ang),ca=cosf(ang),sb=sinf(side),cb=cosf(side);
   V axis={sa*cb,ca*cb,sb};
-  if(a>0)p+=axis*(length*step);
+  if(a>0)p+=(topAxis+axis)*(.5f*length*step);
   V now=cam.screen(p);
   F taper=max(seedhead?.108f:.022f,1-u2*(.57f+.43f*u));
   F turn=roll+twist*u+waver*u2;
@@ -300,7 +355,9 @@ inline void bendReed(V root,Tilt f,F height,F shadow,U id,F groundDistance,int k
    V normal=b*cosf(turn)-e*sinf(turn);
    F da=(.418f+.925f*flexion)*f.vel*flex + u2*(.112f*cosf(pitch)*(5.46f+3.37f*tint+f.vel*5.26f)+.3146f*cosf(rt));
    F ds=f.torsion*(.87f+u)+.26f*cosf(phase+u*2+T*5.4f)*u;
-   if(a)dp+=(e*(da*cb)-b*ds)*(length*step/60.f);
+   V derivative=e*(da*cb)-b*ds;
+   if(a)dp+=(derivative+lastDerivative)*(.5f*length*step/60.f);
+   lastDerivative=derivative;
    if(a==hit&&inside(now,385.f))spray.push_back({p,dp*60,id,age});
    V vel=cam.screen(p+dp)-now;
    flow={clamp(vel.x,-184.f,184.f),clamp(vel.y,-184.f,184.f)};
@@ -330,15 +387,16 @@ inline void bendReed(V root,Tilt f,F height,F shadow,U id,F groundDistance,int k
 void blades(){
  solve();bed();
  fill_n(uv,N,Surface{});
+ for(int i=0;i<N;i++)subpixel[i]={field[i].z,Surface{}};
  strips.clear();joints.clear();ears.clear();spray.clear();
- strips.reserve(99328);joints.reserve(1380000);ears.reserve(652);spray.reserve(1460);
+ strips.reserve(128344);joints.reserve(1680000);ears.reserve(652);spray.reserve(1460);
  constexpr F spacing=.052f;
  int last=min(665,int((cam.pos.z+23.1f)/spacing));
  F s=sweep(T);
  for(int j=int((cam.pos.z-1.3f)/spacing);j<=last;j++){
   F d=j*spacing-cam.pos.z;
   F center=cam.pos.x+d*cam.fw.x;F span=2.6f+max(0.f,d)*1.2f;
-  if(j==int((cam.pos.z-1.3f)/spacing)||j%12==0)reduce();
+  if(j==int((cam.pos.z-1.3f)/spacing)||j%12==0)reduce(d<10.2f);
   for(int i=int((center-span)/spacing);i<=int((center+span)/spacing);i++){
    U id=key(i,j);
    F lod=unit(id);

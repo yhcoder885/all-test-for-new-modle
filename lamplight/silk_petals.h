@@ -1,5 +1,6 @@
 #pragma once
 #include "valley.h"
+#include "petal_raster.h"
 namespace fieldwork {
 struct Blossom{V p,n;F radius;U seed;C shade;int tier=2;F light=1;};
 inline V radial(V u,V v,F angle){return u*cosf(angle)+v*sinf(angle);}
@@ -154,6 +155,7 @@ void poppy(const Blossom &b,F phase,bool featured=false){
  F radius=cam.focal*b.radius/max(.06f,center.z);
  if(!inside(center,radius*1.64f+1))return;
  int tier=featured?0:b.tier;
+ petal_raster::bloom.begin(center,1.84f*radius+1);
  Rng r{b.seed};
  // Analytic basis parallel to the ground at the blossom. Its stem tilt
  // is constrained away from X so the wound petal identities stay continuous.
@@ -193,9 +195,10 @@ void poppy(const Blossom &b,F phase,bool featured=false){
    C col=color(a,normal,variant,vigor,b.light,layer,featured);
    Node *p=rows[j&1]+i,*q=rows[(j+1)&1]+i;
    *p=nd(b.p+a.p*b.radius,col);
-   if(i&&j)quad(p[-1],p[0],q[0],q[-1]);
+   if(i&&j)petal_raster::bloom.panel(p[-1],p[0],q[0],q[-1]);
   }
  }
+ petal_raster::bloom.resolve();
  anthers(b,e,v);
 }
 } // fieldwork

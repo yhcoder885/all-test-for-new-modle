@@ -112,8 +112,8 @@ void wetGlass(int frame){
    F age=t*(.69f+.41f*noise(path.y*.043f,path.angle+6));
    F dropoff=ss(2.31f,.0f,age)/(1+1.36f*age);
    F r=path.r*(.56f+.44f*dropoff);
-   F opacity=(.419f+.272f*path.drag)*dropoff;
-   F height=r*(.23f+.14f*path.drag)*sqrtf(dropoff);
+   F opacity=(.314f+.17f*path.drag)*dropoff;
+   F height=r*(.204f+.12f*path.drag)*sqrtf(dropoff);
    track(path.x,path.y,r,height,opacity);
   }
  }

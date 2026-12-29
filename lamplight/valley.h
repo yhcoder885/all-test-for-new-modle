@@ -137,6 +137,15 @@ void build(){
  alder(16.11f,47.69f,4.36f,3,88281);
  alder(18.04f,47.98f,3.21f,2,68888);
  alder(5.65f,61.93f,3.94f,2,20041);
+ for(int j=0;j<497;j++){
+  Rng r{key(833,j)};
+  F x=-110+220*r();
+  F z=(r()>.48f?88:117)+10.8f*sinf(.133f*x+1.16f)+3.18f*r.s();
+  F density=noise(.129f*x,.16f*z);
+  if(density<.43f||abs(x+.142f*z)<7.f)continue;
+  F height=.73f+2.19f*r();
+  hedge(x,z,height,r.seed);
+ }
  for(int i=0;i<4007;i++){
   Rng r{key(i,533)}; F z=45+r()*192,x=r.s()*(1.24f*z);
   F n=detail(.068f*x+6,.092f*z);
@@ -149,13 +158,52 @@ void build(){
   }
  }
 }
+// Open sprays at the crown's edge keep leaf shadow and the silhouette
+// from approximating a solid canopy. These branches yield in the gusts.
+inline void spray(const Tuft &a,F force){
+ Rng r{a.seed^454717};
+ V lean={r.s(),.31f+.55f*r.s(),r.s()*.59f};
+ V tip=a.p+lean*(.21f+.214f*r())+X*(.106f*force);
+ V q=cam.screen(tip);
+ if(!inside(q,26))return;
+ V elbow=mix(a.p,tip,.563f)+V{.037f*r.s(),.026f*r.s(),.04f*r.s()};
+ C shade=a.hue*.71f;
+ twig(a.p,elbow,.005f,.0031f,shade,shade*.66f);
+ twig(elbow,tip,.0031f,.0018f,shade*.66f,shade*.59f);
+ for(int j=0;j<14;j++){
+  F t=j/14.f;
+  V start=mix(elbow,tip,t);
+  F az=2.39996f*j+a.p.z;
+  V v=V{cosf(az),.22f+.73f*r.s(),sinf(az)}*.046f;
+  V end=start+v+V{.003f*sinf(T*5+t),.016f,.002f};
+  C color=shade*(.73f+.562f*r())+C(109,74,19)*sq(r())*ss(-.61f,.96f,v.z*18);
+  twig(start,end,.0077f,.0111f,shade,color,.872f);
+  twig(end,end+v*.53f,.0111f,.00079f,color,color*1.29f,.935f);
+ }
+}
 void draw(){
- for(auto &a:wood)twig(a.p,a.q,a.r,a.w,a.a,a.b);
+ for(auto &a:wood){
+  if(a.p.z>51.f||a.r<.008f){twig(a.p,a.q,a.r,a.w,a.a,a.b);continue;}
+  F seed=19.5f*a.p.z+8.1f*a.p.x;
+  V prev=a.p;
+  F w=a.r;
+  for(int i=1;i<=5;i++){
+   F t=i*.2f,curvature=.163f*sinf(t*pi);
+   V center=mix(a.p,a.q,t)+V{sinf(t*4.1f+seed),.3f*cosf(t*3+seed),cosf(t*2.3f+seed)}*(4.67f*a.r*curvature);
+   F r=mix(a.r,a.w,t);
+   C c=mix(a.a,a.b,t);
+   twig(prev,center,w,r,c*.87f,c);
+   twig(prev+X*(w*.81f),center+X*(r*.81f),w*.077f,r*.068f,c*1.33f,c*1.51f,.76f);
+   prev=center;w=r;
+  }
+ }
  for(auto &a:canopy){
   V p=cam.screen(a.p);F rad=cam.focal*a.r/p.z;
   if(!inside(p,1.8f*rad))continue;
   Rng r{a.seed};
-  F flutter=.014f*sinf(T*4.1f+.94f*a.p.x+.64f*a.p.y)+.026f*breeze(a.p.x,a.p.z,T);
+  F force=breeze(a.p.x,a.p.z,T);
+  F flutter=.009f*sinf(T*4.1f+.94f*a.p.x+.64f*a.p.y)+.043f*force;
+  if(a.p.z<49&&a.seed%11==0)spray(a,force);
   p.x+=flutter*cam.focal/p.z;
   F broad=min(.985f,ss(1.76f,9.56f,rad));
   dot(p,.732f*rad,a.hue*.74f,.95f-.21f*broad);
@@ -177,7 +225,19 @@ void draw(){
  }
 }
 }
-struct FarBloom{V p;C c;F w,phase;int species;};
+// Seed drifts settle in the lee of the ridge. Broad lanes and small
+// branching patches remain anchored when the walker turns towards them.
+inline F seeddrift(F x,F z){
+ F region=ss(-9,2,x)*ss(23,35,z)*ss(86,61,z);
+ if(region<=0)return 0;
+ F warp=4.25f*(detail(x*.236f,z*.187f)-.52f);
+ F t=z-.37f*x;
+ F lane=bell((t-36.77f-3.72f*sinf(x*.293f)+warp)*.316f);
+ F ridge=bell((z-55.8f-4.99f*sinf(x*.141f+.48f)+.21f*x+warp)*.18f);
+ F wild=ss(.37f,.76f,detail(.132f*x-.091f*z,.156f*z));
+ return region*sat(.891f*lane+.739f*ridge+.556f*wild);
+}
+struct FarBloom{V p;C c;F w,phase;int species;F lee,drift;};
 vector<FarBloom> blooms;
 struct Terrain{V p;C c;};
 constexpr int GX=929,GZ=481;
@@ -198,6 +258,9 @@ inline C carpet(F x,F z,F y,F illumination){
  patch=mix(patch,C(89,88,55),ss(52,109,z)*.81f);
  patch=patch*((.87f+.39f*n)*(.47f+.72f*illumination));
  C color=mix(deep,patch,.337f+.617f*illumination);
+ F lane=seeddrift(x,z)*(1-illumination);
+ C fall=mix(C(74,81,107),C(139,126,71),ss(.318f,.699f,a+.287f*(n-.47f)));
+ color=mix(color,fall,.658f*lane);
  return mix(C(27,33,23),color,ss(12,25,z));
 }
 void seed(){
@@ -228,14 +291,27 @@ void seed(){
    F lane=detail(.061f*x+.031f*d+2.11f,.111f*d);
    F y=floor+.747f+.28f*r()+.181f*dense;
    F g=.46f*r()+.54f*clump+.274f*(dense-.5f);
-   bool flower=r()<.274f+.662f*ss(.47f,.77f,lane+.31f*(dense-.46f));
+   F lee=ss(-10,2,x)*ss(21,32,d)*ss(91,73,d);
+   F seedbank=seeddrift(x,d);
+   bool flower=r()<.274f+.662f*ss(.47f,.77f,lane+.31f*(dense-.46f))+.325f*seedbank;
    int species=flower?(g>.708f?3:g>.548f?2:g>.32f?1:4):0;
+   if(flower&&seedbank>.094f){
+    if(r()<.487f+.359f*seedbank)species=clump+.216f*r.s()>.433f?2:4;
+    y+=.031f+.159f*seedbank;
+   }
    C stem=mix(C(72,87,38),C(195,153,73),ss(.314f,.748f,dense+.74f*(lane-.46f)));
    C pigment=species==3?C(221,61,23):species==2?C(256,218,132):
              species==1?C(198,142,51):species==4?C(134,98,159):stem;
    C distant=mix(pigment,stem,.18f+.57f*ss(30,99,d));
-   C c=distant*((.464f+.695f*lightwell({x,y,d}))*(.683f+.345f*r()));
-   blooms.push_back({{x,y,d},c,(.009f+.021f*r())*(1+.34f*ss(34,79,d)),tau*r(),species});
+   F direct=lightwell({x,y,d});
+   F low=lee*(1-direct);
+   F ambient=.464f+.695f*direct;
+   C c=distant*(ambient*(.683f+.345f*r()));
+   C cool=species==4?C(139,126,183):species==2?C(240,222,186):species==1?C(212,148,69):
+          species==3?C(192,64,40):C(83,91,61);
+   c=mix(c,cool*(.69f+.338f*r()),(.208f+.605f*seedbank)*low);
+   F span=(.009f+.021f*r())*(1+.34f*ss(34,79,d))*(1+.343f*seedbank);
+   blooms.push_back({{x,y,d},c,span,tau*r(),species,low,seedbank});
   }
  }
 }
@@ -259,6 +335,20 @@ void hillside(){
   V q=cam.project(p);
   F radius=min(4.15f,cam.focal*a.w/p.z);
   C c=a.c*(.84f+.88f*b+.081f*sinf(a.phase+T*3.4f));
+  if(a.lee>.01f){
+   F x=a.p.x,z=a.p.z;
+   F sunbreak=noise(.159f*x+.053f*z-.214f*T,.241f*z-.036f*x);
+   F shimmer=noise(.253f*x-.41f*T,.82f*z-.316f*x+.211f*T);
+   F crest=ss(.088f,.308f,b);
+   F dapple=a.lee*ss(.414f,.79f,.634f*sunbreak+.376f*shimmer);
+   F shine=dapple*(.459f+.71f*crest)*(.391f+.61f*a.drift);
+   c+=C(97,68,32)*shine;
+   if(a.drift>.27f&&a.species==2&&a.phase>2.64f){
+    V tip=q+V{radius*(1.09f+b),radius*(-1.231f+shimmer),-.018f};
+    stroke(q,tip,.526f*radius,.317f*radius,c*.739f,c*1.166f,alpha);
+    dot(tip,radius*.394f,c*1.17f,alpha*.84f);
+   }
+  }
   F s=sinf(a.phase);
   V d=q+V{radius*(-1.89f-b*5+1.32f*s),radius*(5.27f-2.8f*b),.026f};
   if(!a.species){

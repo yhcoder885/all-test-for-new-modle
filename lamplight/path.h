@@ -54,3 +54,10 @@ Camera climbCam(F t){
  V p=curve(t,path);p.y+=climb(p.z);
  return walk(t,p,curve(t,aim),iceSteps,1.32f,1.52f,1185);
 }
+Camera inRain(F t){
+ Camera c=rainy(t);
+ F aim=6.08f*rad*ss(2.76f,.06f,t)+.391f*rad*bell((t-11.92f)*1.61f);
+ V fw=c.fw*cosf(aim)+c.top*sinf(aim),top=c.top*cosf(aim)-c.fw*sinf(aim);
+ c.fw=fw;c.top=top;
+ return c;
+}

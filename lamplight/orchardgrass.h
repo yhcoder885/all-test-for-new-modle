@@ -93,6 +93,14 @@ inline void blade(const Blade &a){
  F bendAngle=bend.len()+.0001f;
  V horizontal=bend/bendAngle;
  F radius=a.length/bendAngle;
+ // A circular arc lies within its chord plus the sagitta. Cull only if
+ // this entire envelope, including every projecting awn, misses the lens.
+ V tip=p+(horizontal*(1-cosf(bendAngle))+up*sinf(bendAngle))*radius;
+ V lo=cam.local(p),hi=cam.local(tip);
+ F margin=1.33f*(radius*(1-cosf(.5f*bendAngle))+(a.head?.388f:.017f));
+ auto outside=[&](F x,F y,F u,F v){return min(x-u,y-v)>margin||max(x+u,y+v)<-margin;};
+ if(max(lo.z,hi.z)<-margin||outside(lo.x,hi.x,.775f*lo.z,.775f*hi.z)||
+    outside(lo.y,hi.y,.326f*lo.z,.326f*hi.z))return;
  F crest=ss(.092f,.368f,force+.092f*a.dry);
  F sun=a.direct*(.592f+.561f*crest+.093f*flutter);
  C pigment=a.pigment*(.39f+.617f*sun);
