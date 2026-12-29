@@ -1,0 +1,43 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")"
+mkdir -p out
+export OPENBLAS_NUM_THREADS=1
+audio(){
+ ./build events
+ out/events > out/events.csv
+ python3 mix.py --stems
+ ./master audio
+}
+rain(){
+ ./build rain
+ ./take rain 0 990
+}
+snow(){
+ ./build snow
+ ./take snow 0 708
+}
+garden(){
+ ./build garden
+ ./take garden 0 420 gardenA &
+ local pid=$!
+ ./take garden 420 840 gardenB
+ wait "$pid"
+ printf "file 'gardenA.mp4'\nfile 'gardenB.mp4'\n" > out/join
+ ffmpeg -nostdin -v error -y -f concat -safe 0 -i out/join -c copy out/garden.mp4
+}
+tables(){
+ ./build motion
+ out/motion > out/Motion.csv
+ python3 timeline.py > out/timeline.csv
+}
+verify(){
+ python3 verify.py out/Lamplight-V5.mp4
+ python3 verify.py out/Lamplight-V5-Web.mp4
+}
+case "${1:-all}" in
+ all) tables; audio; rain; snow; garden; ./master; verify ;;
+ audio|rain|snow|garden|verify|tables) "$1" ;;
+ edit) ./master ;;
+ *) echo 'Usage: ./make-film [all|tables|audio|rain|garden|snow|edit|verify]'; exit 1 ;;
+esac

@@ -1,0 +1,15 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")"
+title="风过无垠 · 灯还亮着 | 重建版"
+credit='Strong Wind Blowing by Flixberry Entertainment (CC BY 4.0), edited, filtered and mixed. https://opengameart.org/content/strong-wind-blowing https://creativecommons.org/licenses/by/4.0/'
+metadata=(-metadata title="$title" -metadata comment="$credit")
+ffmpeg -nostdin -v error -y -i out/mix.wav -af volume=1.4dB -ar 48000 -sample_fmt s32 -c:a flac "${metadata[@]}" out/Air.flac
+if [[ "${1:-}" = audio ]]; then exit; fi
+./build edit
+mux=(-map 0:v:0 -map 1:a:0 -c:v libx264 -preset veryfast -threads:v 2 -g 120 -pix_fmt yuv420p
+ -color_primaries bt709 -color_trc bt709 -colorspace bt709 -c:a aac -b:a 320k -ar 48000
+ -movflags +faststart "${metadata[@]}")
+out/edit | ffmpeg -nostdin -v error -y -f rawvideo -pix_fmt yuv420p -s 1920x804 -framerate 60 -i - -i out/Air.flac \
+ "${mux[@]}" -crf 14.5 out/Lamplight-V5.mp4 \
+ "${mux[@]}" -crf 15 -maxrate 18400k -bufsize 21000k out/Lamplight-V5-Web.mp4

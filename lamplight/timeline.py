@@ -2,7 +2,7 @@
 import csv
 import sys
 
-SHOTS = (("rain", 0, 990), ("meadow", 942, 840), ("snow", 1734, 708))
+SHOTS = (("rain", 0, 990), ("garden", 942, 840), ("snow", 1734, 708))
 LENGTH = max(start + count for _, start, count in SHOTS)
 
 
