@@ -2,6 +2,7 @@
 The web file is a second encode only if required by its transfer budget.
 """
 import argparse
+import json
 from pathlib import Path
 import subprocess as sp
 import os
@@ -20,6 +21,28 @@ track = OUT / (BASE + '.flac')
 
 def ff(*args):
     sp.run(['ffmpeg','-nostdin','-v','error','-xerror','-y',*args],check=True,cwd=ROOT)
+
+
+def finish(tmp, target):
+    """Write both AVC VUI and MP4 nclx before publishing. No pixel or AAC encode."""
+    # FFmpeg 7 may carry only the matrix from the RGB scale filter, even when
+    # all three output options were supplied. Fix every in-band SPS as well.
+    tagged = target.with_suffix('.colour.mp4')
+    ff('-threads','1','-i',tmp, '-map','0','-c','copy',
+       '-bsf:v','h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1:video_full_range_flag=0',
+       '-color_primaries','1','-color_trc','1','-colorspace','1',
+       '-movflags','+faststart+write_colr','-video_track_timescale','30000',tagged)
+    fields = ('color_primaries', 'color_transfer', 'color_space', 'color_range')
+    data = json.loads(sp.check_output([
+        'ffprobe', '-v', 'error', '-select_streams', 'v:0',
+        '-show_entries', 'stream='+','.join(fields), '-of', 'json', tagged]))
+    stream = data['streams'][0]
+    if tuple(stream.get(k) for k in fields) != ('bt709','bt709','bt709','tv'):
+        raise RuntimeError(f'Incorrect display signalling in {tagged}: {stream}')
+    if target == web and tagged.stat().st_size > CAP:
+        raise RuntimeError('Tagged screening copy exceeds the transfer budget')
+    os.replace(tagged,target)
+    tmp.unlink()
 
 
 def audio():
@@ -43,7 +66,7 @@ def conform():
     ff('-f','concat','-safe','0','-i',group, '-i',track,
        '-map','0:v:0','-map','1:a:0','-c:v','copy','-video_track_timescale','30000',
        '-c:a','aac','-b:a','320k','-ar','48000','-movflags','+faststart',*tags,tmp)
-    os.replace(tmp,video)
+    finish(tmp,video)
     notice(f'{video.name} ready ({video.stat().st_size} bytes)')
 
 
@@ -68,12 +91,12 @@ def web_copy(two_pass=True):
         ff(*base,*rate,'-pass','1','-an','-f','null','-')
         notice('Encoding the screening copy')
         ff(*base,*rate,'-pass','2',*sound)
-    if not two_pass or tmp.stat().st_size > CAP:
+    if not two_pass or tmp.stat().st_size + 4096 > CAP:
         notice('Encoding a bitrate-limited screening copy')
         ff(*base,'-crf','14.4','-maxrate','12680k','-bufsize','18500k',*sound)
-    if tmp.stat().st_size > CAP:
+    if tmp.stat().st_size + 4096 > CAP:
         raise RuntimeError('Web file exceeds the target size')
-    os.replace(tmp,web)
+    finish(tmp,web)
     notice(f'{web.name} ready ({web.stat().st_size} bytes)')
 
 
