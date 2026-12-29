@@ -48,6 +48,7 @@ void blades(){
  constexpr F spacing=.052f;
  int last=min(662,int((cam.pos.z+23.1f)/spacing));
  F s=sweep(T);
+ F brush=ss(3.06f,3.88f,T)*ss(5.76f,5.1f,T);
  for(int j=int((cam.pos.z-1.3f)/spacing);j<=last;j++){
  F d=j*spacing-cam.pos.z;
  F center=cam.pos.x+d*cam.fw.x;F span=2.6f+max(0.f,d)*1.2f;
@@ -61,6 +62,10 @@ void blades(){
  V pos=cam.local({x,g+1.1f,z});
  if(pos.z<-.64f||abs(pos.x)>.76f*pos.z+1.49f||pos.y<-.37f*pos.z-.81f||pos.y>.4f*pos.z+.85f)continue;
  Tilt f=tap(x,z);
+ // The shoulder folds the reeds ahead of the body. Preserve blade length.
+ F contact=brush*ss(1.31f,.085f,sq(x+.32f-cam.pos.x)+sq(z-cam.pos.z-.14f));
+ f.bend+=.385f*contact;
+ f.side+=.12f*contact;
  F h=(1.219f+.186f*noise(.91f*x,.705f*z)+.061f*noise(x*5,z*4))*(.83f+.196f*r());
  F shadow=.53f+.43f*noise(x*.67f,z*.88f)+.27f*noise(.46f*(x-s),z*.68f+T);
  F e=r()*tau;
