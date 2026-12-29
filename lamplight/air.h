@@ -7,13 +7,13 @@ F grid[L+1][B][A];
 template<bool ice> void fog(F t,F shift,F gust,F close,F opening=0){
  F far=ice?14.f:47.f;
  F step=far/L;
- F trans=ice?.32f+gust*.16f:.146f+gust*.049f-.109f*opening;
+ F trans=ice?.354f+gust*.19f:.146f+gust*.049f-.109f*opening;
  F wx=ice?shift*.092f:shift;
  for(int y=0;y<B;y++)for(int x=0;x<A;x++){
  V v=cam.ray(x*S,y*S);F depth=0;F ds=step*v.len();
  for(int m=1;m<=L;m++){
  V p=cam.pos+v*((m-.5f)*step);
- F h=ice?p.y-clamp(p.z,-3.f,26.f)*.312f:p.y-1.12f;
+ F h=ice?p.y-clamp(p.z,-3.f,26.f)*.188f:p.y-1.12f;
  V q=ice?V{(p.x+wx)*.78f,h*.87f,(p.z+shift)*.44f}:V{(p.x-wx)*.22f,h*.71f,(p.z+shift*.22f)*.29f};
  F a=plume(q+V{.53f,-t*.27f,0}),b=plume(q*2.6f+V{t*.55f,a,0}),c=plume(q*.37f);
  F patch=sq(1.04f*a+.67f*b+.44f*c-.44f);
