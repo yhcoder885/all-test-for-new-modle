@@ -1,0 +1,84 @@
+varying vec3 WS,N;
+varying vec2 bed;
+uniform sampler2D aspectMap,cliff,grain,snow,wind;
+uniform float stage;
+const vec3 moon=vec3(-.28114,.38658,-.87859);
+void main(){
+ vec3 normal=normalize(N);
+ vec3 eye=normalize(cameraPosition-WS);
+ vec4 a=texture2D(aspectMap,bed);
+ // 以脊线走向和标高作独立投影。近乎直立的岩墙上也有分辨率。
+ // 褶皱处用世界空间的层面变形，绝不让高频地形法线变动贴图坐标。
+ vec2 sweep=normalize(WS.xz);
+ float vertical=WS.y+.18*WS.x-.112*WS.z;
+ float arc=bed.x;
+ vec2 east=vec2(arc*13.,WS.y*.0265+WS.x*.015);
+ vec3 broken=texture2D(cliff,east+WS.xz*.021).rgb;
+ float inherited=(broken.r-.371)*2.552;
+ float largeFold=sin(WS.x*.74+WS.z*.18+WS.y*.31)+.571*cos(WS.y*.37-WS.z*.754);
+ float secondary=sin(WS.y*1.26+largeFold+WS.z*1.13-WS.x*.893);
+ float foliation=largeFold*.346+secondary*.145;
+ vertical+=foliation;
+ arc+=.00068*largeFold-.00119*sin(.917*WS.z+.329*WS.x+.265*WS.y);
+ 
+ vec2 beds=vec2(arc*47.-WS.y*.076-dot(WS.xz,vec2(.028,.084)),vertical*.198+.435*bed.y);
+ vec2 outcrop=vec2(arc*19.+.022*WS.y+.17*bed.y,vertical*.048+.41*bed.y+WS.z*.052);
+ vec2 faults=texture2D(grain,outcrop,-.33).rg-.5;
+ vec3 g=texture2D(grain,beds,-.34).rgb;
+ vec3 slate=texture2D(cliff,beds,-.34).rgb;
+ vec2 micrograin=vec2(arc*144.+.059*vertical,WS.y*.478-.082*WS.x-.046*WS.z+3.71*bed.y);
+ vec3 grit=texture2D(grain,micrograin,-.41).rgb;
+ vec3 slope=texture2D(cliff,vec2(arc*17.+.0126*WS.y+WS.z*.133,vertical*.029+.031*WS.x+WS.z*.041),-.22).rgb;
+ vec2 surfaceUV=WS.xz*vec2(.386,.431)+WS.y*vec2(.241,.271);
+ vec2 tWind=texture2D(wind,surfaceUV).rg-.5;
+ float powder=texture2D(snow,surfaceUV*2.31).r;
+ float strata=vertical*3.47+3.531*inherited+(broken.b-.24)*5.781+7.74*(slate.x-.372)+largeFold*1.53+1.487*secondary;
+ float layer=1.-smoothstep(1.43,3.8,fwidth(strata));
+ float seam=layer*smoothstep(.284,.893,sin(strata)*smoothstep(.212,.391,slope.g));
+ vec2 relief=faults*1.357+(g.rg-.5)*1.411+(grit.rg-.5)*.911;
+ float upslope=clamp(-.04+normal.y+.97*relief.y,.0,1.);
+ float erosion=clamp((slate.r-.374)*4.71+(slope.g-.268)*9.84+inherited,-1.,1.);
+ float cliffed=1.-smoothstep(.22,.97,normal.y);
+ float base=clamp((a.g-.08)*1.21,.0,1.);
+ float basin=(1.-cliffed)*(.14+.617*base)+.36*base;
+ float increase=.023+.206*smoothstep(2.,13.,WS.y);
+ float deposition=basin+increase+.264*upslope+.617*relief.y+.373*erosion-.084*seam+.543*tWind.x;
+ float aa=clamp(fwidth(deposition)*.271,.062,.237);
+ float mantle=smoothstep(.381-aa,.642+aa,deposition);
+ mantle=mix(mantle,1.,.67*smoothstep(.768,.987,normal.y));
+ float toe=1.-smoothstep(.077,.917,WS.y);
+ mantle=max(mantle,.996*toe);
+ // 积雪柔化原岩表面，但雪檐下保留一条很窄的冷影。
+ vec3 tangent=vec3(sweep.y,0.,-sweep.x);
+ vec3 axis=normalize(tangent-normal*dot(tangent,normal));
+ vec3 side=cross(axis,normal);
+ side*=side.y<.0?-1.:1.;
+ vec2 drift=mix(relief,tWind,.764*mantle);
+ vec3 n=normalize(normal+axis*drift.x+side*drift.y);
+ float direct=max(.0,dot(n,moon));
+ float sky=max(.13,a.b);
+ float shape=clamp(.812+erosion*.413-seam*.231+1.086*relief.y,.13,1.62);
+ float open=clamp(.949+drift.y*.48+.173*erosion-.103*seam,.447,1.372);
+ float d=1.-smoothstep(.024,.18,abs(.371-deposition));
+ float steepness=smoothstep(.1,.9,n.y);
+ float frost=.202+.491*steepness+.194*base+.111*inherited;
+ vec3 shale=vec3(.022,.028,.048)*shape;
+ vec3 ice=mix(vec3(.092,.146,.236),vec3(.312,.386,.541),frost);
+ ice*=.823+.253*powder+.171*tWind.y;
+ vec3 skylight=mix(shale,ice,mantle);
+ float subsurface=.127+.314*steepness+.182*base;
+ vec3 col=skylight*(.376+.323*steepness+.108*direct+subsurface*.277);
+ float shadow=clamp(a.r*1.723,.0,1.);
+ float sunlit=shadow*(.196+.886*direct);
+ col+=mix(vec3(.082,.116,.162)*shape,vec3(.386,.509,.651),mantle)*sunlit;
+ col*=mix(.417,1.,sky)*open*(1.-.274*d*(1.-mantle));
+ col+=mantle*vec3(.014,.038,.067)*(.41+.59*a.b)*(.317+.683*shadow);
+ // 空气透视和高度分开。较远的山脚散射更强，靠近时厚度按眼点距离减小。
+ float recess=smoothstep(.249,.929,bed.y);
+ float distanceMist=smoothstep(3.,48.,distance(WS,cameraPosition));
+ float top=smoothstep(2.8,15.,WS.y);
+ float humidity=(.067+.287*recess+.046*a.a)*(1.-.65*top)*distanceMist;
+ vec3 air=mix(vec3(.142,.205,.318),vec3(.079,.126,.216),top);
+ col=mix(col,air,humidity)+vec3(.006,.013,.029)*(.236+.764*a.a)*distanceMist;
+ gl_FragColor=vec4(col,1.);
+}

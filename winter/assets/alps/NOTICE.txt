@@ -1,0 +1,21 @@
+关于山体地形、岩壁纹理和月面数据
+
+本作包含经选择、重采样、变形、缩放、合并和再着色的地形数据。Copernicus DEM GLO-30 Public 的下载来源为 Registry of Open Data on AWS。
+https://registry.opendata.aws/copernicus-dem/
+https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf
+https://dataspace.copernicus.eu/sites/default/files/media/files/2025-06/copernicus_contributing_mission_data_access_v2_cop_dem_licenses.pdf
+
+produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+
+The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.
+
+许可方及负责 Copernicus 项目的机构对高程数据的任何使用不承担责任。它们没有认可或推荐本作品。本许可不转移数据的知识产权。接收者如再分发、展示或进一步修改这些数据，须履行上述许可第 6 条全部义务，保留适用的出处、免责声明和禁止暗示背书的要求，且向后续用户传递并要求遵守相同义务。若单独分发未经修改的原始地形数据须按第 6(a) 条注明以下来源。
+© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+
+Rock Face, Greg Zaal (photography), Dario Barresi (processing), via Poly Haven. CC0.
+https://polyhaven.com/a/rock_face
+https://polyhaven.com/license
+
+Lunar color map from NASA’s Scientific Visualization Studio, CGI Moon Kit, Ernie Wright (USRA), Noah Petro (NASA/GSFC). LROC WAC imagery by NASA/GSFC/Arizona State University. Used as a data layer in a graphical simulation. No NASA endorsement is implied.
+https://science.nasa.gov/svs/cgi-moon-kit/
+https://www.nasa.gov/nasa-brand-center/images-and-media/

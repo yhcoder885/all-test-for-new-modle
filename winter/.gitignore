@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.work/
+/game.in.html
+/*.html
+/review/
+/*.mp4
+/*.m4a

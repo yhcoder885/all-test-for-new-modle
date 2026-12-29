@@ -1,0 +1,20 @@
+   // 同向的开裂与积雪都按实际的枕木坐标附着。道钉和肋板下方保留深色压痕。
+   float r=length(P.xz);
+   float z=abs(r-33.);
+   float distPlate=abs(z-.751);
+   float grainW=axis.z>.52?localP.y:localP.z;
+   float split=texture2D(tNormal,vec2(localP.x*.41+cut.y,.5+grainW*2.3)).g;
+   float knots=texture2D(tColor,vec2(localP.x*.71,grainW*3.21)+cut).r;
+   float longSplit=abs(grainW+.076*cut.x-.027+.006*split+.038*cos(localP.x*2.655+cut.y*6.28));
+   base*=.646+knots*.91+.094*fine.x;
+   base*=.38+.62*smoothstep(.0001,.0019+.23*fwidth(grainW),longSplit+.003*(knots-.164));
+   base*=.36+.64*smoothstep(.127,.18,P.y);
+   float dent=max(distPlate-.169,abs(localP.z)-.082);
+   base*=.272+.728*smoothstep(-.009,.037,dent);
+   vec2 pocket=vec2(abs(localP.z)-.066,distPlate-.172);
+   float cold=1.-smoothstep(.008,.058,length(pocket+fine*.026));
+   float frost=smoothstep(1.063,1.333,z+knots*.279+split*.093+.092*sin(P.x*13.+P.z*.73)+.042*grain.y);
+   frost=max(frost,cold*smoothstep(.06,.535,knots+fine.x*1.9));
+   frost*=smoothstep(.69,.972,N.y)*smoothstep(.147,.196,abs(atan(P.x,P.z)+1.185));
+   float crumble=.641+split*.53+grain.x*.236+.344*fine.x;
+   base=mix(base,vec3(.381,.486,.678)*crumble,frost);

@@ -1,0 +1,7 @@
+* -text
+*.png binary
+*.jpg binary
+*.bin binary
+*.dat binary
+*.ktx2 binary
+*.wasm binary
