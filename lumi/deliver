@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -eu
+# Recreate local viewers and the two H.264 inspection films from a saved project.
+mkdir -p cache qa output
+if [ ! -e cache/render.so ] || [ src/render.cpp -nt cache/render.so ]; then
+ g++ -O3 -ffast-math -march=native -std=c++17 -shared -fPIC src/render.cpp -o cache/render.so
+fi
+export BLEND=${BLEND:-output/Pearl.blend}
+bash exportmesh
+SIZE=960 SS=3 bash film motion
+SIZE=864 SS=3 bash film orbit
+SIZE=742 SS=3 bash film light
+python3 src/pack.py player light zip
+cp cache/Pearl-360.zip output/Pearl-360.zip

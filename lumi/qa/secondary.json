@@ -4,22 +4,22 @@
  "links": 193,
  "colliders": 23,
  "contacts": {
-  "hair": 615
+  "hair": 894
  },
  "maximum_response_mm": {
   "cloth": 4.4871,
-  "hair": 7.2559,
+  "hair": 7.0815,
   "tendril": 2.7991,
   "wrist": 9.5385,
-  "jewel": 0.7602,
+  "jewel": 0.7596,
   "crest": 4.834
  },
  "angular_correction_degrees": {
   "cloth": 1.5446,
-  "hair": 3.0775,
+  "hair": 3.1189,
   "tendril": 0.8337,
   "wrist": 6.4008,
-  "jewel": 1.034,
+  "jewel": 1.0423,
   "crest": 3.0998
  },
  "max_link_fractional_strain": 0.003845

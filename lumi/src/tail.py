@@ -3,8 +3,9 @@ arc-length parametrisation. Even the tiny scales at the tip are skinned."""
 group('11   Dragon  /  imbricated tail')
 tail_sections=[
 (0,53,221,20,19),(0,67,218,24,21),(2,84,211,29,28),(12,109,192,39,44),
-(27,134,169,50,56),(52,157,141,62,65),(84,181,113,69,69),(127,215,91,69,65),
-(176,244,77,60,53),(218,277,75,47,40),(253,300,85,32,28),(278,317,99,15,13),(298,330,119,.46,.45)]
+(27,134,169,50,56),(52,157,141,62,65),(84,181,113,69,69),(127,215,91,70,66),
+(175,244,82,68,61),(220,270,85,63,57),(255,292,98,58,51),
+(281,310,122,47,41),(294,327,151,31,28),(294,343,180,15,13),(281,359,205,.46,.45)]
 class SectionCurve:
  # C2 cubic interpolation using distances between spine stations.
  def __init__(self,Q):
@@ -58,12 +59,18 @@ def tailfield():
    edge=np.exp(-(f/.061)**2)
    cell=(1-crest)**7.3
    feather=2.1*np.cos(3*angles+i*.81)+2.8*np.cos(5*angles+.5*i)
-   shading.append(3.6+feather+7.2*(1.-f)**2+edge*(17+62*cell)+12*cell*sm((.37-f)/.31)+5.6*(1.-crest)-5.4*sm((f-.48)/.41))
+   shading.append(3.6+feather+7.2*(1.-f)**2+edge*(23+79*cell)+18*cell*sm((.37-f)/.31)+8.2*(1.-crest)-5.4*sm((f-.48)/.41))
  metrics.append(np.ones_like(phi));radiance.append(np.zeros_like(phi));shading.append(4+np.sin(phi))
  dist=np.array(metrics)*tail_length
  assert np.all(np.diff(dist,axis=0)>0)
  base,T=tail_curve(dist)
- U=unit(np.stack([T[...,1],-T[...,0],np.zeros_like(dist)],axis=-1))
+ # Parallel frame through the upward curl, with the roll prevented
+ # from flipping at the near-vertical portion of the centreline.
+ guide=np.array([.516,-.857,0.])
+ start=unit(np.stack([T[...,1],-T[...,0],np.zeros_like(dist)],axis=-1))
+ m=sm((dist-151)/145)[...,None]
+ a=start*(1.-m)+m*guide
+ U=unit(a-T*np.sum(a*T,axis=-1,keepdims=True))
  B=np.cross(U,T)
  Q=np.cos(angles);H=np.sin(angles)
  # Q=1 points towards the outer, right silhouette. H=1 points dorsally.
@@ -77,6 +84,7 @@ def tailfield():
  pigment+=4.8*np.sin(4*angles+dist*.013)
  pigment+=8*sm((.14-N[...,2])/.28)*sm(N[...,0]+.6)
  pigment-=3.7*sm((N[...,1]+.36)/1.3)
+ pigment+=8*sm((.04-N[...,2])/.09)+6*sm((-.46-N[...,2])/.15)
  pigment*=.87+.13*sm((base[...,3]-8.)/16)
  col=silk(pigment,(.80,1.,.275))
  # Reuse a millimetre palette of weight sets along the spine.

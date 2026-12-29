@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f7f7fc">
+<title>白龙 · A 版 | 288 视角</title>
+<style>
+:root{font-family:system-ui,"PingFang SC","Microsoft Yahei",sans-serif;color:#282443;background:#f8f8fc;--plum:#594984;--dim:#76718d;--line:#e8e5f1}
+*{box-sizing:border-box}body{margin:0;overscroll-behavior:none}
+main{height:100vh;height:100dvh;min-height:465px;max-width:1130px;margin:auto;background:white;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}
+header,nav,.row,.pills,.sights,footer{display:flex;align-items:center;gap:8px}
+header{border-bottom:1px solid var(--line);height:62px;padding-inline:22px}
+h1{font-size:18px;letter-spacing:.13em;margin:0}h1 span{color:#7867a5}
+small{font-size:12px;color:var(--dim)}
+a,button{color:var(--plum);font:inherit;font-size:13px;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent;white-space:nowrap}
+button{padding:0 15px;border:0;height:39px;border-radius:12px;background:#f4f2f9;touch-action:manipulation}
+button[aria-pressed=true],#play{color:#fff;background:var(--plum)}
+button:active{transform:translateY(1px)}:focus-visible{outline:2px solid #8c71c4}
+header a{margin-left:auto}header button{color:#fff;background:#4a3e70}
+#viewport{position:relative;overflow:hidden;min-height:0;display:grid;place-items:center;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+#viewport:active{cursor:grabbing}
+#picture{display:block;position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;object-fit:contain}
+#angle,#counter{position:absolute;top:18px;padding:5px 7px;border-radius:7px;color:#564a75;background:#ffffffd9;font:13px ui-monospace,monospace;font-variant-numeric:tabular-nums}
+#angle{left:15px}#counter{right:15px}
+#tips{position:absolute;bottom:11px;left:50%;transform:translateX(-50%);padding:4px 10px;background:#fff9;white-space:nowrap;pointer-events:none}
+#controls{border-top:1px solid var(--line);background:white;padding:15px 20px 11px;display:grid;gap:10px}
+.panel{max-width:875px;width:100%;margin:auto}
+.row{margin-bottom:11px}
+#play{min-width:83px}#prev,#next{width:41px;padding:0;font-size:20px}input{accent-color:var(--plum);min-width:55px;flex:1;margin:0 5px;height:30px}
+nav{justify-content:space-between;gap:15px}
+.pills,.sights{flex:1;gap:5px}.pills button,.sights button{flex:1;padding:0 11px;height:36px;border:1px solid transparent}
+.sights button{color:#665583;border:1px solid #e4deef;background:white;font-size:12px}
+.sights button[aria-pressed=true]{color:var(--plum);background:#efe9fc;border-color:#d5ccea}
+footer{justify-content:center;gap:15px;min-height:45px;padding:4px 12px 10px;flex-wrap:wrap}
+footer,footer a{font-size:12px;color:var(--dim)}footer a{text-decoration:underline;text-underline-offset:3px}
+#zooms{position:absolute;display:grid;gap:6px;right:16px;bottom:14px}
+#zooms button{padding:0;width:36px;height:36px;font-size:18px;border:1px solid var(--line);background:#ffffffed}
+@media(max-width:820px){nav{display:grid;gap:8px;grid-template-columns:1fr}.sights button{height:32px}.pills button{height:35px}#controls{padding:13px 14px 8px}#tips{bottom:3px}footer{gap:10px;min-height:36px}#picture{transform-origin:50% 50%}}
+@media(max-width:550px){header{height:53px;padding-inline:13px}header button{height:33px;padding:0 10px}
+h1{font-size:17px}header small{font-size:11px}button,a{font-size:12px}#controls{padding:11px 11px 7px}.row{gap:6px;margin-bottom:9px}.row button{height:35px}.pills button,.sights button{padding-inline:4px}
+#prev,#next{width:33px;font-size:16px}#play{min-width:63px;padding:0 10px}#angle,#counter{font-size:11px;top:11px}#counter{right:8px}#angle{left:8px}#zooms{right:8px;bottom:12px}
+#zooms button{width:30px;height:30px;font-size:16px}#tips{font-size:10px}
+footer,footer a{font-size:10px}footer{min-height:36px;gap:8px;padding-bottom:6px}}
+@media(max-height:550px) and (orientation:landscape){main{min-height:300px}header{height:40px}#controls{padding-block:5px}#tips,footer{display:none}nav{display:flex;gap:10px}button,.sights button,.pills button{height:30px;font-size:11px;padding-inline:5px}.row{margin-bottom:4px}}
+</style>
+</head>
+<body>
+<main>
+<header><h1><span>✧</span> 白龙</h1><small>A 版　/　288 视角</small><a href="./index.html">实时 3D</a><button id="save">离线保存</button></header>
+<section id="viewport" aria-label="左右拖动环视，垂直滑动切换俯仰角，双指缩放和平移">
+ <img id="picture" alt="白龙 A 版环绕图" draggable="false">
+ <span id="angle"></span><span id="counter"></span>
+ <small id="tips">横向环视　·　上下切换机位　·　双击复位</small>
+</section>
+<section id="controls"><div class="panel">
+ <div class="row"><button id="play">旋转</button><button id="prev" aria-label="上一角度">←</button><input id="slider" type="range" min="0" max="143" step="1" value="0" aria-label="相机角度"><button id="next" aria-label="下一角度">→</button><button id="reset">复位</button></div>
+ <nav>
+ <div class="pills" aria-label="相机俯仰">
+  <button data-ring="0">平视</button><button data-ring="1">俯视</button><button data-ring="2">仰视</button><button data-ring="3">顶视</button><button data-ring="4">低机位</button>
+ </div>
+ <div class="sights" aria-label="录屏指定角度">
+  <button data-match="277.5,2">右侧</button><button data-match="275,-20">侧仰</button>
+  <button data-match="285,-53">低角度</button><button data-match="187.5,2">后发</button>
+ </div>
+ </nav>
+</div></section>
+<footer><a href="./motion.mp4">动作视频</a><a href="./orbit.mp4">环绕视频</a><a href="__ZIP__" download="Pearl-360.zip">离线包</a><a href="__DRIVE__">工程</a><span>原稿 ZipZipPipe · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">BY-NC-SA 4.0</a></span></footer>
+</main>
+<script>
+const angles=__ANGLES__;
+const frames=__STILLS__;
+</script>
+<script>
+'use strict';
+const html='<!doctype html>\n'+document.documentElement.outerHTML;
+const $=id=>document.getElementById(id),image=$('picture'),vp=$('viewport'),s=$('slider');
+const keys=[2,26,-20,55,-53],order=[4,2,0,1,3];
+const circles=keys.map(key=>angles.map((a,i)=>[...a,i]).filter(a=>a[1]===key).sort((a,b)=>a[0]-b[0]));
+let ring=0,k=0,run=0,zoom=1,x=0,y=0,computed=-1;
+function clamp(x,a,b){return Math.max(a,Math.min(b,x))}
+function frame(){return circles[ring][k]}
+function redraw(){
+ const [yaw,pitch,id]=frame();
+ if(id!==computed){image.src='data:image/webp;base64,'+frames[id];computed=id}
+ image.style.transform='translate('+x+'px,'+y+'px) scale('+zoom+')';
+ $('angle').textContent=yaw.toFixed(1)+'° / '+(pitch>0?'+':'')+pitch+'°';
+ $('counter').textContent=(k+1)+' / '+circles[ring].length;
+ s.max=circles[ring].length-1;s.value=k;
+ document.querySelectorAll('[data-ring]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.ring)===ring));
+ document.querySelectorAll('[data-match]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.match===yaw+','+pitch));
+}
+function off(){if(run)clearInterval(run);run=0;$('play').textContent='旋转'}
+function toggle(){
+ if(run){off();return}
+ $('play').textContent='暂停';
+ run=setInterval(()=>advance(1),Math.round(15000/circles[ring].length));
+}
+function advance(d){let n=circles[ring].length;k=((k+d)%n+n)%n;redraw()}
+function view(r,a=frame()[0]){
+ off();ring=r;let best=361;
+ circles[ring].forEach(([yaw],i)=>{let d=Math.abs((((yaw-a)%360)+540)%360-180);if(d<best){best=d;k=i}});
+ redraw();
+}
+function pitch(d){view(order[clamp(order.indexOf(ring)+d,0,4)])}
+function home(){x=y=0;zoom=1;view(0,0)}
+$('reset').onclick=home;$('play').onclick=toggle;
+$('prev').onclick=()=>{off();advance(-1)};$('next').onclick=()=>{off();advance(1)};
+s.oninput=()=>{off();k=Number(s.value);redraw()};
+document.querySelectorAll('[data-ring]').forEach(b=>b.onclick=()=>view(Number(b.dataset.ring)));
+document.querySelectorAll('[data-match]').forEach(b=>b.onclick=()=>{
+ let [a,p]=b.dataset.match.split(',').map(Number);
+ x=y=0;zoom=1;view(keys.indexOf(p),a);
+});
+document.addEventListener('keydown',e=>{
+ if(e.target===s||e.altKey||e.ctrlKey||e.metaKey)return;
+ let key=e.key;
+ if(key===' '&&e.target.tagName!=='BUTTON'){e.preventDefault();toggle();return}
+ if(key==='Home'){home();return}
+ if(!key.startsWith('Arrow'))return;
+ e.preventDefault();off();
+ if(key==='ArrowUp'||key==='ArrowDown')pitch(key==='ArrowUp'?1:-1);
+ else advance(key==='ArrowRight'?1:-1);
+});
+function magnify(f,X,Y){
+ let next=clamp(zoom*f,1,4);x=X+(x-X)*next/zoom;y=Y+(y-Y)*next/zoom;zoom=next;
+ if(zoom===1)x=y=0;
+ redraw();
+}
+const pointers=new Map();let u=0,v=0,last=0,moved=0,right=false;
+function pair(){
+ const [a,b]=[...pointers.values()];return b?[Math.hypot(a[0]-b[0],a[1]-b[1]),.5*(a[0]+b[0]),.5*(a[1]+b[1])]:null;
+}
+vp.onpointerdown=e=>{
+ off();vp.setPointerCapture(e.pointerId);
+ pointers.set(e.pointerId,[e.clientX,e.clientY]);u=v=0;right=e.button!==0||e.shiftKey;moved=pointers.size>1?12:0;
+};
+vp.onpointermove=e=>{
+ let p=pointers.get(e.pointerId);if(!p)return;
+ let a=pair(),dx=e.clientX-p[0],dy=e.clientY-p[1];
+ p[0]=e.clientX;p[1]=e.clientY;moved+=Math.abs(dx)+Math.abs(dy);
+ if(a){
+  let [d,X,Y]=pair(),b=vp.getBoundingClientRect();
+  magnify(d/Math.max(a[0],1),a[1]-b.left-b.width/2,a[2]-b.top-b.height/2);
+  x+=X-a[1];y+=Y-a[2];redraw();return;
+ }
+ if(right||e.shiftKey){x+=dx;y+=dy;redraw();return}
+ u-=dx;v+=dy;
+ let sx=Math.max(3,vp.clientWidth*1.54/circles[ring].length),jump=Math.trunc(u/sx);
+ if(jump){u-=jump*sx;advance(jump)}
+ if(Math.abs(v)>70){pitch(Math.sign(v));v=0}
+};
+vp.onpointerup=e=>{
+ pointers.delete(e.pointerId);
+ if(!pointers.size&&moved<5){
+  let now=performance.now();if(now-last<370){home();last=0}else last=now;
+ }
+};
+vp.onpointercancel=vp.onlostpointercapture=e=>pointers.delete(e.pointerId);
+vp.oncontextmenu=e=>e.preventDefault();
+vp.addEventListener('wheel',e=>{
+ e.preventDefault();const b=vp.getBoundingClientRect();
+ magnify(Math.exp(-e.deltaY*.0015),e.clientX-b.left-.5*b.width,e.clientY-b.top-.5*b.height);
+},{passive:false});
+$('save').onclick=()=>{
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([html],{type:'text/html;charset=utf-8'}));
+ a.download='light.html';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000);
+};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)off()});
+redraw();
+</script></body></html>

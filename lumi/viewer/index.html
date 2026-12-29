@@ -36,7 +36,11 @@ h1,h2,h3,p{margin:0}
 #surface{position:absolute;inset:0;touch-action:none;cursor:grab;user-select:none;outline-offset:-2px}
 #surface:active{cursor:grabbing}
 #surface>canvas,#compare{position:absolute;display:block;width:100%;height:100%;left:0;top:0;pointer-events:none}
+#ground{position:absolute;left:0;top:0;width:0;height:0;transform-origin:0 0;pointer-events:none}
+#ground:before{content:"";position:absolute;width:462px;height:27px;border-radius:60%;background:radial-gradient(ellipse closest-side,#8a6dae4d,transparent);left:-231px;top:-13.5px}
 #overlay{z-index:2}
+.audit{display:flex;gap:5px;flex-wrap:wrap;margin-top:7px}
+.audit .btn{font-size:12px;padding:0 11px;height:34px}
 #compare{overflow:hidden;z-index:3;background:white}
 #reference{display:block;position:absolute;max-width:none}
 #split{position:absolute;top:0;bottom:0;width:28px;transform:translateX(-14px);z-index:6;display:flex;justify-content:center;align-items:center;cursor:ew-resize;touch-action:none}
@@ -160,7 +164,7 @@ dialog .btn{font-size:13px}
 </header>
 <main id="stage">
  <div id="surface" tabindex="0" aria-label="三维白龙。拖动旋转，双指缩放平移，双击复位。">
-  <canvas id="gl"></canvas><canvas id="overlay"></canvas>
+  <div id="ground" aria-hidden="true"></div><canvas id="gl"></canvas><canvas id="overlay"></canvas>
   <div id="compare" hidden><img alt="白龙 A 版三视图原稿" id="reference"></div>
   <div id="split" hidden><span>↔</span></div>
  </div>
@@ -182,7 +186,7 @@ dialog .btn{font-size:13px}
   <button class="btn" data-y="285" data-p="-53">仰视</button>
   <button class="btn" data-y="0" data-p="0" id="portrait">脸部</button>
  </nav>
- <div id="stats" class="tip"><span>蒙皮顶点　<b class="mono" id="nv">—</b></span><span>骨骼　<b class="mono" id="nb">—</b></span></div>
+ <div id="stats" class="tip"><span>顶点　<b class="mono" id="nv">—</b></span><span>骨骼　<b class="mono" id="nb">—</b></span></div>
  <p class="tip" id="note">拖动环视　·　滚轮缩放　·　右键平移　·　双击复位</p>
  <div id="msg" role="status" hidden></div>
  <div id="boot">
@@ -190,7 +194,7 @@ dialog .btn{font-size:13px}
    <div class="orb" id="orb"></div>
    <img alt="正面预览" id="poster" hidden>
    <h2 id="bootTitle">正在装配模型</h2><p class="tip" id="bootText">读取网格和动作</p>
-   <div id="fallback" hidden><a href="./light.html">轻量版</a><a href="./motion.mp4">动作视频</a><a href="__DRIVE__">云盘文件夹</a></div>
+   <div id="fallback" hidden><a href="./light.html">轻量版</a><a href="./motion.mp4">动作视频</a><a href="__DRIVE__">工程文件</a></div>
   </div>
  </div>
 </main>
@@ -211,6 +215,13 @@ dialog .btn{font-size:13px}
  <p>拖动环视，双指缩放和平移，双击复位。电脑上也可以滚轮缩放，按住右键或 Shift 拖动平移。方向键微调角度，空格播放或暂停。</p>
  <h3>逐帧检查</h3>
  <p>拖动视角时会暂停动作。单独按「旋转」只移动相机，保持当前帧。按「侧面」可在左右两侧切换。选择「脸部」后仍可环视。拖进度条或用逗号和句号键逐帧看动作。</p>
+ <h3>复查录屏中的角度</h3>
+ <div class="audit mono">
+  <button class="btn" data-audit="277.5,2">277.5° / +2°</button>
+  <button class="btn" data-audit="275,-20">275° / −20°</button>
+  <button class="btn" data-audit="285,-53">285° / −53°</button>
+  <button class="btn" data-audit="187.5,2">187.5° / +2°</button>
+ </div>
  <h3>原稿与几何</h3>
  <p>「对照」可拖动分界线比较三视图。正、侧、背分别读取原稿的三个区域。原稿各视图的尾巴方向相互矛盾，模型采用正面方向。布线来自细分后的真实网格边。骨架显示变形骨，不含辅助控制器。</p>
  <h3>保存到手机</h3>
@@ -218,6 +229,7 @@ dialog .btn{font-size:13px}
  <div class="downloads">
   <button id="saveHTML" class="btn em">保存单页 HTML</button>
   <a class="btn" href="__ZIP__" download="Pearl-360.zip">离线 ZIP</a>
+  <a class="btn" href="./light.html">288 视角轻量版</a>
   <a class="btn" href="__DRIVE__" target="_blank" rel="noreferrer">工程文件</a>
  </div>
  <div id="backMessage">GPT 白龙娘 A 版 · 非官方同人研究<br>原图 <a href="https://github.com/SylviaBio/AI-character-library/tree/c5a71bab1ba1176882819de2af2db72d4eb81c3b/characters/gpt/base/chibi">ZipZipPipe</a>　·　改编遵循 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></div>

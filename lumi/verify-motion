@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -eu
+export BLEND=${BLEND:-output/Pearl.blend} REPORT=${REPORT:-all-frames}
+export SELF='Foundation|Sleeve • open bell|Sleeve • falling silk|Sleeve • gathers|Eye window|Lash|Mouth|Brow|Tail • carved|Wing • embossed web|Skirt • tulip|Skirt • tail opening|Train • long|Sash • ribbon'
+bash screen
+python3 - <<'PY'
+import json,os
+r=json.load(open('qa/'+os.environ['REPORT']+'.json'))
+print('Inspected pairs:',r['tested'], 'Frames:',len(r['frames']))
+assert not r['contacts'], list(r['contacts'])
+PY

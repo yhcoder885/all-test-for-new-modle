@@ -10,7 +10,7 @@ lib2=c.CDLL(str(root/'cache/bounds.so'))
 lib2.make.argtypes=[P,I,P];lib2.make.restype=I;lib2.refit.restype=None
 lib2.overlaps.argtypes=[I,P,P];lib2.overlaps.restype=None
 def match(x,expr):return any(x.obj.name.startswith(q) or x.obj.users_collection[0].name.startswith(q) for q in expr.split('|'))
-rules='Wing:03|05|06|07|08|11;Tail:03|05|06|07|08|09;03:05|06|07|08;Face:06|08;Foundation:06|07|08|09;Skirt • tulip:Train • long|08|09;Skirt • tail:Train • long|Skirt • tulip;07:08;07:09;Lining:07|08;06:Sleeve;Eye window|Lash arch|Mouth:Face|Fringe|Temple;Sixfold • hairpin • fold:02|03;08:09;06:09'
+rules='Wing:03|05|06|07|08|11;Tail:03|05|06|07|08|09;03:05|06|07|08;Face:06|08;Foundation:06|07|08|09;Skirt • tulip:Train • long|08|09;Skirt • tail:Train • long|Skirt • tulip;07:08;07:09;Lining:07|08;06:Sleeve;Eye window|Lash arch|Mouth:Face|Fringe|Temple;Sixfold • hairpin • fold:02|03;08:09;06:09;Knot • hem • fold|Knot • hem • seed:Skirt|Train|Appliqué;Sash • ribbon|Sash • tassel|Sash • short|Sash • chain|Sash • long|Sash • link|Sash • pendant|Sash • stud|Sash • hanging|Sash • pearl|Sash • small stone:Skirt|Train|Bodice;Knot • waist.L • fold|Knot • waist.R • fold:Skirt|Train|Sash • pleated|Sash • ribbon;Sash • ribbon:Sash • tassel|Sash • chain|Sash • link|Sash • pendant|Sash • long;Sash • pendant:Sash • tassel;Lining:09'
 pairs=set()
 def channel(o):return o.obj.name
 def name(i):return model[i].obj.name

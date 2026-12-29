@@ -92,6 +92,7 @@ def outer_skirt():
  shadow+=9*np.exp(-((z-236+17*np.sin(3*th))*.16)**2)*sm(np.cos(A))
  shadow+=6*np.cos(A*14+2*t)*sm(t*4)
  # Lilac edge facing, neat scallops and a double row of soft jacquard.
+ shadow+=9*sm((.48-np.abs(1.45*np.sin(3.3*A+1.46*t)+.88-1.61*t))/.27)*sm((.35-.89*A)/.52)*sm((.92-t)/.28)
  shadow+=7*np.cos(th*49)*sm((t-.907)/.07)
  shadow+=20*sm((t-.967)*43)+23*np.exp(-((t-.912-.008*np.sin(th*36))/.008)**2)
  col=silk(shadow)
@@ -149,6 +150,11 @@ def train(s,a):
  P[:,:,0]=s*rad*np.sin(th);P[:,:,1]=-7.-rad*np.cos(th)
  shadow=8+8*sm(th-1.43)+10*sm(.42-w)+6*np.cos(t*10+2*u)
  shadow+=36*sm((.085-wave)/1)*sm((t-.14)/.61)+7.25*sm((.26+np.sin(u*58+4*t))/.81)*sm(t*2.)
+ # Petite lozenges carried across the lower tiers of the train.
+ carrier=(u*7+.16*np.sin(7*t)+.06)%1
+ petal=np.abs(carrier-.5)*3.47+np.abs(t-.798-.028*np.cos(7*u)) * 20
+ shadow+=17*sm((1.18-petal)/.3)*sm((petal-.37)/.29)+11*sm((.30-petal)/.17)
+ shadow+=7.8*sm((wave-.2)/.32)*sm((-w+.32)/.7)*sm((t-.38)/.35)
  shadow+=9*sm((t-.936)/.054)+16*sm((.043-u)*45)-7*sm((wave-.43)/.64)
  rev=silk(45.+19*sm(-wave+.52)+13*np.sin(u*15))
  ob=weave('Train • long cascade'+a,P,radial(P,shrink=1.24),silk(shadow),skirt_weight,rev,w=1.96,ink=0,closed=False)
@@ -176,7 +182,7 @@ def underskirt():
  # beneath the opening falls in narrow gathered folds, well clear of heels.
  u,v=swatch(125,35,us=np.linspace(-1,1,125))
  A=pi+.680*u
- z0=157+119*sm((np.abs(u)-.62)/.332)
+ z0=177+99*sm((np.abs(u)-.62)/.332)
  z1=47+7.1*np.cos(u*17)+6*np.sin(25*u)+2.8*np.sin(41*u)+12*(u*u)
  z=(1-v)*z0+v*z1
  drop=287-z
@@ -199,7 +205,7 @@ group('07   Dress  /  sash and châtelaine')
 # Seats for the porcelain waist knots. The chain sits in front of the
 # embroidered wrap and all four fobs can be animated independently.
 for s,a in pair():
- C=V((54*s,-47,284.6))
+ C=V((54*s,-52.45,284.6))
  f=V((.39*s,-.92,.03)).normalized()
  braid('Knot • waist'+a,C,21.13,'Pelvis',f,.48*s,fine=True)
  # embroidered tabs directly under each buckle
@@ -208,36 +214,40 @@ for s,a in pair():
   row=[]
   for q in np.linspace(-1,1,9):
    z=279.-t*(65+10*(1-abs(q)))
-   x=56+19*t+(9.+7*t)*q
-   y=-43.3-11.5*t+(.8*q+.24*q*q)*10+1.6*cos(8*t+3*q)
+   x=54+11.5*t+(7.+3.8*t)*q
+   y=-45.6-16.3*t+(.36*q+.061*q*q)*10+1.4*cos(8*t+3*q)-14.9*S((t-.24)/.82)
    row.append((s*x,y,z))
   pl.append(row)
  pl=np.array(pl)
  weave('Sash • ribbon'+a,pl,pl+[0,1.23,0],ivory,skirt_weight,lilac,w=1.28,ink=2,closed=False)
  if s<0:
-  b=bone('Watch'+a,(-61,-57,271),(-76,-64,236),'Pelvis',(0,-1,0))
-  chainlinks('Sash • side',(-61,-56,271),(-68,-59,254),3,b,2.6)
-  jewel('Sash • small stone',(-68,-59,254),3.79,b)
-  tassel('Sash • short',(-69,-59,252),24.9,5.75,b,drift=(-9,-2,0))
+  b=bone('Watch'+a,(-61,-59,271),(-76,-64,236),'Pelvis',(0,-1,0))
+  chainlinks('Sash • side',(-61,-59,271),(-68,-67,254),3,b,2.6)
+  jewel('Sash • small stone',(-68,-67,254),3.79,b)
+  tassel('Sash • short',(-69,-67,252),24.9,5.75,b,drift=(-9,-11,0))
  else:
-  b=bone('Watch'+a,(57,-59,270),(73,-73,168),'Pelvis',(0,-1,0))
-  chainlinks('Sash • long',(57,-59,270),(61,-65,245),4,b,2.45)
-  irisgem('Sash • hanging',(64,-67,232),8.1,b,stretch=1.28)
-  chainlinks('Sash • long',(66,-68,222),(68,-72,211),2,b,2.27)
-  jewel('Sash • pearl',(68,-73,208),4.5,b)
-  tassel('Sash • tassel',(68,-73,204.6),43,9.64,b,drift=(3,-6,0))
+  b=bone('Watch'+a,(57,-62,270),(73,-73,168),'Pelvis',(0,-1,0))
+  chainlinks('Sash • long',(57,-62,270),(61,-70,245),4,b,2.45)
+  irisgem('Sash • hanging',(64,-77,232),8.1,b,stretch=1.28)
+  chainlinks('Sash • long',(66,-81,222),(68,-85,211),2,b,2.27)
+  jewel('Sash • pearl',(68,-87,208),4.5,b)
+  tassel('Sash • tassel',(68,-87,204.6),43,9.64,b,drift=(4,-12,0))
 # The chain follows the hip, catching light at alternating flat links.
-curvebelt=[(-53,-54,274),(-46,-58,268),(-37,-62,261),(-19,-67,253),(1,-69,247),(20,-70.5,242),(32,-70,239),(45,-67,238),(60,-59,239),(74,-43,246),(76,-33,251)]
+curvebelt=[(-53,-57,274),(-46,-61,268),(-37,-64,261),(-19,-67,253),(1,-69,247),(20,-70.5,242),(32,-70,239),(45,-71,238),(60,-69,239),(74,-65,246),(78,-52.1,251)]
 stitch('Sash • chain',curvebelt,1.42,silver,skirt_weight,step=4,w=.66,ink=0,n=8)
+jewel('Sash • loop pin',curvebelt[-1],3.89,skirt_weight,(.50,-.865,0))
+cord('Sash • post',[curvebelt[-1],(72.6,-45.7,251),(66.6,-37.1,251)],1.9,silver,skirt_weight,n=10)
 for i,p in enumerate(spline(curvebelt,2)):
  if i%3==1:stone('Sash • link',V(p)+V((0,-1,0)),(1,0,0),(0,0,1),(0,-1,0),2.34,skirt_weight,2)
-for i,(x,y,z) in enumerate([(20,-70.5,242),(45,-67,238)]):
+for i,(x,y,z) in enumerate([(20,-70.5,242),(45,-71,238)]):
  b=bone('Chatelaine %d'%i,(x,y,z),(x+3,y-12,z-42),'Pelvis',(0,-1,0))
  irisgem('Sash • stud %d'%i,(x,y-1,z),4.97,b,stretch=1.13)
  chainlinks('Sash • link %d'%i,(x,y-1,z-7),(x+1,y-5,z-17),2,b,2.1)
  tassel('Sash • pendant %d'%i,(x+1,y-5,z-14),30,6.28,b,drift=(1,-9,0))
 # Dimensional spiral on the right hem. The brooch follows the gown bones.
 u0=.624
-center=oncloth(mainpanel,u0,.877,4.8)
-f=V((.41,-.85,-.34)).normalized()
+center=sample_grid(mainpanel,u0,.866)
+f=V((.277,-.89,.324)).normalized()
+center+=f*10.3
+oval('Knot • base pin',center-f*8.75,(3.8,4.9,6.6),silver,skirt_weight(center),n=16,res=8,axes=axes(f))
 braid('Knot • hem',center,17.7,skirt_weight(center),f,.12,fine=True)

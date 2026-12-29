@@ -1,0 +1,25 @@
+{
+ "tested": 146641,
+ "frames": [
+  1,
+  29,
+  53,
+  75,
+  88,
+  118,
+  203,
+  214,
+  224,
+  239,
+  247,
+  259,
+  271,
+  286,
+  295,
+  311
+ ],
+ "rules": "Wing:03|05|06|07|08|11;Tail:03|05|06|07|08|09;03:05|06|07|08;Face:06|08;Foundation:06|07|08|09;Skirt • tulip:Train • long|08|09;Skirt • tail:Train • long|Skirt • tulip;07:08;07:09;Lining:07|08;06:Sleeve;Eye window|Lash arch|Mouth:Face|Fringe|Temple;Sixfold • hairpin • fold:02|03;08:09;06:09;Knot • hem • fold|Knot • hem • seed:Skirt|Train|Appliqué;Sash • ribbon|Sash • tassel|Sash • short|Sash • chain|Sash • long|Sash • link|Sash • pendant|Sash • stud|Sash • hanging|Sash • pearl|Sash • small stone:Skirt|Train|Bodice;Knot • waist.L • fold|Knot • waist.R • fold:Skirt|Train|Sash • pleated|Sash • ribbon;Sash • ribbon:Sash • tassel|Sash • chain|Sash • link|Sash • pendant|Sash • long;Sash • pendant:Sash • tassel;Lining:09",
+ "self": "Foundation|Sleeve • open bell|Sleeve • falling silk|Sleeve • gathers|Eye window|Lash|Mouth|Brow|Tail • carved|Wing • embossed web|Skirt • tulip|Skirt • tail opening|Train • long|Sash • ribbon",
+ "contacts": {},
+ "example": {}
+}

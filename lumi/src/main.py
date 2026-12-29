@@ -32,7 +32,7 @@ imgfile=base/'refs'/'A.png'
 assert hashlib.sha256(imgfile.read_bytes()).hexdigest()=='6d9b9d8bb8d85dc2ba35838694bed8e5ae57664637822b136301bed3091d7d7e'
 art=D.images.load(str(imgfile));art.name='A • ZipZipPipe • CC BY-NC-SA 4.0';art.pack()
 load('common')
-stages=os.getenv('LAYERS','skull eyes locks ornament fall body dress cloak sleeves shoes wings tail rig motion finish').split()
+stages=os.getenv('LAYERS','skull eyes locks ornament fall body dress cloak sleeves shoes wings tail tonepass rig motion finish').split()
 for block in stages:
  if (base/'src'/(block+'.py')).is_file():load(block)
 for ob in parts:

@@ -20,6 +20,25 @@ def sheetlock(name,guide,side,depth=0,phase=0,w=1.05,tilt=0,ink=2,reverse=False,
   Y=y-sin(k)*a+cos(k)*h-arc*(X**2-x**2)*S((z-421)/113)
   rows.append(np.stack((X*f,Y,np.full(n,z)),axis=1))
   colors.extend(pearl(u,d,z,phase,depth,1.8*np.sin(14*angle+phase+t*3),t))
+ # A line follows the convex side of each sheet, not its projection. Two
+ # fine ridges taper in opposite directions to describe the strand flow.
+ if name.startswith(('Silk • long curl','Silk • wind','Silk • turn','Falls • whorl','Falls • cheek panel','Falls • central drape','Crown • outer panel','Silk • inner waterfall','Silk • cheek fall','Silk • tips')):
+  profile=np.asarray(rows);count=len(profile)
+  for k in [0,1,2]:
+   start=round((.21+.076*sin(phase+k*1.52))*count)
+   end=round((.84+.099*cos(phase+k*2.41))*count)
+   if k==1:start+=2
+   if k==2 and not name.startswith(('Falls','Silk • long','Crown')):continue
+   ii=np.arange(start,end+1)
+   t=(ii-start)/(end-start)
+   a=phase+1.17*reverse
+   loc=(.55 if k==0 else -.71 if k==1 else .018)+.18*np.sin(3.70*t+a+2.33*k)+.075*np.cos(7.2*t-4.5*a)
+   ang=np.arccos(np.clip(loc,-.97,.97))*n/(2*pi)
+   ix=ang.astype('i');f=(ang-ix)[:,None]
+   xyz=profile[ii,ix]*(1.-f)+profile[ii,ix+1]*f
+   radius=(.62 if k==0 else .53 if k==1 else 1.09)*(.024+.976*(np.sin(pi*t)**.77))
+   dye='d1bfe8' if k==0 else 'd8c7eb' if k==1 else 'ffffff'
+   stitch('Comb • '+str(k)+' '+name,xyz,radius,dye,hairbind(side),n=6)
  return grid(name,rows,np.array(colors),hairbind(side),w=w,ink=ink)
 # Underlayers start at the occiput and leave space for the shoulder and tail.
 for s,a in pair():

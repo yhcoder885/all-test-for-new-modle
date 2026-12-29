@@ -12,6 +12,16 @@ def pearl(q,h,z,phase=0,depth=0,shade=0,t=0):
  lit-=13*np.exp(-((z-578-8*np.cos(phase+4*q)+np.sin(13*q)*3)/10.)**4)*sm((np.cos(q*15+phase)*.5+.6)*1.2)
  lit+=5*np.cos((z-370)*.032+phase)*sm((470-z)/116)
  lit-=6.6*np.exp(-((z-277-16*np.sin(phase+q*4))/7.)**2)
+ # Ribbon shadow and a narrow secondary edge following the flow.
+ a=phase+t*4+q*1.9
+ inner=sm((abs(q+.12*np.sin(a))-.65)/.16)
+ light=sm((h-.18)/.69)
+ lit+=4.3*inner+3.3*sm((q+.11*np.cos(a*1.3)-.38)/.16)
+ lit+=sm((541-z)/121)*(9.7*sm((np.sin(q*3.4+.76*np.sin(t*7+phase))-.42)/.23)+5*sm((.41-h)/.42))
+ lit+=3*np.cos(q*17+t*7+phase)*inner
+ lit-=5.5*sm((h-.55)/.38)
+ lit-=6.9*sm((q+.04-.22*np.sin(phase+t*5))/.087)*sm((.17+.22*np.sin(phase+t*5)-q)/.05)*light
+ lit-=9*sm((.21-np.abs(np.sin((z-278.)*.029+q*.61+phase*.42)))/.16)*sm((393-z)/66)*light
  return np.array([255.,253.,255.])-np.asarray(lit)[...,None]*np.array([.82,1.,.27])
 crown=[]
 n=144
@@ -49,9 +59,9 @@ def bang(name,guide,r=17,ink=2,width=1.06,pressure=.0034,artwork=False,phase=0.,
   pigment.extend(c)
   if artwork:
    front=sm((d+.07)/.47)*sm(t/.05)
-   if artwork=='core':front*=sm((337-yp)/20)*sm((d-.19)/.58)
+   if artwork=='core':front*=sm((323-yp)/23)*sm((d-.27)/.58)
    elif artwork=='side':
-    front*=sm((310-yp)/27)*sm((abs(x)-42)/14)*sm((96-abs(x))/13)*sm((d-.38)/.48)
+    front*=sm((297-yp)/24)*sm((abs(x)-42)/14)*sm((96-abs(x))/13)*sm((d-.38)/.48)
    elif artwork=='temple':
     front*=sm((yp-166)/47)*sm((118-abs(x))/10)*sm((326-yp)/27)
    mix.extend(front)
