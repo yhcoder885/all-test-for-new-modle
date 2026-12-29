@@ -1,0 +1,36 @@
+{
+ "type": "study",
+ "stream": {
+  "codec_name": "h264",
+  "width": 960,
+  "height": 960,
+  "pix_fmt": "yuv420p",
+  "avg_frame_rate": "24/1",
+  "duration": "14.000000",
+  "nb_frames": "336"
+ },
+ "sha256": "64a368b567d8b550b1c90d5466fbe7b3856db9df0814735d0f542ca3f1e0699a",
+ "measured_frames": 336,
+ "edge_luma_threshold": 207,
+ "nearest_ink_to_border_px": 0,
+ "nearest_frames_1_based": [
+  190,
+  191,
+  192,
+  193,
+  194,
+  195,
+  196,
+  197,
+  198,
+  199,
+  200,
+  201,
+  202,
+  203,
+  204,
+  205,
+  206,
+  207
+ ]
+}

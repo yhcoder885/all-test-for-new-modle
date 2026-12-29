@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+set -eu
+# Read-only recovery validation. No network, rebuild or Blender required.
+python3 - <<'PY'
+from pathlib import Path
+from hashlib import sha256
+from zipfile import ZipFile
+import json
+out=Path('output')
+for row in (out/'SHA256SUMS.txt').read_text().splitlines():
+    expected,name=row.split('  ',1)
+    target=out/name
+    if not target.is_file():raise SystemExit(f'请将单独保存的 {name} 放进 output 目录。')
+    actual=sha256(target.read_bytes()).hexdigest()
+    if actual!=expected:raise SystemExit(f'{name} SHA-256 不匹配')
+    print('OK',name)
+with ZipFile(out/'Pearl-360.zip') as z:
+    if z.testzip():raise SystemExit('离线包解压验证失败')
+    verified=json.loads(Path('qa/bundle.json').read_text())['members']
+    if set(verified)|{'SHA256SUMS.txt'} != set(z.namelist()):raise SystemExit('离线包清单不匹配')
+    for f,h in verified.items():
+        if sha256(z.read(f)).hexdigest()!=h:raise SystemExit(f'{f} SHA-256 不匹配')
+        print('OK ZIP /',f)
+if sha256(Path('refs/A.png').read_bytes()).hexdigest()!='6d9b9d8bb8d85dc2ba35838694bed8e5ae57664637822b136301bed3091d7d7e':raise SystemExit('原稿不匹配')
+print('OK refs/A.png')
+PY

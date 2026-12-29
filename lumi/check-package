@@ -1,4 +1,4 @@
 #!/usr/bin/env bash
 set -eu
 python3 src/verify_bundle.py
-(cd output;sha256sum Pearl*.blend Pearl*.html Pearl*.zip > SHA256SUMS.txt; if [ -s study.mp4 ];then sha256sum study.mp4 >> SHA256SUMS.txt;fi;sha256sum -c SHA256SUMS.txt)
+(cd output;sha256sum Pearl*.blend Pearl*.html Pearl*.zip > SHA256SUMS.txt; if [ -s study.mp4 ];then sha256sum study.mp4 >> SHA256SUMS.txt;fi;if [ -s Pearl.pdf ];then sha256sum Pearl.pdf >> SHA256SUMS.txt;fi;sha256sum -c SHA256SUMS.txt)

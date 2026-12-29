@@ -2,6 +2,8 @@
 
 **[直接下载 360° 离线包（48.8 MiB）](https://raw.githubusercontent.com/yhcoder885/all-test-for-new-modle/refs/heads/feat/lumi-dragon-atelier/lumi/output/Pearl-360.zip)**　·　[同尺度原稿对照](qa/compare.jpg)　·　[288 个视角和连续环视抽帧](qa/all-angles/)
 
+[八页中文检查图册](https://raw.githubusercontent.com/yhcoder885/all-test-for-new-modle/refs/heads/feat/lumi-dragon-atelier/lumi/output/Pearl.pdf)　·　[14 秒环绕与表情近景](https://raw.githubusercontent.com/yhcoder885/all-test-for-new-modle/refs/heads/feat/lumi-dragon-atelier/lumi/output/study.mp4)　·　[镜头抽帧](qa/study-review.jpg)
+
 解压后用浏览器打开 `index.html`。手机上若启动较慢或不支持 WebGL，可用 `light.html` 在五种高度逐格检查，或直接播放 `motion.mp4` 和 `orbit.mp4`。两个网页各自包含数据，断网也能打开。保留解压后的目录结构，即可在网页内切换版本和视频。
 
 [下载动画工程](https://raw.githubusercontent.com/yhcoder885/all-test-for-new-modle/refs/heads/feat/lumi-dragon-atelier/lumi/output/Pearl.blend)　·　[查看原图](refs/A.png)　·　[四机位复查](qa/review.jpg)　·　[表情](qa/moods.png)　·　[制作记录](PROGRESS.md)
@@ -62,6 +64,8 @@
 
 ## 从源码恢复
 
+完整分支中的成品在 `lumi/output/`。从云盘第 11 份存档恢复时，先解压源码包，再将同目录单列的 `Pearl-360.zip`、`study.mp4` 与检查图册放进 `output/`，图册命名为 `Pearl.pdf`。进入含 README.md 的项目目录，运行 `bash verify-delivery`，只读取并比对所有成品、离线包内容和原稿的 SHA-256。这个检查仅使用 Bash 和 Python 3 标准库，无需渲染或联网。
+
 直接打开随附的 .blend 即可编辑。以下命令仅供重建和回归测试，在本目录运行。测试环境为 Linux、Bash、Blender 4.3.2、G++（支持 C++17）、Python 3、NumPy、Pillow、SciPy、ImageMagick 及 FFmpeg。视频检查需 DejaVu 字体或 Pillow 默认字体。建议在新目录还原，避免覆盖自行修改的材料和检验记录。
 
 ```bash
@@ -86,6 +90,12 @@ bash check-package
 # 可选的运镜与表情近景
 SIZE=960 SS=3 bash film study
 python3 src/inspect_media.py study
+cp cache/study.mp4 output/study.mp4
+# 重新生成图册需 Python Playwright、Chromium 及 Noto Sans CJK SC
+python3 src/folio.py
+# 以下操作更新本地成品校验清单，仅用于重新发布
+bash check-package
+bash verify-delivery
 ```
 
 修改表演时请编辑 `src/motion.py` 中的 `primary`。修改造型从 `src/main.py` 的模块顺序进入。修改网页可在导出后只运行 `python3 src/pack.py player light zip`。检查用中间文件保存在 `cache/`。前期造型记录保存在 `qa/`，较早的图像与当前成品存在差异。

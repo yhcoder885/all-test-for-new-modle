@@ -1,5 +1,5 @@
 """Investigate single-frame artifacts separately from sweeping silhouettes.
-All three displayed frames have the same color transform and enlargement."""
+All five displayed frames per wing have the same color transform and enlargement."""
 from pathlib import Path
 from PIL import Image,ImageDraw,ImageFont
 import numpy as np,json,subprocess
