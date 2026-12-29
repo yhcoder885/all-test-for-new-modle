@@ -1,159 +1,280 @@
 #pragma once
-#include "path.h"
-namespace fieldwork{
-constexpr V sun={-.068f,.076f,1.f};
-inline F earth(F x,F z){
- F n=detail(.055f*x,.052f*z+6.51f);
- F base=.035f*sinf(1.23f*x+.472f*z)+.055f*noise(x*.43f,z*.68f)-.032f;
- F rolling=1.3f*sinf(z*.17f+sin(x*.16f))+1.76f*cosf(x*.166f+z*.119f)+4.2f*n;
- F drop=ss(11.81f,30.f,z)*3.69f;
- F mound=ss(16,44,z)*.82f*(rolling-2.47f+1.14f*sinf(x*.063f+z*.28f));
- F ridge=ss(33,86,z)*(8*n+z*.015f-3.03f);
- return base-drop+mound+ridge;
-}
-inline F rainshadow(F x,F z){
- return .42f+.65f*noise(x*.084f+.38f,z*.095f)+.18f*noise(x*.26f,z*.168f);
-}
-inline F airDepth(F d){return 1-expf(-.0124f*max(0.f,d-4));}
-inline C farColor(C c,F z){return mix(c,C(227,171,132),airDepth(z));}
-// A curved sky vault. Cache the high frequency cloud field in directional coordinates.
-constexpr int SX=3970,SY=1490;
-C vault[SX*SY];
-void skymap(){
- for(int y=0;y<SY;y++)for(int x=0;x<SX;x++){
- F u=(x-SX*.5f)/1365.f,v=y/1365.f-.071f;
- F da=sqrtf(sq(u-sun.x)+sq(v-sun.y));
- F h=ss(.008f,.59f,v);
- C sky=mix(C(254,184,114),C(108,109,148),h);
- sky+=C(60,59,46)*expf(-4.36f*da);
- F d=1.f/(max(v,.002f)+.34f);
- F a=u*d,b=d;
- F n=detail(a*2.61f+44,b*2.05f-56,6);
- F veil=detail(u*4.5f-v*13.4f+64,v*21+16,6);
- F m=detail(a*5.67f+n*.71f,b*5.95f+n*.86f,6);
- F density=.57f*n+.44f*m+.105f*veil;
- F shadow=ss(.13f,.47f,v)*.058f;
- F hollow=.28f*expf(-6.7f*da)+.074f*bell((u+.13f)*5);
- F cloud=density+shadow-hollow;
- F opacity=ss(.424f,.594f,cloud);
- C rim=mix(C(255,186,121),C(189,132,128),h);
- C shade=mix(C(123,89,103),C(69,67,93),h);
- C vapor=mix(rim,shade,ss(.458f,.82f,cloud+.114f*(m-.4f)));
- vapor+=C(108,77,54)*(bell((cloud-.506f)*20)*(.46f+1.31f*expf(-5*da))+.15f*veil);
- C c=mix(sky,vapor,opacity);
- F wisps=ss(.47f,.81f,veil)*ss(.12f,.43f,v);
- c=mix(c,C(249,192,169),.19f*wisps);
- c=mix(c,C(249,174,112),.52f*ss(.141f,-.011f,v));
- vault[y*SX+x]=c;
- }}
-void sky(){
- for(int j=0;j<H;j++)for(int i=0;i<W;i++){
- V v=cam.ray(i,j); F inv=1/v.z,x=v.x*inv,y=v.y*inv;
- F a=clamp((x+.0017f*T)*1365+SX*.5f,0.f,SX-1.01f),b=clamp((y+.071f+.00035f*T)*1365,0.f,SY-1.01f);
- int k=a,l=b;
- C* p=vault+l*SX+k;
- C c=mix(mix(p[0],p[1],a-k),mix(p[SX],p[SX+1],a-k),b-l);
- F r=sq(x-sun.x)+sq(y-sun.y);
- c+=C(89,112,134)*(.2f/(1+65*r)+.76f*expf(-147*r)+2.33f*ss(.000264f,.000171f,r));
- field[j*W+i]={c,510};
- }}
-struct FarBloom{V p;C c;F w,phase;};
-struct Crown{V p;C c;F r;};
-vector<FarBloom> blooms;
-vector<Crown> leaves;
-struct Terrain{V p;C c;};
-constexpr int GX=761,GZ=501;
-Terrain land[GZ][GX];
-void seed(){
- skymap();
- for(int z=0;z<GZ;z++)for(int x=0;x<GX;x++){
- F t=z/(GZ-1.f),depth=-2+39*t+151*t*t*t;
- F u=(x/(GX-1.f)-.5f)*(30+depth*3);
- F m=earth(u,depth);
- F level=ss(11.f,23.f,depth);
- F patch=detail(1.7f*u,depth*1.91f);
- F n=detail(.275f*u+41,depth*.297f);
- F light=rainshadow(u,depth);
- F grade=(earth(u+.34f,depth+.68f)-m)*.85f;
- C color=mix(C(39,56,28),C(131,106,44),ss(.29f,.72f,patch));
- color=mix(color,C(148,51,31),.43f*ss(.48f,.75f,n));
- color=color*(light*(1.05f-.44f*grade));
- color=mix(C(40,38,13),color,ss(10,26,depth));
- color=mix(color,C(128,90,70)*(.56f+.62f*patch),ss(49,102,depth));
- land[z][x]={{u,m+.19f+.56f*level+.132f*patch,depth},farColor(color,depth)};
- }
- for(int j=0;j<650;j++){
- F z=13.f+j*.073f+.000153f*j*j;
- F step=.073f+.000305f*j;
- for(int i=int(-1.38f*z/step);i<=int(1.38f*z/step);i++){
- Rng r{key(i+412,j)};
- F u=(i+r())*step,d=z+r()*step;
- F y=earth(u,d)+.743f+.416f*r();
- F dense=detail(u*.22f,d*.364f);
- F g=r()+.54f*(dense-.43f);
- C flower=g>.83f?C(192,51,28):g>.639f?C(259,222,151):g>.49f?C(140,104,143):g>.26f?C(189,136,65):C(89,99,39);
- C c=farColor(flower*(rainshadow(u,d)*(.517f+.47f*r())),d);
- blooms.push_back({{u,y,d},c,(.009f+.031f*r())*(1+.9f*ss(31,68,d)),tau*r()});
- }}
- // Uneven windbreaks and small islands of trees, rooted on the same terrain.
- for(int i=0;i<2048;i++){
- Rng r{key(i,2033)};F z=33+r()*116,x=r.s()*(1.26f*z);
- F v=noise(.105f*x+6,z*.128f);
- if(z<53&&(v<.81f||abs(x)<4.96f))continue;
- if(z<92&&v<.65f)continue;
- F height=(1.16f+2.46f*r())*(z>67?1.16f:1.f);
- V root={x,earth(x,z),z};
- C base=C(61,65,28)*(.68f+.43f*r());
- for(int k=0;k<44;k++){
- F a=r()*tau,h=r(),d=.29f*sqrtf(r())*sqrtf(1-h*h);
- V p=root+V{cosf(a)*d,.37f+.54f*h,sinf(a)*d}*height;
- F sunlit=sat(h*.77f+.34f*sin(a)+.13f*r());
- C c=farColor(mix(base,C(144,129,54),.72f*sunlit)*rainshadow(x,z),z);
- leaves.push_back({p,c,height*(.048f+.084f*r())});
- }}
+#include "goldsun.h"
+
+namespace fieldwork {
+// Metres in the camera world. The lip of the plain drops away beneath
+// the walker; height, shadowing, undergrowth and mist share these coordinates.
+inline F earth(F x,F z) {
+ F foot=.026f*sinf(.97f*x+.47f*z)+.058f*noise(.49f*x,.68f*z)-.037f;
+ if(z<12)return foot;
+ F n=detail(.041f*x,.048f*z+6.51f)-.51f;
+ F basin=-1.92f*ss(12,28,z) - .92f*bell((z-44+x*.117f)*.096f);
+ F knoll=2.42f*bell((x+11.6f+.287f*(z-32))*.119f)*bell((z-32)*.108f);
+ F dip=-1.08f*bell((x-.39f*z+3.1f)*.061f)*bell((z-37)*.111f);
+ F slope=1.23f*sinf(.174f*z+.071f*x)+1.11f*cosf(.127f*x-.114f*z)+3.2f*n;
+ F roll=ss(13,41,z)*(.61f*slope+.94f*cosf(.19f*z-.068f*x-1.77f));
+ F shore=ss(41,98,z)*(.63f+.028f*z+1.86f*sinf(.11f*z+.051f*x)+5.3f*n);
+ F ridge=ss(112,265,z)*(.034f*z+6.97f*n+3.15f*cosf(.047f*x+.036f*z));
+ F valley=ss(41,121,z)*z*.027f*bell((x+z*.144f)*.019f);
+ return foot+basin+ss(12,22,z)*(knoll+dip)+roll+shore+ridge-valley;
 }
 inline F breeze(F x,F z,F t){
- F shift=2.09f*t+2.23f*ss(4.57f,7.7f,t)+2.13f*ss(9.28f,11.46f,t);
- F a=noise(x*.7f-shift*.78f+.224f*z,.52f*z+t*.31f);
- F b=noise(.26f*x-.34f*shift,z*.278f+6+t*.17f);
- return .071f+.48f*(b-.37f)+.244f*(a-.48f)+.074f*sinf(x*.61f-z*.562f-3.1f*t)+.112f*bell((t-5.73f+.21f*x)*1.51f);
+ F shift=1.93f*t+2.78f*ss(4.57f,7.47f,t)+3.16f*ss(9.24f,11.62f,t);
+ F a=noise(x*.661f-shift*.694f+.254f*z,.426f*z+t*.27f);
+ F b=noise(.235f*x-.263f*shift,.263f*z+6+t*.106f);
+ F gust=bell((t-5.84f-.14f*x+.083f*(z-7))*1.37f);
+ F crest=bell((t-9.95f-.19f*x+.083f*(z-15))*1.77f);
+ return .074f+.304f*(b-.39f)+.146f*(a-.48f)+.043f*sinf(x*.69f-z*.412f-2.9f*t)+.161f*gust+.173f*crest;
+}
+namespace longshadow {
+// Terrain and the twig canopy are projected into the sun's plane. A ray
+// does not cast beyond its actual depth. The penumbra grows with distance.
+constexpr int SX=3180,SY=436;
+constexpr F px=8.f, py=9.5f;
+F zlast[SY][SX];
+inline void cast(V p,F rad){
+ F i=(p.x-p.z*sun.x)*px+SX*.5f,j=(p.y-p.z*sun.y)*py+SY*.61f;
+ F rx=rad*px,ry=rad*py;
+ if(i<-rx-1||i>SX+rx||j<-ry-1||j>SY+ry)return;
+ for(int y=max(0,int(j-ry));y<=min(SY-1,int(j+ry));y++){
+  F r=sqrtf(max(0.f,sq(rx)-sq((y+.5f-j)*(px/py))));
+  for(int x=max(0,int(i-r));x<=min(SX-1,int(i+r));x++)zlast[y][x]=max(p.z,zlast[y][x]);
+ }
+}
+inline F smooth(F x,F y,F z){
+ int i=x,j=y; F u=x-i,v=y-j;
+ auto pen=[z](F d){return sat((z-d+1.48f)*.734f);};
+ return mix(mix(pen(zlast[j][i]),pen(zlast[j][i+1]),u),
+            mix(pen(zlast[j+1][i]),pen(zlast[j+1][i+1]),u),v);
+}
+inline F lit(V p){
+ F x=(p.x-p.z*sun.x)*px+SX*.5f-.5f,y=(p.y-p.z*sun.y)*py+SY*.61f-.5f;
+ if(x<6||x>SX-7||y<6||y>SY-7)return 1;
+ F r=.82f+1.9f*ss(35,142,p.z);
+ return .25f*(smooth(x-r,y+.74f*r,p.z)+smooth(x+r,y-.72f*r,p.z)+
+              smooth(x-.68f*r,y-r,p.z)+smooth(x+.68f*r,y+r,p.z));
+}
+}
+inline F rainshadow(F x,F z){
+ F a=noise(x*.103f+.38f,z*.078f),b=noise(x*.347f,z*.156f);
+ return .68f+.39f*a+.197f*b;
+}
+inline F lightwell(V p){
+ F cloud=.47f+.53f*ss(.204f,.578f,noise(p.x*.117f+.161f,p.z*.129f-.89f));
+ return longshadow::lit(p)*cloud;
+}
+namespace windbreak {
+struct Sprig{V p,q;C a,b;F r,w;};
+struct Tuft{V p;C hue;F r;U seed;};
+vector<Sprig> wood;
+vector<Tuft> canopy;
+void leaf(V p,F rad,F bright,F factor,Rng &r){
+ F density=.86f+.31f*r();
+ C shaded=mix(C(14,24,24),C(45,54,32),bright);
+ C tint=C(99,60,16)*bright*bright;
+ canopy.push_back({p,(shaded+tint)*(density*factor),rad,r.seed});
+ longshadow::cast(p,rad*.87f);
+}
+void fork(V p,V d,F w,int depth,F count,F light,Rng &r){
+ F thick=w*(.55f+.18f*r());
+ V q=p+d;
+ C tint=mix(C(19,22,25),C(55,38,24),light);
+ wood.push_back({p,q,tint*.71f,tint,w,thick});
+ if(depth<=0){
+  F radius=count*(.76f+.62f*r());
+  for(int i=0;i<5;i++){
+   V v={r.s(),r.s()*.54f,r.s()};
+   F direct=sat(.22f+.33f*light+.43f*v.y+.27f*v.z+.35f*r.s());
+   leaf(q+v*radius,radius*(.338f+.427f*r()),direct,1,r);
+  }
+  return;
+ }
+ F phase=tau*r();
+ int limbs=3+(r()>.43f);
+ for(int i=0;i<limbs;i++){
+  F az=phase+2.4f*i+.468f*r.s();
+  V side=V(cosf(az),.081f+.613f*r(),sinf(az));
+  V dir=(d.norm()*.64f+side*(.65f+.78f*r())+V{.09f,0,0}).norm();
+  F base=.57f+.43f*r();
+  F len=d.len()*(.57f+.299f*r());
+  fork(mix(p,q,base),dir*len,thick*(.71f+.18f*r()),depth-1,count,sat(light+.18f*dir.z+.091f*dir.y+.16f*r.s()),r);
+ }
+}
+void alder(F x,F z,F height,int branches,U seed){
+ Rng r{seed};V root={x,earth(x,z)-.039f,z};
+ V trunk=V{.081f+r.s()*.073f,.29f+.074f*r(),-.052f}*height;
+ V foot=root+trunk;
+ C bark={35,30,29};
+ wood.push_back({root,foot,bark*.56f,bark,height*.028f,height*.014f});
+ int limbs=7;
+ F theta=tau*r();
+ for(int i=0;i<limbs;i++){
+  F az=theta+i*2.4f+.193f*r.s();
+  V axis=V{.97f*cosf(az)+.23f,.46f+1.13f*r(),sinf(az)}.norm();
+  F len=(.177f+.152f*r())*height;
+  V start=root+trunk*(.66f+.33f*r());
+  fork(start,axis*len,height*.012f,branches,height*.044f,.284f+.25f*r(),r);
+ }
+}
+void hedge(F x,F z,F height,U seed){
+ Rng r{seed};V root={x,earth(x,z)-.13f,z};
+ V stem=root+V{.052f,.64f,.013f}*height;
+ wood.push_back({root,stem,{26,24,26},{41,36,29},height*.032f,height*.014f});
+ int arms=z<96?33:17;
+ F width=height*(.189f+.16f*r()),green=.56f+.53f*r();
+ for(int i=0;i<arms;i++){
+  F a=i*2.4f+.61f*r.s(),h=r(),distance=sqrtf(r()*(1-h*h));
+  V offset={cosf(a)*distance*width,(.316f+.577f*h+.07f*r.s())*height,sinf(a)*distance*width};
+  F lit=sat(.18f+.482f*h+.329f*distance*sinf(a)+.32f*r.s());
+  F radius=(.196f+.373f*r())*width*(1-.39f*h);
+  leaf(root+offset,radius,lit,green,r);
+ }
+}
+void build(){
+ alder(-11.6f,32.89f,4.97f,3,3441);
+ alder(-13.46f,34.7f,2.28f,2,3171);
+ alder(-10.53f,34.71f,1.47f,2,3599);
+ alder(16.11f,47.69f,4.36f,3,88281);
+ alder(18.04f,47.98f,3.21f,2,68888);
+ alder(5.65f,61.93f,3.94f,2,20041);
+ for(int i=0;i<4007;i++){
+  Rng r{key(i,533)}; F z=45+r()*192,x=r.s()*(1.24f*z);
+  F n=detail(.068f*x+6,.092f*z);
+  if(n<.728f-.245f*ss(40,182,z)||abs(x+z*.128f)<4.6f)continue;
+  int count=z<92?6:3;
+  F height=.75f+sq(r())*4.13f;
+  for(int j=0;j<count;j++){
+   F spread=.338f+1.73f*r();
+   hedge(x+spread*r.s()*height,z+spread*r.s()*height,height*(.39f+.72f*r()),r.seed);
+  }
+ }
+}
+void draw(){
+ for(auto &a:wood)twig(a.p,a.q,a.r,a.w,a.a,a.b);
+ for(auto &a:canopy){
+  V p=cam.screen(a.p);F rad=cam.focal*a.r/p.z;
+  if(!inside(p,1.8f*rad))continue;
+  Rng r{a.seed};
+  F flutter=.014f*sinf(T*4.1f+.94f*a.p.x+.64f*a.p.y)+.026f*breeze(a.p.x,a.p.z,T);
+  p.x+=flutter*cam.focal/p.z;
+  F broad=min(.985f,ss(1.76f,9.56f,rad));
+  dot(p,.732f*rad,a.hue*.74f,.95f-.21f*broad);
+  int count=a.p.z>100?7:a.p.z>53?15:33;
+  for(int i=0;i<count;i++){
+   F az=tau*r(),h=sqrtf(r())*1.26f;
+   V q=p+V{cosf(az)*h*rad,sinf(az)*h*rad*.739f,-.176f*r()};
+   C c=a.hue*(.67f+.51f*r()+.37f*max(0.f,-sinf(az)));
+   F rr=rad*(.112f+.264f*r());
+   dot(q,rr,c,.913f);
+   if(a.p.z>=53)continue;
+   for(int j=0;j<4;j++){
+    V u=q+V{rr*r.s()*1.59f,rr*r.s()*1.41f,-.15f*r()};
+    F hit=sq(sq(r()))*ss(.721f,1.24f,h);
+    C color=c*(.67f+.63f*r())+C(95,55,11)*hit;
+    dot(u,rr*(.136f+.32f*r()),color,.91f);
+   }
+  }
+ }
+}
+}
+struct FarBloom{V p;C c;F w,phase;int species;};
+vector<FarBloom> blooms;
+struct Terrain{V p;C c;};
+constexpr int GX=929,GZ=481;
+Terrain land[GZ][GX];
+inline F gleam(F x,F z,F y){
+ F a=earth(x+sun.x*.71f,z+.71f)-y;
+ F slope=sat(.5f-2.6f*a);
+ return (.47f+.53f*slope)*lightwell({x,y+.72f,z});
+}
+inline C carpet(F x,F z,F y,F illumination){
+ F n=detail(x*.66f,z*.81f),a=detail(x*.161f+17,z*.173f);
+ F band=detail(.064f*x,.129f*z+8);
+ C deep=mix(C(24,39,39),C(69,70,44),n);
+ C patch=mix(C(97,92,42),C(211,155,69),ss(.28f,.82f,a));
+ patch=mix(patch,C(241,225,173),.59f*ss(.48f,.78f,band+.316f*(n-.51f)));
+ patch=mix(patch,C(196,71,27),.75f*ss(.625f,.737f,a+.177f*(n-.41f)));
+ patch=mix(patch,C(144,103,140),.85f*ss(.488f,.719f,n-.2f*(band-.49f)));
+ patch=mix(patch,C(89,88,55),ss(52,109,z)*.81f);
+ patch=patch*((.87f+.39f*n)*(.47f+.72f*illumination));
+ C color=mix(deep,patch,.337f+.617f*illumination);
+ return mix(C(27,33,23),color,ss(12,25,z));
+}
+void seed(){
+ skybank::build();
+ windbreak::build();
+ for(int z=0;z<GZ;z++)for(int x=0;x<GX;x++){
+  F t=z/(GZ-1.f),d=-2+47*t+244*t*t*t;
+  F u=(x/(GX-1.f)-.5f)*(22+3*d);
+  F y=earth(u,d);
+  land[z][x]={{u,y,d},{}};
+  if(d>11)longshadow::cast({u,y,d},.06f+.00162f*d);
+ }
+ for(auto &row:land)for(auto &cell:row){
+  V p=cell.p;
+  F a=gleam(p.x,p.z,p.y);
+  cell.c=carpet(p.x,p.z,p.y,a);
+  cell.p.y+=.129f+.598f*ss(11,23,p.z)+.136f*noise(p.x*2.6f,p.z*3.4f);
+ }
+ for(int j=0;j<513;j++){
+  F z=13.f+j*.081f+.000174f*j*j;
+  F step=.081f+.000348f*j;
+  for(int i=int(-1.26f*z/step);i<=int(1.26f*z/step);i++){
+   Rng r{key(i+412,j)};
+   F x=(i+r())*step,d=z+r()*step;
+   F floor=earth(x,d);
+   F dense=detail(x*.29f,d*.31f);
+   F clump=detail(.247f*x-4,.184f*d+3.9f);
+   F lane=detail(.061f*x+.031f*d+2.11f,.111f*d);
+   F y=floor+.747f+.28f*r()+.181f*dense;
+   F g=.46f*r()+.54f*clump+.274f*(dense-.5f);
+   bool flower=r()<.274f+.662f*ss(.47f,.77f,lane+.31f*(dense-.46f));
+   int species=flower?(g>.708f?3:g>.548f?2:g>.32f?1:4):0;
+   C stem=mix(C(72,87,38),C(195,153,73),ss(.314f,.748f,dense+.74f*(lane-.46f)));
+   C pigment=species==3?C(221,61,23):species==2?C(256,218,132):
+             species==1?C(198,142,51):species==4?C(134,98,159):stem;
+   C distant=mix(pigment,stem,.18f+.57f*ss(30,99,d));
+   C c=distant*((.464f+.695f*lightwell({x,y,d}))*(.683f+.345f*r()));
+   blooms.push_back({{x,y,d},c,(.009f+.021f*r())*(1+.34f*ss(34,79,d)),tau*r(),species});
+  }
+ }
 }
 void hillside(){
- sky();
+ skybank::paint();
  static Node row[2][GX];
  for(int j=0;j<GZ;j++)for(int i=0;i<GX;i++){
- auto &q=land[j][i];
- Node *a=row[j&1]+i,*b=row[(j-1)&1]+i;
- *a=nd(q.p,q.c);
- if(j&&i&&inside(a->p,450))quad(a[-1],a[0],b[0],b[-1]);
+  auto &q=land[j][i];
+  Node *a=row[j&1]+i,*b=row[(j-1)&1]+i;
+  *a=nd(q.p,q.c);
+  if(j&&i&&inside(a->p,380))quad(a[-1],a[0],b[0],b[-1]);
  }
- for(auto &a:leaves){
- V p=cam.screen(a.p);if(!inside(p,100))continue;
- F h=cam.focal*a.r/p.z;
- Rng r{key(int(a.p.x*120),int(a.p.z*160))};
- dot(p,h*.88f,a.c*.88f,.87f);
- if(h<2)continue;
- for(int i=0;i<(h>4.f?44:15);i++){
- F b=tau*r(),s=h*(.51f+.63f*r());
- V q=p+V{cosf(b)*s,sinf(b)*s,-.063f};
- C c=a.c*(.81f+.297f*r());
- dot(q,h*(.04f+.22f*r()),c,.82f);
- }
- }
+ windbreak::draw();
  for(auto &a:blooms){
- V p=cam.local(a.p);if(p.z<1.5f||abs(p.x)>p.z*.836f||abs(p.y)>p.z*.42f)continue;
- p.x+=.078f+.13f*sinf(a.p.x*.856f-.37f*a.p.z-2.75f*T)+.036f*sinf(a.phase+5*T);
- p.y+=.027f*cosf(4*T+a.phase);
- p=cam.project(p);
- F r=min(3.54f,cam.focal*a.w/p.z);
- F alpha=.901f*ss(14,22,a.p.z)*ss(6,13,p.z);
- if(alpha<=0)continue;
- F wave=.48f+.52f*sinf(a.phase+.53f*a.p.z+T*2.36f);
- if(p.z<39&&a.phase<3.4f){
- V q=p+V{r*(1.15f+wave),-r*1.52f,-.053f};
- stroke(p,q,.62f*r,.28f*r,a.c*.82f,a.c*1.35f,alpha);
- }
- dot(p,r,a.c*(1+.26f*wave),alpha);
+  V p=cam.local(a.p);if(p.z<.42f||abs(p.x)>p.z*.84f||abs(p.y)>p.z*.4f)continue;
+  F alpha=ss(17,24.6f,a.p.z);
+  if(alpha<=0)continue;
+  F b=breeze(a.p.x,a.p.z,T);
+  p.x+=.89f*b+.027f*sinf(a.phase+T*5);
+  p.y-=.34f*b*b;
+  V q=cam.project(p);
+  F radius=min(4.15f,cam.focal*a.w/p.z);
+  C c=a.c*(.84f+.88f*b+.081f*sinf(a.phase+T*3.4f));
+  F s=sinf(a.phase);
+  V d=q+V{radius*(-1.89f-b*5+1.32f*s),radius*(5.27f-2.8f*b),.026f};
+  if(!a.species){
+   C tip=c+C(37,24,4)*(.59f+.72f*s);
+   stroke(q,d,.28f*radius,.61f*radius,tip,c*.52f,alpha);
+   if(a.p.z<52)stroke(q-X*radius,d-X*radius,.16f*radius,.23f*radius,c*.76f,c*.59f,alpha*.84f);
+  }else{
+   if(a.p.z<46)stroke(q,d,.25f*radius,.38f*radius,c*.64f,C(53,57,22),alpha*.89f);
+   if(a.species==4){
+    stroke(q,q+V{radius*(.82f+b),-radius*2.93f,-.02f},radius,.46f*radius,c*.68f,c*1.19f,alpha);
+   }else{
+    V side={radius*.71f,radius*.35f*s,-.002f};
+    stroke(q-side,q+side,.67f*radius,.74f*radius,c*.91f,c*1.04f,alpha);
+    dot(q-Z*.005f,.32f*radius,c*.51f,alpha*.81f);
+   }
+  }
  }
 }
-}
+} // namespace fieldwork
