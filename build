@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+mkdir -p out
+args=()
+if [[ -f out/deps/usr/include/embree4/rtcore.h ]]; then
+  args+=(-Iout/deps/usr/include)
+elif [[ ! -f /usr/include/embree4/rtcore.h ]]; then
+  echo "Install libembree-dev (version 4) first, or run ./headers on Debian 13 x86_64" >&2
+  exit 1
+fi
+g++ -std=c++17 -O3 -ffast-math -march=native -fno-math-errno -ffp-contract=fast -pthread "${args[@]}" src/film.cpp -o out/camera -l:libembree4.so.4

@@ -1,0 +1,64 @@
+#pragma once
+#include "base.h"
+namespace film {
+struct Knot{F t;V p;};
+template<int N> inline V spline(F t,const Knot(&a)[N]){
+ if(t<=a[0].t)return a[0].p;
+ if(t>=a[N-1].t)return a[N-1].p;
+ int i=0;while(t>a[i+1].t)i++;
+ auto slope=[&](int j){
+  if(j==0||j==N-1)return V{};
+  V l=(a[j].p-a[j-1].p)/(a[j].t-a[j-1].t),r=(a[j+1].p-a[j].p)/(a[j+1].t-a[j].t);
+  auto h=[](F l,F r){return r*l>0.f?2*l*r/(l+r):.0f;};
+  return V{h(l.x,r.x),h(l.y,r.y),h(l.z,r.z)};
+ };
+ F len=a[i+1].t-a[i].t,u=(t-a[i].t)/len;
+ return mix(a[i].p,a[i+1].p,herm(u))+(slope(i)*(1-u)-slope(i+1)*u)*len*(u*(1-u));
+}
+const Knot approach[]={
+ {-2,{-.41f,.216f,-1.98f}},{0,{-.384f,.184f,-.842f}},{2.63f,{-.116f,.119f,.132f}},
+ {4.72f,{.34f,.314f,1.18f}},{7.41f,{.281f,.893f,3.31f}},{10.51f,{-.46f,1.38f,6.68f}},
+ {13.57f,{-.354f,1.323f,10.462f}},{16.46f,{.205f,1.473f,13.956f}},
+ {19.1f,{.419f,1.506f,15.941f}},{21.54f,{.5f,1.37f,17.21f}},
+ {24.31f,{.13f,.728f,19.422f}},{26.21f,{-.19f,.59f,20.843f}}};
+const Knot gaze[]={
+ {-2,{.014f,.024f,-.33f}},{.33f,{.26f,.074f,.37f}},{2.751f,{.131f,.076f,1.16f}},
+ {4.52f,{-.233f,.079f,2.02f}},{6.f,{-.448f,.221f,3.738f}},
+ {7.87f,{-1.62f,1.26f,7.195f}},{10.33f,{.356f,1.217f,11.597f}},
+ {12.65f,{1.04f,1.058f,13.8f}},{14.45f,{.05f,1.62f,18.1f}},
+ {16.55f,{-.95f,1.223f,19.578f}},{18.85f,{-1.443f,2.77f,23.274f}},
+ {21.51f,{4.11f,3.086f,26.15f}},{24.17f,{1.45f,.383f,25.34f}},
+ {26.56f,{-.17f,.05f,25.11f}}};
+const Knot lenspath[]={
+ {0,{41,.71f,1.35f}},{1.85f,{44,.57f,-.353f}},{3.64f,{41,.614f,-1.5f}},{5.64f,{33,1.55f,.18f}},
+ {8.5f,{26,3.79f,1.47f}},{12.1f,{28,4.81f,-.68f}},{14.61f,{25,5.1f,.38f}},
+ {17.23f,{21,7.5f,-1.422f}},{19.87f,{21,9.37f,.59f}},{24.7f,{26,3.1f,.6f}}};
+int sequence(F x){return x<24.6f?0:(x<45?1:2);}
+View camera(F s){
+ View view;
+ if(s<24.6f){
+  V p=spline(s,approach),a=spline(s,gaze),l=spline(s,lenspath);
+  F sv=ss(4.8f,7,s);
+  F f=s*1.58f+.25f*sinf(s*1.51f);
+  V step=V{.014f*sinf(f*3.01f),.011f*sinf(f*6.02f-.37f),.009f*cosf(f*6.02f+.576f)}*sv;
+  p+=step;
+  F fd=mix(l.y,length(a-p),ss(.63f,2.1f,s)*ss(6.31f,5.34f,s));
+  view.aim(p,a+step*.84f,l.z,l.x,fd,2.6f+.53f*sv,1.07f);
+ }else if(s<45){
+  const Knot path[]={{23,{-.67f,.21f,23}},{27.3f,{.21f,.281f,27.614f}},
+  {30.1f,{1.02f,.514f,30.2f}},{34,{1.31f,.81f,33.2f}},
+  {37.2f,{.73f,.81f,35.7f}},{41.6f,{-.45f,.67f,38.1f}},{46,{.62f,1.11f,42.8f}}};
+  const Knot aim[]={{23,{1.22f,.054f,26.1f}},{25.62f,{.54f,.142f,28.76f}},
+   {28.8f,{-.036f,.08f,31.47f}},{31.427f,{-.913f,.853f,34.772f}},
+   {34.04f,{-.672f,2.294f,37.65f}},{36.22f,{-.9f,8.12f,40.48f}},
+   {38.23f,{.63f,12.751f,40.947f}},{41.53f,{4.816f,11.42f,41.843f}},
+   {44.99f,{8.51f,7.46f,47.1f}}};
+  V p=spline(s,path),a=spline(s,aim);
+  view.aim(p,a,1.4f*sinf(s)-5*ss(33,39,s),mix(32.f,19.f,ss(29,37,s)),max(1.15f,length(p-a)),3.2f,1);
+ }else{
+  V p={1.2f*cosf(s*.32f),1.23f-.91f*ss(45,55,s),63+(s-45)*1.69f};
+  view.aim(p,{0,1,90},0,28,8,3,1);
+ }
+ return view;
+}
+}

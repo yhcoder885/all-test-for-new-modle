@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+mkdir -p out/deps
+curl -fLsS 'https://deb.debian.org/debian/pool/main/e/embree/libembree-dev_4.3.3+dfsg-1_amd64.deb' -o out/embree.deb
+echo '674a8b3d1a00612f46730da29f4cc146267b4917bbf0242113d0568429e78726  out/embree.deb' | sha256sum -c -
+dpkg-deb -x out/embree.deb out/deps

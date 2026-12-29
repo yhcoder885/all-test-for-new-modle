@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+export WIDTH=${WIDTH:-1080}
+if [[ ! -v KEEP ]]; then ./build; fi
+out/camera "$@"
+for t in "$@"; do
+ n=$(awk -v x="$t" -v rate="${FPS:-30}" 'BEGIN {printf "%04d", int(x*rate+0.5)}')
+ convert out/a"$n".ppm -quality 96 out/a"$n".jpg
+done
