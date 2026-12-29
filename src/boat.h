@@ -9,7 +9,11 @@ const Knot voyage[]={
  {13.83f,{-.146f,0,13.59f}},{16.9f,{.647f,0,16.982f}},
  {20,{1.192f,0,20.276f}},{24.6f,{.683f,0,27.59f}},{27.32f,{.255f,0,29.59f}},
  {30.25f,{.016f,0,31.384f}},{34.f,{-1.511f,0,32.87f}},{43,{-.69f,0,47.f}},
- {45,{1.325f,0,76.81f}},{49,{-.215f,0,78.62f}},{53,{-.46f,0,80.33f}},{55,{-.28f,.174f,81.83f}},{60,{.083f,2.52f,84.92f}}};
+ {45,{.614f,0,85.71f}},{49,{.218f,0,86.911f}},{51.56f,{.175f,0,87.76f}},
+ {53.11f,{.127f,0,88.31f}},{53.76f,{.159f,.241f,88.742f}},
+ {54.85f,{.239f,1.62f,89.842f}},{55.841f,{-.154f,3.558f,90.941f}},
+ {56.928f,{-.471f,5.589f,92.216f}},{57.77f,{-.211f,6.359f,92.978f}},
+ {58.041f,{-.119f,highTide,93.18f}},{59.56f,{.284f,highTide,94.237f}},{61,{.287f,highTide,95.463f}}};
 V vessel(F s){
  V p=spline(s,voyage);
  p.x+=.033f*sinf(s*1.15f)+.015f*sinf(s*2.72f);
@@ -20,16 +24,28 @@ struct Pose{
  V local(V q)const{V v=q-p;return {dot(v,a),dot(v,b),dot(v,c)};}
  V world(V q)const{return p+a*q.x+b*q.y+c*q.z;}
 }ship,lastShip;
-void paperShip(F s){
+Pose vesselAttitude(F s){
  V p=vessel(s);
- V wave=swell::lower(p,true);
- F lift=ss(53,56,s);
- p.y+=.0031f+wave.y*(1-lift);
+ V wave=stage==2?mix(swell::sea(p,false),swell::sea(p,true),ss(54.41f,56.23f,s)):swell::lower(p,true);
+ F lift=ss(53.11f,53.7f,s)*ss(58.077f,57.57f,s);
+ F roll=pi*(ss(53.066f,58.04f,s)+.036f*lift*sinf((s-53.2f)*2.29f));
+ if(stage==2){
+  // The hull gradually loses heave and pitch as the wetted area shrinks.
+  // No displacement discontinuity when the other ocean becomes the source.
+  p.y+=(s>55.55f?-1.f:1.f)*(.0031f+wave.y)*(1-lift);
+  wave*=1-lift;
+ }else p.y+=.0031f+wave.y;
  F turnAngle=.433f+.476f*sinf(.842f*s+.317f)+.061f*sinf(2.412f*s);
- turnAngle+=lift*(s-53)*.679f;
+ if(stage==2)turnAngle=.042f+.221f*sinf(s*1.47f)+.61f*lift*sinf(1.238f*(s-53));
  V up=norm(V{-wave.x*.68f+.048f*sinf(s*2.31f)+.156f*lift,1,-wave.z*.58f+.039f*cosf(2.736f*s)+.13f*lift});
  V q=norm(cross(circle(turnAngle),up)),a=cross(up,q);
- ship={p,a,up,q};
+ if(stage==2){up=turn(up,Z,roll);a=turn(a,Z,roll);q=turn(q,Z,roll);}
+ return {p,a,up,q};
+}
+void paperShip(F s){
+ ship=vesselAttitude(s);
+ V a=ship.a,up=ship.b,q=ship.c;
+ F lift=ss(53.11f,53.7f,s)*ss(58.077f,57.57f,s);
  Mat side(Kind::paper,C(.867f,.214f,.049f),.656f);
  Mat inner(Kind::paper,C(.96f,.665f,.291f),.743f);
  // Folded paper is a thin sheet. Subdivisions across a crease share the

@@ -2,17 +2,22 @@
 #include "boat.h"
 #include "migration.h"
 #include "mist.h"
+#include "ebb.h"
 namespace film{
 void render(int f,bool stream){
  frame=f;t=f/F(fps);eye=camera(t);stage=sequence(t);
  Stop st;
  shutter::open(stream);
- swell::move(t);animate();migration::leviathan(t);rt::update();st.mark("waves");
- air::transmit();air::march();st.mark("haze");
+ swell::move(t);
+ if(stage==2){strait::animate();st.mark("tide");}
+ else{
+  animate();migration::leviathan(t);rt::update();st.mark("waves");
+  air::transmit();air::march();st.mark("haze");
+ }
  image.resize(W,H);display.resize(W*H*3);
  for(int j=0;j<H;j++)for(int i=0;i<W;i++){
   V d=eye.ray(i+.5f+shutter::jitter.x,j+.5f+shutter::jitter.y);
-  image(i,j)=shade(eye.pos,d,1/eye.fl);
+  image(i,j)=stage==2?strait::shore(eye.pos,d,1/eye.fl):shade(eye.pos,d,1/eye.fl);
  }
  st.mark("trace");
  lens::sensor();st.mark("contacts");
@@ -51,14 +56,27 @@ int run(int argc,char**argv){
  bool stream=argc==4&&string(argv[1])=="--stream";
  init_noise();rt::init();swell::init();
  Stop st;
- lockers();bathingHall();rt::setup();st.mark("geometry");
- bake(quick?"out/draft5.cache":"out/light5.cache",quick);
- air::mapShadows();wear::generate();st.mark("materials");
+ wear::generate();st.mark("materials");
+ int world=-1;
  int from=stream?atoi(argv[2]):1,last=stream?atoi(argv[3]):argc;
  int first=from;
  if(stream)while(first>max(0,from-4)&&sequence(F(first-1)/fps)==sequence(F(from)/fps))first--;
  for(int i=first;i<last;i++){
   int f=stream?i:lroundf(atof(argv[i])*fps);
+  int scene=sequence(f/F(fps))==2;
+  if(scene!=world){
+   if(rt::world){rtcReleaseScene(rt::world);rt::world=nullptr;}
+   moving.clear();building.clear();lamps.clear();patches.clear();
+   countSamples=0;mesh=&building;
+   if(scene==0){
+    lockers();bathingHall();rt::setup();st.mark("geometry");
+    bake(quick?"out/draft5.cache":"out/light5.cache",quick);
+    air::mapShadows();st.mark("binding");
+   }else{
+    strait::gate();rt::setup();dawn::light();st.mark("coastline");
+   }
+   world=scene;
+  }
   auto a=clock();
   render(f,stream);
   if(i<from)continue;

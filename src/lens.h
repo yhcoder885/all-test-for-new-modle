@@ -37,7 +37,7 @@ void sensor(){
  exposed.resize(W,H);
  for(int j=0;j<H;j++)for(int i=0;i<W;i++){
   const auto &p=image(i,j);
-  auto a=air::read(i,j,p.depth);
+  auto a=stage==2?M{{},1.f}:air::read(i,j,p.depth);
   F occ=occlusion(i,j,p);
   exposed(i,j)=clip(p.c*min(occ+.025f,1.f)*a.T+a.color,0.f,18.f);
  }

@@ -135,6 +135,20 @@ inline V lower(V p,bool fine){
  if(fine)v+=disturbance(p);
  return v;
 }
+inline V sea(V p,bool above){
+ // Two separate gravity-wave trains. The sign of the height is
+ // applied at the interface. The gradient stays in the liquid frame.
+ V q=p;
+ if(above){
+  q.x=-p.z+15.651f;q.z=p.x+9.741f;
+ }
+ V longwave=ceiling.sample(q*.617f);
+ longwave*=.322f;
+ longwave.x*=.617f;longwave.z*=.617f;
+ V w=wide.sample(q)*.954f+longwave+chop.sample(q)*.438f+small.sample(q)*.524f;
+ if(above)w=V{w.z,w.y,-w.x};
+ return w;
+}
 inline V upper(V p){
  V a=ceiling.sample(p),b=chop.sample(p);
  return a+b*.61f;
