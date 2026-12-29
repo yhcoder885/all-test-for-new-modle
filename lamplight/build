@@ -1,0 +1,5 @@
+#!/bin/bash
+set -eu
+cd "$(dirname "$0")"
+mkdir -p out
+g++ -std=c++17 -march=native -O3 -ffast-math -fno-math-errno "$1.cpp" -o "out/$1"
