@@ -81,7 +81,7 @@ for s,side in pair():
    a=sm((x-30)/4)*sm((98-x)/7)
    printing(obj,pix,a,eyesmat[side])
    travel=np.zeros((len(pix),3),'f')
-   travel[:,0]=-.00665*sm((x-31)/10)*sm((95-x)/13)
+   travel[:,0]=-.00586*sm((x-32)/16)*sm((92-x)/16)
    attr(obj.data,'Eye travel',travel,'FLOAT_VECTOR')
   expression(obj,lambda b,j,q:surf(typ,b,j,q),side)
  # Curved, tapered lash ends and foil-thin lid crease.
@@ -143,3 +143,27 @@ for t in [0,1]:
  addkey(o,'Phoneme',oral(1,t),'v',{'v':'Voice'})
 if os.getenv('FACE'):
  manual(json.loads(os.environ['FACE']))
+# Slide the opening over a fixed iris. An XY transform of the camera never
+# enters this graph. Position is evaluated AFTER the lid shape keys but
+# BEFORE armature deformation. This leaves the eye colour at true scale.
+def iris_window_group():
+ tree=D.node_groups.new('Eye • fixed iris, gliding lids','GeometryNodeTree')
+ for d in ('INPUT','OUTPUT'):tree.interface.new_socket(name='Geometry',in_out=d,socket_type='NodeSocketGeometry')
+ def node(typ,x,y):
+  n=tree.nodes.new(typ);n.location=(x,y);return n
+ begin=node('NodeGroupInput',-840,260);end=node('NodeGroupOutput',550,170)
+ pos=node('GeometryNodeInputPosition',-820,-29);scale=node('ShaderNodeVectorMath',-630,-25);scale.operation='MULTIPLY'
+ scale.inputs[1].default_value=(1./1774.,0.,1./887.)
+ tree.links.new(pos.outputs['Position'],scale.inputs[0])
+ add=node('ShaderNodeVectorMath',-370,-25);add.operation='ADD'
+ tree.links.new(scale.outputs[0],add.inputs[0]);add.inputs[1].default_value=(295./1774,0.,86./887.)
+ split=node('ShaderNodeSeparateXYZ',-187,-25);tree.links.new(add.outputs[0],split.inputs[0])
+ join=node('ShaderNodeCombineXYZ',5,-25);tree.links.new(split.outputs['X'],join.inputs['X']);tree.links.new(split.outputs['Z'],join.inputs['Y'])
+ store=node('GeometryNodeStoreNamedAttribute',272,213);store.domain='POINT';store.data_type='FLOAT_VECTOR'
+ store.inputs['Name'].default_value='ArtUV'
+ tree.links.new(begin.outputs[0],store.inputs['Geometry']);tree.links.new(join.outputs[0],store.inputs['Value']);tree.links.new(store.outputs[0],end.inputs[0])
+ return tree
+lids_tree=iris_window_group()
+for ob0 in parts:
+ if ob0.name.startswith('Eye window'):
+  ob0.modifiers.new('Glide • lid before rig','NODES').node_group=lids_tree

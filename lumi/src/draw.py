@@ -29,6 +29,8 @@ class Part:
  def update(self):
   m=self.obj.evaluated_get(dg).data
   m.vertices.foreach_get('co',self.v.ravel());m.vertices.foreach_get('normal',self.vn.ravel())
+  if self.obj.name.startswith('Eye window'):
+   self.prop[:,3:6]=field(m.attributes['ArtUV'].data,'vector',3)
  def draw(self,idx):
   lib.paint(len(self.v),len(self.ft),ptr(self.v),ptr(self.vn),ptr(self.ft),ptr(self.prop),self.line,ptr(self.ink),idx)
 model=[Part(o) for o in sc.objects if o.type=='MESH' and 'line' in o and not o.hide_render]

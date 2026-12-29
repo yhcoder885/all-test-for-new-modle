@@ -1,0 +1,107 @@
+{
+  "ik": {
+    "Upper arm.L": {
+      "deviation_mm": 1.239776611328125e-05,
+      "angle_deg": 0.0
+    },
+    "Forearm.L": {
+      "deviation_mm": 0.0002915749076016766,
+      "angle_deg": 0.0
+    },
+    "Hand.L": {
+      "deviation_mm": 4.1085546929431944e-05,
+      "angle_deg": 0.0
+    },
+    "Thigh.L": {
+      "deviation_mm": 1.525890547737774e-05,
+      "angle_deg": 0.0
+    },
+    "Shin.L": {
+      "deviation_mm": 0.0004350605370176309,
+      "angle_deg": 0.0
+    },
+    "Foot.L": {
+      "deviation_mm": 0.00016830392891052144,
+      "angle_deg": 0.0
+    },
+    "Upper arm.R": {
+      "deviation_mm": 1.239776611328125e-05,
+      "angle_deg": 0.0
+    },
+    "Forearm.R": {
+      "deviation_mm": 0.00029075807987723916,
+      "angle_deg": 0.0
+    },
+    "Hand.R": {
+      "deviation_mm": 4.1085546929431944e-05,
+      "angle_deg": 0.0
+    },
+    "Thigh.R": {
+      "deviation_mm": 1.525890547737774e-05,
+      "angle_deg": 0.0
+    },
+    "Shin.R": {
+      "deviation_mm": 0.0004357206347209068,
+      "angle_deg": 0.0
+    },
+    "Foot.R": {
+      "deviation_mm": 0.00016580773759144074,
+      "angle_deg": 0.0
+    }
+  },
+  "rotation": [
+    {
+      "pin_mm": 0.0001578923615412226,
+      "bangs_mm": 0.00016987927906701497
+    },
+    {
+      "pin_mm": 0.0001626916231605109,
+      "bangs_mm": 0.00027564090326912856
+    },
+    {
+      "pin_mm": 3.492248509230489e-07,
+      "bangs_mm": 3.492251386439691e-07
+    }
+  ],
+  "camera_hashes": [
+    "15b49a1f321f814df6f2cc2d2b22ba82fecf57dd481b497a3350753c8525797f",
+    "15b49a1f321f814df6f2cc2d2b22ba82fecf57dd481b497a3350753c8525797f",
+    "15b49a1f321f814df6f2cc2d2b22ba82fecf57dd481b497a3350753c8525797f",
+    "15b49a1f321f814df6f2cc2d2b22ba82fecf57dd481b497a3350753c8525797f"
+  ],
+  "expressions": {
+    "0": {
+      "self": {},
+      "skin": {}
+    },
+    "1": {
+      "self": {},
+      "skin": {}
+    },
+    "2": {
+      "self": {},
+      "skin": {}
+    },
+    "3": {
+      "self": {},
+      "skin": {}
+    },
+    "4": {
+      "self": {},
+      "skin": {}
+    },
+    "5": {
+      "self": {},
+      "skin": {}
+    },
+    "6": {
+      "self": {},
+      "skin": {}
+    },
+    "7": {
+      "self": {},
+      "skin": {}
+    }
+  },
+  "bad_drivers": []
+}
