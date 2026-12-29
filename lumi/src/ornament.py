@@ -33,14 +33,15 @@ def braid(name,cen,R,bind,normal=(0,-1,0),angle=0,stretch=1.,fine=False):
   theta=i*pi/3+angle
   pts=[]
   for x,y,z,b in guide:
-   X0=x*cos(theta)+y*sin(theta);Y0=-x*sin(theta)+y*cos(theta)
+   phi=theta+.86*(hypot(x,y)-.50)
+   X0=x*cos(phi)+y*sin(phi);Y0=-x*sin(phi)+y*cos(phi)
    p=C+(u*X0*stretch+v*Y0+f*z)*R
-   pts.append((*p,R*b,R*b*.49))
+   pts.append((*p,R*b*.89,R*b*.42))
   def colour(p,n,uv):
    a=n@np.asarray(f)
    b=sm(.8-a)+.24*np.cos(uv[:,1]*pi*2+.45)
    return np.array([255,253,255])-np.outer(b,[22,25,9])
-  sweep(name+' • fold %d'%(i+1),pts,colour,bind,n=12 if fine else 18,axis=f,step=2 if fine else 4,w=R*.050+.19,ink=0)
+  sweep(name+' • fold %d'%(i+1),pts,colour,bind,n=12 if fine else 18,axis=f,step=2 if fine else 4,w=R*.046+.22,ink=0)
  oval(name+' • seed',C+f*(R*.324),(R*.208,R*.218,R*.106),ivory,bind,n=14,res=9,axes=[u,v,f],w=.047*R+.21)
  return seat
 def tassel(name,top,L,r,bind,normal=(0,-1,0),drift=(0,0,0),ink=0):
@@ -75,27 +76,27 @@ def chainlinks(name,p,q,count,bind,R,normal=(0,-1,0)):
 group('04   Dragon  /  porcelain horns')
 # Tapered faceted scutes on a common horn. Each transverse ring flows over the next.
 for s,side in pair():
- horn=mir([(107,-2,550,23),(127,3,577,33),(143,17,612,32),(145,32,628,28),(130,46,654,20),(122,58,676,14),(124,71,697,10.8),(132,81,714,6.7),(141,86,728,.49)],s)
+ horn=mir([(107,-2,550,23),(127,3,577,33),(139,15,600,32.2),(143,28,623,29.4),(130,43,650,20),(122,58,676,14),(124,71,697,10.8),(132,81,714,6.7),(141,86,728,.49)],s)
  def hornpoint(t):
   # smooth uniform derivative even at a scute edge
   return lerp(t,axisdata)
  p=spline(horn,18);axisdata=np.column_stack((np.linspace(0,1,len(p)),p))
  def section(t):
-  x,y,z,r=hornpoint(t);T=V((-.07*s,.18,1)).normalized()
+  x,y,z,r=hornpoint(t);T=V((-.033*s,.25,1)).normalized()
   U=T.cross(V((0,-1,0))).normalized();B=T.cross(U)
   return V((x,y,z)),r,U,B,T
  rows=[];colors=[];phases=np.array([0,.136,.246,.344,.456,.569,.666,.757,.841,.914,.965,1])
  for k,(low,high) in enumerate(zip(phases,phases[1:])):
-  for j,(a,scale) in enumerate([(0,.985),(.105,1.019),(.25,1.068),(.57,1.046),(.84,1.018),(.943,.98)]):
+  for j,(a,scale) in enumerate([(0,.963),(.11,1.019),(.24,1.058),(.57,1.046),(.81,1.027),(.964,1.02)]):
    row=[]
    for t in np.arange(54)*pi/27:
     g=k*math.pi*.5
     saw=(.5+cos(7*t+g)*.5)**1.5
-    left=.17*((.5+.5*cos(7*t+g-pi*.5))**1.5-.36)
-    right=.17*(saw-.36)
+    left=.186*((.5+.5*cos(7*t+g-pi*.5))**2.4-.36)
+    right=.186*(saw-.36)
     f=max(0,min(.999,(a+((left if k else 0)*(1-a)+(right if k<10 else 0)*a))*(high-low)+low))
     C,r,U,B,T=section(f);direction=U*cos(t)+B*sin(t)
-    row.append(C+direction*(r*scale*(1+.062*saw)))
+    row.append(C+direction*(r*scale*(1+.084*saw)))
     shadow=13*S((.46-sin(t))/.95)+7*(.5+.5*cos(7*t+g+1.2))+18*S((.42-f)/.3)
     if j==0:shadow+=69+19*saw
     elif j==1:shadow+=7*saw
@@ -109,7 +110,7 @@ for s,side in pair():
 group('04   Dragon  /  hairpin')
 F=V((.755,-.65,.038)).normalized()
 # Small braid behind the porcelain clasp. Both are rigidly weighted to the head.
-C=V((157,-64,560))
+C=V((163,-45,560))
 oval('Braid • knot',C-F*23,(37,40,31),ivory,'Head',n=32,res=22,axes=axes(F),w=1.4,ink=2)
 u,v,f=axes(F)
 for i in range(6):
@@ -119,8 +120,8 @@ for i in range(6):
   w=a+.65*t
   pts.append(C-24*F+27*(u*cos(w)+v*sin(w))+F*float(t*28))
  cord('Braid • turn',pts,9.1,ivory,n=14,axis=F,w=.86,ink=2)
-braid('Sixfold • hairpin',C,37.2,'Head',F,-.11,1.145)
-p=C+V((4,-3,-34));q=p+V((2,-3,-45))
+braid('Sixfold • hairpin',C,37.2,'Head',F,-.06,1.165)
+p=C+V((4,-3,-34));q=p+V((-3,12,-45))
 chainlinks('Pin',p,q,6,'Head',3.04,F)
 jewel('Pin • opal',q,7.2,'Head',F)
-tassel('Pin',q-V((0,0,6)),49,12,'Head',F,drift=(.7,-.4,0))
+tassel('Pin',q-V((0,0,6)),49,12,'Head',F,drift=(-.5,4.2,0))

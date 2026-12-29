@@ -1,0 +1,20 @@
+#!/bin/bash
+# Mirror the isolated build history to the persistent, owner-only download project.
+set -eu
+test "$(git branch --show-current)" = feat/lumi-dragon-atelier
+mkdir -p cache /workspace/sites/dragon-orbit/source
+prev=$(cat /workspace/sites/dragon-orbit/source/current)
+git merge-base --is-ancestor "$prev" HEAD
+git bundle create cache/history.bundle "$prev"..feat/lumi-dragon-atelier
+git bundle verify cache/history.bundle
+tarpath=/workspace/sites/dragon-orbit/source
+sum=$(git rev-parse --short HEAD)
+mkdir -p "$tarpath/$sum"
+echo "$prev" >"$tarpath/$sum/prerequisite"
+split -b 18M -d cache/history.bundle "$tarpath/$sum/history.part"
+sha256sum cache/history.bundle |cut -d ' ' -f1 >"$tarpath/$sum/history.sha256"
+echo "$sum" >"$tarpath/current"
+cd /workspace/sites/dragon-orbit
+git add source
+git -c user.name=Codex -c user.email=codex@localhost commit --quiet -m "Archive the Blender study and source revision $sum without changing the live page" -- source
+git log -1 --oneline

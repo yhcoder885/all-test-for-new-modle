@@ -1,0 +1,6 @@
+set -eu
+export XDG_CACHE_HOME=$PWD/cache
+export LAYERS="${LAYERS:-skull eyes locks ornament fall}"
+bash look '[["hairF",0,2,423,730,716],["hairS",90,0,423,730,716],["hairB",180,0,423,730,716],["hairQ",41,0,423,730,580],["hairR",-131,15,423,730,580],["hairU",-78,-26,423,730,580]]' >cache/fall.log 2>&1 || { tail -15 cache/build.log; exit 1; }
+montage qa/hair{F,S,B,Q,R,U}.png -geometry 438x438 -tile 3x2 cache/fall.jpg
+bash audit
