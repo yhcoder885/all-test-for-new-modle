@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# All picture, sound and editorial steps, from the project root.
+set -euo pipefail
+cd "$(dirname "$0")"
+mkdir -p out
+mode=${1:-all}
+if (( $# )); then shift; fi
+camera_tables() {
+    WIDTH=2160 FPS=30 out/camera --chart >out/walk.csv
+}
+case "$mode" in
+    build) ./build; camera_tables ;;
+    sound) python3 soundmix.py --stems --report; python3 master.py audio ;;
+    shots) ./build; camera_tables; python3 shoot.py --jobs "${JOBS:-2}" "$@" ;;
+    conform) python3 master.py ;;
+    check) python3 verify.py "$@" ;;
+    package) python3 package.py ;;
+    all)
+        ./build
+        camera_tables
+        python3 soundmix.py --stems --report
+        python3 shoot.py --jobs "${JOBS:-2}" "$@"
+        python3 master.py
+        python3 verify.py
+        python3 package.py
+        ;;
+    *) echo "Usage: ./make-film {all|build|sound|shots|conform|check|package}" >&2; exit 64 ;;
+esac

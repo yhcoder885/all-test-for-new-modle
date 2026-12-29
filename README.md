@@ -1,4 +1,15 @@
-# all-test-for-new-modle
+# 楼上是海 · The Sea Upstairs
+
+60 秒的全程序画面短片。纸船穿过一间被水淹没的更衣室，穹顶外有另一片海。原生 2160 × 1080，30 帧每秒，48 kHz 立体声，无配乐。
+
+- [制作与复现指南](PRODUCTION.md) 说明编译、试帧、分段渲染、成片、解码复查和声音分轨的用法。
+- [声音设计和重混](SOUND.md) 记录拟音、空间计算、输入音效与关键时刻。
+- [场景、渲染器与相机](src/) 与 [完整制作入口](make-film) 都在这个分支。
+- 另一部短片 [《风过无垠 · 灯还亮着》](https://github.com/yhcoder885/all-test-for-new-modle/tree/feat/lamplight-v6/lamplight) 在独立分支内。
+
+---
+
+## all-test-for-new-modle
 
 本仓库用于承载多项独立创意与工程实验项目，采用**双 AI 协作模式**（由艺术/产品总监负责审美定锚、严格盲审与终版交付，指挥另一编码 AI 完成工程实现）。
 

@@ -86,11 +86,14 @@ def main():
     # First clip of each stage generates shared caches in a clean worktree.
     # Write the tables before opening concurrent camera processes.
     if a.jobs > 1:
-        if a.start < 1350 and not (OUT / 'light5.cache').exists():
-            expose(pieces.pop(0), a.force)
-        if a.stop > 1350 and not (OUT / 'dawn1.cache').exists():
-            k = next(i for i, (u, v) in enumerate(pieces) if u >= 1350)
-            expose(pieces.pop(k), a.force)
+        for exterior, cache in ((False, 'light5.cache'), (True, 'dawn1.cache')):
+            if (OUT/cache).exists():
+                continue
+            for piece in pieces.copy():
+                if (piece[0] >= 1350) == exterior and (a.force or not check(piece)):
+                    expose(piece, a.force)
+                    pieces.remove(piece)
+                    break
     with ThreadPoolExecutor(a.jobs) as pool:
         for _ in pool.map(lambda g: expose(g, a.force), pieces):
             pass
