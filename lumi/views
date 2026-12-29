@@ -1,0 +1,5 @@
+set -eu
+export XDG_CACHE_HOME=$PWD/cache
+export SHOTS=$(python3 -c 'import json,sys;print(json.dumps([["scan%02d"%i,a,0,534,458,422,2] for i,a in enumerate(range(10,91,10))]))')
+NOSAVE=1 bash build >cache/geo.log 2>&1
+montage cache/scan??.ppm -crop 360x180+31+170 -tile 3x3 -geometry 346x175 cache/geo.jpg

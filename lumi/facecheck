@@ -1,0 +1,4 @@
+set -eu
+export LAYERS="${LAYERS:-skull eyes}"
+bash look '[["front",0,0,534,458,600],["side",90,0,534,458,600],["quarter",54,0,534,458,550],["low",35,-29,534,458,550],["high",-42,31,534,458,550],["rear",180,4,534,458,550]]'
+montage qa/{front,quarter,side,low,high,rear}.png -tile 3x2 -geometry 396x396 cache/face.jpg

@@ -1,0 +1,8 @@
+#!/bin/bash
+set -eu
+mkdir -p cache output qa
+if [ -f src/render.cpp ] && { [ ! -f cache/render.so ] || [ src/render.cpp -nt cache/render.so ]; }; then
+ g++ -O3 -ffast-math -march=native -std=c++17 -shared -fPIC src/render.cpp -o cache/render.so
+fi
+blender -b -t 2 --factory-startup --python-exit-code 1 -P src/main.py > cache/build.log 2>&1 || { tail -25 cache/build.log; exit 1; }
+tail -12 cache/build.log

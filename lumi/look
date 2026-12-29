@@ -1,0 +1,9 @@
+#!/bin/bash
+set -eu
+export SHOTS="$1"
+if [ "${2:-}" = read ];then
+ blender -b "${BLEND:-output/Pearl.blend}" -t 2 --python-exit-code 1 -P src/draw.py >cache/inspect.log 2>&1 || { tail -20 cache/inspect.log;exit 1; }
+else
+ bash build
+fi
+for n in $(python3 -c 'import os,json;print(*(x[0] if isinstance(x,list) else x["name"] for x in json.loads(os.environ["SHOTS"])))');do convert "cache/$n.ppm" "qa/$n.png";done
