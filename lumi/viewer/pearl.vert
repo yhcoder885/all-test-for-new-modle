@@ -11,6 +11,8 @@ layout(location=6) in vec4 weights;
 layout(location=7) in float morphId;
 uniform highp sampler2D skin;
 uniform highp sampler2D deltas;
+uniform highp sampler2D correction;
+uniform ivec2 postRange;
 uniform vec4 turn;
 uniform vec4 lens;
 uniform vec2 pivot;
@@ -58,6 +60,11 @@ void main(){
   q*=norm;d*=norm;
   p=rotateQ(q,p)+2.*(q.w*d.xyz-d.w*q.xyz+cross(q.xyz,d.xyz));
   N=rotateQ(q,N);
+ }
+ // Match the two Blender surfaces where Catmull-Clark follows the armature.
+ int k=gl_VertexID-postRange.x;
+ if(k>=0 && k<postRange.y){
+  p+=texelFetch(correction,ivec2(k%512,k/512),0).xyz;
  }
  if(pass==1){
   p+=pen*N;

@@ -1,0 +1,113 @@
+{
+ "mesh_sha256": "c3023ef7ccfceff92e1b46c2da856530054988608dd8c537e87736e0c4bbd3ff",
+ "vertices": 526396,
+ "poses": {
+  "1": {
+   "max_mm": 0.014172,
+   "rms_mm": 0.007752,
+   "p99_mm": 0.011834
+  },
+  "52": {
+   "max_mm": 0.330125,
+   "rms_mm": 0.009686,
+   "p99_mm": 0.018242
+  },
+  "53": {
+   "max_mm": 0.322942,
+   "rms_mm": 0.009621,
+   "p99_mm": 0.018074
+  },
+  "122": {
+   "max_mm": 0.326357,
+   "rms_mm": 0.009542,
+   "p99_mm": 0.017784
+  },
+  "211": {
+   "max_mm": 0.508382,
+   "rms_mm": 0.012772,
+   "p99_mm": 0.031697
+  },
+  "226": {
+   "max_mm": 0.699136,
+   "rms_mm": 0.018734,
+   "p99_mm": 0.04358
+  },
+  "238": {
+   "max_mm": 0.657582,
+   "rms_mm": 0.017747,
+   "p99_mm": 0.038451
+  },
+  "243": {
+   "max_mm": 0.634767,
+   "rms_mm": 0.017678,
+   "p99_mm": 0.036969
+  },
+  "267": {
+   "max_mm": 0.564585,
+   "rms_mm": 0.016891,
+   "p99_mm": 0.033052
+  },
+  "295": {
+   "max_mm": 0.718326,
+   "rms_mm": 0.013922,
+   "p99_mm": 0.028008
+  },
+  "336": {
+   "max_mm": 0.014623,
+   "rms_mm": 0.007753,
+   "p99_mm": 0.011837
+  }
+ },
+ "groups": {
+  "2": {
+   "max_mm": 0.013795,
+   "mesh": "Eye window.L",
+   "frame": 53
+  },
+  "3": {
+   "max_mm": 0.045739,
+   "mesh": "Cheek • curl.R",
+   "frame": 238
+  },
+  "4": {
+   "max_mm": 0.013269,
+   "mesh": "Sixfold • hairpin • fold 4",
+   "frame": 267
+  },
+  "5": {
+   "max_mm": 0.699136,
+   "mesh": "Foundation • articulated quad cage",
+   "frame": 226
+  },
+  "6": {
+   "max_mm": 0.718326,
+   "mesh": "Lining • culotte",
+   "frame": 295
+  },
+  "7": {
+   "max_mm": 0.017645,
+   "mesh": "Skirt • tail opening",
+   "frame": 243
+  },
+  "8": {
+   "max_mm": 0.076295,
+   "mesh": "Sleeve • gathers.R",
+   "frame": 226
+  },
+  "9": {
+   "max_mm": 0.027582,
+   "mesh": "Garter • link 01",
+   "frame": 295
+  },
+  "10": {
+   "max_mm": 0.014499,
+   "mesh": "Wing • embossed web.R",
+   "frame": 243
+  },
+  "11": {
+   "max_mm": 0.016183,
+   "mesh": "Tail • carved pearl scales",
+   "frame": 226
+  }
+ }
+}

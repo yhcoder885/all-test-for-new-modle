@@ -1,0 +1,6 @@
+set -eu
+mkdir -p cache output qa
+export XDG_CACHE_HOME=$PWD/cache
+gzip -n -6 -c cache/pearl.bin >cache/pearl.gz
+blender -b "${BLEND:-output/Pearl.blend}" -t 2 --python-exit-code 1 -P src/refit.py >cache/refit.log 2>&1 || { tail -18 cache/refit.log;exit 1; }
+tail -9 cache/refit.log

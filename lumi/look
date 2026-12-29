@@ -1,5 +1,6 @@
 #!/bin/bash
 set -eu
+bash prepare
 export SHOTS="$1"
 if [ "${2:-}" = read ];then
  blender -b "${BLEND:-output/Pearl.blend}" -t 2 --python-exit-code 1 -P src/draw.py >cache/inspect.log 2>&1 || { tail -20 cache/inspect.log;exit 1; }

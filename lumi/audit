@@ -1,3 +1,4 @@
 set -eu
+mkdir -p cache output qa
 blender -b "${BLEND:-output/Pearl.blend}" -t 2 --python-exit-code 1 -P src/audit.py >cache/check.log 2>&1
 grep -E 'AUDIT|CLASP|KNOT|EYES' cache/check.log|cut -c1-1050

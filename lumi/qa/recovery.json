@@ -1,0 +1,68 @@
+{
+ "frames": {
+  "1": {
+   "max_mm": 0.0,
+   "rms_mm": 0.0,
+   "over_1e_neg5mm": 0,
+   "peak_mesh": null
+  },
+  "52": {
+   "max_mm": 9.1552734375e-05,
+   "rms_mm": 1.944831865330343e-06,
+   "over_1e_neg5mm": 6082,
+   "peak_mesh": "Foundation • articulated quad cage"
+  },
+  "85": {
+   "max_mm": 4.703074591816403e-05,
+   "rms_mm": 1.8296805137651972e-06,
+   "over_1e_neg5mm": 5663,
+   "peak_mesh": "Train • long cascade.L"
+  },
+  "168": {
+   "max_mm": 1.52587890625e-05,
+   "rms_mm": 8.089821079693138e-08,
+   "over_1e_neg5mm": 4,
+   "peak_mesh": "Appliqué • lilac cord"
+  },
+  "169": {
+   "max_mm": 0.0,
+   "rms_mm": 0.0,
+   "over_1e_neg5mm": 0,
+   "peak_mesh": null
+  },
+  "212": {
+   "max_mm": 6.151014531496912e-05,
+   "rms_mm": 1.991016915781074e-06,
+   "over_1e_neg5mm": 6381,
+   "peak_mesh": "Skirt • tulip wrap"
+  },
+  "243": {
+   "max_mm": 6.115424912422895e-05,
+   "rms_mm": 1.984014488698449e-06,
+   "over_1e_neg5mm": 6242,
+   "peak_mesh": "Foundation • articulated quad cage"
+  },
+  "294": {
+   "max_mm": 6.291359750321135e-05,
+   "rms_mm": 2.0814140953007154e-06,
+   "over_1e_neg5mm": 6621,
+   "peak_mesh": "Train • long cascade.R"
+  },
+  "336": {
+   "max_mm": 1.52587890625e-05,
+   "rms_mm": 7.54417968096277e-08,
+   "over_1e_neg5mm": 5,
+   "peak_mesh": "Appliqué • lilac cord"
+  },
+  "337": {
+   "max_mm": 0.0,
+   "rms_mm": 0.0,
+   "over_1e_neg5mm": 0,
+   "peak_mesh": null
+  }
+ },
+ "channels": 357,
+ "changed": 0,
+ "curve_max": 0.0,
+ "peak_curves": []
+}

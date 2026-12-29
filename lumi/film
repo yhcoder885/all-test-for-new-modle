@@ -1,4 +1,5 @@
 set -eu
+bash prepare
 export XDG_CACHE_HOME=$PWD/cache KIND=${1:-motion}
 blender -b "${BLEND:-output/Pearl.blend}" -t 2 --python-exit-code 1 -P src/film.py >cache/film-$KIND.log 2>&1 || { tail -17 cache/film-$KIND.log;exit 1; }
 tail -6 cache/film-$KIND.log

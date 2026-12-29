@@ -1,0 +1,5 @@
+set -eu
+mkdir -p cache qa
+export XDG_CACHE_HOME=$PWD/cache
+blender -b -t 2 --factory-startup --python-exit-code 1 -P src/compare_build.py >cache/compare-build.log 2>&1 || { tail -15 cache/compare-build.log;exit 1; }
+tail -18 cache/compare-build.log

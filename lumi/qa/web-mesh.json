@@ -1,0 +1,113 @@
+{
+ "mesh_sha256": "35c577f09e7f5148fdb68c20e049cd502c52bf7c5a01a275e59777b4d1ff3cd8",
+ "vertices": 526396,
+ "poses": {
+  "1": {
+   "max_mm": 0.014172,
+   "rms_mm": 0.007752,
+   "p99_mm": 0.011834
+  },
+  "52": {
+   "max_mm": 0.042988,
+   "rms_mm": 0.008302,
+   "p99_mm": 0.01572
+  },
+  "53": {
+   "max_mm": 0.042979,
+   "rms_mm": 0.008292,
+   "p99_mm": 0.015633
+  },
+  "122": {
+   "max_mm": 0.042958,
+   "rms_mm": 0.008209,
+   "p99_mm": 0.0143
+  },
+  "211": {
+   "max_mm": 0.042997,
+   "rms_mm": 0.008306,
+   "p99_mm": 0.016721
+  },
+  "226": {
+   "max_mm": 0.076295,
+   "rms_mm": 0.008565,
+   "p99_mm": 0.020656
+  },
+  "238": {
+   "max_mm": 0.074023,
+   "rms_mm": 0.008652,
+   "p99_mm": 0.021813
+  },
+  "243": {
+   "max_mm": 0.075537,
+   "rms_mm": 0.008703,
+   "p99_mm": 0.022304
+  },
+  "267": {
+   "max_mm": 0.070391,
+   "rms_mm": 0.008544,
+   "p99_mm": 0.021602
+  },
+  "295": {
+   "max_mm": 0.042997,
+   "rms_mm": 0.008221,
+   "p99_mm": 0.015731
+  },
+  "336": {
+   "max_mm": 0.014623,
+   "rms_mm": 0.007753,
+   "p99_mm": 0.011837
+  }
+ },
+ "groups": {
+  "2": {
+   "max_mm": 0.013795,
+   "mesh": "Eye window.L",
+   "frame": 53
+  },
+  "3": {
+   "max_mm": 0.045739,
+   "mesh": "Cheek • curl.R",
+   "frame": 238
+  },
+  "4": {
+   "max_mm": 0.013269,
+   "mesh": "Sixfold • hairpin • fold 4",
+   "frame": 267
+  },
+  "5": {
+   "max_mm": 0.042997,
+   "mesh": "Foundation • articulated quad cage",
+   "frame": 295
+  },
+  "6": {
+   "max_mm": 0.043,
+   "mesh": "Lining • culotte",
+   "frame": 243
+  },
+  "7": {
+   "max_mm": 0.017645,
+   "mesh": "Skirt • tail opening",
+   "frame": 243
+  },
+  "8": {
+   "max_mm": 0.076295,
+   "mesh": "Sleeve • gathers.R",
+   "frame": 226
+  },
+  "9": {
+   "max_mm": 0.027582,
+   "mesh": "Garter • link 01",
+   "frame": 295
+  },
+  "10": {
+   "max_mm": 0.014499,
+   "mesh": "Wing • embossed web.R",
+   "frame": 243
+  },
+  "11": {
+   "max_mm": 0.016183,
+   "mesh": "Tail • carved pearl scales",
+   "frame": 226
+  }
+ }
+}

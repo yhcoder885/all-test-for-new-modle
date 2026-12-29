@@ -1,0 +1,66 @@
+{
+ "type": "motion",
+ "stream": {
+  "codec_name": "h264",
+  "width": 960,
+  "height": 960,
+  "pix_fmt": "yuv420p",
+  "avg_frame_rate": "24/1",
+  "duration": "14.000000",
+  "nb_frames": "336"
+ },
+ "sha256": "ad3470611525d718d7aee1750df2af88c0358904ace79b72a8ee2a9702b56da7",
+ "measured_frames": 336,
+ "edge_luma_threshold": 207,
+ "nearest_ink_to_border_px": 40,
+ "nearest_frames_1_based": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18
+ ],
+ "wing_luma_screen": {
+  "windows_xywh": [
+   [
+    124,
+    522,
+    86,
+    92
+   ],
+   [
+    750,
+    522,
+    86,
+    92
+   ]
+  ],
+  "change_gt": 50,
+  "neighbors_diff_lt": 12,
+  "max_pixels": [
+   51,
+   47
+  ],
+  "max_frame": [
+   221,
+   282
+  ],
+  "mean_pixels": [
+   2.751,
+   2.41
+  ]
+ }
+}

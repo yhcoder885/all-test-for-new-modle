@@ -1,6 +1,6 @@
 import numpy as np,os,ctypes as ct,bpy,json,math,subprocess,time
 from pathlib import Path
-base=Path('/workspace/lumi-save/lumi') if not '__file__' in globals() else Path(__file__).resolve().parents[1]
+base=Path.cwd() if not '__file__' in globals() else Path(__file__).resolve().parents[1]
 sc=bpy.context.scene
 dg=bpy.context.evaluated_depsgraph_get()
 lib=ct.CDLL(str(base/'cache/render.so'));I=ct.c_int;F=ct.c_float;P=ct.c_void_p

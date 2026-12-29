@@ -1,3 +1,4 @@
 set -eu
+bash prepare
 bash rigcheck >cache/finalriglog || { tail -24 cache/build.log;exit 1; }
 bash motion || { tail -14 cache/motion.log;exit 1; }

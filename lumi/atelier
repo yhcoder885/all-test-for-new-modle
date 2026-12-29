@@ -1,4 +1,5 @@
 set -eu
+mkdir -p cache output qa
 export XDG_CACHE_HOME=$PWD/cache
 for kind in Pearl Rig;do
  file=output/Pearl.blend

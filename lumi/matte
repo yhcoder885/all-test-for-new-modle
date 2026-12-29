@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Keep 24 px clear of the player controls even at the deepest tail projection.
+# No scaling or cropping of the rendered frame.
+set -eu
+if [ "$(ffprobe -v error -select_streams v:0 -show_entries stream=width -of csv=p=0 cache/orbit.mp4)" -eq 864 ];then
+ ffmpeg -nostdin -y -v error -threads 1 -filter_threads 1 -i cache/orbit.mp4 -an -vf 'pad=iw+48:ih+48:24:24:color=white' -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:v libx264 -tune animation -preset fast -crf 14 -pix_fmt yuv420p -threads 1 -movflags +faststart cache/orbit-padded.mp4
+ test "$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 cache/orbit-padded.mp4)" = 432
+ mv cache/orbit.mp4 cache/orbit-source.mp4
+ mv cache/orbit-padded.mp4 cache/orbit.mp4
+fi

@@ -1,0 +1,5 @@
+set -eu
+mkdir -p cache output qa
+export XDG_CACHE_HOME=$PWD/cache
+blender -b "${BLEND:-output/Pearl.blend}" -t 2 --python-exit-code 1 -P src/webcheck.py >cache/web.log 2>&1 || { tail -20 cache/web.log;exit 1; }
+tail -16 cache/web.log

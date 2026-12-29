@@ -3,6 +3,20 @@ const vertex=`__VERT__`,fragment=`__FRAG__`;
 const $=id=>document.getElementById(id),all=sel=>[...document.querySelectorAll(sel)];
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),wrap=a=>(a%360+360)%360;
 const rad=Math.PI/180;
+// Per-section camera guides and actual mesh ranges. No image substitution.
+const SECTION={
+ all:{keep:()=>true},
+ skull:{keep:g=>g===2,view:[0,1,540,456]},
+ hair:{keep:g=>g===3,view:[0,35,433,768]},
+ pin:{keep:(g,n)=>g===4&&!n.startsWith('Horn'),view:[156,-31,530,281]},
+ horn:{keep:(g,n)=>g===4&&n.startsWith('Horn'),view:[0,22,649,430]},
+ limbs:{keep:(g,n)=>g===2||g===5||g===6||g===9||g===4&&n.startsWith('Horn')||g===3&&/^(Crown|Forelock|Fringe|Temple)/.test(n),view:[0,0,373,865]},
+ dress:{keep:g=>g>=6&&g<=8,view:[0,-8,209,554]},
+ skirt:{keep:g=>g===7,view:[0,0,165,508]},
+ shoes:{keep:g=>g===9,view:[0,-30,83,235]},
+ wing:{keep:g=>g===10,view:[0,85,320,684]},
+ tail:{keep:g=>g===11,view:[146,176,145,585]}
+};
 const FACE={
  neutral:{},soft:{Smile:.7,'Squint.L':.23,'Squint.R':.16,Blush:.31},
  open:{Smile:.9,Voice:.83,'Squint.L':.54,'Squint.R':.37,Blush:.42,Curious:.29},
@@ -65,7 +79,7 @@ function program(gl){
 }
 function createModel(gl,meta,a,atlas){
  const prog=program(gl),U={};
- for(let name of 'turn lens pivot expression pass deform morph wires skin deltas paint'.split(' '))U[name]=gl.getUniformLocation(prog,name);
+ for(let name of 'turn lens pivot expression pass deform morph wires skin deltas paint correction postRange'.split(' '))U[name]=gl.getUniformLocation(prog,name);
  const vao=gl.createVertexArray();gl.bindVertexArray(vao);
  function upload(what,data){const b=gl.createBuffer();gl.bindBuffer(what,b);gl.bufferData(what,data,gl.STATIC_DRAW);return b}
  const format=[
@@ -76,6 +90,25 @@ function createModel(gl,meta,a,atlas){
   upload(gl.ARRAY_BUFFER,a[key]);gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,n,type,normalized,0,0);
  });
  const tri=upload(gl.ELEMENT_ARRAY_BUFFER,a.triangles),edges=upload(gl.ELEMENT_ARRAY_BUFFER,a.edges);
+ // Merge adjacent index ranges. Whole character remains a single draw per pass.
+ for(const section of Object.values(SECTION)){
+  section.ranges=[[],[]];section.vertices=0;
+  for(const part of meta.parts){
+   if(!section.keep(part[7],part[0]))continue;
+   section.vertices+=part[2];
+   for(let k=0;k<2;k++){
+    const list=section.ranges[k],off=part[3+2*k],count=part[4+2*k];
+    const last=list[list.length-1];
+    if(last&&last[0]+last[1]===off)last[1]+=count;
+    else list.push([off,count]);
+   }
+  }
+ }
+ function batch(section,edge){
+  for(const [off,n] of SECTION[section].ranges[edge]){
+   gl.drawElements(edge?gl.LINES:gl.TRIANGLES,n,gl.UNSIGNED_INT,4*off);
+  }
+ }
  const nb=meta.bones.length,mrows=Math.ceil(meta.mcount/512);
  const pixels=new Float32Array(512*4*mrows);
  function bind(unit,uniform,filter){
@@ -89,6 +122,11 @@ function createModel(gl,meta,a,atlas){
  gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);
  bind(1,'skin',gl.NEAREST);gl.texStorage2D(gl.TEXTURE_2D,1,gl.RGBA32F,2,nb);
  bind(2,'deltas',gl.NEAREST);gl.texStorage2D(gl.TEXTURE_2D,1,gl.RGBA32F,512,mrows);
+ const corr=meta.settle||{base:0,count:0,offsets:[]};
+ const crows=Math.max(1,Math.ceil(corr.count/512));
+ const changes=a.residual?a.residual.slice():null,post=new Float32Array(crows*512*4);
+ bind(3,'correction',gl.NEAREST);gl.texStorage2D(gl.TEXTURE_2D,1,gl.RGBA32F,512,crows);
+ gl.uniform2i(U.postRange,corr.base,corr.count);
  gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.clearColor(0,0,0,0);
  const animation=a.animation.slice(),controls=a.controls.slice(),shape=a.deform.slice();
  let lastFrame=-1,lastMood='none',current=null;
@@ -98,6 +136,15 @@ function createModel(gl,meta,a,atlas){
    current=animation.subarray((frame-1)*nb*8,frame*nb*8);
    gl.activeTexture(gl.TEXTURE1);gl.texSubImage2D(gl.TEXTURE_2D,0,0,0,2,nb,gl.RGBA,gl.FLOAT,current);
    gl.uniform1i(U.deform,1);
+   if(changes){
+    post.fill(0);
+    for(let i=4*corr.offsets[frame-1],end=4*corr.offsets[frame];i<end;i+=4){
+     const k=changes[i]*4;
+     post[k]=changes[i+1]/128;post[k+1]=changes[i+2]/128;post[k+2]=changes[i+3]/128;
+    }
+    gl.activeTexture(gl.TEXTURE3);
+    gl.texSubImage2D(gl.TEXTURE_2D,0,0,0,512,crows,gl.RGBA,gl.FLOAT,post);
+   }
   }
   lastFrame=frame;lastMood=mood;
   const values={};
@@ -144,14 +191,14 @@ function createModel(gl,meta,a,atlas){
   gl.uniform1i(U.wires,s.wire);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
   gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,tri);
   gl.uniform1i(U.pass,0);
-  gl.drawElements(gl.TRIANGLES,meta.triangles*3,gl.UNSIGNED_INT,0);
+  batch(s.section,0);
   if(s.wire){
    gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,edges);gl.uniform1i(U.pass,2);
    gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);
-   gl.drawElements(gl.LINES,meta.edges*2,gl.UNSIGNED_INT,0);gl.disable(gl.BLEND);
+   batch(s.section,1);gl.disable(gl.BLEND);
   }else{
    gl.uniform1i(U.pass,1);gl.enable(gl.CULL_FACE);gl.cullFace(gl.FRONT);
-   gl.drawElements(gl.TRIANGLES,meta.triangles*3,gl.UNSIGNED_INT,0);gl.disable(gl.CULL_FACE);
+   batch(s.section,0);gl.disable(gl.CULL_FACE);
   }
   return current;
  }
@@ -194,7 +241,7 @@ function skeleton(canvas,meta,view,pose,show){
 function viewer(gl,meta,paint){
  const surface=$('surface'),overlay=$('overlay'),canvas=$('gl'),ref=$('reference');
  const views=all('#views button'),slices=all('#slices button');
- const state={yaw:0,pitch:0,zoom:1,x:0,y:0,portrait:false,frame:1,slice:0,face:'',wire:false,bones:false,playing:false,orbit:false,compare:false,cut:.5};
+ const state={section:'all',yaw:0,pitch:0,zoom:1,x:0,y:0,portrait:false,frame:1,slice:0,face:'',wire:false,bones:false,playing:false,orbit:false,compare:false,cut:.5};
  const s=state;
  const limits=()=>s.slice===0?[1,168]:s.slice===1?[169,336]:[1,336];
  const home=()=>{s.x=s.y=0;s.zoom=1;s.portrait=false};
@@ -244,19 +291,28 @@ function viewer(gl,meta,paint){
   const turn=[c,sn,b,d];
   const tall=w<655;
   const pad=tall?1:Math.max(.71,Math.min(1,(w-178)/w));
-  const z0=s.portrait?527:374-155*d*d,y0=s.portrait?-18:76;
+  let z0=s.portrait?527:374-155*d*d,y0=s.portrait?-18:76;
   // On a narrow phone allow enough room for the curl as it passes the edges.
   const span=2*Math.max(350,Math.abs(297*c+258*sn)+52);
   const rise=Math.min(1,Math.abs(d)*2.65);
   const smooth=rise*rise*(3-2*rise);
-  const scale=s.zoom*(s.portrait?Math.min(w*pad/374,h/414):Math.min(w*pad/span,h/((tall?828:871)+smooth*(tall?100:62))));
-  const ox=s.x,oy=s.y;
+  let scale=s.zoom*(s.portrait?Math.min(w*pad/374,h/414):Math.min(w*pad/span,h/((tall?828:871)+smooth*(tall?100:62))));
+  let ox=s.x,oy=s.y;
+  const focus=SECTION[s.section];
+  if(focus.view){
+   const [x0,centerY,centerZ,span0]=focus.view;
+   z0=centerZ;y0=centerY;
+   scale=s.zoom*Math.min(w*pad,h*(tall?.96:.93))/span0;
+   if(s.section==='limbs')scale=s.zoom*Math.min(w*pad/560,h/875);
+   ox-=scale*x0*c;oy-=scale*x0*sn*d;
+  }
+  $('nv').textContent=focus.vertices.toLocaleString('en-US');
   const view={w,h,scale,turn,ox,oy,y0,z0};
   const pose=paint(s,view);
   skeleton(overlay,meta,view,pose,s.bones);
   $('compare').hidden=$('split').hidden=!s.compare;
   if(s.compare)comparison(view);
-  const shadow=$('ground'),amount=!s.portrait?Math.max(0,Math.min(1,(p+.13)*8,(.49-p)*6)):0;
+  const shadow=$('ground'),amount=(!s.portrait&&s.section==='all')?Math.max(0,Math.min(1,(p+.13)*8,(.49-p)*6)):0;
   if(shadow){
    shadow.style.opacity=String(amount*.79);
    shadow.style.transform='translate('+(w/2+ox)+'px,'+(h/2+oy+scale*b*z0)+'px) scale('+scale+')';
@@ -281,7 +337,17 @@ function viewer(gl,meta,paint){
   scr.max=String(hi-lo+1);scr.value=String(s.frame-lo+1);$('headtime').textContent=s.frame-lo+1+' / '+(hi-lo+1);
   surface.dataset.frame=s.frame;surface.dataset.ready='true';
  }
+ const sections=$('sections');
+ function focusOn(value){
+  s.section=sections.value=value;
+  sections.dataset.picked=value==='all'?'no':'yes';
+ }
+ sections.onchange=()=>{
+  stop();home();s.compare=false;
+  focusOn(sections.value);invalidate();
+ };
  function preset(y,p,portrait=false){
+  if(portrait)focusOn('all');
   stop();home();
   if(s.compare&&(portrait||p!==0||![0,90,180].includes(y)))s.compare=false;
   s.yaw=y;s.pitch=p;s.portrait=portrait;invalidate();
@@ -297,7 +363,7 @@ function viewer(gl,meta,paint){
   preset(yaw,Number(el.dataset.p),el.id==='portrait');
  });
  all('[data-audit]').forEach(el=>el.onclick=()=>{
-  $('about').close();s.compare=false;s.frame=1;s.slice=0;s.face=select.value='';
+  $('about').close();focusOn('all');s.compare=false;s.frame=1;s.slice=0;s.face=select.value='';
   s.wire=s.bones=false;
   preset(...el.dataset.audit.split(',').map(Number));
  });
@@ -310,7 +376,7 @@ function viewer(gl,meta,paint){
  $('compareBtn').onclick=()=>{
   stop();s.compare=!s.compare;
   if(s.compare){
-   let y=wrap(s.yaw);y=y<45||y>=255?0:y<=135?90:180;
+   focusOn('all');let y=wrap(s.yaw);y=y<45||y>=255?0:y<=135?90:180;
    s.frame=1;s.slice=0;s.wire=s.bones=false;s.face=select.value='';
    s.cut=.5;preset(y,0);notice('左侧原稿 · 拖动竖线对照');
   }

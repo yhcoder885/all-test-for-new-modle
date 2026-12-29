@@ -55,6 +55,9 @@ h1,h2,h3,p{margin:0}
 #stats b{font-weight:500;color:var(--ink)}
 #note{left:50%;bottom:7px;transform:translateX(-50%);text-align:center;pointer-events:none;color:#88829c;font-size:12px;white-space:nowrap}
 #feet{right:26px;top:20px;display:flex;gap:5px}
+#sections{font-size:14px;background-color:var(--faint);border-radius:10px;padding:0 9px;height:38px;color:var(--bold);max-width:132px}
+#sections[data-picked="yes"]{background-color:#e7e1f7}
+@media(max-width:680px){#sections{height:32px;font-size:12px;max-width:99px;padding:0 5px}}
 #tools{right:clamp(14px,2.8vw,44px);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:8px}
 .square{display:grid;place-items:center;width:39px;height:39px;padding:0;background:rgba(255,255,255,.88);border:1px solid var(--border);border-radius:12px;color:var(--ink)}
 #tools .square{box-shadow:0 2px 9px #40316a08}
@@ -170,6 +173,19 @@ dialog .btn{font-size:13px}
  </div>
  <div id="badge"><div id="scene">静候</div><div class="tip mono" id="angles">0.0° / 0.0°</div></div>
  <div id="feet">
+  <select id="sections" aria-label="分层查看" title="分层查看">
+   <option value="all">完整角色</option>
+   <option value="skull">脸型与五官</option>
+   <option value="hair">发型分层</option>
+   <option value="pin">发扣与流苏</option>
+   <option value="horn">龙角</option>
+   <option value="limbs">内层与关节</option>
+   <option value="dress">衣裙与披袖</option>
+   <option value="skirt">单看裙摆</option>
+   <option value="shoes">鞋履与腿饰</option>
+   <option value="wing">双翼</option>
+   <option value="tail">鳞尾</option>
+  </select>
   <button class="btn" id="wire" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 2L3 7v10l9 5 9-5V7ZM3 7l9 5 9-5M12 12v10M7 5l9 5v9M17 5l-9 5v9"/></svg>布线</button>
   <button class="btn" id="bones" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><circle cx="6" cy="20" r="2"/><circle cx="18" cy="20" r="2"/><path d="M12 6v6m-5 6 5-6 5 6M4 10l8 2 8-2"/></svg>骨架</button>
  </div>
@@ -222,6 +238,8 @@ dialog .btn{font-size:13px}
   <button class="btn" data-audit="285,-53">285° / −53°</button>
   <button class="btn" data-audit="187.5,2">187.5° / +2°</button>
  </div>
+ <h3>检查部件</h3>
+ <p>点「完整角色」可单独看脸、发型、发扣、龙角、内层与关节、裙摆、双翼和尾鳞。切换后保留当前动作帧和机位方向，可以继续旋转、播放或叠加网格。「脸部」或「对照」会回到整模。</p>
  <h3>原稿与几何</h3>
  <p>「对照」可拖动分界线比较三视图。正、侧、背分别读取原稿的三个区域。原稿各视图的尾巴方向相互矛盾，模型采用正面方向。布线来自细分后的真实网格边。骨架显示变形骨，不含辅助控制器。</p>
  <h3>保存到手机</h3>
@@ -230,6 +248,8 @@ dialog .btn{font-size:13px}
   <button id="saveHTML" class="btn em">保存单页 HTML</button>
   <a class="btn" href="__ZIP__" download="Pearl-360.zip">离线 ZIP</a>
   <a class="btn" href="./light.html">288 视角轻量版</a>
+  <a class="btn" href="./motion.mp4">动作 MP4</a>
+  <a class="btn" href="./orbit.mp4">环视 MP4</a>
   <a class="btn" href="__DRIVE__" target="_blank" rel="noreferrer">工程文件</a>
  </div>
  <div id="backMessage">GPT 白龙娘 A 版 · 非官方同人研究<br>原图 <a href="https://github.com/SylviaBio/AI-character-library/tree/c5a71bab1ba1176882819de2af2db72d4eb81c3b/characters/gpt/base/chibi">ZipZipPipe</a>　·　改编遵循 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></div>

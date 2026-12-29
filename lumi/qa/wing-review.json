@@ -1,0 +1,35 @@
+{
+ "focus_frames": [
+  221,
+  282
+ ],
+ "windows_xywh": [
+  [
+   124,
+   522,
+   86,
+   92
+  ],
+  [
+   750,
+   522,
+   86,
+   92
+  ]
+ ],
+ "neighbor_radius_px": 4,
+ "threshold_outside_neighbor_luma_range": 35,
+ "largest_8_connected_px": [
+  1,
+  0
+ ],
+ "max_pixels": [
+  1,
+  0
+ ],
+ "total_interior_frames": 334,
+ "frames_with_candidate": [
+  2,
+  0
+ ]
+}

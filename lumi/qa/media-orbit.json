@@ -1,0 +1,21 @@
+{
+ "type": "orbit",
+ "stream": {
+  "codec_name": "h264",
+  "width": 912,
+  "height": 912,
+  "pix_fmt": "yuv420p",
+  "avg_frame_rate": "24/1",
+  "duration": "18.000000",
+  "nb_frames": "432"
+ },
+ "sha256": "aff504f5778561bf99edb25152ec55d7ee6232f2d00243e966564bd713619e75",
+ "measured_frames": 432,
+ "edge_luma_threshold": 207,
+ "nearest_ink_to_border_px": 25,
+ "nearest_frames_1_based": [
+  201,
+  202,
+  203
+ ]
+}

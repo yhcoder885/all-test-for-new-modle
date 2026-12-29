@@ -22,8 +22,11 @@ def make_film():
    for i in range(number):
     a=(i*360./number+phase)%360.
     z,x=aim(a,pitch)
+    # draw.py rotates about world Y=0. Convert the Y=76 turntable pivot
+    # to an equivalent vertical lens shift at the tilted cameras.
+    z+=76.*math.cos(math.radians(a))*math.tan(math.radians(pitch))
     stamps.append((a,pitch,z,926,n,ss,x,1))
-  # The three cameras below match the recording exactly, including 277.5 deg.
+  # The four camera shortcuts match the recording exactly, including 277.5 deg.
   (dest/'angles.json').write_text(json.dumps([[row[0],row[1]] for row in stamps]))
   proc=subprocess.Popen(['python3',str(base/'src'/'storeviews.py'),str(n),str(count)],stdin=subprocess.PIPE)
  else:
@@ -43,6 +46,29 @@ def make_film():
     else:p=2.-55.*math.sin((f-2/3)*3*math.pi)**2
     z,x=aim(a,p)
     stamps.append((a,p,z,922,n,ss,x,1))
+  elif kind=='study':
+   # Camera and actor move together in this separate supplementary take.
+   # A full sweep of the idle loop, followed by a continuous dolly towards
+   # the raised hand. End at the opening camera to allow repeated viewing.
+   def ease(t):
+    t=min(1.,max(0.,t))
+    return t*t*(3.-2.*t)
+   for i in range(336):
+    if i<168:
+     t=i/168.;a=-24+360*(t-.58*math.sin(t*2*math.pi)/(2*math.pi))
+     p=4.+9*math.sin(t*2*math.pi)
+     z,x=aim(a,p)
+     scale=913.
+    else:
+     t=(i-168)/168.
+     u=ease(t/.37)*(1.-ease((t-.68)/.32))
+     a=-24.+36.*math.sin(t*math.pi)**2
+     p=4.-7.*math.sin(t*math.pi)**2
+     z,x=aim(a,p)
+     scale=913.-413.*u
+     z+=(464.-z)*u
+     x+=(-19.-x)*u
+    stamps.append((a,p,z,scale,n,ss,x,i+1))
   elif kind=='orbit-full':
    for i in range(576):
     f=i/576;a=f*720

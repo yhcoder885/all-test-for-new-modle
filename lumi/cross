@@ -1,2 +1,3 @@
 set -eu
+mkdir -p cache output qa
 blender -b "${BLEND:-output/Pearl.blend}" -t 2 --python-exit-code 1 -P src/cross.py

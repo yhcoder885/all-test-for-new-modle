@@ -1,4 +1,5 @@
 set -eu
+bash prepare
 export BLEND=${BLEND:-cache/Rig.blend} XDG_CACHE_HOME=$PWD/cache
 blender -b "$BLEND" -t 2 --python-exit-code 1 -P src/posecheck.py >cache/pose.log 2>&1 || { tail -14 cache/pose.log; exit 1; }
 montage cache/emotion{0..7}.ppm -geometry 298x298+1+1 -tile 4x2 qa/moods.png
