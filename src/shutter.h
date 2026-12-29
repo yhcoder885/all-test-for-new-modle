@@ -11,10 +11,13 @@ V jitter,prior;
 const V taps[8]={
  {-.17f,-.29f,0},{.24f,.053f,0},{-.29f,.21f,0},{.062f,-.14f,0},
  {-.072f,.314f,0},{.313f,-.25f,0},{-.346f,-.031f,0},{.153f,.138f,0}};
-bool continuous=false;
+bool continuous=false,firstOfShot=false;
 void open(bool sequenceRender){
  continuous=sequenceRender&&tick==frame-1&&sequence((frame-.98f)/fps)==stage;
- previous=continuous?previous:camera(t-1.f/fps);
+ firstOfShot=sequence((frame-1.f)/fps)!=stage;
+ // The shutter cannot borrow a transform from the other side of a cut.
+ // At the first frame use the derivative looking into the new take.
+ previous=continuous?previous:camera(t+(firstOfShot?1.f:-1.f)/fps);
  prior=jitter;
  jitter=sequenceRender?taps[frame&7]:V{};
  tick=frame;
@@ -31,9 +34,15 @@ void expose(){
   V d=eye.ray(i+.5f+jitter.x,j+.5f+jitter.y);
   V p=eye.pos+d*s.depth;
   if(s.layer==3&&continuous)p=lastShip.world(ship.local(p));
-  if(s.layer==4)p+=droplet;
+  if(s.layer==4){
+   if(stage==2&&continuous){
+    F weight=ss(.377f,.021f,length(p-ship.p));
+    p+=weight*(lastShip.world(ship.local(p))-p);
+   }else p+=droplet;
+  }
   V q=previous.screen(p);
   V v={q.x-(i+.5f+jitter.x),q.y-(j+.5f+jitter.y),0};
+  if(firstOfShot)v=-v;
   F speed=sqrtf(v.x*v.x+v.y*v.y);
   v*=min(1.f,W*.0371f/(.0001f+speed));
   movement(i,j)=v;

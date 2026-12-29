@@ -11,15 +11,66 @@ V center,front,up,lateral;
 inline V coord(V local){
  return center+front*local.x+up*local.y+lateral*local.z;
 }
-F pump(F u){
- F d=t-39.1f;
+F pumpAt(F s,F u){
+ F d=s-39.1f;
  return sinf(d*1.091f+.26f*sinf(.681f*d)+1.36f-4.21f*u);
 }
-V spine(F u){
- F pulse=pump(u);
+F pump(F u){return pumpAt(t,u);}
+V spineAt(F s,F u){
+ F pulse=pumpAt(s,u);
  F y=.071f*sinf((u-.1f)*8.f)+pulse*(.061f+1.442f*ss(.431f,1,u));
- F z=.52f*(u-.3f)*sinf(.62f*t+2.75f*u);
+ F z=.52f*(u-.3f)*sinf(.62f*s+2.75f*u);
  return V{(.487f-u)*L,y,z};
+}
+V spine(F u){return spineAt(t,u);}
+struct Attitude{
+ V o,a,b,c;
+ V world(V p)const{return o+a*p.x+b*p.y+c*p.z;}
+};
+Attitude pose(F s){
+ F f=s-39.13f;
+ V o={3.07f*f+.35f*sinf(f*.69f),14.556f+.303f*sinf(f*.76f+.23f)+.064f*f,38.324f+.403f*f};
+ F roll=.559f*sinf(f*.438f-.412f)-.096f;
+ V a=norm({1,.042f*cosf(f*.724f),.084f+.095f*sinf(f*.613f)});
+ V c=turn(norm(cross(a,Y)),a,roll);
+ return {o,a,cross(c,a),c};
+}
+void vortices(F s){
+ // Follow the actual fin-tip curve at the time each parcel is shed.
+ // Tiny pockets of entrained air are buoyant toward this sea's underside.
+ if(s<33.f||s>=45.f)return;
+ for(int k=0;k<2138;k++){
+  Rng rng{key(k,616521)};
+  F emit=32.42f+rng()*12.69f,age=s-emit;
+  if(age<0||age>2.614f)continue;
+  Attitude then=pose(emit);
+  F sign=(k&1)?1.f:-1.f;
+  bool tail=k%5<3;
+  F f=emit-39.13f;
+  F drive=pumpAt(emit,1.173f);
+  F duty=tail?.59f+.41f*sq(drive):.717f+.26f*cosf(.812f*emit-2.051f+.971f*sign);
+  if(rng()>duty)continue;
+  F phase=rng()*tau+sign*age*3.41f;
+  V p;
+  if(tail){
+   F a=.81f+.188f*rng();
+   F x=.252f-1.651f*a-.29f*a*a;
+   F y=.34f*(drive-pumpAt(emit,1.f))+.229f*a*a-.31f*x*cosf(1.091f*f-2.76f);
+   p=spineAt(emit,.962f)+V{x,y,a*sign*2.667f};
+  }else{
+   F u=1-.151f*rng();
+   F y=-.25f-.673f*sinf(u*3.27f)+.55f*u*sinf(.812f*emit-2.051f*u+.971f*sign);
+   p=spineAt(emit,.294f)+V{-2.02f*u-.841f*u*u,y,(.82f+4.14f*u)*sign};
+  }
+  F radius=(.017f+.183f*age)*(.49f+.72f*rng());
+  V q=then.world(p)+then.b*(radius*cosf(phase))+then.c*(radius*sinf(phase));
+  q+=then.a*(1.694f*(1.f-expf(-1.494f*age))+.11f*rng.sym());
+  q.y-=age*(.123f+.207f*rng());
+  F r=(.0048f+.0197f*sq(rng()))*ss(.01f,.17f,age)*ss(2.614f,1.32f,age)*ss(11.43f,11.55f,q.y);
+  if(r<.0026f)continue;
+  Mat m(Kind::foam,C{.051f,.179f,.247f}*(.49f+1.53f*rng()));
+  oval(q,X*(r*1.19f),Y*(r*.93f),Z*r,m,5,3);
+ }
 }
 template<class Func>void loft(Func surf,int nu,int nv,Mat m){
  vector<V> pos((nu+1)*(nv+1)),normal(pos.size());
@@ -58,10 +109,9 @@ V body(F s,F v){
 void leviathan(F s){
  if(s<28.81f||s>=45.f)return;
  F f=s-39.13f;
- center={3.07f*f+.35f*sinf(f*.69f),14.556f+.303f*sinf(f*.76f+.23f)+.064f*f,38.324f+.403f*f};
- F roll=.559f*sinf(f*.438f-.412f)-.096f;
- front=norm({1,.042f*cosf(f*.724f),.084f+.095f*sinf(f*.613f)});
- lateral=turn(norm(cross(front,Y)),front,roll);up=cross(lateral,front);
+ Attitude rig=pose(s);
+ center=rig.o;front=rig.a;lateral=rig.c;up=rig.b;
+ vortices(s);
  loft(body,86,62,dorsal);
  // Rostral tubercles. Throat-stripes tighten from chin to chest.
  for(int sign:{1,-1}){
@@ -123,6 +173,13 @@ void leviathan(F s){
  }
 }
 inline C animal(const Hit& h,V d,F mu){
+ if(h.tri->mat.type==Kind::foam){
+  V r=reflection(d,h.n);
+  F cosine=sat(-dot(d,h.n));
+  F edge=1.63f*sq(1-cosine);
+  F rim=6.63f*bell((1-dot(r,beamDir))*27.f)+.965f*tail(sat(dot(-r,beamDir)));
+  return h.tri->mat.base*(.214f+edge)+C(.39f,.951f,1.03f)*rim;
+ }
  if(h.tri->mat.type==Kind::fish)
   return C(.045f,.154f,.172f)+C(.814f,1.734f,1.94f)*tail(sat(dot(reflection(d,h.n),beamDir)));
  V q=h.p-center;
@@ -131,7 +188,8 @@ inline C animal(const Hit& h,V d,F mu){
  V v=p-spine(u);
  F a=atan2f(v.z,-v.y)+.014f*sinf(27.f*u+v.z*9.75f)+.031f*sinf(18.f*u);
  F throat=ss(.019f,.152f,u)*ss(.668f,.416f,u)*ss(1.39f,.592f,abs(a));
- F pleat=ss(.012f,.228f,abs(tile(a,.113f))/.113f);
+ F grooves=a+.0029f*sinf(u*57.71f+a*3.6f)+.0013f*sinf(u*177.13f);
+ F pleat=ss(.008f,.274f,abs(tile(grooves,.113f))/.113f);
  F salt=fbm(p.x*3.41f,p.z*4.46f,4);
  F freckle=ss(.66f,.81f,salt+.116f*noise(p.x*44.f,p.z*44.f));
  F rim=sq(1-sat(-dot(d,h.n)));
@@ -144,14 +202,32 @@ inline C animal(const Hit& h,V d,F mu){
   F root=ss(.916f,3.7f,abs(v.z)+salt*.37f);
   skin*=.044f+.748f*root+.095f*freckle;
  }
- F ripple=clamp(swell::lens(h.p),.43f,2.f);
+ // Linear scars, encrustations and skin pigment live in the whale's frame.
+ F frecks=fbm(11.71f*p.x+3.31f*p.z,15.3f*p.z+5.31f*p.y,4);
+ F scuff=ss(.0041f,.00061f,abs(tile(.327f*p.x+.486f*p.z+.41f*p.y+.0067f*frecks,.074f)));
+ F cover=ss(.547f,.681f,frecks+.031f*salt)*ss(.31f,.76f,u);
+ F scar=ss(.611f,.739f,salt)*scuff;
+ skin+=C(.39f,.485f,.52f)*(.432f*scar+cover*.41f);
+ skin*=.79f+.413f*frecks;
+ F ripple=clamp(swell::lens(h.p),.37f,2.38f);
  C band=C(.048f,.23f,.347f)*(1.234f*rim);
  C bounce=C(.002f,.018f,.03f)*(.59f+salt*.48f);
  F direct=sat(dot(h.n,beamDir));
  C c=skin*(C(.157f,.402f,.433f)*(.26f+.74f*sat(-h.n.y))+C(.737f,1.38f,1.41f)*(direct*(.361f+.73f*ripple)));
  c*=.412f+.843f*salt+.182f*min(1.6f,ripple);
  c*=.179f+.74f*sat(dot(h.n,V{-.173f,-.693f,.713f}));
- return c+band+bounce;
+ // A narrow rim and a broad, shifting light field model the shallow
+ // counterlight from the suspended water. Keep the pleats in shadow.
+ V returnRay=norm(V{-.472f,-.673f,.571f});
+ F side=sat(dot(h.n,returnRay));
+ F spec=tail(sat(dot(reflection(d,h.n),returnRay)));
+ F grazing=tail(1.f-sat(-dot(h.n,d)));
+ F stria=.53f*noise(h.p.x*.42f+t*.109f,h.p.z*.71f)+.47f*noise(h.p.x*.7f,h.p.z*.413f-t*.063f);
+ F flux=swell::lens(h.p-V{.81f,1,.271f}*h.p.y*.22f,.017f);
+ F lance=ss(.553f,.748f,.79f*stria+.21f*(.7f+.26f*flux));
+ C diffuse=skin*C(.099f,.322f,.371f)*((.31f+.61f*ripple)*side*(.02f+1.32f*lance));
+ C specular=C(.115f,.374f,.432f)*(spec*(.17f+.27f*flux)*(.27f+.77f*stria)+.47f*grazing);
+ return c*.87f+band+bounce+diffuse+specular;
 }
 }
 

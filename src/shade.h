@@ -93,6 +93,20 @@ inline C surfaceShade(const Hit& h,V d,F spread,bool cheap,bool underwater=false
 }
 inline C upperSea(V p,V d,F len,bool cheap){
  V wave=swell::upper(p)*(.358f+.618f*ss(19,43,len));
+ if(t>32.71f&&t<45&&p.z>19.f&&p.z<62.f){
+  // Pressure displaces the water in front of the head. The wake is
+  // evaluated in the swimming frame, then refracted in world space.
+  V q=p-migration::center;
+  F x=dot(q,migration::front),z=dot(q,migration::lateral);
+  F lateral=ss(5.87f,1.f,abs(z));
+  F bow=(x-6.58f)+.18f*sq(z);
+  F wake=ss(4.36f,-3.91f,x)*ss(-21.7f,-13.f,x);
+  F side=abs(z)-1.521f+.174f*x;
+  F gain=ss(32.71f,34.74f,t)*ss(44.96f,44.21f,t);
+  F motion=bell(.493f*bow)*lateral;
+  wave.x+=gain*(.0164f*sinf(2.471f*bow)*motion+.0137f*bell(side*.816f)*sinf(4.76f*side)*wake);
+  wave.z+=gain*(.012f*side*motion+.0165f*bell(side*.937f)*sinf(4.76f*side)*wake*copysignf(1.f,z));
+ }
  V n=norm({wave.x,-1,wave.z});
  V q=refract(d,n,.75188f);
  F spec=sat(dot(q,beamDir));
@@ -117,13 +131,16 @@ inline C upperSea(V p,V d,F len,bool cheap){
  c+=C(.25f,.313f,.224f)*tail(sat(dot(q,beamDir)))*ss(.61f,1.f,pool);
  if(t>=28.8f&&t<45&&p.z>20&&p.z<60&&abs(p.x)<23){
   Hit h;
-  if(rt::trace(p+q*.015f,q,h,17.f)){
+  if(rt::trace(p+q*.015f,q,h,17.f)&&h.dyn){
    C body=migration::animal(h,q,optical);
    V tr=exponent(C(-.224f,-.075f,-.069f)*h.dist);
    C deep=C(.011f,.065f,.12f)+C(.074f,.124f,.181f)*(.71f*sq(fleck)+.29f*pool);
    c=tr*body+(white-tr)*deep;
    c*=.749f+.178f*focus+.138f*broad;
    c+=C(.018f,.058f,.073f)*min(1.71f,scattering)*sq(focus)*.34f;
+   F edge=1-sat(-dot(q,h.n));
+   F light=ss(.57f,.92f,focus)*.74f+.31f*ss(.41f,.91f,pool);
+   c+=C(.041f,.128f,.142f)*(sq(edge)*light*(.74f+.19f*spec));
   }
  }
  F fresnel=.021f+.979f*tail(1-optical);

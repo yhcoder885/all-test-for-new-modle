@@ -25,7 +25,7 @@ V travel(const Mote&m,F t){
 void trace(){
  if(stage>=2)return;
  if(motes.empty())populate();
- View prior=camera(t-1.f/fps);
+ View prior=shutter::firstOfShot?eye:camera(t-1.f/fps);
  for(const Mote &m:motes){
   V p=travel(m,t);
   F d=dot(p-eye.pos,eye.fw);
