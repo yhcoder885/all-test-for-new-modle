@@ -1,0 +1,4 @@
+cache/
+__pycache__/
+*.blend[0-9]
+*.so

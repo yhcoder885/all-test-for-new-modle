@@ -1,0 +1,3 @@
+set -eu
+test "$(git branch --show-current)" = feat/lumi-dragon-atelier
+git add . && git commit -m "$1" --quiet -- . && git log -1 --oneline
