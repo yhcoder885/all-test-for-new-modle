@@ -1,0 +1,19 @@
+{
+ "type": "light",
+ "angles": 288,
+ "measured_frames": 288,
+ "edge_luma_threshold": 207,
+ "nearest_ink_to_border_px": 29,
+ "nearest_frames_1_based": [
+  228,
+  229,
+  282,
+  283
+ ],
+ "recheck_views": [
+  111,
+  207,
+  279,
+  75
+ ]
+}

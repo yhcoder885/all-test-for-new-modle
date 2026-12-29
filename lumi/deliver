@@ -12,3 +12,7 @@ bash matte
 SIZE=742 SS=3 bash film light
 python3 src/pack.py player light zip
 cp cache/Pearl-360.zip output/Pearl-360.zip
+cp cache/Pearl-360.html output/Pearl-360.html
+python3 src/inspect_media.py motion orbit light
+python3 src/wing_review.py
+bash check-package

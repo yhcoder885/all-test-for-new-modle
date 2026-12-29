@@ -1,0 +1,25 @@
+{
+ "zip": "Pearl-360.zip",
+ "bytes": 51174521,
+ "sha256": "d9a7977a88b2f22b34e763c98898a6773e400ce72a70a035b393629f2a6a157b",
+ "members": {
+  "index.html": "038d9cf272104f2c27b12e193153ac3040b3733eb77eacff973eee9c2da5513b",
+  "light.html": "80573d80e5856e24321eaf69f4ff94a7678d7611ccab70f144f25b4a1be72127",
+  "motion.mp4": "ad3470611525d718d7aee1750df2af88c0358904ace79b72a8ee2a9702b56da7",
+  "orbit.mp4": "aff504f5778561bf99edb25152ec55d7ee6232f2d00243e966564bd713619e75",
+  "打开说明.txt": "cb3fb090c7186cc2c519235a612594bb8cb4e1118aee4da19264521797bf1aca",
+  "CREDITS.md": "346c0a4bac14d51f2ab91935e4856d12ad219a26d205d094f52991495ff01f96"
+ },
+ "decoded_views": 288,
+ "mesh": {
+  "vertices": 526396,
+  "triangles": 1050216,
+  "edges": 1043306,
+  "frames": 337,
+  "fps": 24
+ },
+ "bones": 151,
+ "meshes": 741,
+ "same_reference": true,
+ "relative_links_resolved": true
+}

@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -eu
+bash prepare
+export XDG_CACHE_HOME=$PWD/cache
+export SHOTS='[["chart-front",0,0,374,840,1260,3,0,1],["chart-side",90,0,374,840,1260,3,76,1],["chart-back",180,0,374,840,1260,3,0,1]]'
+blender -b "${BLEND:-output/Pearl.blend}" -t 2 --python-exit-code 1 -P src/draw.py >cache/sheet.log 2>&1 || { tail -14 cache/sheet.log;exit 1; }
+python3 src/alignment.py

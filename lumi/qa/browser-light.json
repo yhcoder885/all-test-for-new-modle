@@ -1,0 +1,28 @@
+{
+ "views_decoded": 288,
+ "webgl": false,
+ "network": "offline",
+ "shortcuts": [
+  [
+   277.5,
+   2
+  ],
+  [
+   275,
+   -20
+  ],
+  [
+   285,
+   -53
+  ],
+  [
+   187.5,
+   2
+  ]
+ ],
+ "angle_step_checked": 2.5,
+ "play": true,
+ "matching_download_payload": true,
+ "script_errors": [],
+ "sha256": "80573d80e5856e24321eaf69f4ff94a7678d7611ccab70f144f25b4a1be72127"
+}

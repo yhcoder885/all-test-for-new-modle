@@ -1,5 +1,9 @@
 # 白龙娘 A 版 · Blender 角色工程
 
+**[直接下载 360° 离线包（48.8 MiB）](https://raw.githubusercontent.com/yhcoder885/all-test-for-new-modle/refs/heads/feat/lumi-dragon-atelier/lumi/output/Pearl-360.zip)**　·　[同尺度原稿对照](qa/compare.jpg)　·　[288 个视角和连续环视抽帧](qa/all-angles/)
+
+解压后用浏览器打开 `index.html`。手机上若启动较慢或不支持 WebGL，可用 `light.html` 在五种高度逐格检查，或直接播放 `motion.mp4` 和 `orbit.mp4`。两个网页各自包含数据，断网也能打开。保留解压后的目录结构，即可在网页内切换版本和视频。
+
 [下载动画工程](https://raw.githubusercontent.com/yhcoder885/all-test-for-new-modle/refs/heads/feat/lumi-dragon-atelier/lumi/output/Pearl.blend)　·　[查看原图](refs/A.png)　·　[四机位复查](qa/review.jpg)　·　[表情](qa/moods.png)　·　[制作记录](PROGRESS.md)
 
 ![从保存的动画工程中用 Cycles 渲染的正面全身像](qa/Beauty.png)
@@ -77,6 +81,8 @@ bash record-check
 bash deliver
 python3 src/inspect_media.py motion orbit light
 python3 src/wing_review.py
+bash compare-sheet
+bash check-package
 # 可选的运镜与表情近景
 SIZE=960 SS=3 bash film study
 python3 src/inspect_media.py study
