@@ -3,6 +3,7 @@
 #include "migration.h"
 #include "mist.h"
 #include "ebb.h"
+#include "coverage.h"
 namespace film{
 void render(int f,bool stream){
  frame=f;t=f/F(fps);eye=camera(t);stage=sequence(t);
@@ -21,6 +22,7 @@ void render(int f,bool stream){
  }
  st.mark("trace");
  lens::sensor();st.mark("contacts");
+ coverage::refine();st.mark("coverage");
  shutter::expose();st.mark("shutter");
  lens::focus();mist::trace();st.mark("depth of field");
  lens::glass();st.mark("diffusion");
@@ -28,19 +30,22 @@ void render(int f,bool stream){
  st.mark("lens");
 }
 int chart(){
- puts("frame,seconds,shot,x,y,z,dx,dy,dz,right_x,right_y,right_z,focus,aperture,mm,exposure,translation_m_s,rotation_deg_s,boatU,boatV,dropU,dropV");
+ puts("frame,seconds,shot,x,y,z,dx,dy,dz,right_x,right_y,right_z,focus,aperture,mm,exposure,translation_m_s,look_deg_s,rotation_deg_s,boatU,boatV,dropU,dropV");
  View prior=camera(-1.f/fps);
  for(int i=0;i<60*fps;i++){
   F s=F(i)/fps;
   View v=camera(s);
-  V a=v.screen(vessel(s)+Y*.064f);
+  F turnBoat=transferAngle(s);
+  V a=v.screen(vessel(s)+turn(Y*.064f,Z,turnBoat));
   V b=v.screen(spline(s,ascending));
   F dp=length(v.pos-prior.pos)*fps;
   F dr=asinf(sat(.5f*length(v.fw-prior.fw)))*2*fps/rad;
-  if(sequence(s)!=sequence(s-1.f/fps))dp=dr=0;
-  printf("%d,%.6f,%d,%.5f,%.5f,%.5f,%.6f,%.6f,%.6f,%.6f,%.6f,%.6f,%.4f,%.3f,%.2f,%.4f,%.4f,%.4f,%.5f,%.5f,%.5f,%.5f\n",
+  F sum=length2(v.fw-prior.fw)+length2(v.rt-prior.rt)+length2(v.up-prior.up);
+  F rollrate=2.f*fps*asinf(sqrtf(sat(.125f*sum)))/rad;
+  if(!i||sequence(s)!=sequence((i-1)/F(fps)))dp=dr=rollrate=0;
+  printf("%d,%.6f,%d,%.5f,%.5f,%.5f,%.6f,%.6f,%.6f,%.6f,%.6f,%.6f,%.4f,%.3f,%.2f,%.4f,%.4f,%.4f,%.4f,%.5f,%.5f,%.5f,%.5f\n",
    i,s,sequence(s),v.pos.x,v.pos.y,v.pos.z,v.fw.x,v.fw.y,v.fw.z,v.rt.x,v.rt.y,v.rt.z,v.focus,v.aperture,
-   v.fl*36/W,v.exposure,dp,dr,a.x/W,a.y/H,b.x/W,b.y/H);
+   v.fl*36/W,v.exposure,dp,dr,rollrate,a.x/W,a.y/H,b.x/W,b.y/H);
   prior=v;
  }
  return 0;

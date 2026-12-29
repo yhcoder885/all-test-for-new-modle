@@ -11,7 +11,7 @@ const Knot voyage[]={
  {30.25f,{.016f,0,31.384f}},{34.f,{-1.511f,0,32.87f}},{43,{-.69f,0,47.f}},
  {45,{.614f,0,85.71f}},{49,{.218f,0,86.911f}},{51.56f,{.175f,0,87.76f}},
  {53.11f,{.127f,0,88.31f}},{53.76f,{.159f,.241f,88.742f}},
- {54.85f,{.239f,1.62f,89.842f}},{55.841f,{-.154f,3.558f,90.941f}},
+ {54.85f,{.239f,1.62f,89.842f}},{55.476f,{-.175f,2.8151f,90.5273f}},{55.841f,{-.318f,3.558f,90.941f}},
  {56.928f,{-.471f,5.589f,92.216f}},{57.77f,{-.211f,6.359f,92.978f}},
  {58.041f,{-.119f,highTide,93.18f}},{59.56f,{.284f,highTide,94.237f}},{61,{.287f,highTide,95.463f}}};
 V vessel(F s){
@@ -24,11 +24,21 @@ struct Pose{
  V local(V q)const{V v=q-p;return {dot(v,a),dot(v,b),dot(v,c)};}
  V world(V q)const{return p+a*q.x+b*q.y+c*q.z;}
 }ship,lastShip;
+F transferAngle(F s){
+ // A wet sheet has angular inertia. A first tug on the lower fold, delayed
+ // roll into the air current and one soft overrun before the new waterline.
+ static const Knot turning[]={
+  {53.05f,{0,0,0}},{53.66f,{2.1f,0,0}},{54.39f,{11.7f,0,0}},
+  {55.27f,{43.18f,0,0}},{55.982f,{94.2f,0,0}},{56.781f,{153.85f,0,0}},
+  {57.543f,{182.33f,0,0}},{58.154f,{178.74f,0,0}},{58.57f,{180.43f,0,0}},
+  {59.276f,{180.f,0,0}}};
+ return rad*spline(s,turning).x;
+}
 Pose vesselAttitude(F s){
  V p=vessel(s);
  V wave=stage==2?mix(swell::sea(p,false),swell::sea(p,true),ss(54.41f,56.23f,s)):swell::lower(p,true);
  F lift=ss(53.11f,53.7f,s)*ss(58.077f,57.57f,s);
- F roll=pi*(ss(53.066f,58.04f,s)+.036f*lift*sinf((s-53.2f)*2.29f));
+ F roll=transferAngle(s);
  if(stage==2){
   // The hull gradually loses heave and pitch as the wetted area shrinks.
   // No displacement discontinuity when the other ocean becomes the source.
@@ -37,7 +47,7 @@ Pose vesselAttitude(F s){
  }else p.y+=.0031f+wave.y;
  F turnAngle=.433f+.476f*sinf(.842f*s+.317f)+.061f*sinf(2.412f*s);
  if(stage==2)turnAngle=.042f+.221f*sinf(s*1.47f)+.61f*lift*sinf(1.238f*(s-53));
- V up=norm(V{-wave.x*.68f+.048f*sinf(s*2.31f)+.156f*lift,1,-wave.z*.58f+.039f*cosf(2.736f*s)+.13f*lift});
+ V up=norm(V{-wave.x*.68f+.048f*sinf(s*2.31f)+.042f*lift,1,-wave.z*.58f+.039f*cosf(2.736f*s)+.13f*lift});
  V q=norm(cross(circle(turnAngle),up)),a=cross(up,q);
  if(stage==2){up=turn(up,Z,roll);a=turn(a,Z,roll);q=turn(q,Z,roll);}
  return {p,a,up,q};

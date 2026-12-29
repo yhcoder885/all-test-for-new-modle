@@ -1220,6 +1220,19 @@ def horizon(s):
         s.play(TOUCH, t, wet_edge(span, 391051+j), target, boat,
                room="below", wet=-8.2)
 
+    # The ring is tied to the underside of the farther ladder. A muted
+    # ferrule and one wet line return from the same world-space fastening
+    # when the horizon has inverted. They stay behind the nearer paper.
+    mooring = (1.155, 5.756, 99.145)
+    ferrule = respeed(iron(516262, "tube"), .821)
+    s.play(TOUCH, 55.962, filt(ferrule, lo=391, hi=3286), -35.34,
+           mooring, room="below", wet=-11.21)
+    hemp = wet_edge(.618, 371461)
+    s.play(TOUCH, 56.148, filt(hemp, lo=201, hi=4316), -36.82,
+           mooring, room="below", wet=-9.41)
+    s.play(WATER, 58.641, ripple(.691, 63859, 1.689, .538), -34.62,
+           mooring, room="below", wet=-13.5)
+
     # The overhead sea becomes the water at our feet.
     rising = s.take("sea", 9.177, 11.63, -.593, "mid", (142, 5194), (.841, .547))
     arc = Orbit((53.919, -.281, .738), (55.431, -.063, .526),

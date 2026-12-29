@@ -2,6 +2,7 @@
 #include "nave.h"
 #include "boat.h"
 #include "dawn.h"
+#include "mooring.h"
 
 namespace film::strait{
 void stair(V p,F phi,bool lamp0){
@@ -9,10 +10,12 @@ void stair(V p,F phi,bool lamp0){
  V left=p-tangent*.376f,right=p+tangent*.376f;
  Mat nickel(Kind::chrome,{.651f,.598f,.51f},.189f);
  for(V q:{left,right}){
-  pipe(q+Y*.153f,q+Y*(highTide-.153f),.047f,nickel,28);
+  pipe(q-Y*.223f,q+Y*(highTide+.223f),.047f,nickel,28);
   for(int i:{0,1}){
    V base=q+Y*(highTide*i);
    V axis=i?-Y:Y;
+   pipe(base+axis*.024f,base-axis*.043f,.088f,copper,26);
+   pipe(base+axis*.126f,base+axis*.184f,.056f,copper,21);
    tube([&](F f){
     F a=pi*f;
     return base+axis*(.153f+.419f*sinf(a))+away*(.423f-.423f*cosf(a));
@@ -84,7 +87,8 @@ void gate(){
   box({i*3.418f,4.73f,76.653f},{1.06f,.368f,1.17f},limestone);
  }
  stair({2.12f,0,88.634f},-.211f,true);
- stair({1.72f,0,100.773f},.284f,false);
+ stair(mooring::site,mooring::yaw,false);
+ mooring::cleat();
  stair({1.294f,0,117.924f},-.237f,false);
  stair({.79f,0,142.21f},.172f,false);
  stair({.38f,0,173.22f},.131f,false);
@@ -128,9 +132,17 @@ void start(){
 inline V gravityWave(V p,bool above){
  V wave=swell::sea(p,above);
  V d=p-ship.p;
- if(abs(d.x)<1.4f&&abs(d.z)<1.4f&&((above&&t>57.61f)||(!above&&t<54.88f))){
-  wave+=swell::disturbance(p);
+ if(abs(d.x)<2.29f&&abs(d.z)<2.58f&&((above&&t>57.61f)||(!above&&t<55.2f))){
+  // The short wakes travel on top of the long swell. Advect the front
+  // and shear it by the local gradient so the crests do not turn into rings
+  // drawn on a planar surface.
+  V drift=swell::wide.sample(p);
+  V q=p+V{.121f*drift.x+.54f*drift.y,0,.106f*drift.z-.43f*drift.y};
+  q.z+=.0034f*noise(p.x*11.3f,p.z*15.7f);
+  F gain=.63f+.49f*ss(.14f,.77f,noise(p.x*9.13f-t*.46f,p.z*7.65f));
+  wave+=swell::disturbance(q)*gain;
  }
+ if((p.z>88.3f&&p.z<90.5f)||(p.z>96.26f&&p.z<101.1f))wave+=mooring::wake(p,above);
  return wave;
 }
 void update(){

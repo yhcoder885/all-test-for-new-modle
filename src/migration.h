@@ -227,7 +227,11 @@ inline C animal(const Hit& h,V d,F mu){
  F lance=ss(.553f,.748f,.79f*stria+.21f*(.7f+.26f*flux));
  C diffuse=skin*C(.099f,.322f,.371f)*((.31f+.61f*ripple)*side*(.02f+1.32f*lance));
  C specular=C(.115f,.374f,.432f)*(spec*(.17f+.27f*flux)*(.27f+.77f*stria)+.47f*grazing);
- return c*.87f+band+bounce+diffuse+specular;
+ F lightwell=ss(-.78f,.13f,sinf(h.p.x*.79f+h.p.z*.476f+t*.334f+salt*.327f));
+ F penumbra=.687f+.364f*lightwell;
+ F nearFin=h.tri->mat.type==Kind::fin?ss(15.42f,12.6f,h.p.y):0.f;
+ C edge=C(.173f,.423f,.481f)*((.36f+nearFin*.94f)*grazing*(.61f+.36f*stria));
+ return (c*.87f+diffuse)*penumbra+band+bounce+specular+edge;
 }
 }
 

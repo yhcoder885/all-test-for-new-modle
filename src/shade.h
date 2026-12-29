@@ -129,15 +129,17 @@ inline C upperSea(V p,V d,F len,bool cheap){
  c+=C(4.69f,5.43f,4.86f)*(sq(bell((1-spec)*83))+.171f*bell((1-spec)*19));
  c*=.58f+.49f*focus+.097f*clamp(curl,.166f,2.f);
  c+=C(.25f,.313f,.224f)*tail(sat(dot(q,beamDir)))*ss(.61f,1.f,pool);
+ F backscatter=1.f;
  if(t>=28.8f&&t<45&&p.z>20&&p.z<60&&abs(p.x)<23){
   Hit h;
   if(rt::trace(p+q*.015f,q,h,17.f)&&h.dyn){
    C body=migration::animal(h,q,optical);
+   backscatter=(h.tri->mat.type==K::whale||h.tri->mat.type==K::fin)?.299f:1.f;
    V tr=exponent(C(-.224f,-.075f,-.069f)*h.dist);
    C deep=C(.011f,.065f,.12f)+C(.074f,.124f,.181f)*(.71f*sq(fleck)+.29f*pool);
    c=tr*body+(white-tr)*deep;
    c*=.749f+.178f*focus+.138f*broad;
-   c+=C(.018f,.058f,.073f)*min(1.71f,scattering)*sq(focus)*.34f;
+   c+=C(.018f,.058f,.073f)*min(1.71f,scattering)*sq(focus)*(.34f*backscatter);
    F edge=1-sat(-dot(q,h.n));
    F light=ss(.57f,.92f,focus)*.74f+.31f*ss(.41f,.91f,pool);
    c+=C(.041f,.128f,.142f)*(sq(edge)*light*(.74f+.19f*spec));
@@ -145,7 +147,7 @@ inline C upperSea(V p,V d,F len,bool cheap){
  }
  F fresnel=.021f+.979f*tail(1-optical);
  c=mix(c,C(.046f,.151f,.162f),fresnel);
- c+=C(.037f,.076f,.101f)*(.234f+.475f*sq(fleck))*max(0.f,curl-.54f);
+ c+=C(.037f,.076f,.101f)*(.234f+.475f*sq(fleck))*max(0.f,curl-.54f)*backscatter;
  return mix(c,C(.023f,.085f,.102f),ss(43,77,len));
 }
 inline C dryRay(V o,V d,F footprint,bool cheap,F *depth){

@@ -39,7 +39,20 @@ inline C exteriorSolid(const Hit& h,V d,F spread,bool mirror){
   F back=sat(-dot(n,star));
   V u=ship.local(p);
   F fiber=.5f+.5f*ss(-.009f,.078f,u.y);
-  diffuse+=C(.83f,.529f,.316f)*(.21f+.51f*facing+.39f*back)*fiber;
+  F ply=u.y+.57f*abs(u.x)-.057f;
+  F doubled=.76f*ss(.0027f,-.0013f,ply)+.19f*ss(.049f,.0f,u.y);
+  F path=.41f+.59f*ss(.097f,.922f,abs(dot(n,star)));
+  F sail=ss(.046f,.104f,u.y);
+  F transmit=(.27f+.45f*facing+.54f*back)*(.64f+.36f*path);
+  diffuse+=C(.905f,.526f,.267f)*transmit*fiber*(1.f-.42f*doubled);
+  F cell=.41f+.59f*sat(dot(n,V{-.52f,.737f,-.491f}));
+  diffuse*=.73f+.39f*cell+.165f*sail;
+  diffuse+=C(.73f,.371f,.093f)*ss(.115f,.148f,u.y)*(.49f+.53f*back);
+  a.color*=mix(white,C(.714f,.439f,.288f),.576f*doubled);
+  // The light edge runs along the exposed top lip, ending at each crease.
+  F rimHeight=u.x>0?.057f+.195f*u.x:.057f-.146f*u.x;
+  F rim=bell((u.y-rimHeight)/.00214f)*ss(.007f,.041f,abs(u.z));
+  diffuse+=C(.73f,.438f,.161f)*rim*(.52f+.86f*back);
   diffuse*=1.f-.366f*ss(.015f,0.f,u.y);
   a.color.y*=1.158f;
   F tooth=ss(.044f,.0036f,u.y+.0111f*noise(u.x*97.f,u.y*121.f));
@@ -50,7 +63,28 @@ inline C exteriorSolid(const Hit& h,V d,F spread,bool mirror){
   F corner=ss(.003f,.053f,abs(u.x)+.113f-u.y);
   F crease=ss(.004f,.0002f,abs(u.y-.058f-.228f*abs(u.x)));
   F fibres=noise(u.x*324.f+u.y*37.f,u.y*590.f-u.x*135.f);
-  a.color*=.957f-.049f*corner+.109f*crease+.162f*(fibres-.5f);
+  a.color*=.997f-.049f*corner+.191f*crease+.206f*(fibres-.5f);
+  F tension=bell(634.f*ply);
+  diffuse+=C(.081f,.064f,.041f)*(1.13f+tension*.84f);
+  // The paper has been afloat for a minute. Capillary fibres remain dark
+  // when it clears the water. The tide line deforms with the fold itself.
+  F x=u.x+u.z*.021f,y=u.y+.018f*abs(u.z);
+  F nap=noise(1121.f*x+167.f*y,159.f*y-207.f*x);
+  F pulp=fbm(x*89.31f+3.67f,y*131.54f,4);
+  F tide=y-.0084f-.0089f*pulp-.0034f*nap-.0023f*cosf(247.73f*x);
+  F scale=ss(.0039f,.00059f,spread*h.dist);
+  F pool=ss(.0027f,-.0038f,tide);
+  F salt=ss(.0029f,.0006f,abs(tide));
+  F tint=.313f*(pulp-.49f)+.112f*(nap-.5f);
+  a.color*=1+scale*(tint-.061f*pool-.081f*salt);
+  F ink=abs(sqrtf(sq(x-.081f)+sq(y-.046f))-.0314f);
+  F stamp=ss(.00154f,.00034f,ink)*ss(.18f,.645f,pulp);
+  a.color*=mix(white,C(.609f,.69f,.639f),stamp*scale);
+ }
+ if(m.type==K::rubber){
+  diffuse+=C(.27f,.147f,.078f)*(.63f+.384f*abs(n.y));
+  diffuse*=.899f+.14f*ss(.017f,.071f,highTide-p.y);
+  gloss+=.078f;
  }
  C reflection=dawn::hemisphere(r,max(.004f,a.rough*.17f),false);
  reflection*=C(.79f,.854f,.932f)*(.349f+.531f*abs(r.y));
@@ -139,7 +173,12 @@ inline C deepWater(V p,V d,bool high,F dist){
  result+=C(1.f,.51f,.224f)*(.046f*bell((1-spangle)*89)+.114f*bell((1-spangle)*543));
  result+=lampsGloss(p,n,r,.175f)*(f*.37f);
  F close=ss(.238f,.0f,edge)*ss(.19f,.038f,abs(ship.p.y-p.y));
- result*=1-.472f*close;
+ result*=1-.491f*close;
+ if(high&&abs(p.x-mooring::center.x)<.93f&&abs(p.z-mooring::center.z)<.93f){
+  V delta=p-mooring::center;
+  F gap=abs(sqrtf(sq(delta.x)+sq(delta.z))-.342f);
+  result*=1-.53f*ss(.181f,.05f,gap);
+ }
  return result;
 }
 // Refraction across both interfaces of a water bead. A secondary ray can
@@ -182,7 +221,7 @@ inline Sample shore(V o,V d,F angular){
   C c=h.tri->mat.type==K::drop?glassBead(h.p,d,h.n,angular):exteriorSolid(h,d,angular,false);
   c=airlight(c,d,h.dist);
   if(t<46.314f)c+=C(.038f,.097f,.117f)*ss(46.314f,45.f,t);
-  return {c,h.dist,h.n,h.dyn?(h.tri->mat.type==K::drop?4:3):1};
+  return {c,h.dist,h.n,h.tri->mat.type==K::drop?4:(h.tri->mat.type==K::paper?3:1)};
  }
  if(water){
   V p=o+d*dist;
@@ -200,10 +239,19 @@ void animate(){
  swell::rings.clear();
  paperShip(t);
  spray::transfer();
- swell::circles(.119f,88.31f,53.11f,1.86f);
- swell::circles(.189f,88.48f,53.39f,1.27f);
- swell::circles(-.113f,93.16f,57.98f,2.63f);
- swell::circles(-.072f,93.29f,58.14f,2.17f);
+ mooring::swing();
+ // The two corners detach, then touch down at different moments.
+ auto corner=[](F x,F z,F event,F power){
+  F angle=.042f+.221f*sinf(event*1.47f);
+  V w=vessel(event)+turn(V{x,-.009f,z},Y,-angle);
+  swell::circles(w.x,w.z,event,power);
+ };
+ corner(-.091f,-.018f,53.162f,.857f);
+ corner(.092f,.013f,53.247f,.71f);
+ corner(.073f,-.026f,53.421f,.63f);
+ corner(-.106f,.023f,57.948f,1.143f);
+ corner(.088f,-.017f,58.056f,1.16f);
+ corner(-.047f,-.033f,58.143f,.84f);
  interface::update();
  rt::update();
 }

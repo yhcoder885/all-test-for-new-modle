@@ -70,6 +70,18 @@ void release(){
 void currents(){
  if(t<52.43f||t>58.69f)return;
  Rng r{73189};
+ for(int k=0;k<3;k++){
+  // Three heavy drops retain their identity as they cross through focus.
+  constexpr F delay[3]={-.194f,-.348f,.216f};
+  constexpr F x[3]={.627f,-.615f,-.36f};
+  constexpr F z[3]={-.144f,.46f,.382f};
+  constexpr F radii[3]={.0134f,.0183f,.0085f};
+  F age=t-delay[k];
+  F f=ss(53.18f,58.08f,age);
+  V p=vessel(age)+V{x[k]+.171f*sinf(f*4.34f+k),.264f*sinf(f*pi)*cosf(3.23f*f+k),z[k]};
+  F amount=ss(53.13f,53.544f,age)*ss(58.09f,57.69f,age);
+  globule(p,radii[k]*amount,Y+X*(.42f*cosf(k+t*2.72f)),1.1f+.241f*cosf(14.87f*t+7.141f*k),17);
+ }
  // The upper sea attracts a few buoyant, nearly weightless drops around the hull.
  // Their trajectories lead and trail the paper at different depths.
  for(int k=0;k<74;k++){
