@@ -16,7 +16,7 @@ scripts = ['.gitignore','SOUND.md','USER_BRIEF.md','build','headers','look','tak
 entries = {'README.md':Path('PRODUCTION.md')}
 for name in scripts:
     entries[name] = Path(name)
-for pattern in ('src/*.cpp','src/*.h','sound/*.flac'):
+for pattern in ('src/*.cpp','src/*.h','sound/*.flac','editor/*.py','editor/*.in','editor/*.csv','editor/profile'):
     for path in sorted(Path('.').glob(pattern)):
         entries[str(path)] = path
 for source in [track, OUT/'walk.csv']:
