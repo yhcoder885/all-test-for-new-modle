@@ -5,12 +5,12 @@
  "nonmanifold": {},
  "degenerate": {},
  "no_uv": [],
- "influences": 2,
+ "influences": 3,
  "err": 2.9802322387695312e-08,
  "weights": [],
  "total": [
-  203154,
-  198482,
-  198198
+  208580,
+  203906,
+  203622
  ]
 }

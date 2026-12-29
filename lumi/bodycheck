@@ -1,0 +1,6 @@
+set -eu
+export BLEND=cache/Base.blend LAYERS="body" XDG_CACHE_HOME=$PWD/cache
+bash look '[["baseF",0,0,215,505,640],["baseS",90,0,215,505,640],["palm",38,-12,222,103,530,2,84],["heel",29,15,41,118,460,2,15]]'
+bash audit
+bash diagnose >cache/body-report
+head -6 cache/body-report

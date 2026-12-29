@@ -1,0 +1,2 @@
+set -eu
+blender -b "${BLEND:-cache/Base.blend}" -t 2 --python-exit-code 1 -P src/diagnose.py
