@@ -13,3 +13,4 @@ mux=(-map 0:v:0 -map 1:a:0 -vf scale=flags=lanczos+accurate_rnd+full_chroma_int:
 out/edit | ffmpeg -nostdin -v error -y -f rawvideo -pix_fmt yuv444p -s 1920x804 -framerate 60 -i - -i out/Air.flac \
  "${mux[@]}" -crf 14 -tune film out/Lamplight-V6.mp4 \
  "${mux[@]}" -crf 15 -maxrate 18700k -bufsize 21000k out/Lamplight-V6-Web.mp4
+python3 colour.py out/Lamplight-V6.mp4 out/Lamplight-V6-Web.mp4

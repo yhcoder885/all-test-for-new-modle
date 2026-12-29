@@ -8,7 +8,7 @@ import tempfile
 os.chdir(Path(__file__).resolve().parent)
 source = sorted(Path('.').glob('*.cpp')) + sorted(Path('.').glob('*.h'))
 source += [Path(f) for f in ('README.md CREDITS.md .gitignore build make-film '
-          'sample take master screening whiteout.py sound/field.m4a timeline.py verify.py mix.py package.py').split()]
+          'sample take master screening whiteout.py colour.py sound/field.m4a timeline.py verify.py mix.py package.py').split()]
 assets = [Path('out') / f for f in (
           'events.csv timeline.csv Motion.csv Air.flac bed.wav weather.wav '
           'water.wav steps.wav').split()]

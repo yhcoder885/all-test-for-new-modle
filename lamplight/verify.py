@@ -17,9 +17,11 @@ assert sum(len(mapping(f)) == 2 for f in range(LENGTH)) == 96
 assert all(sum(x[1] for x in mapping(f).values()) == 256 for f in range(LENGTH))
 
 meta = json.loads(sp.check_output(['ffprobe','-v','error','-show_entries',
-    'stream=codec_name,avg_frame_rate,duration,nb_frames,width,height,sample_rate,channels,time_base',
+    'stream=codec_name,avg_frame_rate,duration,nb_frames,width,height,sample_rate,channels,time_base,'
+    'color_range,color_space,color_primaries,color_transfer',
     '-of','json',str(source)]))['streams']
 v, a = meta
+assert (v.get('color_range'),v.get('color_space'),v.get('color_primaries'),v.get('color_transfer')) == ('tv','bt709','bt709','bt709')
 assert v['avg_frame_rate'] == '60/1'
 assert (int(v['nb_frames']),v['width'],v['height']) == (2442,1920,804)
 assert a['sample_rate'] == '48000' and a['channels'] == 2
