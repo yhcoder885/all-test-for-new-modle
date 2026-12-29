@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# Optional screening copy. Keep the unchanged master audio packets and attribution.
+# Run from the lamplight project root after ./master completes.
+set -euo pipefail
+cd "$(dirname "$0")"
+base=out/Lamplight-V6
+test -f "$base.mp4"
+test -x out/edit
+quality=(-map 0:v:0 -vf 'scale=flags=lanczos+accurate_rnd+full_chroma_int:in_range=tv:out_range=tv,format=yuv420p'
+ -c:v libx264 -preset slow -threads:v 2 -g 120 -pix_fmt yuv420p -tune film
+ -color_primaries bt709 -color_trc bt709 -colorspace bt709 -b:v 19790k
+ -x264-params aq-mode=3:aq-strength=0.76:psy-rd=1.12,0.18:qcomp=0.75:ref=4:bframes=4:rc-lookahead=62
+ -passlogfile out/screening)
+run_pass(){
+  out/edit | ffmpeg -nostdin -v error -xerror -y -filter_threads 1 -f rawvideo -pix_fmt yuv444p -s 1920x804 -framerate 60 -i - "$@"
+}
+run_pass "${quality[@]}" -pass 1 -an -f null -
+run_pass -i "$base.mp4" "${quality[@]}" -pass 2 -map 1:a:0 -map_metadata 1 -c:a copy \
+ -movflags +faststart "$base-Screening.mp4"
+python3 verify.py "$base-Screening.mp4"
+

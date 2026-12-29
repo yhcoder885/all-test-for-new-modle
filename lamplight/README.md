@@ -15,7 +15,7 @@
 在支持 C++17 的 x86-64 Linux 或 WSL 下进入本目录。需要 Bash、g++、FFmpeg 与 ffprobe，以及安装了 NumPy、SciPy、Pillow 的 Python 3。FFmpeg 需提供 libx264、AAC、FLAC 和 ebur128。建议预留 3 GB 工作空间。本次使用两核 CPU 和 8 GB 内存。
 
 ```bash
-chmod +x build sample take master make-film
+chmod +x build sample take master make-film screening
 ./make-film all
 ```
 
@@ -38,6 +38,7 @@ chmod +x build sample take master make-film
 中间片段以 H.264 4:4:4 保留色度分辨率，完成剪辑后再转换为通用的 H.264 4:2:0。相邻镜头各重叠 48 帧。原始渲染共 2,538 帧，剪辑后为 2,442 帧。第 0 帧开始计数，表中右端点不计入区间。
 
 - `out/Lamplight-V6.mp4` 为高码率原片，`out/Lamplight-V6-Web.mp4` 为限制峰值码率的较小拷贝。两版直接从同一剪辑并行编码。
+- `./screening` 可在 `./master` 完成后再制作 `out/Lamplight-V6-Screening.mp4`。它重新从三个全色度片段读取两遍画面，为近景花穗、雨丝和吹雪分配码率。直接沿用原片的 AAC 音频包。需要保留 `out/edit`、三份中间片和原片。
 - `out/Air.flac` 为成片编码到 AAC 之前的 24 位无损混音。声音处理见 [音频署名与来源](CREDITS.md)。
 - `out/Motion.csv` 保存每帧眼睛位置、朝向、焦距与速度。`out/timeline.csv` 给出叠化前各镜头的帧号和权重，权重总和为 256。转场中的薄雾会改变局部权重，短快门时间滤波和雾幕漂移由 `edit.cpp` 另外计算。
 - `out/events.csv` 记录脚步和较大水珠接触镜面的时刻、方位及力度。
@@ -67,7 +68,7 @@ chmod +x build sample take master make-film
 | steps.wav | 按镜头落脚表添加的湿草、水花、冰壳与雪粒踩踏 |
 | water.wav | 按镜头上的位置分配声像的水滴、粉雪撞击和冰粒滑落声 |
 
-四轨直接相加得到总线处理前的信号。最终混音还包含高通、左右声道联动的前瞻峰值控制和 1.4 dB 输出增益。运行 `python3 package.py` 可将源文件、四轨、声音母带和轨迹表打进同一份工程备份。解压后，预先计算的声音和表格在 `session/` 目录下，所有输入资产都在源文件目录内。
+四轨直接相加得到总线处理前的信号。最终混音还包含高通、左右声道联动的前瞻峰值控制和 1.4 dB 输出增益。运行 `python3 package.py` 可将源文件、四轨、声音母带和轨迹表打进同一份工程备份。解压后，预先计算的声音和表格在 `session/` 目录下，所有输入资产都在源文件目录内。进入解压后的 `Lamplight` 目录，运行 `sha256sum -c SHA256SUMS` 可以逐项核验。
 
 ## 代码索引
 
