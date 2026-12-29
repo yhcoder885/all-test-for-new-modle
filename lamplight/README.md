@@ -38,7 +38,7 @@ chmod +x build sample take master make-film screening
 中间片段以 H.264 4:4:4 保留色度分辨率，完成剪辑后再转换为通用的 H.264 4:2:0。相邻镜头各重叠 48 帧。原始渲染共 2,538 帧，剪辑后为 2,442 帧。第 0 帧开始计数，表中右端点不计入区间。
 
 - `out/Lamplight-V6.mp4` 为高码率原片，`out/Lamplight-V6-Web.mp4` 为限制峰值码率的较小拷贝。两版直接从同一剪辑并行编码。
-- `./screening` 可在 `./master` 完成后再制作 `out/Lamplight-V6-Screening.mp4`。它重新从三个全色度片段读取两遍画面，为近景花穗、雨丝和吹雪分配码率。直接沿用原片的 AAC 音频包。需要保留 `out/edit`、三份中间片和原片。
+- `./screening` 可在 `./master` 完成后再制作 `out/Lamplight-V6-Screening.mp4`。它重新从三个全色度片段读取两遍画面，为近景花穗、雨丝和吹雪分配码率。接近纯白的结尾会用 `whiteout.py` 从原片重新编码最后一组画面，避免压缩抹去细小的雪雾变化。这次从第 2420 帧开始，实际分组可能随编码器版本发生变化。声轨直接沿用原片的 AAC 音频包。需要保留 `out/edit`、三份中间片和原片。
 - `out/Air.flac` 为成片编码到 AAC 之前的 24 位无损混音。声音处理见 [音频署名与来源](CREDITS.md)。
 - `out/Motion.csv` 保存每帧眼睛位置、朝向、焦距与速度。`out/timeline.csv` 给出叠化前各镜头的帧号和权重，权重总和为 256。转场中的薄雾会改变局部权重，短快门时间滤波和雾幕漂移由 `edit.cpp` 另外计算。
 - `out/events.csv` 记录脚步和较大水珠接触镜面的时刻、方位及力度。
