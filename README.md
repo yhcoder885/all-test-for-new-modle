@@ -47,7 +47,7 @@ export FILM_THREADS=2
 ./film edit
 ~~~
 
-单独运行 `./film preview` 可生成每秒 8 帧的小尺寸运动预览，使用独立的 rushes 目录。正式渲染使用 1 档或更高。每镜有独立日志、参数和文件长度记录。已完成且匹配的镜头可复用。更新一个镜头可执行 `./film render --force fen1` 和 `./film print`。只改声音可执行 `./film audio` 再执行 `./film print --join`。最后刷新剪辑包并执行复核。
+单独运行 `./film preview` 可生成每秒 8 帧的小尺寸运动预览，使用独立的 rushes 目录。正式渲染默认按镜头切换采样。02 的柳叶、08 的飞羽、17 的水线和 18 的水面反光使用 2 档，其他镜头使用 1 档。档位改变光圈、快门或几何的采样方式，全片均为完整 30 帧。每镜有独立日志、参数和文件长度记录。已完成且匹配的镜头可复用。更新一个镜头可执行 `./film render --force fen1` 和 `./film print`。只改声音可执行 `./film audio` 再执行 `./film print --join`。最后刷新剪辑包并执行复核。
 
 ## 时间和空间
 

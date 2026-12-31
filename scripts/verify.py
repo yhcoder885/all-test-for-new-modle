@@ -27,6 +27,13 @@ def verify(path,only):
         audio=meta['streams'][1]
         assert int(audio['sample_rate'])==SR and audio['channels']==2
         assert abs(float(meta['format']['duration'])-length)<.036
+    # Check timestamps as well as sample count.  Matroska uses milliseconds.
+    packets=sp.check_output(['ffprobe','-v','error','-select_streams','v:0',
+               '-show_entries','packet=pts_time','-of','csv=p=0',str(path)]).decode().splitlines()
+    pts=np.sort([float(row.split(',')[0]) for row in packets if row.strip() and row[0] in '-0123456789'])
+    assert len(pts)==want and np.all(np.diff(pts)>0), 'missing or duplicated timestamps'
+    timing=float(np.max(np.abs(pts-np.arange(want)/FPS)))
+    assert timing<.0011,(path,'video timestamp error',timing)
     # Image statistics at a constant 3x3 downsample, presentation order.
     sw,sh=640,272
     cmd=['ffmpeg','-nostdin','-v','error','-xerror','-threads','1','-filter_threads','1','-i',str(path),
@@ -63,7 +70,7 @@ def verify(path,only):
             typical=np.median(x[max(1,j-5):min(j+6,len(x)),4])
             if x[j,4]>max(4.6*typical,10.5):accents.append(int(x[j,0]))
     report=dict(name=path.name,bytes=path.stat().st_size,sha256=digest(path),fps=fps,frames=n,dimensions=[w,h],pixel_format=pix,
-                video_color=[v['color_space'],v.get('color_range'),v['color_transfer']],
+                max_timing_error_ms=round(timing*1000,5),video_color=[v['color_space'],v.get('color_range'),v['color_transfer']],
                 per_shot=stats,inspect_frames=accents,duplicates=dupes,black=blacks)
     if only is None:
         # Decode in the original two channels. AAC padding may run up to 1023 samples.
@@ -78,10 +85,21 @@ def verify(path,only):
         report['sound']=dict(codec=audio['codec_name'],stereo=audio['channels']==2,sr=SR,
                             correlation=round(float(np.corrcoef(a.T)[0,1]),3),
                             samples=len(a),duration=dur,**meter)
-        if path.suffix=='.mkv' and (OUT/'mix.wav').exists():
+        if (OUT/'mix.wav').exists():
             master=sp.check_output(['ffmpeg','-v','error','-i',str(OUT/'mix.wav'),'-f','f32le','-'])
-            assert abuf==master,'lossless audio mismatch'
-            report['sound']['pcm_bitexact']=True
+            if audio['codec_name']=='flac':
+                assert abuf==master,'lossless audio mismatch'
+                report['sound']['pcm_bitexact']=True
+            else:
+                ref=np.frombuffer(master,dtype='f')
+                out=a[:SR*length].reshape(-1)
+                # Check sample alignment for every second including after the
+                # cross to the underwater low-pass and the final attenuation.
+                r=ref.reshape(-1,SR*2).astype('d')
+                z=out.reshape(-1,SR*2).astype('d')
+                sim=(r*z).sum(1)/np.sqrt((r*r).sum(1)*(z*z).sum(1))
+                assert float(sim.min())>.95,('audio sync',int(np.argmin(sim)),sim.min())
+                report['sound']['min_secondsim']=round(float(sim.min()),6)
     d=OUT/"qc"
     d.mkdir(exist_ok=True,parents=True)
     (d/(path.name+'.json')).write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')

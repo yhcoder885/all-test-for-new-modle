@@ -95,6 +95,25 @@ static void integrate(const Negative &a,const Negative &b,const Negative &c,u32 
             float amount=step(.059f,.34f,hx+hy);
             float optical=(shot>=15?.047f:.032f);
             v=v+diffx*(optical+amount*step(0,.28f,hy-hx)*.206f)+diffy*(optical+amount*step(0,.28f,hx-hy)*.206f);
+            // In the sunshaft the sky can be several stops brighter than the
+            // rock, even after highlight compression. Resolve just the rim.
+            if((shot==7||shot==8||shot==17||shot==18)&&max(mean,max(max(left.l(),right.l()),max(up.l(),down.l())))>.65f){
+                V ul=fetch(b,j-W-1),ur=fetch(b,j-W+1),dl=fetch(b,j+W-1),dr=fetch(b,j+W+1);
+                V alongX=(left+right)*.5f,alongY=(up+down)*.5f;
+                V ring=(ul+ur+dl+dr)*.25f;
+                V average=(mean>=.65f?fetch(b,j):v)*.25f+(alongX+alongY+ring)*.25f;
+                float sky=step(.65f,.85f,max(mean,max(alongX.l(),alongY.l())));
+                float r=step(.065f,.31f,max(hx+hy,abs(ring.l()-mean)));
+                v=mix(v,average,sky*r*(shot<9?.78f:.55f));
+            }
+            if(shot==2 && abs(d1)+abs(d2)>.019f && hx+hy>.014f){
+                // Reduce high-frequency coverage noise in the defocused willow.
+                // Weight the local pupil support only where all samples are
+                // themselves out of focus. Leave the crisp window mullions.
+                V near=(left+right+up+down)*.25f;
+                float speck=step(.009f,.049f,abs(mean-near.l()));
+                v=mix(v,near,.39f*speck*step(.25f,.082f,hx+hy));
+            }
         }
         frame.v[j]=v;
         u32 s=seed+u32(j)*0x14387ac9u;

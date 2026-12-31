@@ -39,7 +39,9 @@ static void process(int index){
   if((wet&&cam.eye.y>-.043f)||(!wet&&cam.eye.y<.045f))cam.eye.y=target;
  }
  fogPass(wet);
- int ns=quality>1?4:1;
+ // Underwater extinction removes subpixel detail away from the surface.
+ // Spend four rays on emergence and the cable-and-water skyline.
+ int ns=(quality>1&&(!wet||crossing||shot!=2||local>=1.97f))?4:1;
  #pragma omp parallel for schedule(dynamic,4)
  for(int y=0;y<h;y++)for(int x=0;x<w;x++){
   int k=x+w*y;

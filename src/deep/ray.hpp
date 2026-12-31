@@ -62,7 +62,10 @@ static v materials(v p,v d,const Hit&h,bool wet,bool secondary){
    break;
   }
   case SILT:base*=.86f+.58f*fb(p*1.97f,5)+.23f*sn(p*47);break;
-  case IRON:case NAIL:case LINE:base*=.66f+.26f*sn(p*46);rough=.211f;spec=.142f;break;
+  // Wet cable is dark insulation. Keep its horizon glint broad enough
+  // that a distant six-sided strand does not make a chain of bright dots.
+  case LINE:base*=.69f+.16f*sn(p*17);rough=.39f;spec=.018f;break;
+  case IRON:case NAIL:base*=.66f+.26f*sn(p*46);rough=.211f;spec=.142f;break;
   case ICE:rough=.17f;spec=.203f;break;
   case NEEDLES:gain*=.8f+.36f*sn(p*2.91f);spec=.009f;rough=.75f;break;
   case MOSS:{

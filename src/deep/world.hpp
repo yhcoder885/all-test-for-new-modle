@@ -98,7 +98,7 @@ inline void utility(Scene&s){
    s.rod(peg,pp,.017f,.019f,steel,6);
    s.rod(pp-n*.07f,pp+n*.021f,.044f,.029f,ins,9,true);
    for(int a=0;a<3;a++)s.rod(pp-n*(.082f-.026f*a),pp-n*(.066f-.026f*a),.051f,.029f,ins,9,true);
-   if(j>-2)cabling(s,heads[k],pp,.475f+.089f*k,.055f*(k+1),j<3?.008f:.016f,{LINE,1,v(.026f,.029f,.026f)},j<3?34:17);
+   if(j>-2)cabling(s,heads[k],pp,.475f+.089f*k,.055f*(k+1),j<3?.0095f:.019f,{LINE,1,v(.026f,.029f,.026f)},j<3?34:17);
    heads[k]=pp;
   }
   for(int k=0;k<3;k++){

@@ -6,6 +6,7 @@ Their sum is checked against the 24-bit reference before they go to the editor.
 import argparse
 import csv
 import os
+import tempfile
 import subprocess as sp
 import hashlib
 import xml.etree.ElementTree as ET
@@ -130,12 +131,13 @@ def manifest(folder):
     (folder/'checksums.sha256').write_text('\n'.join(entries)+'\n')
 def copy_media(src,dst):
     if dst.exists() and dst.samefile(src):return
-    if not dst.exists():
-        try:
-            os.link(src,dst)
-            return
-        except OSError:pass
-    shutil.copy2(src,dst)
+    # A conform is atomic and may have replaced its file since the last edit.
+    # Never write through an existing link to the previous encoded clip.
+    with tempfile.TemporaryDirectory(dir=dst.parent) as safe:
+        temp=Path(safe)/dst.name
+        try:os.link(src,temp)
+        except OSError:shutil.copy2(src,temp)
+        temp.replace(dst)
 def picture(session,print_dir):
     edl=['TITLE: HOLLOW WEATHER','FCM: NON-DROP FRAME','']
     with (session/'Cuts.csv').open('w',newline='',encoding='utf-8-sig') as stream:

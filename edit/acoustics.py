@@ -211,7 +211,7 @@ def write(dest,x,floatwav=False):
          '-c:a',cc,'-threads','1',str(dest)]
     sp.run(cmd,input=np.asarray(x,dtype='f').tobytes(),check=True)
 def measure(src):
-    pr=sp.run(['ffmpeg','-hide_banner','-nostats','-threads','1','-i',str(src),'-filter_threads','1',
+    pr=sp.run(['ffmpeg','-hide_banner','-nostats','-threads','1','-i',str(src),'-map','0:a:0','-vn','-filter_threads','1',
                '-af','ebur128=peak=true:framelog=verbose','-f','null','-'],capture_output=True,check=True)
     tail=pr.stderr.decode().rsplit('Summary:',1)[-1]
     return {k:float(re.search(regex,tail)[1]) for k,regex in

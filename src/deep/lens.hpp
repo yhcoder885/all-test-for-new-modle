@@ -33,7 +33,7 @@ static void wetGlass(vector<v>&img){
   float film=strength*(.51f*sheen+.18f*spread+.58f*thin)*(.54f+.46f*fade)+(.86f*rivers+.012f*strength);
   float a=rise*film;
   float offx=((n*11.f+deform*7+m*5.9f+streak*1.8f)*a+7.6f*band*deform)*unitw;
-  float offy=((m*8.31f+n*9.01f+streak*3.7f)*a+(d>0?1.f:-1.f)*band*20.4f*meniscus)*unitw;
+  float offy=((m*8.31f+n*9.01f+streak*3.7f)*a+(2.f*step(-.0035f,.0035f,d)-1.f)*band*20.4f*meniscus)*unitw;
   float radius=unitw*((.59f+.69f*a)*(.48f+1.37f*abs(n))+.71f*band+5.8f*rivers);
   v c=bilinear(src,x+offx,y+offy)*2.77f;
   c+=bilinear(src,x+offx+.984f*radius,y+offy+.19f*radius);

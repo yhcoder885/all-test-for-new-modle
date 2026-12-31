@@ -2,7 +2,7 @@
 """Independently grade each verified negative, then join without re-encoding.
 I/O deliberately uses files so print tests, regrading and remixes are cheap.
 """
-from shoot import ROOT, OUT, FPS, W, H, CUTS, date, sha, length, match, info
+from shoot import ROOT, OUT, FPS, W, H, CUTS, date, sha, length, match, info, setting
 from pathlib import Path
 import os, subprocess as sp, time, json, argparse
 
@@ -23,7 +23,7 @@ def emit(s,a):
     fps=take['fps']
     if record['bytes']!=src.stat().st_size or [n,take['start']]!=[sec*fps,0]:
         raise ValueError(f"Incomplete negative {name}")
-    if a.roll=='shots' and (take['quality']<1 or (w,h,fps)!=(W,H,FPS)):
+    if a.roll=='shots' and (take['quality']<setting(name) or (w,h,fps)!=(W,H,FPS)):
         raise ValueError("Production conform needs full-size, full-quality render.")
     d=OUT/a.dest
     d.mkdir(parents=True,exist_ok=True)
@@ -86,7 +86,7 @@ def join(a):
             fps=meta['spec']['take']['spec']['fps']
             if file.stat().st_size!=meta['sizes'][profile]:
                 raise ValueError(f"Changed shot '{file}'")
-            if a.roll=='shots' and (w,h,fps)!=(W,H,FPS):
+            if a.roll=='shots' and ((w,h,fps)!=(W,H,FPS) or meta['spec']['take']['spec']['quality']<setting(name)):
                 raise ValueError(f"{name}: unexpected preview file")
             if meta['spec']['print_sha']!=sha(ROOT/'build'/'print'):raise ValueError(f"{name} uses a different print")
             lines.append(f"file '{file.name}'\nduration {sec}\n")

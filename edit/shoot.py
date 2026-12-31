@@ -47,8 +47,15 @@ def match(filters):
                 chosen.add(spec[0])
                 yield spec
 
+# These focus pulls, wing beats and water reflections benefit from more pupil samples.
+# A forced --quality overrides this choice on an independent roll.
+DENSE = {'02-fen2', '08-hollow3', '17-deep2', '18-deep3'}
+def setting(tag):
+    return 2 if tag in DENSE else 1
+
 def record(s, args):
     tag, unit, shot, sec, offset = s
+    quality=setting(tag) if args.quality is None else args.quality
     d=OUT/args.roll
     d.mkdir(exist_ok=True,parents=True)
     name=d/(tag+'.mkv')
@@ -68,7 +75,7 @@ def record(s, args):
     if n <= 0 or n+f0>sec*args.fps or f0<0: raise ValueError("Invalid frame range")
     w,h=args.size
     expected=(w,h,f"{args.fps}/1",n,'gbrp')
-    spec=dict(size=[w,h],fps=args.fps,start=f0,frames=n,quality=args.quality,
+    spec=dict(size=[w,h],fps=args.fps,start=f0,frames=n,quality=quality,
               source={str(p.relative_to(ROOT)):sha(p) for p in sorted([*(ROOT/'src'/unit).glob('*'), *((ROOT/'src/shared').glob('*') if unit in {'deep','fen'} else [])]) if p.is_file() and p.suffix in {'.hpp','.h','.inl','.inc','.cpp'}},
               name=tag,offset=offset)
     if not args.force and side.exists() and name.exists():
@@ -80,7 +87,7 @@ def record(s, args):
             return
         sys.exit(f"Different version of {tag} exists in {d}. Choose --force or another --roll.")
     now=time.monotonic()
-    cmd=[str(dst),str(shot),str(f0),str(f0+n),str(w),str(h),str(args.fps),str(args.quality)]
+    cmd=[str(dst),str(shot),str(f0),str(f0+n),str(w),str(h),str(args.fps),str(quality)]
     # Lossless 4:4:4 keeps subpixel saturated droplets and fog gradations.
     encode=['ffmpeg','-nostdin','-y','-v','error','-threads','1','-filter_threads','1',
             '-f','rawvideo','-s:v',f'{w}x{h}','-pix_fmt','rgb24','-r',str(args.fps),'-i','pipe:0',
@@ -128,7 +135,7 @@ def main():
     a=p.parse_args()
     a.size=a.size or ((640,272) if a.previews else (W,H))
     a.fps=a.fps or (8 if a.previews else FPS)
-    if a.quality is None: a.quality=0 if a.previews else 1
+    if a.quality is None and a.previews: a.quality=0
     a.roll=a.roll or ('rushes' if a.previews else 'shots')
     if (a.first or a.frames) and a.roll=='shots': p.error('Give --roll a test name for partial shots')
     if a.list:
