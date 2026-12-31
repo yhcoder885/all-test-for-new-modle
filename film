@@ -18,6 +18,9 @@ case "$stage" in
   print) make build/print; python3 edit/conform.py "$@" ;;
   check) python3 scripts/verify.py "$@" ;;
   edit) python3 edit/session.py "$@" ;;
+  cover) build_renderers; python3 scripts/cover.py "$@" ;;
+  notes) python3 scripts/book.py "$@" ;;
+  check-edit) python3 scripts/check_edit.py "$@" ;;
   preview)
      build_renderers
      python3 edit/shoot.py --previews "$@"
@@ -47,6 +50,9 @@ case "$stage" in
 ./film print --join Join already encoded shots with the current mix
 ./film check        Decode and verify both releases
 ./film edit         Build a relocatable Shotcut and MLT session
+./film check-edit   Replay the portable project with melt and compare it with the release
+./film cover        Render the separate 16:9 cover
+./film notes        Print the PDF notebook from the final archive frames and audio stems
 Use FILM_OUT to select an output directory, FILM_THREADS to change CPU allocation.
 HELP
      ;;

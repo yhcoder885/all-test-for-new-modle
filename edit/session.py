@@ -142,7 +142,7 @@ def picture(session,print_dir):
     edl=['TITLE: HOLLOW WEATHER','FCM: NON-DROP FRAME','']
     with (session/'Cuts.csv').open('w',newline='',encoding='utf-8-sig') as stream:
         cue=csv.writer(stream)
-        cue.writerow(('编号','镜头','素材','起点','终点（不含）','帧数'))
+        cue.writerow(('EDL 序号','镜号','镜头','素材','起点','终点（不含）','帧数'))
         for i,(tag,_,_,sec,when) in enumerate(CUTS):
             movie=print_dir/(tag+'.view.mp4')
             expect=(W,H,'30/1',sec*FPS,'yuv420p')
@@ -151,7 +151,7 @@ def picture(session,print_dir):
             copy_media(movie,session/'media'/src)
             start=timecode(when*FPS);end=timecode((when+sec)*FPS)
             clip=timecode(sec*FPS)
-            cue.writerow((i+1,WORDS[i],src,start,end,sec*FPS))
+            cue.writerow((i+1,f'{i:02d}',WORDS[i],src,start,end,sec*FPS))
             edl+=[f'{i+1:03d}  HW{i+1:02d}     V     C        00:00:00:00 {clip} {start} {end}',
                   f'* FROM CLIP NAME: {src}','']
     (session/'Picture.edl').write_text('\n'.join(edl))
@@ -164,7 +164,7 @@ def picture(session,print_dir):
 
 声音轨已经带有原混音的音量变化，播放时保持默认增益。想更细地调整颗粒、步态或风向，可在源码工程的 edit/mix.py 中修改，并重新执行 ./film audio 和 ./film edit。
 
-Picture.edl 为 30 fps 非丢帧视频剪辑表。Cuts.csv 记录逐镜时间，Effects.csv 的时间单位是秒。所有媒体文件都由本片源码和声音材料生成，画面片段为成片同源的 H.264 视频流。
+Picture.edl 为 30 fps 非丢帧视频剪辑表。镜号与镜头手记、素材文件名一致，从 00 开始。EDL 序号从 001 开始。Cuts.csv 记录逐镜时间，Effects.csv 的时间单位是秒。所有媒体文件都由本片源码和声音材料生成，画面片段为成片同源的 H.264 视频流。
 """)
 
 def main():
