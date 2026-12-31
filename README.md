@@ -1,15 +1,76 @@
-# all-test-for-new-modle
+# 天低处　Hollow Weather
 
-本仓库用于承载多项独立创意与工程实验项目，采用**双 AI 协作模式**（由艺术/产品总监负责审美定锚、严格盲审与终版交付，指挥另一编码 AI 完成工程实现）。
+一条木道，一扇窗。下一次看见它们时，水面已经移到了别处。
 
-## 开启新项目必读
+这是一支 78 秒的原创程序影像。19 个镜头，2,340 张独立渲染画面。原生 1920 × 816，30 帧每秒，方形像素，画幅比 40∶17。没有黑边、旁白、片内文字或配乐。推荐耳机和较暗的观看环境。
 
-1. **[`AGENTS.md`](AGENTS.md)** — 仓库全局协作规则。
-2. **[`COLLAB_PLAYBOOK.md`](COLLAB_PLAYBOOK.md)** — **双 AI 纯原创项目协作与严审作战手册**（媒介中立，**不默认做像素画或循环动画**；包含纯原创 `Gate 0 → Gate 3` 门禁、零文案盲审、反偷懒与反“QA 剧场”审片铁律、远程轮询守护与干净发布规范）。
+## 打开工程
 
-> **新项目启动方式**：从 `main` 切出新的独立功能分支（如 `feat/<your-new-project>`），按用户在新对话中指定的题材、媒介与技术栈全新立项，不污染既有归档分支。
+如果手里有剪辑包，解压后用 Shotcut 打开 `Edit.mlt`。这是 19 个独立画面片段和五条音轨。用 `Reference.mlt` 能直接听母带。独立的 `Picture.edl` 是视频剪辑表，`Cuts.csv` 和 `Effects.csv` 分别记录剪口和声响位置。
 
-## 历史独立项目分支索引（仅供归档与按需参考工程基建）
+若要调整光照、地形、风雨、机位或镜头视场，请使用这里的源码。渲染器不读取图片、视频、网格或在线素材。声音目录已随附所需的八条无损效果素材。声音制作见 [sound/README.md](sound/README.md)。
 
-- **`feat/lofi-seasons-v2`** — *Rainroji Lo-Fi 四季像素短片*（已终审交付 `v2.9-rainroji-lofi-1080p`，内含完整 34 轮 `REVIEW_LOG.md`、GitHub Actions 干净发布工作流与 Google Drive 同源交付范例）。
-- **`monet-*`** — 早期莫奈风格视觉实验归档分支。
+## 构建环境
+
+参考环境是 Debian 13、GCC 14、Embree 4.3.3、FFmpeg 7.1、Python 3.12。x86-64 CPU，支持 OpenMP，建议 8 GiB 内存和 14 GiB 可用空间。无需 GPU。CPU 性能会影响耗时。完整制作是数小时级工作，先试一张是检查构建的便捷方法。
+
+Linux 上需要 `g++`、`make`、`libembree-dev` 4.x、`ffmpeg`（含 libx264 及 libx264rgb）、Python 3.11 或以上、NumPy 和 SciPy。标准的 Debian 安装方式如下。
+
+~~~sh
+sudo apt-get install g++ make libembree-dev ffmpeg python3 python3-numpy python3-scipy
+~~~
+
+已有 libembree4.so.4 运行库、缺少开发头时，`scripts/build-deps.sh` 支持在 Debian x86-64 下载校验过的对应开发包，只解到构建目录。完整系统安装可离线工作。其他平台可在 Makefile 中指定 `EMBREE_INC` 和 `EMBREE_LIB`。
+
+~~~sh
+./film build
+./film list
+./film render --roll sample --first 74 --frames 1 breaker2
+ffmpeg -v error -i out/sample/12-breaker2.mkv -frames:v 1 out/test.png
+~~~
+
+## 一次重建
+
+~~~sh
+export FILM_OUT="$PWD/out"
+export FILM_THREADS=2
+./film all
+~~~
+
+也可以拆开执行。每支渲染器使用相同的命令行接口，参数依次是章内镜头序号、起始帧、结束帧（不含）、宽、高、帧率和质量档位。以时间为自变量构造场景，计算结果不依赖先前帧。更改相机或材料后，重新生成对应镜头和印片即可。不同处理器、数学库和编译器之间可能有舍入差异。
+
+~~~sh
+./film render fen hollow breaker deep
+./film audio
+./film print
+./film check
+./film edit
+~~~
+
+单独运行 `./film preview` 可生成每秒 8 帧的小尺寸运动预览，使用独立的 rushes 目录。正式渲染使用 1 档或更高。每镜有独立日志、参数和文件长度记录。已完成且匹配的镜头可复用。更新一个镜头可执行 `./film render --force fen1` 和 `./film print`。只改声音可执行 `./film audio` 再执行 `./film print --join`。最后刷新剪辑包并执行复核。
+
+## 时间和空间
+
+| 片内时间 | 制作入口 | 空间和运动 |
+| --- | --- | --- |
+| 0–21 秒 | [fen](src/fen/PRODUCTION.md) | 湿地、柳树、雨滴折射、木板反光、天光与水帘。用两套视锥绘制主视野和倒影。 |
+| 21–42 秒 | [hollow](src/hollow/README.md) | 光照到砂层，风在坡上移动细砂。飞鸟骨架和翼羽进入快门时间采样。 |
+| 42–59 秒 | [breaker](src/breaker/README.md) | 石阶、涌浪、浅滩、受光的塔窗。破浪、泡沫与追入镜头的水雾分别求解。 |
+| 59–78 秒 | [deep](src/deep/README.md) | 夹带空气的水流、桥面、焦散、水线以及透过水膜看见的另一片天空。 |
+
+首尾两个场景共用 [木屋几何](src/shared/house.inc)，分别由光栅和光线追踪路径绘制。其余建模、取样与空气透视依各空间独立设计。[观察记录](references/观察.md) 记载美术研究以及公开参考短片的解析步骤。制作时只用这些材料判断距离、运动和剪切。
+
+## 输出
+
+| 位置 | 内容 |
+| --- | --- |
+| `Hollow-Weather.mp4` | H.264，BT.709，AAC 立体声，网页与移动观看 |
+| `Hollow-Weather-444.mkv` | H.264 10 位 4∶4∶4，FLAC 无损立体声，建议以 mpv 或 VLC 软件解码 |
+| `Hollow-Weather-Edit/` | 可移植的 Shotcut 工程和媒体，带独立分镜、声音与剪辑表 |
+| `shots/` | 每镜原始 RGB 8 位无损中间片 |
+| `print/` | 色彩处理后两组独立视频流 |
+| `mix.wav` | 48 kHz、24 位立体声母带 |
+| `stems/` | 总线处理前的 32 位浮点音轨 |
+| `qc/` | 解码和响度检查结果、各帧亮度与运动量 |
+
+高位深输出用于保留后续光学处理和颜色转换产生的精度。场景渲染及照明在浮点空间中计算，各镜头在第一次映射至显示亮度后形成 8 位 RGB 中间片，之后演算使用浮点，编码前交接 16 位 RGB。归档版为有损视频加无损音轨。

@@ -1,0 +1,54 @@
+#!/usr/bin/env bash
+set -eu -o pipefail
+cd "$(dirname "$0")"
+export OMP_WAIT_POLICY=PASSIVE OPENBLAS_NUM_THREADS=1
+export FILM_OUT="${FILM_OUT:-$PWD/out}"
+mkdir -p "$FILM_OUT"
+stage=${1:-all}
+if [ "$#" -gt 0 ]; then shift; fi
+build_renderers(){
+  bash scripts/build-deps.sh
+  make -j"${BUILD_THREADS:-1}" all
+}
+case "$stage" in
+  build) build_renderers ;;
+  audio) python3 edit/mix.py --stems "$@" ;;
+  list) python3 edit/shoot.py --list "$@" ;;
+  render) build_renderers; python3 edit/shoot.py "$@" ;;
+  print) make build/print; python3 edit/conform.py "$@" ;;
+  check) python3 scripts/verify.py "$@" ;;
+  edit) python3 edit/session.py "$@" ;;
+  preview)
+     build_renderers
+     python3 edit/shoot.py --previews "$@"
+     if [ "$#" -eq 0 ]; then
+       if [ ! -f "$FILM_OUT/mix.wav" ]; then python3 edit/mix.py --stems; fi
+       python3 edit/conform.py --roll rushes --only-view
+     fi
+     ;;
+  all)
+     build_renderers
+     python3 edit/shoot.py "$@"
+     python3 edit/mix.py --stems
+     python3 edit/conform.py
+     python3 scripts/verify.py
+     python3 edit/session.py
+     ;;
+  -h|--help|help)
+    cat <<'HELP'
+天低处 · Hollow Weather
+./film all          Render 19 shots, record effects, export, verify and build the edit
+./film build        Build the four renderers and the grading program
+./film list         List shot names and timecodes
+./film render       Record full-resolution RGB shots. Optional IDs, e.g. fen1 07 deep
+./film preview      8 fps motion tests. Test frames never enter the release roll
+./film audio        Mix the soundtrack, levels and stems
+./film print        Grade all shots, encode both versions and join sound
+./film print --join Join already encoded shots with the current mix
+./film check        Decode and verify both releases
+./film edit         Build a relocatable Shotcut and MLT session
+Use FILM_OUT to select an output directory, FILM_THREADS to change CPU allocation.
+HELP
+     ;;
+  *) echo "Unknown command: $stage" >&2; exit 2 ;;
+esac
