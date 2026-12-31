@@ -21,6 +21,8 @@ case "$stage" in
   cover) build_renderers; python3 scripts/cover.py "$@" ;;
   notes) python3 scripts/book.py "$@" ;;
   check-edit) python3 scripts/check_edit.py "$@" ;;
+  web) bash scripts/web.sh "$@" ;;
+  volumes) python3 scripts/volumes.py "$@" ;;
   preview)
      build_renderers
      python3 edit/shoot.py --previews "$@"
@@ -53,6 +55,8 @@ case "$stage" in
 ./film check-edit   Replay the portable project with melt and compare it with the release
 ./film cover        Render the separate 16:9 cover
 ./film notes        Print the PDF notebook from the final archive frames and audio stems
+./film web          Two-pass playback copy, H.264 with the original stereo AAC
+./film volumes      Split full-size masters and edit into tested 96 MiB ZIP parts
 Use FILM_OUT to select an output directory, FILM_THREADS to change CPU allocation.
 HELP
      ;;

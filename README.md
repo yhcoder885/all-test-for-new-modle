@@ -64,7 +64,8 @@ export FILM_THREADS=2
 
 | 位置 | 内容 |
 | --- | --- |
-| `Hollow-Weather.mp4` | H.264，BT.709，AAC 立体声，网页与移动观看 |
+| `Hollow-Weather.mp4` | 高码率 H.264，BT.709，AAC 立体声，建议下载观看 |
+| `Hollow-Weather-Web.mp4` | 单文件观看版，画幅、帧率和声音与高码率版相同，可选生成 |
 | `Hollow-Weather-444.mkv` | H.264 10 位 4∶4∶4，FLAC 无损立体声，建议以 mpv 或 VLC 软件解码 |
 | `Hollow-Weather-Edit/` | 可移植的 Shotcut 工程和媒体，带独立分镜、声音与剪辑表 |
 | `shots/` | 每镜原始 RGB 8 位无损中间片 |
@@ -89,3 +90,27 @@ export FILM_THREADS=2
 - `Hollow-Weather-Cover.jpg` 是带片名的横版封面。
 - `Hollow-Weather-Notes.pdf` 收录四处空间、19 个镜头及五条音轨。时间码为分、秒、帧，30 帧计一秒。镜号从 00 起，与源码及剪辑工程中的视频素材一致。
 - `./film check-edit` 需要 MLT 的命令行程序 melt。它打开实际的 Edit.mlt，将每个镜头连同五条声音轨重新输出为一份临时审片文件，逐帧对比正片的亮度缩略图，逐秒对比立体声参考。命令也可接一个刚解压的工程目录。只想核对媒体完整性与五轨相加结果时可用 `./film check-edit --files-only`，这部分无需安装 MLT。
+
+## 单文件观看与分卷
+
+云盘目录中的 01 可直接打开。要看清受风的细叶、水滴和浪花，建议用 02 中的高码率 MP4。在同一个目录内下载下表中所需的一套，保留文件原名。若云盘为多选下载又套了一层 ZIP，先解开外层。用 7-Zip 打开所选一套的 `.001`，执行一次解压。02、03 目录各有一份《先读我》，写有解压命令和校验值。
+
+| 位置 | 下载范围 | 本次交付的文件 |
+| --- | --- | --- |
+| 02 | `Hollow-Weather.mp4.zip.001` 至 `.004` | 高码率版，374,130,553 字节 |
+| 02 | `Hollow-Weather-444.mkv.zip.001` 至 `.007` | 归档版，654,362,157 字节 |
+| 03 | `Hollow-Weather-Edit.zip.001` 至 `.005` | 工程包，435,089,944 字节 |
+| 04 | 渲染与声音源码 ZIP | 本分支快照，含中文说明与声音材料 |
+
+在本地 `./film all` 成功后，可以根据需要追加以下命令。
+
+~~~sh
+export FILM_OUT="${FILM_OUT:-$PWD/out}"
+./film web
+./film check "$FILM_OUT/Hollow-Weather-Web.mp4"
+./film volumes
+~~~
+
+- `web` 从归档画面进行两遍 H.264 编码，沿用高码率版的 AAC 音频流。命令在正式输出前检查文件能否放进 100 MiB。
+- `volumes` 从剪辑工程的清单核对并生成 ZIP，再分别输出高码率版、归档版和剪辑包的 96 MiB 分卷。输出路径为 `volumes/{view,master,edit}`。每套写完后顺序拼接实际分卷，核对摘要并检验 ZIP 成员。只更新两份解压说明可执行 `./film volumes --guides`。
+- 每次重建会更新校验和。压缩包记录文件时间，其他环境的字节数或摘要可能变化。上表仅用于辨认本次交付。

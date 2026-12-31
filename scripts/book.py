@@ -20,7 +20,7 @@ from session import WORDS, GROUPS
 from functools import lru_cache
 
 # A single selected 0-based frame from each negative, used in the register as well.
-STILLS=[48,72,46,142,70,42,112,124,77,35,45,92,80,45,24,43,114,85,169]
+STILLS=[48,72,46,142,70,42,112,105,72,31,45,92,80,70,24,35,36,85,151]
 assert len(STILLS)==len(CUTS)==19
 WORK=OUT/'book'
 WORK.mkdir(parents=True,exist_ok=True)
